@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "n_singles": 370,
+  "n_pairs": 185,
+  "n_sources_used_exactly_once": 370,
+  "n_sources_used_zero_or_multiple_times": 0,
+  "n_distinct_sources_in_pairs": 370,
+  "perfect_matching_holds": true,
+  "duplicate_pair_id_count": 0,
+  "same_disease_pair_count": 0,
+  "union_error_count": 0,
+  "tier_counts": {
+    "high_overlap": 61,
+    "low_overlap": 62,
+    "moderate_overlap": 62
+  },
+  "tier_counts_match_quota": true,
+  "degenerate_pair_count": 13,
+  "degenerate_pair_ids": [
+    "RBL185_HIGH_08",
+    "RBL185_HIGH_36",
+    "RBL185_HIGH_60",
+    "RBL185_LOW_01",
+    "RBL185_LOW_02",
+    "RBL185_LOW_16",
+    "RBL185_LOW_21",
+    "RBL185_MODERATE_08",
+    "RBL185_MODERATE_12",
+    "RBL185_MODERATE_15",
+    "RBL185_MODERATE_43",
+    "RBL185_MODERATE_58",
+    "RBL185_MODERATE_62"
+  ],
+  "degenerate_thresholds": {
+    "max_subsumption_fraction_gte": 0.8,
+    "min_member_hpo_count_lt": 4
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "cohorts": {
+    "primary81": {
+      "contract": "phenotype tier A or B AND >= 5 positive mapped HPO terms AND >= 2 established diagnoses",
+      "file": "frozen_primary81.jsonl",
+      "n": 81
+    },
+    "strict46": {
+      "contract": "primary81 contract AND every established diagnosis carries a stated molecular/variant classification",
+      "file": "frozen_strict46.jsonl",
+      "is_subset_of_primary81": true,
+      "n": 46,
+      "note": "the task brief anticipated 62; 62 is the equivalent stratum over all 109 released cases and is not nested in the primary cohort (16 of its members are tier C or carry < 5 HPO terms). The nested definition is used so the same frozen tool outputs re-score without a second run."
+    }
+  },
+  "files": {
+    "cohort_primary81.jsonl": "19c94844423d9ed04a74533dab1f0dcbb88cc01d64bfc3f387e2bbbbf09f7945",
+    "cohort_selection.json": "84e8ef2a779527f83340892a12930dcbed6fb4bcbe9e6896402d6c591235e61d",
+    "cohort_strict46.jsonl": "c3416cedeedeb9856318df33c4ca5a7d21121f00ee7701ef392bd77baf341033",
+    "frozen_primary81.jsonl": "e70cb362972ed98d9d1f787cdf3b393ee764413d6a2d7396fe7f2d014e31aa3a",
+    "frozen_strict46.jsonl": "579c5fda7f4c8bf02828c4d8d48531c53db305db4a0a80e0238b4287a2642bcd",
+    "inclusion_audit.csv": "8f57c8706d26a41168383259bd8d7499b4eb55982a68f24e0d4a02b6018dbbf3",
+    "leakage_audit.json": "686a1bff68338003f77aecefd86502a6a3deecf4a5e5bc7b219c059d8d74cf78",
+    "primary81_manifest.csv": "66f6d862f12bad284db8a7119734bb0343c9ae1a81cdc0c017543dd14426f21c",
+    "strict46_manifest.csv": "d77432c434c335bc12a88cf53354935c86fb76753ec7a94c9feac497a4d7eca3",
+    "truth_normalization_natural81.csv": "e30453a49b261e12b1b040664ac04c677bccb8597e07f8e0bf7e29ccfed63012",
+    "truth_normalization_natural81.freeze.json": "297f5b42c0407d6a5fe6102a100d34589602a58461fd1a1e6c1dd9d1edafc66e",
+    "truth_normalization_residuals.csv": "392b54ec848c0986d87d423c3b1e00c262bb377f339cb1095ac004ec770e611f"
+  },
+  "generated_utc": "2026-09-09T03:41:23.696537+00:00",
+  "git_sha": "8e1c8e0ae8e24ad943c4999c89342aaffe575c1c",
+  "inference_protocol": {
+    "identical_to": "data/rbl370_dual185 synthetic benchmark",
+    "rank_cutoff": 5,
+    "runner": "scripts/run_rarebench_ladder_baselines.py",
+    "submitted_fields": [
+      "case_id",
+      "hpo_terms"
+    ],
+    "withheld": [
+      "diagnoses",
+      "genes",
+      "variants",
+      "disease ids",
+      "number of true diagnoses",
+      "source identifiers",
+      "demographics",
+      "phenotype prose"
+    ]
+  },
+  "release": "public_multilocus_natural_eval_v1",
+  "truth_normalization": {
+    "cases_all_established_diagnoses_scorable": 45,
+    "freeze": "truth_normalization_natural81.freeze.json",
+    "method": "automated, rank-blind, gene-constrained; scripts/build_truth_normalization_natural81.py",
+    "primary_scorer": "gpt-4o paper-style disease-equivalence judge (consistent with rbl370_dual185 and all23)",
+    "sensitivity_scorer": "deterministic OMIM identifier match",
+    "truth_table_sha256": "e30453a49b261e12b1b040664ac04c677bccb8597e07f8e0bf7e29ccfed63012",
+    "truths_disease_level_scorable": 131,
+    "truths_total": 174,
+    "verbatim_source_diagnosis_preserved": true
+  },
+  "upstream": {
+    "included_cases_sha256": "3ce144e85cfa47ffee88710f7d2622f6bed26cf28024ffe405a4178d2b3fb963",
+    "modified_by_this_release": false,
+    "release": "data/public_multilocus_v2",
+    "released_patients": 109
+  }
+}

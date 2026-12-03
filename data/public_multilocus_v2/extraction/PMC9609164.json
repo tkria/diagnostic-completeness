@@ -1,0 +1,2764 @@
+{
+ "pmcid": "PMC9609164",
+ "title": "The multiple de novo copy number variant (MdnCNV) phenomenon presents with peri-zygotic DNA mutational signatures and multilocus pathogenic variation",
+ "doi": "10.1186/s13073-022-01123-w",
+ "license_as_stated": "© The Author(s) 2022. https://creativecommons.org/licenses/by/4.0/ Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+ "verdict": "has_usable_patients",
+ "notes": "COHORT PAPER (five MdnCNV families: BAB3097/HOU1209, BAB3596/HOU1404, mCNV3-BAB9484/HOU3425, BAB9637/HOU3579, mCNV7). Screened as requested. Per-patient phenotype text IS public for three of the five probands - BAB9637, BAB3097 and mCNV3/BAB9484 - in the 'Clinical description of BAB9637, mCNV3/BAB9484 and BAB3097' section of Additional file 1 (local copy: data/public_multilocus_v2/supplements_x/PMC9609164/13073_2022_1123_MOESM1_ESM.pdf), and the paper confirms 'Written consent was obtained to publish detailed clinical information for the families of BAB9637, BAB3097, and BAB9484.' Each MdnCNV proband carries 4-8 independent de novo CNVs, but nearly all are classified VUS in Table 2. Only BAB3097 has TWO separate de novo CNVs classified P/LP by ACMG and explicitly asserted as clinically relevant: the 17p12p11.2 duplication (Pathogenic; contiguous RAI1 + PMP22 = Yuan-Harel-Lupski syndrome) and the 1p36.22p36.13 duplication (Likely Pathogenic; SPEN). BAB9637's second locus (12q13.2q13.3 duplication containing SMARCC2) is classified VUS - its multilocus status rests entirely on a computational Lin semantic-similarity argument, so BAB9637 is recorded here but with the second diagnosis flagged as NOT confirmed. mCNV3/BAB9484 has only ONE P/LP CNV (3q26.32 dup / TBL1XR1, Likely Pathogenic) and is not extracted. BAB3596 and mCNV7 have no published clinical description and no CNV classification table entry. Number of multilocus patients the cohort actually reports: 2 of 5 probands ('two out of three had evidence for the contribution of more than one genetic locus to the proband's phenotype'), of which only 1 (BAB3097) has two independently P/LP-classified loci.",
+ "patients": [
+  {
+   "patient_id_as_published": "BAB3097 (family HOU1209; first reported in Liu et al.)",
+   "location": "Results, 'Phenotypic variability derived from variable regions affected by dnCNV in the MdnCNV cohort', paragraph beginning 'For the BAB3097 MdnCNV case'; Table 2 (rows BAB3097); Discussion paragraph beginning 'The potential molecular diagnoses underlying BAB3097's phenotype'; Additional file 1, 'Clinical description of BAB9637, mCNV3/BAB9484 and BAB3097'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Yuan-Harel-Lupski Syndrome (YUHAL; MIM#616652)",
+     "gene": "RAI1 (#182290, AD) and PMP22 (#139393, AD; #118220, AD; #118300 AD; #145900, AD; #162500, AD; #180800, AD), within a single contiguous duplication (110 genes total, 7 with pLI > 0.9)",
+     "variant": "de novo duplication 17p12p11.2, chr17:11915997-17892664 (GRCh38), DUP",
+     "zygosity_inheritance": "de novo copy number gain (tandem duplication); confirmed absent in parents and siblings by high-resolution aCGH and breakpoint PCR",
+     "pathogenicity_as_stated": "Table 2: ACMG classification 'Pathogenic' (evidence 1A, 2A). Text: 'two de novo duplication CNV, one (17p12p11.2) with two genes within a contiguous duplication, RAI1 and PMP22 associated with Yuan-Harel-Lupski Syndrome (YUHAL; MIM#616652) [36], and the other (1p36.22p36.13) encompassing established haploinsufficiency gene SPEN, meet ACMG criteria for pathogenicity (pathogenic/likely pathogenic) and appear to be the clinically relevant genes within these CNV intervals'",
+     "phenotype_relevant": "yes - 'RAI1 has the highest similarity score (Lin similarity score 0.52), and PMP22 ranks 11 (Lin similarity score 0.39) among dnCNV encompassed genes'; 'The phenotypic grid suggests 7/11 of BAB3097's observed phenotype matches with YUHAL associated phenotypes reported in Yuan et al.'"
+    },
+    {
+     "label_verbatim": "1p36.22p36.13 duplication encompassing established haploinsufficiency gene SPEN (SPEN #619312, AD)",
+     "gene": "SPEN (with 17 other OMIM disease genes in the interval; 13 genes with pLI > 0.9; 167 genes total)",
+     "variant": "de novo duplication 1p36.22p36.13, chr1:10115497-16283149 (GRCh38), DUP",
+     "zygosity_inheritance": "de novo copy number gain (tandem duplication)",
+     "pathogenicity_as_stated": "Table 2: ACMG classification 'Likely Pathogenic' (evidence 1A, 3C, 4C). Text (same sentence as above): '...meet ACMG criteria for pathogenicity (pathogenic/likely pathogenic) and appear to be the clinically relevant genes within these CNV intervals'",
+     "phenotype_relevant": "partly - 'Additional genes with a high phenotypic similarity score include FLCN (Lin similarity score 0.50, ranked second) located at 17p12p11.2 and SPEN (Lin similarity score 0.45, ranked fourth) at 1p36.22p36.13'; no separate named clinical syndrome is attributed to this duplication"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Additional file 1 (13073_2022_1123_MOESM1_ESM.pdf), section 'Clinical description of BAB9637, mCNV3/BAB9484 and BAB3097', paragraph 2 (whitespace normalized from the PDF layout)",
+    "Table 1, row 'Individual (gender)', column HOU1209",
+    "Results, 'Phenotypic variability derived from variable regions affected by dnCNV in the MdnCNV cohort', paragraph beginning 'For the BAB3097 MdnCNV case'"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "The second locus (1p36.22p36.13 duplication) is asserted Likely Pathogenic as a CNV but is NOT given a named second clinical diagnosis; SPEN disease (Radio-Tartaglia syndrome #619312) is a haploinsufficiency disorder and this is a duplication, so the disease mechanism for the second locus is not established",
+    "BAB3097 carries seven de novo CNVs in total; the other five (3q13.33q21.1, 5p12, 5q33.3q34, 9p13.3 triplication, 22q13.31p13.32) are all classified VUS in Table 2, so attribution of any given phenotypic feature to a specific locus is uncertain",
+    "The multilocus (MPV) claim is supported by computational Lin semantic-similarity scoring against OMIM/Orphanet HPO annotations rather than by independent clinical or functional evidence; the authors state 'a cutoff of 5% was arbitrarily selected to aid in the determination of multilocus pathogenic variation'",
+    "The paper's own abstract credits only the contiguous RAI1+PMP22 duplication (a single locus) for BAB3097's phenotypic manifestations, which is weaker than the two-locus reading of the Results text",
+    "The clinical description is short, is available only in the supplementary PDF, and carries no HPO IDs; text here is whitespace-normalized from the PDF"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "de16bd0fed9240aae8dde46ebad440aa4524d9b93d55cc62374874df79d575a3",
+    "char_length": 1221,
+    "parts": [
+     "suppl_zip:13073_2022_1123_MOESM1_ESM.pdf",
+     "fulltext_block:c7dc7aa0fe9c342c",
+     "fulltext_block:5b6ed10409eff9ba",
+     "fulltext_block:a6f5f6e1bfb9f404",
+     "fulltext_block:32fffd6b6a745024",
+     "fulltext_block:38d2e63d22e8fa1a",
+     "fulltext_block:13d013c79069f6d4",
+     "fulltext_block:699c4d65bbac90d1",
+     "fulltext_block:c4da7e4594550423",
+     "fulltext_block:5afb6fbc6abce13b",
+     "fulltext_block:df0acbcf3d4cc54b",
+     "fulltext_block:375b6fe30c069f00",
+     "fulltext_block:6a89871df2e00220",
+     "fulltext_block:5abad58fa001b233",
+     "fulltext_block:80920710f2a13278",
+     "fulltext_block:8a83c36e7443351a",
+     "fulltext_block:f65c0c3ebb128cea",
+     "fulltext_block:bdc8f7d05ab2d735",
+     "fulltext_block:57245eace60b534e",
+     "suppl_zip:13073_2022_1123_MOESM3_ESM.xlsx",
+     "fulltext_block:4579480d7ef43b75",
+     "fulltext_block:d433e027073d9ac9",
+     "fulltext_block:eaeecccb1fb81f24",
+     "fulltext_block:0930ed3b6ff450f6",
+     "fulltext_block:93ebf8a389dcfeb3",
+     "fulltext_block:f5dcbcefad4b436b",
+     "fulltext_block:f3c0323c2d2bf657",
+     "fulltext_block:11452e3029598f76"
+    ],
+    "part_checks": [
+     "2a45a515ab7a3431",
+     "eaec786d8ccfd8ba",
+     "013f54400c82da08",
+     "410916a6430a7aaa",
+     "57aacb13ce76f149",
+     "7d31d6c5b5741985",
+     "e527caf53bdbdeb0",
+     "41bd55fa3e65465e",
+     "109d79437bb9079b",
+     "6cd7b9c7117eeedd",
+     "6201111b83a0cb5b",
+     "b9069b6758b3341d",
+     "dba36bffa5cab0f9",
+     "3c57ed06fcd1cb66",
+     "a5725ac6216bfe0d",
+     "c7ff6dcd94d7161e",
+     "bbd7528dc9d83ce0",
+     "7f0f70e643bcb02d",
+     "8e7fc0236af43df9",
+     "0695b563acde461f",
+     "bfac314fefdc0745",
+     "4db379bd8c4b8ed7",
+     "47951833ecf62117",
+     "2cda85e504e155f3",
+     "6201111b83a0cb5b",
+     "c0cea2dd285281f7",
+     "f2110e6cf92b93ae",
+     "0d4fc4a78d3706ed"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1148166,
+      7
+     ],
+     " ",
+     [
+      1,
+      248,
+      3
+     ],
+     " ",
+     [
+      2,
+      477,
+      3
+     ],
+     " ",
+     [
+      3,
+      787,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      3,
+      162,
+      3
+     ],
+     " ",
+     [
+      4,
+      727,
+      4
+     ],
+     " ",
+     [
+      5,
+      144,
+      10
+     ],
+     " ",
+     [
+      5,
+      297,
+      3
+     ],
+     " ",
+     {
+      "w": "exhibited"
+     },
+     " ",
+     {
+      "w": "global"
+     },
+     " ",
+     [
+      6,
+      1043,
+      13
+     ],
+     " ",
+     [
+      6,
+      1056,
+      5
+     ],
+     ". ",
+     [
+      0,
+      1027023,
+      3
+     ],
+     " ",
+     [
+      1,
+      248,
+      3
+     ],
+     " ",
+     [
+      7,
+      245,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "walk"
+     },
+     " ",
+     [
+      7,
+      55,
+      4
+     ],
+     " ",
+     [
+      8,
+      780,
+      3
+     ],
+     " ",
+     {
+      "w": "starting"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "4"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      9,
+      23,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      8,
+      3
+     ],
+     " ",
+     [
+      10,
+      9,
+      3
+     ],
+     " ",
+     [
+      11,
+      1064,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "vocabulary"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      12,
+      3,
+      5
+     ],
+     ". ",
+     [
+      0,
+      1027023,
+      3
+     ],
+     " ",
+     [
+      1,
+      248,
+      3
+     ],
+     " ",
+     [
+      7,
+      245,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      13,
+      133,
+      10
+     ],
+     " ",
+     [
+      3,
+      601,
+      3
+     ],
+     "- ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      14,
+      409,
+      3
+     ],
+     "-",
+     [
+      11,
+      1123,
+      4
+     ],
+     " ",
+     {
+      "w": "commands"
+     },
+     ". ",
+     [
+      0,
+      1027023,
+      3
+     ],
+     " ",
+     [
+      0,
+      1087068,
+      3
+     ],
+     " ",
+     {
+      "w": "chronic"
+     },
+     " ",
+     [
+      0,
+      1148648,
+      6
+     ],
+     " ",
+     {
+      "w": "failure"
+     },
+     " (",
+     [
+      15,
+      139,
+      5
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     "/",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      16,
+      423,
+      4
+     ],
+     " ",
+     {
+      "w": "dysplastic"
+     },
+     " ",
+     {
+      "w": "kidneys"
+     },
+     ") ",
+     {
+      "w": "treated"
+     },
+     " ",
+     [
+      16,
+      1724,
+      4
+     ],
+     " ",
+     {
+      "w": "calcitriol"
+     },
+     ". ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      6,
+      570,
+      8
+     ],
+     ", ",
+     [
+      6,
+      594,
+      3
+     ],
+     " ",
+     [
+      6,
+      670,
+      9
+     ],
+     " ",
+     [
+      17,
+      44,
+      8
+     ],
+     " ",
+     {
+      "w": "strabismus"
+     },
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "ventricular"
+     },
+     " ",
+     [
+      0,
+      1033577,
+      6
+     ],
+     " ",
+     [
+      0,
+      1033583,
+      6
+     ],
+     " ",
+     [
+      18,
+      351,
+      4
+     ],
+     " ",
+     {
+      "w": "closed"
+     },
+     " ",
+     {
+      "w": "spontaneously"
+     },
+     ", ",
+     [
+      16,
+      1634,
+      4
+     ],
+     " ",
+     [
+      0,
+      1148687,
+      7
+     ],
+     " ",
+     [
+      0,
+      889844,
+      4
+     ],
+     " (",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "), ",
+     {
+      "w": "constipation"
+     },
+     ", ",
+     [
+      0,
+      1077554,
+      3
+     ],
+     " ",
+     {
+      "w": "allergies"
+     },
+     " ",
+     [
+      19,
+      27152,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      20,
+      972,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "atopic"
+     },
+     " ",
+     [
+      0,
+      1148710,
+      10
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     {
+      "w": "systemic"
+     },
+     " ",
+     {
+      "w": "allergic"
+     },
+     " ",
+     {
+      "w": "reaction"
+     },
+     ". ",
+     [
+      13,
+      0,
+      3
+     ],
+     " ",
+     [
+      0,
+      1148675,
+      8
+     ],
+     " ",
+     [
+      1,
+      248,
+      3
+     ],
+     " ",
+     {
+      "w": "sociable"
+     },
+     ", ",
+     {
+      "w": "enjoying"
+     },
+     " ",
+     {
+      "w": "spending"
+     },
+     " ",
+     [
+      21,
+      804,
+      4
+     ],
+     " ",
+     [
+      21,
+      435,
+      4
+     ],
+     " ",
+     [
+      21,
+      855,
+      5
+     ],
+     " ",
+     {
+      "w": "children"
+     },
+     "; ",
+     [
+      22,
+      162,
+      7
+     ],
+     ", ",
+     [
+      23,
+      5,
+      3
+     ],
+     " ",
+     {
+      "w": "exhibited"
+     },
+     " ",
+     {
+      "w": "neophobia"
+     },
+     " ",
+     [
+      24,
+      75,
+      3
+     ],
+     " ",
+     [
+      25,
+      561,
+      6
+     ],
+     " ",
+     [
+      21,
+      804,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "acclimate"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      26,
+      377,
+      5
+     ],
+     " ",
+     {
+      "w": "situations"
+     },
+     ". || ",
+     [
+      14,
+      423,
+      7
+     ],
+     " (",
+     {
+      "w": "F"
+     },
+     ") [",
+     [
+      14,
+      140,
+      3
+     ],
+     "/",
+     [
+      5,
+      186,
+      10
+     ],
+     " ",
+     {
+      "w": "identifier"
+     },
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     {
+      "w": "printed"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      27,
+      216,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "] || ",
+     [
+      4,
+      0,
+      3
+     ],
+     " ",
+     [
+      4,
+      3,
+      3
+     ],
+     " ",
+     [
+      4,
+      6,
+      7
+     ],
+     " ",
+     [
+      4,
+      13,
+      6
+     ],
+     " ",
+     [
+      4,
+      19,
+      4
+     ],
+     ", ",
+     [
+      4,
+      23,
+      3
+     ],
+     " ",
+     {
+      "w": "de"
+     },
+     " ",
+     [
+      4,
+      28,
+      4
+     ],
+     " ",
+     [
+      4,
+      32,
+      11
+     ],
+     " ",
+     [
+      4,
+      43,
+      3
+     ],
+     ", ",
+     [
+      4,
+      46,
+      3
+     ],
+     " (",
+     [
+      4,
+      49,
+      8
+     ],
+     ".",
+     {
+      "w": "2"
+     },
+     ") ",
+     [
+      4,
+      58,
+      4
+     ],
+     " ",
+     [
+      4,
+      62,
+      3
+     ],
+     " ",
+     [
+      4,
+      65,
+      5
+     ],
+     " ",
+     [
+      4,
+      70,
+      6
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      4,
+      77,
+      10
+     ],
+     " ",
+     [
+      4,
+      87,
+      11
+     ],
+     ", ",
+     [
+      4,
+      98,
+      4
+     ],
+     " ",
+     [
+      4,
+      102,
+      3
+     ],
+     " ",
+     [
+      4,
+      105,
+      5
+     ],
+     " ",
+     [
+      4,
+      110,
+      10
+     ],
+     " ",
+     [
+      4,
+      120,
+      4
+     ],
+     " ",
+     [
+      4,
+      124,
+      4
+     ],
+     "-",
+     [
+      4,
+      128,
+      5
+     ],
+     "-",
+     [
+      4,
+      133,
+      6
+     ],
+     " ",
+     [
+      4,
+      139,
+      8
+     ],
+     " (",
+     [
+      4,
+      147,
+      5
+     ],
+     "; ",
+     [
+      4,
+      152,
+      3
+     ],
+     "#",
+     {
+      "w": "616652"
+     },
+     ") [",
+     {
+      "w": "36"
+     },
+     "], ",
+     [
+      4,
+      161,
+      3
+     ],
+     " ",
+     [
+      4,
+      164,
+      3
+     ],
+     " ",
+     [
+      4,
+      167,
+      5
+     ],
+     " (",
+     [
+      4,
+      172,
+      4
+     ],
+     ".",
+     [
+      4,
+      176,
+      5
+     ],
+     ".",
+     {
+      "w": "13"
+     },
+     ") ",
+     [
+      4,
+      183,
+      12
+     ],
+     " ",
+     [
+      4,
+      195,
+      11
+     ],
+     " ",
+     [
+      4,
+      206,
+      18
+     ],
+     " ",
+     [
+      4,
+      224,
+      4
+     ],
+     " ",
+     [
+      4,
+      228,
+      4
+     ],
+     ", ",
+     [
+      4,
+      232,
+      4
+     ],
+     " ",
+     [
+      4,
+      236,
+      4
+     ],
+     " ",
+     [
+      4,
+      240,
+      8
+     ],
+     " ",
+     [
+      4,
+      248,
+      3
+     ],
+     " ",
+     [
+      4,
+      251,
+      13
+     ],
+     " (",
+     [
+      4,
+      264,
+      10
+     ],
+     "/",
+     [
+      4,
+      274,
+      6
+     ],
+     " ",
+     [
+      4,
+      280,
+      10
+     ],
+     ") ",
+     [
+      4,
+      290,
+      3
+     ],
+     " ",
+     [
+      4,
+      293,
+      6
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "be"
+     },
+     " ",
+     [
+      4,
+      303,
+      3
+     ],
+     " ",
+     [
+      4,
+      306,
+      10
+     ],
+     " ",
+     [
+      4,
+      316,
+      8
+     ],
+     " ",
+     [
+      4,
+      324,
+      5
+     ],
+     " ",
+     [
+      4,
+      329,
+      6
+     ],
+     " ",
+     [
+      4,
+      335,
+      5
+     ],
+     " ",
+     [
+      4,
+      340,
+      3
+     ],
+     " ",
+     [
+      4,
+      343,
+      9
+     ],
+     " (",
+     [
+      4,
+      352,
+      5
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     ")."
+    ],
+    "n_words": 187,
+    "n_literal_words": 67
+   }
+  },
+  {
+   "patient_id_as_published": "BAB9637 (proband of the newly identified MdnCNV family HOU3579)",
+   "location": "Results, 'Ascertainment and identification of a new individual with genomic MdnCNV phenotype'; Results, 'Phenotypic variability derived from variable regions affected by dnCNV in the MdnCNV cohort', paragraphs on BAB9637; Table 2 (rows BAB9637); Additional file 1, 'Clinical description of BAB9637, mCNV3/BAB9484 and BAB3097'",
+   "diagnoses": [
+    {
+     "label_verbatim": "the de novo duplication encompassing NSD1 associated with Sotos syndrome (MIM#117550)",
+     "gene": "NSD1 (#117550, AD) and SNCB (#127750, AD); 23 genes total, 3 with pLI > 0.9",
+     "variant": "de novo duplication 5q35.2q35.3, chr5:176449583-177376826 (GRCh38), DUP (~927 kb; one of eight ~1 Mb de novo tandem duplications)",
+     "zygosity_inheritance": "de novo copy number gain (tandem duplication); 'The high-resolution aCGH and breakpoint PCR confirmed that these eight duplications were only present in the proband'",
+     "pathogenicity_as_stated": "Table 2: ACMG classification 'Pathogenic' (evidence 1A, 2A). Text: 'Concerning BAB9637, we classified the de novo duplication encompassing NSD1 associated with Sotos syndrome (MIM#117550) as a pathogenic variant, based on the most recent consensus recommendation of the American College of Medical Genetics and Genomics (ACMG) (Table 2) [35].'",
+     "phenotype_relevant": "yes - 'NSD1 and SMARCC2 were the two with the highest phenotypic similarity score (0.60 and 0.59, respectively) to the proband's phenotype'; 'the presence of phenotypes in the proband that has predominantly or only been observed in NSD1 probands (e.g., absent/small foot bones)'"
+    },
+    {
+     "label_verbatim": "SMARCC2 (#618362, AD) within the 12q13.2q13.3 duplication - proposed second locus of the multilocus pathogenic variation (MPV) / dual molecular diagnosis model",
+     "gene": "SMARCC2 (one of 7 OMIM disease genes in the interval: MIP, ERBB3, SMARCC2, RPS26, SLC39A5, SUOX, STAT2; 40 genes total, 8 with pLI > 0.9)",
+     "variant": "de novo duplication 12q13.2q13.3, chr12:55986511-56885590 (GRCh38), DUP",
+     "zygosity_inheritance": "de novo copy number gain (tandem duplication)",
+     "pathogenicity_as_stated": "NOT asserted pathogenic. Table 2: ACMG classification 'VUS' (evidence 1A, 2H, 3B, 4B). Text: 'The remaining dnCNVs (7/8) were classified as variants of unknown significance (VUS).' The multilocus claim is computational only: 'The combination of NSD1 and SMARCC2 yielded the highest similarity score (0.64) among all pairwise gene combinations (Fig. 5b). Compared with a single gene model, a dual molecular diagnosis model improved the phenotypic similarity score by > 5%... supporting a multilocus pathogenic variation (MPV) model of blended phenotypic traits caused by perturbation of genes at both loci to constitute the proband's phenotype.'",
+     "phenotype_relevant": "asserted by similarity analysis only - 'phenotypes in the proband that has ... only been observed ... in SMARCC2 probands (e.g., thick eyebrows, inguinal hernia; Fig. 5c)'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Additional file 1 (13073_2022_1123_MOESM1_ESM.pdf), section 'Clinical description of BAB9637, mCNV3/BAB9484 and BAB3097', paragraph 1 (whitespace normalized from the PDF layout)",
+    "Table 1, row 'Individual (gender)', column HOU3579"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "SECOND DIAGNOSIS NOT CONFIRMED: the 12q13.2q13.3 duplication that contains SMARCC2 is classified VUS by the authors' own ACMG assessment; only the NSD1-containing 5q35.2q35.3 duplication is Pathogenic. The dual-diagnosis claim rests solely on a Lin semantic-similarity improvement of >5% over a single-gene model, with an 'arbitrarily selected' 5% cutoff",
+    "The proband carries eight de novo ~1 Mb duplications; 7/8 are VUS, so the causal contribution of any individual non-NSD1 locus is unresolved",
+    "Duplication of NSD1 is invoked here (Sotos syndrome MIM#117550 is normally caused by NSD1 haploinsufficiency); the authors discuss NSD1 duplication as a distinct 'mirror trait' entity, not classic Sotos syndrome",
+    "The clinical description is available only in the supplementary PDF, carries no HPO IDs, and family-history detail about affected siblings has been deliberately excluded from the phenotype text per protocol"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "dd4a5b9232511ae407e91b1f302998922dd1948880eba36e6d84e2db4ecc3fe4",
+    "char_length": 1865,
+    "parts": [
+     "suppl_zip:13073_2022_1123_MOESM1_ESM.pdf",
+     "fulltext_block:5afb6fbc6abce13b",
+     "fulltext_block:73c3acc7d7d71836",
+     "fulltext_block:9fa0b5c42367214f",
+     "fulltext_block:32fffd6b6a745024",
+     "fulltext_block:38d2e63d22e8fa1a",
+     "fulltext_block:13d013c79069f6d4",
+     "fulltext_block:80cf0f0e1a56300d",
+     "fulltext_block:eaeecccb1fb81f24",
+     "fulltext_block:2805f92820dee1b3",
+     "fulltext_block:a6f5f6e1bfb9f404",
+     "suppl_zip:13073_2022_1123_MOESM3_ESM.xlsx",
+     "fulltext_block:c7dc7aa0fe9c342c",
+     "fulltext_block:699c4d65bbac90d1",
+     "fulltext_block:697a5580ce7b26f9",
+     "fulltext_block:8a83c36e7443351a",
+     "fulltext_block:4579480d7ef43b75",
+     "fulltext_block:b6ef79d9da3c2c62",
+     "fulltext_block:f65c0c3ebb128cea",
+     "fulltext_block:6a4e111c59fff763",
+     "fulltext_block:78a1905cface59e9",
+     "fulltext_block:5abad58fa001b233",
+     "fulltext_block:b2eba075ecfc1ba6",
+     "fulltext_block:7753a4b30378abfe",
+     "fulltext_block:b2433c45ea08f058",
+     "fulltext_block:17d793d08a44e22b",
+     "fulltext_block:8954c06cbedeedfc",
+     "fulltext_block:e43c79f5932debd2",
+     "fulltext_block:6a89871df2e00220",
+     "fulltext_block:08ed5e3fad294b50",
+     "fulltext_block:9a788d4d9e5accd0",
+     "fulltext_block:80920710f2a13278",
+     "fulltext_block:2a2099d6e44bff77",
+     "fulltext_block:3384def9cea03a8b",
+     "fulltext_block:48c9e2626eb6cd1b",
+     "fulltext_block:f3c0323c2d2bf657",
+     "fulltext_block:f5dcbcefad4b436b",
+     "fulltext_block:c15fbb3d3076c795",
+     "fulltext_block:11452e3029598f76"
+    ],
+    "part_checks": [
+     "c5dd286ba7ee3a57",
+     "95136b550c56e3e9",
+     "8d413e45ed65c8c1",
+     "c9f2e550607f34e5",
+     "83e67ee9d57abdf0",
+     "5e4f070014a9c833",
+     "de53226518e75657",
+     "c74065ef917f07c0",
+     "c4a77f5c1424fad3",
+     "4d327af41f96c23c",
+     "965eca2684e8328c",
+     "0b079d225b0bb066",
+     "1c15ea70081dd23e",
+     "8e752bb9817c0632",
+     "b9776d7ddf459c9a",
+     "38a6ea46ab400902",
+     "44bb984210f2ccff",
+     "3baf75ce884746c4",
+     "3c105ae570a8fc74",
+     "29c9f2f1ae235e4e",
+     "6a2c2ade48e53d78",
+     "38ea28a37149799a",
+     "2c3e6abed49de14d",
+     "f07cb699479f40ca",
+     "3b2dc4c4e86169e1",
+     "6201111b83a0cb5b",
+     "b174c178ab30aa7a",
+     "a7937b64b8caa58f",
+     "dba36bffa5cab0f9",
+     "3c482346f3750276",
+     "9f64af60b2a9e9b3",
+     "16f9f6261a33ea1f",
+     "e98d9b34573e9a12",
+     "3316348dbadfb7b1",
+     "314ac5b0d60c459b",
+     "0695b563acde461f",
+     "daf0498cba9eab62",
+     "193c45b5281908d2",
+     "0d4fc4a78d3706ed"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      59427,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "14"
+     },
+     "-",
+     [
+      1,
+      23,
+      4
+     ],
+     "-",
+     [
+      2,
+      421,
+      3
+     ],
+     " ",
+     [
+      3,
+      337,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      3,
+      375,
+      3
+     ],
+     " ",
+     [
+      4,
+      727,
+      4
+     ],
+     " ",
+     [
+      4,
+      306,
+      8
+     ],
+     " ",
+     [
+      5,
+      144,
+      10
+     ],
+     " ",
+     [
+      6,
+      1598,
+      3
+     ],
+     " ",
+     [
+      7,
+      1094,
+      3
+     ],
+     " ",
+     {
+      "w": "born"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "38"
+     },
+     " ",
+     {
+      "w": "weeks"
+     },
+     " ",
+     {
+      "w": "gestational"
+     },
+     " ",
+     [
+      8,
+      118,
+      3
+     ],
+     " ",
+     [
+      9,
+      5,
+      3
+     ],
+     " ",
+     {
+      "w": "Cesarean"
+     },
+     "-",
+     [
+      10,
+      358,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "healthy"
+     },
+     " ",
+     {
+      "w": "37"
+     },
+     "-",
+     [
+      1,
+      23,
+      4
+     ],
+     "-",
+     [
+      2,
+      421,
+      3
+     ],
+     " ",
+     [
+      3,
+      1647,
+      6
+     ],
+     " (",
+     [
+      0,
+      59413,
+      7
+     ],
+     ") ",
+     [
+      0,
+      1077554,
+      3
+     ],
+     " ",
+     {
+      "w": "36"
+     },
+     "-",
+     [
+      1,
+      23,
+      4
+     ],
+     "-",
+     [
+      2,
+      421,
+      3
+     ],
+     " ",
+     [
+      3,
+      1656,
+      6
+     ],
+     " (",
+     [
+      0,
+      59406,
+      7
+     ],
+     "). ",
+     [
+      0,
+      875244,
+      3
+     ],
+     " ",
+     [
+      11,
+      30912,
+      7
+     ],
+     " ",
+     {
+      "w": "birth"
+     },
+     " ",
+     {
+      "w": "weight"
+     },
+     " ",
+     [
+      12,
+      248,
+      3
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "72"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     " (",
+     {
+      "w": "Z"
+     },
+     "= -",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "36"
+     },
+     "). ",
+     {
+      "w": "Other"
+     },
+     " ",
+     {
+      "w": "neonatal"
+     },
+     " ",
+     {
+      "w": "anthropometric"
+     },
+     " ",
+     {
+      "w": "measurements"
+     },
+     " ",
+     [
+      12,
+      107,
+      4
+     ],
+     " ",
+     [
+      12,
+      562,
+      3
+     ],
+     " ",
+     [
+      13,
+      30,
+      8
+     ],
+     ". ",
+     [
+      14,
+      0,
+      3
+     ],
+     " ",
+     {
+      "w": "neonatal"
+     },
+     " ",
+     [
+      15,
+      591,
+      6
+     ],
+     " ",
+     [
+      15,
+      49,
+      3
+     ],
+     " ",
+     {
+      "w": "complicated"
+     },
+     " ",
+     [
+      6,
+      1617,
+      4
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      16,
+      801,
+      8
+     ],
+     " ",
+     [
+      16,
+      809,
+      6
+     ],
+     " ",
+     [
+      16,
+      578,
+      4
+     ],
+     " ",
+     [
+      16,
+      404,
+      3
+     ],
+     " ",
+     {
+      "w": "surgically"
+     },
+     " ",
+     [
+      17,
+      353,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "21"
+     },
+     " ",
+     {
+      "w": "days"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "life"
+     },
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      18,
+      1969,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      18,
+      1055,
+      3
+     ],
+     ", ",
+     [
+      18,
+      1279,
+      3
+     ],
+     " ",
+     [
+      6,
+      1081,
+      7
+     ],
+     " ",
+     [
+      7,
+      1094,
+      3
+     ],
+     " ",
+     [
+      19,
+      344,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      19,
+      366,
+      3
+     ],
+     " ",
+     [
+      8,
+      622,
+      8
+     ],
+     " ",
+     [
+      19,
+      353,
+      6
+     ],
+     " ",
+     [
+      19,
+      182,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "history"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1148536,
+      13
+     ],
+     " ",
+     [
+      0,
+      1148549,
+      5
+     ],
+     " (",
+     {
+      "w": "DD"
+     },
+     "); ",
+     [
+      0,
+      1154774,
+      3
+     ],
+     " ",
+     {
+      "w": "DD"
+     },
+     " ",
+     [
+      12,
+      248,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "sporadic"
+     },
+     " ",
+     [
+      20,
+      395,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      20,
+      554,
+      3
+     ],
+     " ",
+     [
+      21,
+      16,
+      6
+     ],
+     ". ",
+     {
+      "w": "Notably"
+     },
+     ", ",
+     [
+      21,
+      148,
+      3
+     ],
+     " ",
+     [
+      10,
+      224,
+      7
+     ],
+     " ",
+     [
+      10,
+      728,
+      8
+     ],
+     " ",
+     [
+      22,
+      174,
+      4
+     ],
+     " ",
+     [
+      22,
+      397,
+      3
+     ],
+     " ",
+     {
+      "w": "child"
+     },
+     " ",
+     {
+      "w": "rolled"
+     },
+     " ",
+     [
+      23,
+      284,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "4"
+     },
+     " ",
+     {
+      "w": "months"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      23,
+      20,
+      3
+     ],
+     ", ",
+     [
+      24,
+      914,
+      3
+     ],
+     " ",
+     {
+      "w": "upright"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "6"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     {
+      "w": "months"
+     },
+     ", ",
+     {
+      "w": "walked"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     {
+      "w": "months"
+     },
+     ", ",
+     [
+      25,
+      163,
+      3
+     ],
+     " ",
+     {
+      "w": "spoke"
+     },
+     " ",
+     [
+      26,
+      600,
+      3
+     ],
+     " ",
+     [
+      27,
+      623,
+      5
+     ],
+     " ",
+     [
+      28,
+      3,
+      5
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "1year"
+     },
+     "-",
+     [
+      2,
+      421,
+      3
+     ],
+     ". ",
+     [
+      15,
+      597,
+      7
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     {
+      "w": "stopped"
+     },
+     " ",
+     {
+      "w": "talking"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      15,
+      642,
+      3
+     ],
+     " ",
+     [
+      15,
+      141,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      18,
+      1969,
+      5
+     ],
+     " ",
+     [
+      18,
+      1974,
+      3
+     ],
+     " ",
+     [
+      18,
+      2048,
+      3
+     ],
+     " ",
+     [
+      6,
+      1617,
+      4
+     ],
+     " ",
+     {
+      "w": "gained"
+     },
+     " ",
+     [
+      29,
+      337,
+      4
+     ],
+     " ",
+     [
+      30,
+      143,
+      4
+     ],
+     " ",
+     [
+      0,
+      1148561,
+      6
+     ],
+     " ",
+     {
+      "w": "thereafter"
+     },
+     ". ",
+     {
+      "w": "Other"
+     },
+     " ",
+     [
+      31,
+      792,
+      8
+     ],
+     " ",
+     [
+      6,
+      1043,
+      13
+     ],
+     " ",
+     {
+      "w": "milestones"
+     },
+     " ",
+     [
+      32,
+      260,
+      4
+     ],
+     " ",
+     [
+      32,
+      373,
+      3
+     ],
+     " ",
+     [
+      19,
+      303,
+      8
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     {
+      "w": "failed"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      18,
+      1948,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "grade"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      18,
+      1360,
+      4
+     ],
+     " ",
+     {
+      "w": "kindergarten"
+     },
+     " ",
+     [
+      18,
+      1414,
+      3
+     ],
+     " ",
+     [
+      15,
+      631,
+      8
+     ],
+     " ",
+     {
+      "w": "special"
+     },
+     " ",
+     {
+      "w": "education"
+     },
+     ". ",
+     {
+      "w": "By"
+     },
+     " ",
+     {
+      "w": "fifth"
+     },
+     " ",
+     {
+      "w": "grade"
+     },
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      15,
+      49,
+      3
+     ],
+     " ",
+     [
+      15,
+      381,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      33,
+      294,
+      4
+     ],
+     ", ",
+     {
+      "w": "write"
+     },
+     ", ",
+     [
+      0,
+      480757,
+      3
+     ],
+     ", ",
+     [
+      0,
+      1077554,
+      3
+     ],
+     " ",
+     [
+      24,
+      823,
+      8
+     ],
+     ". ",
+     {
+      "w": "Upon"
+     },
+     " ",
+     {
+      "w": "examination"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      1,
+      23,
+      5
+     ],
+     " ",
+     [
+      2,
+      421,
+      3
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      15,
+      49,
+      3
+     ],
+     " ",
+     [
+      15,
+      2,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      18,
+      2006,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      6,
+      1192,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "123"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     " (",
+     {
+      "w": "Z"
+     },
+     "= -",
+     {
+      "w": "3"
+     },
+     ".",
+     {
+      "w": "01"
+     },
+     "), ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "weight"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "23"
+     },
+     ".",
+     {
+      "w": "2"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     " (",
+     {
+      "w": "Z"
+     },
+     "= -",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "73"
+     },
+     "), ",
+     [
+      6,
+      1205,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      6,
+      1224,
+      4
+     ],
+     " ",
+     [
+      6,
+      1228,
+      13
+     ],
+     " (",
+     {
+      "w": "occipitofrontal"
+     },
+     " ",
+     [
+      6,
+      186,
+      13
+     ],
+     ", ",
+     [
+      6,
+      199,
+      3
+     ],
+     ") ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "52"
+     },
+     ".",
+     {
+      "w": "4"
+     },
+     " (",
+     {
+      "w": "Z"
+     },
+     "= -",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "62"
+     },
+     "). ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      7,
+      1094,
+      3
+     ],
+     " ",
+     {
+      "w": "noted"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      7,
+      782,
+      4
+     ],
+     " ",
+     {
+      "w": "dysmorphic"
+     },
+     " ",
+     [
+      7,
+      298,
+      12
+     ],
+     " ",
+     [
+      7,
+      310,
+      8
+     ],
+     ", ",
+     [
+      7,
+      951,
+      9
+     ],
+     " ",
+     {
+      "w": "trigonocephaly"
+     },
+     ", ",
+     [
+      7,
+      984,
+      5
+     ],
+     " ",
+     {
+      "w": "forehead"
+     },
+     ", ",
+     [
+      16,
+      753,
+      5
+     ],
+     " ",
+     {
+      "w": "widow"
+     },
+     "’",
+     {
+      "w": "s"
+     },
+     " ",
+     {
+      "w": "peak"
+     },
+     ", ",
+     [
+      34,
+      484,
+      13
+     ],
+     " ",
+     [
+      35,
+      803,
+      4
+     ],
+     " ",
+     {
+      "w": "bushy"
+     },
+     " ",
+     [
+      16,
+      793,
+      8
+     ],
+     ", ",
+     {
+      "w": "protruding"
+     },
+     " ",
+     [
+      18,
+      1970,
+      4
+     ],
+     ", ",
+     [
+      18,
+      2048,
+      3
+     ],
+     " ",
+     [
+      36,
+      598,
+      4
+     ],
+     " ",
+     {
+      "w": "lips"
+     },
+     ". ",
+     {
+      "w": "Skin"
+     },
+     " ",
+     {
+      "w": "examination"
+     },
+     " ",
+     [
+      36,
+      141,
+      8
+     ],
+     " ",
+     [
+      6,
+      294,
+      5
+     ],
+     " ",
+     {
+      "w": "hyperpigmented"
+     },
+     " ",
+     {
+      "w": "macules"
+     },
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      7,
+      1094,
+      3
+     ],
+     " ",
+     [
+      32,
+      529,
+      4
+     ],
+     " ",
+     {
+      "w": "noted"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      37,
+      344,
+      4
+     ],
+     " ",
+     {
+      "w": "proximally"
+     },
+     " ",
+     {
+      "w": "placed"
+     },
+     " ",
+     {
+      "w": "thumbs"
+     },
+     " ",
+     [
+      30,
+      66,
+      4
+     ],
+     " ",
+     [
+      16,
+      753,
+      5
+     ],
+     " ",
+     {
+      "w": "hands"
+     },
+     " ",
+     [
+      16,
+      782,
+      3
+     ],
+     " ",
+     {
+      "w": "feet"
+     },
+     ", ",
+     {
+      "w": "thenar"
+     },
+     " ",
+     [
+      16,
+      885,
+      3
+     ],
+     " ",
+     {
+      "w": "hypothenar"
+     },
+     " ",
+     {
+      "w": "atrophy"
+     },
+     ", ",
+     {
+      "w": "winged"
+     },
+     " ",
+     {
+      "w": "scapulae"
+     },
+     ", ",
+     [
+      32,
+      758,
+      7
+     ],
+     " ",
+     {
+      "w": "hypoplasia"
+     },
+     ", ",
+     [
+      32,
+      777,
+      3
+     ],
+     " ",
+     {
+      "w": "thoracolumbar"
+     },
+     " ",
+     [
+      7,
+      286,
+      9
+     ],
+     ". ",
+     {
+      "w": "Throughout"
+     },
+     " ",
+     [
+      7,
+      465,
+      3
+     ],
+     " ",
+     {
+      "w": "examination"
+     },
+     ", ",
+     {
+      "w": "infrequent"
+     },
+     " ",
+     [
+      30,
+      453,
+      3
+     ],
+     " ",
+     {
+      "w": "contact"
+     },
+     " ",
+     [
+      12,
+      248,
+      3
+     ],
+     " ",
+     {
+      "w": "noted"
+     },
+     ", ",
+     [
+      12,
+      385,
+      3
+     ],
+     " ",
+     [
+      20,
+      423,
+      3
+     ],
+     " ",
+     [
+      10,
+      224,
+      7
+     ],
+     " ",
+     [
+      10,
+      728,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      20,
+      589,
+      5
+     ],
+     " ",
+     [
+      20,
+      284,
+      8
+     ],
+     " ",
+     [
+      16,
+      127,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "borderline"
+     },
+     " ",
+     {
+      "w": "autism"
+     },
+     ". || ",
+     [
+      26,
+      80,
+      7
+     ],
+     " (",
+     {
+      "w": "M"
+     },
+     ") [",
+     [
+      31,
+      140,
+      3
+     ],
+     "/",
+     [
+      5,
+      186,
+      10
+     ],
+     " ",
+     {
+      "w": "identifier"
+     },
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     {
+      "w": "printed"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      38,
+      216,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "]"
+    ],
+    "n_words": 313,
+    "n_literal_words": 171
+   }
+  }
+ ]
+}

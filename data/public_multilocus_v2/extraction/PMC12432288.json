@@ -1,0 +1,2082 @@
+{
+ "pmcid": "PMC12432288",
+ "title": "Evidence of Dual Molecular Diagnosis of a Young Male Patient With Hereditary Spastic Paraplegia Carrying Two Rare Autosomal Mutations",
+ "doi": "10.7759/cureus.90036",
+ "license_as_stated": "Copyright © 2025, Machluf et al. This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.",
+ "verdict": "no_multilocus_patients",
+ "notes": "Single 18-year-old male with two rare heterozygous variants in two genes, ZFYVE27 (c.898-2A>G) and DSTYK (c.1742T>C, p.Leu581Ser). EXCLUDED on protocol criterion 1: this is not two independent diagnoses of two distinct diseases — BOTH genes are HSP genes and both variants are invoked to explain ONE diagnosis, hereditary spastic paraplegia. The authors state 'rare autosomal mutations were detected in two distinct HSP-associated genes, providing evidence of a rare HSP dual molecular diagnosis' and explicitly propose a shared mechanism: 'While there is no evidence of direct or indirect interaction between DSTYK and ZFYVE27, both proteins act on membrane dynamics, critical in neuronal maintenance and axonal transport, essential processes disrupted in HSP. Therefore, carrying pathogenic variants in both genes might exert additive or synergistic effects on membrane trafficking'. Same disease, same mechanism, no blended/second phenotype. SECOND, INDEPENDENT PROBLEM: neither variant is actually classified. 'Likely pathogenic' appears ONLY in the unstructured abstract ('Genetic testing, however, revealed heterozygous likely pathogenic variants in both ZFYVE27 (c.898-2A>G) and DSTYK (c.1742T>C, p.Leu581Ser) genes, confirming the diagnosis of HSP'); the body reports no ACMG classification, states 'The mutations do not appear in the ClinVar database of human genetic variants and their relation to diseases', and supports both purely by in-silico prediction ('it may cause exon (10) skipping and a frameshift from this point, which is predicted to cause nonsense-mediated decay of the transcript. Alternatively, a cryptic splice site may be activated ... it could affect and even diminish the gene product function'; 'Computational tools predict a deleterious effect on the gene product'). No family segregation testing was done: 'genetic testing has not been conducted on the patient's family ... so it is unclear whether the mutations were inherited or occurred de novo.' Patient recorded below for the record; not usable.",
+ "patients": [
+  {
+   "patient_id_as_published": "the patient (referred to as 'an 18-year-old male patient'); no numbered patient ID is used",
+   "location": "Section 'Case presentation' (paragraphs 1-6); Figure 1 caption; Discussion",
+   "diagnoses": [
+    {
+     "label_verbatim": "HSP type 33 (ZFYVE27, 'also known as protrudin and SPG33'); the patient's single clinical diagnosis is 'hereditary spastic paraplegia (HSP)'",
+     "gene": "ZFYVE27 (Gene ID: 118813); GRCh38.p14:chr10:97,737,128-97,760,895",
+     "variant": "c.898-2A>G (rs1215211014); 'global allele frequency of 0.0000007 (1/1400302 GnomAD exomes)'. No transcript accession printed.",
+     "zygosity_inheritance": "Heterozygous. 'Genetic testing revealed heterozygous mutations in two genes'. Gene 'previously associated with HSP type 33 [12] (dominance inheritance)'. Inheritance in this patient unknown: 'genetic testing has not been conducted on the patient's family ... so it is unclear whether the mutations were inherited or occurred de novo.'",
+     "pathogenicity_as_stated": "No ACMG classification in the body. Abstract only: 'Genetic testing, however, revealed heterozygous likely pathogenic variants in both ZFYVE27 (c.898-2A>G) and DSTYK (c.1742T>C, p.Leu581Ser) genes, confirming the diagnosis of HSP.' Body (Case presentation): 'The mutations do not appear in the ClinVar database of human genetic variants and their relation to diseases (www.ncbi.nlm.nih.gov/clinvar/).' Mechanistic support is prediction only: 'The ZFYVE27 A to G substitution disrupts a splice acceptor site (Figure 2A). Potentially, it may cause exon (10) skipping and a frameshift from this point, which is predicted to cause nonsense-mediated decay of the transcript. Alternatively, a cryptic splice site may be activated. As the mutation is located upstream of the sequence coding for the FYVE_protrudin domain, it could affect and even diminish the gene product function.' Discussion refers generically to 'carrying pathogenic variants in both genes'.",
+     "phenotype_relevant": "same phenotype as the other locus — the single HSP presentation; no locus-specific feature is attributed to ZFYVE27"
+    },
+    {
+     "label_verbatim": "SPG23 / HSP type 23 (DSTYK); the patient's single clinical diagnosis is 'hereditary spastic paraplegia (HSP)'",
+     "gene": "DSTYK (Gene ID: 25778); GRCh38.p14:chr1:205,142,505-205,211,702",
+     "variant": "c.1742T>C, p.Leu581Ser (rs1426115329); 'global allele frequency of ... 0.000004 (1/264690 TOPMED)'. No transcript accession printed.",
+     "zygosity_inheritance": "Heterozygous. Gene associated with HSP type '23 [13] (either dominance [13] or recessive [14] inheritance)'. Inheritance in this patient unknown (no family testing).",
+     "pathogenicity_as_stated": "No ACMG classification in the body; 'likely pathogenic' appears only in the abstract (see ZFYVE27 entry, same sentence). Body: 'The mutations do not appear in the ClinVar database'. Support is in-silico only: 'The T to C substitution in DSTYK leads to a missense mutation (Figure 2B). Computational tools predict a deleterious effect on the gene product.' No named prediction tool, score or threshold is reported.",
+     "phenotype_relevant": "same phenotype as the other locus — the single HSP presentation; no locus-specific feature (e.g. the dyspigmentation of SPG23, or the DSTYK-associated congenital anomalies of the kidney and urinary tract) is reported in this patient; indeed 'the physical examination revealed no skin, hair, or craniofacial abnormalities' and urinalysis was normal"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Case presentation, paragraph 1",
+    "Case presentation, paragraph 2",
+    "Abstract (unstructured), sentences 2-5"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "PRIMARY EXCLUSION: both genes are HSP genes and both are invoked to explain the SAME single disease (hereditary spastic paraplegia). There is no second, distinct disease diagnosis and no blended phenotype; the authors propose a shared mechanism ('both proteins act on membrane dynamics ... might exert additive or synergistic effects on membrane trafficking'), i.e. same disease mechanism, which the protocol excludes.",
+    "Neither variant carries an ACMG classification in the body of the paper. 'Likely pathogenic' is asserted only once, in the abstract. Neither variant is in ClinVar ('The mutations do not appear in the ClinVar database').",
+    "Support for both variants is purely in-silico/predictive: ZFYVE27 splice consequence is hedged ('Potentially, it may cause exon (10) skipping ... Alternatively, a cryptic splice site may be activated ... it could affect and even diminish the gene product function'); DSTYK rests on 'Computational tools predict a deleterious effect on the gene product' with no tool, score, or threshold named. No RNA/functional studies were performed.",
+    "No segregation analysis: 'genetic testing has not been conducted on the patient's family, as the extended core family ... has no notable related medical history or symptoms, so it is unclear whether the mutations were inherited or occurred de novo.'",
+    "The clinical diagnosis of HSP itself is presumptive and exclusion-based: 'It is often diagnosed by an exclusionary method'; MRI, EMG and nerve conduction studies were normal ('Findings were mostly normal, and diverse diseases were ruled out. No specific pathology related to the patient's symptoms was identified'). No spasticity, hyperreflexia or extensor plantar response is actually documented in the case description (only asymmetric proximal weakness and patellar reflex asymmetry).",
+    "Several reported symptoms (oral ulcers, jaw locking, abdominal pain, breathing issues, joint pain, iron deficiency anemia, colour vision impairment) are not accounted for by either gene.",
+    "Testing was a targeted HSP gene panel, not exome/genome, so the search was restricted a priori to HSP-associated genes — which makes finding two HSP genes an ascertainment artefact rather than evidence of two independent diseases.",
+    "Figure 2 and Figure 3 captions are identical in the source XML (duplicated text)."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "ee0b3b885765b07ef64d07bed28202ba94ec19183e162ddab2edff301bd1b95e",
+    "char_length": 2444,
+    "parts": [
+     "fulltext_block:23049ba841299f23",
+     "fulltext_block:fc2d87f0d421c4c0",
+     "fulltext_block:f8f427f367d9da8b"
+    ],
+    "part_checks": [
+     "21b6e9094db6f7fa",
+     "c6cb603ed722b165",
+     "14457bf371c937bd"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "We"
+     },
+     " ",
+     [
+      0,
+      2,
+      7
+     ],
+     " ",
+     [
+      0,
+      9,
+      3
+     ],
+     " ",
+     [
+      0,
+      12,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     {
+      "w": "18"
+     },
+     "-",
+     [
+      0,
+      22,
+      4
+     ],
+     "-",
+     [
+      0,
+      26,
+      3
+     ],
+     " ",
+     [
+      0,
+      29,
+      4
+     ],
+     " ",
+     [
+      0,
+      33,
+      7
+     ],
+     " ",
+     [
+      0,
+      40,
+      3
+     ],
+     " ",
+     [
+      0,
+      43,
+      3
+     ],
+     " ",
+     [
+      0,
+      46,
+      9
+     ],
+     " ",
+     [
+      0,
+      55,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      68,
+      6
+     ],
+     " ",
+     [
+      0,
+      74,
+      7
+     ],
+     " ",
+     [
+      0,
+      81,
+      6
+     ],
+     " (",
+     [
+      0,
+      87,
+      3
+     ],
+     ") ",
+     [
+      0,
+      90,
+      8
+     ],
+     " ",
+     [
+      0,
+      98,
+      11
+     ],
+     " ",
+     [
+      0,
+      109,
+      6
+     ],
+     " ",
+     [
+      0,
+      115,
+      4
+     ],
+     " ",
+     [
+      0,
+      119,
+      7
+     ],
+     " ",
+     {
+      "w": "2023"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      132,
+      5
+     ],
+     " ",
+     {
+      "w": "2024"
+     },
+     " (",
+     [
+      0,
+      141,
+      3
+     ],
+     " ",
+     [
+      0,
+      144,
+      8
+     ],
+     " ",
+     [
+      0,
+      152,
+      11
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      165,
+      3
+     ],
+     " ",
+     [
+      0,
+      168,
+      7
+     ],
+     " ",
+     [
+      0,
+      175,
+      7
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      184,
+      11
+     ],
+     " ",
+     [
+      0,
+      195,
+      7
+     ],
+     ", ",
+     [
+      0,
+      202,
+      3
+     ],
+     " [",
+     {
+      "w": "11"
+     },
+     "]). ",
+     [
+      0,
+      205,
+      3
+     ],
+     " ",
+     [
+      0,
+      208,
+      7
+     ],
+     " ",
+     [
+      0,
+      215,
+      7
+     ],
+     " ",
+     [
+      0,
+      222,
+      8
+     ],
+     " ",
+     [
+      0,
+      230,
+      5
+     ],
+     " ",
+     [
+      0,
+      235,
+      4
+     ],
+     " ",
+     [
+      0,
+      239,
+      10
+     ],
+     " ",
+     [
+      0,
+      249,
+      6
+     ],
+     ", ",
+     [
+      0,
+      255,
+      5
+     ],
+     " ",
+     [
+      0,
+      260,
+      4
+     ],
+     " ",
+     [
+      0,
+      264,
+      5
+     ],
+     " ",
+     [
+      0,
+      269,
+      3
+     ],
+     " ",
+     [
+      0,
+      272,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "13"
+     },
+     ", ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      281,
+      13
+     ],
+     ", ",
+     [
+      0,
+      294,
+      3
+     ],
+     " ",
+     [
+      0,
+      297,
+      3
+     ],
+     " ",
+     [
+      0,
+      300,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      307,
+      9
+     ],
+     " ",
+     [
+      0,
+      316,
+      8
+     ],
+     " (",
+     [
+      0,
+      324,
+      6
+     ],
+     " ",
+     [
+      0,
+      330,
+      10
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     {
+      "w": "2022"
+     },
+     "). ",
+     [
+      0,
+      346,
+      14
+     ],
+     ", ",
+     [
+      0,
+      360,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      371,
+      4
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      0,
+      376,
+      3
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      382,
+      3
+     ],
+     " ",
+     [
+      0,
+      385,
+      4
+     ],
+     ", ",
+     [
+      0,
+      389,
+      10
+     ],
+     " ",
+     [
+      0,
+      399,
+      8
+     ],
+     " ",
+     [
+      0,
+      407,
+      8
+     ],
+     " ",
+     [
+      0,
+      415,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      425,
+      3
+     ],
+     " ",
+     [
+      0,
+      428,
+      5
+     ],
+     " ",
+     [
+      0,
+      433,
+      11
+     ],
+     ", ",
+     [
+      0,
+      444,
+      12
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      458,
+      3
+     ],
+     " ",
+     [
+      0,
+      461,
+      4
+     ],
+     " ",
+     [
+      0,
+      465,
+      3
+     ],
+     ", ",
+     [
+      0,
+      468,
+      4
+     ],
+     "-",
+     [
+      0,
+      472,
+      4
+     ],
+     " ",
+     [
+      0,
+      476,
+      8
+     ],
+     " ",
+     [
+      0,
+      484,
+      6
+     ],
+     " ",
+     [
+      0,
+      490,
+      9
+     ],
+     ", ",
+     [
+      0,
+      499,
+      3
+     ],
+     " ",
+     [
+      0,
+      502,
+      7
+     ],
+     " ",
+     [
+      0,
+      509,
+      7
+     ],
+     " ",
+     [
+      0,
+      516,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      522,
+      6
+     ],
+     " ",
+     [
+      0,
+      528,
+      8
+     ],
+     " ",
+     [
+      0,
+      536,
+      4
+     ],
+     " ",
+     [
+      0,
+      540,
+      3
+     ],
+     " ",
+     [
+      0,
+      543,
+      10
+     ],
+     " ",
+     [
+      0,
+      553,
+      6
+     ],
+     " ",
+     [
+      0,
+      559,
+      3
+     ],
+     " ",
+     [
+      0,
+      562,
+      8
+     ],
+     " ",
+     [
+      0,
+      570,
+      11
+     ],
+     ". ",
+     {
+      "w": "On"
+     },
+     " ",
+     [
+      0,
+      583,
+      3
+     ],
+     " ",
+     [
+      0,
+      586,
+      5
+     ],
+     " ",
+     [
+      0,
+      591,
+      4
+     ],
+     ", ",
+     [
+      0,
+      595,
+      3
+     ],
+     " ",
+     [
+      0,
+      598,
+      8
+     ],
+     " ",
+     [
+      0,
+      606,
+      11
+     ],
+     " ",
+     [
+      0,
+      617,
+      8
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      627,
+      4
+     ],
+     ", ",
+     [
+      0,
+      631,
+      4
+     ],
+     ", ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      0,
+      637,
+      12
+     ],
+     " ",
+     [
+      0,
+      649,
+      13
+     ],
+     ". ",
+     [
+      0,
+      662,
+      6
+     ],
+     " ",
+     [
+      0,
+      668,
+      3
+     ],
+     " ",
+     [
+      0,
+      671,
+      5
+     ],
+     " ",
+     [
+      0,
+      676,
+      6
+     ],
+     " ",
+     [
+      0,
+      682,
+      10
+     ],
+     ", ",
+     [
+      0,
+      692,
+      3
+     ],
+     " ",
+     [
+      0,
+      695,
+      5
+     ],
+     " ",
+     [
+      0,
+      700,
+      5
+     ],
+     ", ",
+     [
+      0,
+      705,
+      4
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      0,
+      711,
+      14
+     ],
+     " ",
+     [
+      0,
+      725,
+      12
+     ],
+     ", ",
+     [
+      0,
+      737,
+      5
+     ],
+     " ",
+     [
+      0,
+      742,
+      8
+     ],
+     ", ",
+     [
+      0,
+      750,
+      5
+     ],
+     ", ",
+     [
+      0,
+      755,
+      10
+     ],
+     ", ",
+     [
+      0,
+      765,
+      3
+     ],
+     " ",
+     [
+      0,
+      768,
+      3
+     ],
+     " ",
+     [
+      0,
+      771,
+      5
+     ],
+     ", ",
+     [
+      0,
+      776,
+      4
+     ],
+     " ",
+     [
+      0,
+      780,
+      6
+     ],
+     " ",
+     [
+      0,
+      786,
+      6
+     ],
+     " ",
+     [
+      0,
+      792,
+      6
+     ],
+     ". || ",
+     [
+      1,
+      0,
+      6
+     ],
+     " ",
+     [
+      1,
+      6,
+      4
+     ],
+     " ",
+     [
+      1,
+      10,
+      6
+     ],
+     ", ",
+     [
+      1,
+      16,
+      8
+     ],
+     " ",
+     {
+      "w": "16"
+     },
+     " ",
+     [
+      1,
+      26,
+      6
+     ],
+     ", ",
+     [
+      1,
+      32,
+      3
+     ],
+     " ",
+     [
+      1,
+      35,
+      7
+     ],
+     " ",
+     [
+      1,
+      42,
+      8
+     ],
+     " ",
+     [
+      1,
+      50,
+      10
+     ],
+     " ",
+     [
+      1,
+      60,
+      8
+     ],
+     ", ",
+     [
+      1,
+      68,
+      9
+     ],
+     " ",
+     [
+      1,
+      77,
+      4
+     ],
+     " ",
+     [
+      1,
+      81,
+      4
+     ],
+     ", ",
+     [
+      1,
+      85,
+      6
+     ],
+     " ",
+     [
+      1,
+      91,
+      8
+     ],
+     ", ",
+     [
+      1,
+      99,
+      12
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      113,
+      8
+     ],
+     ", ",
+     [
+      1,
+      121,
+      9
+     ],
+     " ",
+     [
+      1,
+      130,
+      6
+     ],
+     ", ",
+     [
+      1,
+      136,
+      4
+     ],
+     " ",
+     [
+      1,
+      140,
+      6
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      147,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      154,
+      3
+     ],
+     " ",
+     [
+      1,
+      157,
+      7
+     ],
+     ", ",
+     [
+      1,
+      164,
+      3
+     ],
+     " ",
+     [
+      1,
+      167,
+      9
+     ],
+     " ",
+     [
+      1,
+      176,
+      4
+     ],
+     ". ",
+     [
+      1,
+      180,
+      3
+     ],
+     " ",
+     [
+      1,
+      183,
+      7
+     ],
+     " ",
+     [
+      1,
+      190,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      200,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      208,
+      10
+     ],
+     " ",
+     [
+      1,
+      218,
+      3
+     ],
+     " ",
+     [
+      1,
+      221,
+      10
+     ],
+     " ",
+     [
+      1,
+      231,
+      5
+     ],
+     ", ",
+     [
+      1,
+      236,
+      9
+     ],
+     " ",
+     [
+      1,
+      245,
+      13
+     ],
+     " ",
+     [
+      1,
+      258,
+      5
+     ],
+     " ",
+     [
+      1,
+      263,
+      4
+     ],
+     " ",
+     [
+      1,
+      267,
+      3
+     ],
+     " ",
+     [
+      1,
+      270,
+      8
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      1,
+      280,
+      3
+     ],
+     " ",
+     [
+      1,
+      283,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      293,
+      11
+     ],
+     " ",
+     [
+      1,
+      304,
+      3
+     ],
+     " ",
+     [
+      1,
+      307,
+      13
+     ],
+     " ",
+     [
+      1,
+      320,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      325,
+      14
+     ],
+     ", ",
+     [
+      1,
+      339,
+      11
+     ],
+     ", ",
+     [
+      1,
+      350,
+      13
+     ],
+     ", ",
+     [
+      1,
+      363,
+      12
+     ],
+     ", ",
+     [
+      1,
+      375,
+      18
+     ],
+     ", ",
+     [
+      1,
+      393,
+      3
+     ],
+     " ",
+     [
+      1,
+      396,
+      10
+     ],
+     " ",
+     [
+      1,
+      406,
+      7
+     ],
+     ". ",
+     [
+      1,
+      413,
+      16
+     ],
+     " ",
+     [
+      1,
+      429,
+      3
+     ],
+     " ",
+     [
+      1,
+      432,
+      5
+     ],
+     " ",
+     [
+      1,
+      437,
+      10
+     ],
+     " ",
+     [
+      1,
+      447,
+      5
+     ],
+     " ",
+     [
+      1,
+      452,
+      3
+     ],
+     " ",
+     [
+      1,
+      455,
+      3
+     ],
+     " ",
+     [
+      1,
+      458,
+      5
+     ],
+     " ",
+     [
+      1,
+      463,
+      5
+     ],
+     " ",
+     [
+      1,
+      468,
+      3
+     ],
+     " ",
+     [
+      1,
+      471,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      476,
+      3
+     ],
+     " ",
+     [
+      1,
+      479,
+      5
+     ],
+     " ",
+     [
+      1,
+      484,
+      3
+     ],
+     " ",
+     [
+      1,
+      487,
+      8
+     ],
+     " ",
+     [
+      1,
+      495,
+      5
+     ],
+     " ",
+     [
+      1,
+      500,
+      4
+     ],
+     " ",
+     [
+      1,
+      504,
+      9
+     ],
+     ". ",
+     [
+      1,
+      513,
+      8
+     ],
+     " ",
+     [
+      1,
+      521,
+      4
+     ],
+     " ",
+     [
+      1,
+      525,
+      6
+     ],
+     " ",
+     [
+      1,
+      531,
+      6
+     ],
+     ", ",
+     [
+      1,
+      537,
+      3
+     ],
+     " ",
+     [
+      1,
+      540,
+      7
+     ],
+     " ",
+     [
+      1,
+      547,
+      8
+     ],
+     " ",
+     [
+      1,
+      555,
+      4
+     ],
+     " ",
+     [
+      1,
+      559,
+      5
+     ],
+     " ",
+     [
+      1,
+      564,
+      3
+     ],
+     ". ",
+     {
+      "w": "No"
+     },
+     " ",
+     [
+      1,
+      569,
+      8
+     ],
+     " ",
+     [
+      1,
+      577,
+      9
+     ],
+     " ",
+     [
+      1,
+      586,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      595,
+      3
+     ],
+     " ",
+     [
+      1,
+      598,
+      7
+     ],
+     "'",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      1,
+      606,
+      8
+     ],
+     " ",
+     [
+      1,
+      614,
+      3
+     ],
+     " ",
+     [
+      1,
+      617,
+      10
+     ],
+     ". ",
+     [
+      1,
+      627,
+      3
+     ],
+     " ",
+     [
+      1,
+      630,
+      5
+     ],
+     " ",
+     [
+      1,
+      635,
+      10
+     ],
+     " ",
+     [
+      1,
+      645,
+      6
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      1,
+      653,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      664,
+      6
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ". || ",
+     {
+      "w": "We"
+     },
+     " ",
+     [
+      2,
+      464,
+      7
+     ],
+     " ",
+     [
+      2,
+      486,
+      3
+     ],
+     " ",
+     [
+      2,
+      489,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     {
+      "w": "18"
+     },
+     "-",
+     [
+      2,
+      499,
+      4
+     ],
+     "-",
+     [
+      2,
+      503,
+      3
+     ],
+     " ",
+     [
+      2,
+      506,
+      4
+     ],
+     " ",
+     [
+      2,
+      510,
+      7
+     ],
+     " ",
+     [
+      2,
+      517,
+      3
+     ],
+     " ",
+     [
+      2,
+      520,
+      3
+     ],
+     " ",
+     [
+      2,
+      523,
+      9
+     ],
+     " ",
+     [
+      2,
+      532,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      544,
+      11
+     ],
+     " ",
+     [
+      2,
+      555,
+      6
+     ],
+     " ",
+     [
+      2,
+      561,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      566,
+      3
+     ],
+     "-",
+     [
+      2,
+      569,
+      8
+     ],
+     " ",
+     [
+      2,
+      577,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      589,
+      5
+     ],
+     " ",
+     [
+      2,
+      594,
+      4
+     ],
+     " ",
+     [
+      2,
+      598,
+      3
+     ],
+     " ",
+     [
+      2,
+      601,
+      10
+     ],
+     " ",
+     [
+      2,
+      611,
+      9
+     ],
+     " ",
+     [
+      2,
+      620,
+      4
+     ],
+     " ",
+     [
+      2,
+      624,
+      7
+     ],
+     " ",
+     [
+      2,
+      631,
+      5
+     ],
+     ", ",
+     [
+      2,
+      636,
+      7
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      2,
+      645,
+      11
+     ],
+     " ",
+     [
+      2,
+      656,
+      9
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      2,
+      667,
+      9
+     ],
+     ". ",
+     [
+      2,
+      676,
+      8
+     ],
+     " ",
+     [
+      2,
+      684,
+      11
+     ],
+     " ",
+     [
+      2,
+      695,
+      8
+     ],
+     " ",
+     [
+      2,
+      703,
+      11
+     ],
+     " ",
+     [
+      2,
+      714,
+      10
+     ],
+     " ",
+     [
+      2,
+      724,
+      6
+     ],
+     " ",
+     [
+      2,
+      730,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      740,
+      4
+     ],
+     " ",
+     [
+      2,
+      744,
+      4
+     ],
+     " ",
+     [
+      2,
+      748,
+      3
+     ],
+     " ",
+     [
+      2,
+      751,
+      12
+     ],
+     " ",
+     [
+      2,
+      763,
+      8
+     ],
+     " ",
+     [
+      2,
+      771,
+      8
+     ],
+     ". ",
+     [
+      2,
+      779,
+      3
+     ],
+     " ",
+     [
+      2,
+      782,
+      7
+     ],
+     " ",
+     [
+      2,
+      789,
+      3
+     ],
+     " ",
+     [
+      2,
+      792,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      802,
+      7
+     ],
+     " ",
+     [
+      2,
+      809,
+      11
+     ],
+     " ",
+     [
+      2,
+      820,
+      3
+     ],
+     " ",
+     [
+      2,
+      823,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      833,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      841,
+      10
+     ],
+     " ",
+     [
+      2,
+      851,
+      5
+     ],
+     ", ",
+     [
+      2,
+      856,
+      9
+     ],
+     " ",
+     [
+      2,
+      865,
+      5
+     ],
+     " ",
+     [
+      2,
+      870,
+      4
+     ],
+     ", ",
+     [
+      2,
+      874,
+      8
+     ],
+     ", ",
+     [
+      2,
+      882,
+      16
+     ],
+     ", ",
+     [
+      2,
+      898,
+      5
+     ],
+     " ",
+     [
+      2,
+      903,
+      10
+     ],
+     " ",
+     [
+      2,
+      913,
+      5
+     ],
+     ", ",
+     [
+      2,
+      918,
+      3
+     ],
+     " ",
+     [
+      2,
+      921,
+      8
+     ],
+     " ",
+     [
+      2,
+      929,
+      9
+     ],
+     " ",
+     [
+      2,
+      938,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      947,
+      3
+     ],
+     " ",
+     [
+      2,
+      950,
+      5
+     ],
+     " ",
+     [
+      2,
+      955,
+      3
+     ],
+     " ",
+     [
+      2,
+      958,
+      5
+     ],
+     ". ",
+     {
+      "w": "No"
+     },
+     " ",
+     [
+      2,
+      965,
+      8
+     ],
+     " ",
+     [
+      2,
+      973,
+      9
+     ],
+     " ",
+     [
+      2,
+      982,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      991,
+      3
+     ],
+     " ",
+     [
+      2,
+      994,
+      7
+     ],
+     "'",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      2,
+      1002,
+      8
+     ],
+     " ",
+     [
+      2,
+      1010,
+      3
+     ],
+     " ",
+     [
+      2,
+      1013,
+      10
+     ],
+     "."
+    ],
+    "n_words": 357,
+    "n_literal_words": 64
+   }
+  }
+ ]
+}

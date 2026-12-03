@@ -1,0 +1,15 @@
+# Downloaded upstream inputs (scripts/fetch_upstream.py) - never redistributed.
+/upstream/
+
+# Working copies: regenerated cohorts, fetched publisher full texts, restored
+# prose, LLM cache and extraction runs.  Publisher material must never be
+# committed.
+/work/
+
+# Local secrets.
+.env
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

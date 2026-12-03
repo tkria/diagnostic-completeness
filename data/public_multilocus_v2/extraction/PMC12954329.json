@@ -1,0 +1,4669 @@
+{
+ "pmcid": "PMC12954329",
+ "title": "Single vs dual genetic disease in children with congenital anomalies and solid tumors",
+ "doi": "10.1016/j.gimo.2026.104357",
+ "license_as_stated": "© 2026 Published by Elsevier Inc. on behalf of American College of Medical Genetics and Genomics. 2026 https://creativecommons.org/licenses/by-nc-nd/4.0/ This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+ "verdict": "has_usable_patients",
+ "notes": "COHORT PAPER (Gabriella Miller Kids First / CHOP Center for Applied Genomics: 1463 children enrolled, 1373 analysed by genome sequencing; 424 diagnosed, yield 31%). Screened as requested. The cohort reports 32 patients with multiple findings - 'Two molecular diagnoses and/or incidental findings were found in 27 cases, and 5 cases had 3 findings each' - listed individually with de-identified KFIDs in Supplementary Table 8 (mmc13.xlsx, sheet '8. Multiple findings'). PER-PATIENT PHENOTYPE IS AVAILABLE, but only in structured form: Supplementary Table 1 ('1. HPO phenotypes') gives an explicit per-KFID list of HPO IDs and HPO names for all 424 diagnosed cases, including every multiple-findings case. There is NO narrative clinical description, no age at presentation, and no examination text for any individual patient; sex and self-reported race/ethnicity are the only demographics. Phenotypes were machine-extracted: 'Phenotypes were abstracted and processed in the form of HPO terms from a combination of (1) structured text extracted from key electronic medical record (EMR) information fields, and (2) free text, specifically EMR Letters, which were processed by Amazon Comprehend Medical version 2 ... The text was processed though SORTA to produce a list of candidate HPO terms'. Applying the protocol's criteria (each diagnosis classified P/LP AND symptomatic in this patient) to the 32 multiple-findings cases leaves 12 eligible patients, extracted below: 10 with two P/LP symptomatic diagnoses and 2 with triple findings. The remaining 20 cases were excluded because at least one of the two findings was a VUS (KF6257916332 HESX1, KF9710771281 KMT2D, KF9475623109 ZFPM2, KF0157764435 TSHZ1, KF6900145064 EXT1+EXT2 both VUS and same disease mechanism, KF3276769949 ANKRD11, KF9180285404 MYH3, KF4960354840 COL6A1, KF4874897222 DIS3L2+ALMS1 both VUS, KF0987823827 TTN, KF2474167771 RNASEL, KF9776799717 COL2A1, KF1035689315 AMMECR1/IL11RA, KF5095055574 KIF11) or because the second finding was explicitly asymptomatic/incidental/ACMG-secondary in this patient (KF4656171968 SPTA1, KF6638607115 PORCN, KF3322841253 XIAP, KF7919547156 RYR1, KF9427202939 MSH6, KF9412648417 CHEK2 and GDF3). Note KF6900145064 (EXT1 + EXT2) is additionally ineligible as two genes in the same disease mechanism (multiple exostoses), which the authors themselves flag: 'Another child had multiple exostoses, which could be explained by the EXT1 and/or the EXT2 variant.'",
+ "patients": [
+  {
+   "patient_id_as_published": "KF7811793953",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Polycystic kidney disease 1 (173900)",
+     "gene": "PKD1",
+     "variant": "NM_000296.4:c.8095C>T p.(Gln2699Ter) NC_000016.10:g.2104564G>A",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM090560' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Leukemia, acute myeloid (601626)",
+     "gene": "RUNX1",
+     "variant": "NM_001754.4:c.958C>T p.(Arg320Ter) NC_000021.9:g.34799310G>A",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM086912' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF7811793953, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF7811793953 (n=17 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000003",
+    "HP:0000077",
+    "HP:0000083",
+    "HP:0000113",
+    "HP:0001508",
+    "HP:0001824",
+    "HP:0001873",
+    "HP:0001945",
+    "HP:0002017",
+    "HP:0002027",
+    "HP:0002315",
+    "HP:0002383",
+    "HP:0002665",
+    "HP:0002721",
+    "HP:0006721",
+    "HP:0010891",
+    "HP:0012234"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF7811793953",
+   "case_summary": "PKD1 (Polycystic kidney disease 1) + RUNX1 (Leukemia, acute myeloid); both Pathogenic, both symptomatic.",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1); phenotypes were 'abstracted and processed in the form of HPO terms from a combination of structured text extracted from key electronic medical record (EMR) information fields, and free text ... processed by Amazon Comprehend Medical'. There is no narrative clinical description, no age at presentation and no examination findings.",
+    "Parental samples were not available (case not marked as a trio), so inheritance and de novo status of both variants are unknown.",
+    "The HPO list mixes birth-defect and cancer terms without indicating which diagnosis each term belongs to."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "5b951a7de83cb3428fbb2bd956549a01dc81167242e8a86cb146af4e7f238be1",
+    "char_length": 427,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "d7ad44393bc9ea54",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      547733,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      522242,
+      11
+     ],
+     " ",
+     [
+      0,
+      522253,
+      6
+     ],
+     " ",
+     [
+      0,
+      522259,
+      9
+     ],
+     "; ",
+     [
+      0,
+      522366,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      522379,
+      3
+     ],
+     " ",
+     [
+      0,
+      535905,
+      6
+     ],
+     "; ",
+     [
+      0,
+      537702,
+      5
+     ],
+     " ",
+     [
+      0,
+      552309,
+      13
+     ],
+     "; ",
+     [
+      0,
+      466279,
+      10
+     ],
+     " ",
+     [
+      0,
+      466289,
+      6
+     ],
+     " ",
+     [
+      0,
+      468793,
+      9
+     ],
+     "; ",
+     [
+      0,
+      498101,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      498110,
+      6
+     ],
+     "; ",
+     [
+      0,
+      495633,
+      6
+     ],
+     " ",
+     [
+      0,
+      495639,
+      4
+     ],
+     "; ",
+     [
+      0,
+      498236,
+      16
+     ],
+     "; ",
+     [
+      0,
+      496903,
+      5
+     ],
+     "; ",
+     [
+      0,
+      499281,
+      6
+     ],
+     " ",
+     [
+      0,
+      501315,
+      3
+     ],
+     " ",
+     [
+      0,
+      501318,
+      8
+     ],
+     "; ",
+     [
+      0,
+      508859,
+      9
+     ],
+     " ",
+     [
+      0,
+      511750,
+      4
+     ],
+     "; ",
+     [
+      0,
+      499337,
+      8
+     ],
+     "; ",
+     [
+      0,
+      534434,
+      12
+     ],
+     "; ",
+     [
+      0,
+      494379,
+      8
+     ],
+     "; ",
+     [
+      0,
+      518973,
+      16
+     ],
+     "; ",
+     [
+      0,
+      525422,
+      5
+     ],
+     " ",
+     [
+      0,
+      500005,
+      13
+     ],
+     " ",
+     [
+      0,
+      500018,
+      8
+     ],
+     "; ",
+     [
+      0,
+      528223,
+      6
+     ],
+     " ",
+     [
+      0,
+      531034,
+      11
+     ],
+     "; ",
+     [
+      0,
+      508944,
+      15
+     ],
+     ""
+    ],
+    "n_words": 49,
+    "n_literal_words": 5
+   }
+  },
+  {
+   "patient_id_as_published": "KF4689489340",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis type 1 (162200)",
+     "gene": "NF1",
+     "variant": "NM_000267.3:c.1541_1542del p.(Gln514ArgfsTer43) NC_000017.11:g.31219018_31219019del",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CD962097' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'Yes'"
+    },
+    {
+     "label_verbatim": "Intellectual dev. disorder, dysmorphic facies, ptosis (617333)",
+     "gene": "BRPF1",
+     "variant": "NM_004634.2:c.1059_1060del p.(Ala354LeufsTer5) NC_000003.12:g.9739458_9739459del",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF4689489340, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF4689489340 (n=14 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000486",
+    "HP:0000508",
+    "HP:0000565",
+    "HP:0000750",
+    "HP:0001067",
+    "HP:0001263",
+    "HP:0001824",
+    "HP:0002013",
+    "HP:0002194",
+    "HP:0004322",
+    "HP:0004840",
+    "HP:0009737",
+    "HP:0012735",
+    "HP:0020046"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF4689489340",
+   "case_summary": "NF1 (Neurofibromatosis type 1) + BRPF1 (Intellectual dev. disorder, dysmorphic facies, ptosis); both Pathogenic, both symptomatic. The NF1 diagnosis was already recorded in the EMR; the BRPF1 diagnosis was not.",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1), with no narrative clinical description, age at presentation or examination findings.",
+    "Parental samples were not available, so inheritance and de novo status of both variants are unknown.",
+    "Both conditions include developmental delay/dysmorphism, so the HPO terms cannot be cleanly partitioned between the two diagnoses."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "34246160b6c568ccc22e740254b1a16ae18fcf25f6f90aac3fa3ddce8487d97d",
+    "char_length": 371,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "e7216ea4d2d160fd",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      547733,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      495107,
+      10
+     ],
+     "; ",
+     [
+      0,
+      507190,
+      6
+     ],
+     "; ",
+     [
+      0,
+      495138,
+      9
+     ],
+     "; ",
+     [
+      0,
+      500523,
+      7
+     ],
+     " ",
+     [
+      0,
+      504840,
+      6
+     ],
+     " ",
+     [
+      0,
+      504846,
+      3
+     ],
+     " ",
+     [
+      0,
+      504849,
+      8
+     ],
+     " ",
+     [
+      0,
+      504857,
+      11
+     ],
+     "; ",
+     [
+      0,
+      500981,
+      13
+     ],
+     "; ",
+     [
+      0,
+      495437,
+      6
+     ],
+     " ",
+     [
+      0,
+      495443,
+      13
+     ],
+     " ",
+     [
+      0,
+      495456,
+      5
+     ],
+     "; ",
+     [
+      0,
+      495633,
+      6
+     ],
+     " ",
+     [
+      0,
+      495639,
+      4
+     ],
+     "; ",
+     [
+      0,
+      495664,
+      8
+     ],
+     "; ",
+     [
+      0,
+      500523,
+      7
+     ],
+     " ",
+     [
+      0,
+      509316,
+      5
+     ],
+     " ",
+     [
+      0,
+      509321,
+      5
+     ],
+     " ",
+     [
+      0,
+      509326,
+      11
+     ],
+     "; ",
+     [
+      0,
+      528755,
+      5
+     ],
+     " ",
+     [
+      0,
+      552346,
+      7
+     ],
+     "; ",
+     [
+      0,
+      538952,
+      11
+     ],
+     " ",
+     [
+      0,
+      538963,
+      10
+     ],
+     " ",
+     [
+      0,
+      538973,
+      6
+     ],
+     "; ",
+     [
+      0,
+      514212,
+      5
+     ],
+     " ",
+     [
+      0,
+      514217,
+      7
+     ],
+     "; ",
+     [
+      0,
+      496026,
+      5
+     ],
+     "; ",
+     [
+      0,
+      508638,
+      13
+     ],
+     " ",
+     [
+      0,
+      508651,
+      9
+     ],
+     ""
+    ],
+    "n_words": 44,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "KF4922217935",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis type 1 (162200)",
+     "gene": "NF1 CNV",
+     "variant": "Mosaic del 17q11.2 (90-95%) NC_000017.11:g.30749452_31808932del",
+     "zygosity_inheritance": "CN=1 (mosaic) ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: 'n/a' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'Yes'"
+    },
+    {
+     "label_verbatim": "Cataract 11, multiple types (610623)",
+     "gene": "PITX3",
+     "variant": "NM_005029.4:c.640_656dup p.(Gly220ProfsTer95) NC_000010.11:g.102230778_102230794dup",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CI983190' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF4922217935, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF4922217935 (n=11 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000518",
+    "HP:0000957",
+    "HP:0001067",
+    "HP:0001945",
+    "HP:0002086",
+    "HP:0003115",
+    "HP:0012393",
+    "HP:0012735",
+    "HP:0100017",
+    "HP:0410333",
+    "HP:0500081"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF4922217935",
+   "case_summary": "NF1 mosaic 17q11.2 deletion (Neurofibromatosis type 1) + PITX3 (Cataract 11, multiple types); both Pathogenic, both symptomatic, phenotypically distinct (neurofibromas/cafe-au-lait vs cataract).",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1), with no narrative clinical description or age at presentation.",
+    "The NF1 lesion is a mosaic deletion (90-95%), so the somatic fraction varies by tissue; only blood was assayed.",
+    "Parental samples were not available, so inheritance of the PITX3 variant is unknown (family history of cataract is recorded as '+FH')."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "fb8002718b607008b78d61e6724df4806fe870fd89e7fd2ada07c76ec3c2961a",
+    "char_length": 280,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "9d9fb78753755f13",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      468526,
+      5
+     ],
+     "/",
+     {
+      "w": "AA"
+     },
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      466195,
+      8
+     ],
+     "; ",
+     [
+      0,
+      508397,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      0,
+      508403,
+      4
+     ],
+     " ",
+     [
+      0,
+      508407,
+      4
+     ],
+     "; ",
+     [
+      0,
+      500981,
+      13
+     ],
+     "; ",
+     [
+      0,
+      496903,
+      5
+     ],
+     "; ",
+     [
+      0,
+      497279,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      497292,
+      3
+     ],
+     " ",
+     [
+      0,
+      512830,
+      11
+     ],
+     " ",
+     [
+      0,
+      518677,
+      6
+     ],
+     "; ",
+     [
+      0,
+      520328,
+      8
+     ],
+     " ",
+     [
+      0,
+      504605,
+      3
+     ],
+     "; ",
+     [
+      0,
+      499718,
+      7
+     ],
+     "; ",
+     [
+      0,
+      496026,
+      5
+     ],
+     "; ",
+     [
+      0,
+      505145,
+      8
+     ],
+     " ",
+     [
+      0,
+      505153,
+      8
+     ],
+     "; ",
+     [
+      0,
+      507846,
+      7
+     ],
+     " ",
+     [
+      0,
+      507853,
+      7
+     ],
+     "; ",
+     [
+      0,
+      505182,
+      12
+     ],
+     ""
+    ],
+    "n_words": 37,
+    "n_literal_words": 6
+   }
+  },
+  {
+   "patient_id_as_published": "KF8817911954",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Cowden syndrome 1 (158350)",
+     "gene": "PTEN",
+     "variant": "NM_000314.8:c.517C>T p.(Arg173Cys) NC_000010.11:g.87952142C>T",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Likely Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM074467' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'Yes'"
+    },
+    {
+     "label_verbatim": "Waardenburg syndrome, type 1 (193500)",
+     "gene": "PAX3",
+     "variant": "NM_001127366.3:c.145A>G p.(Arg49Gly) NC_000002.12:g.222297154T>C",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Likely Pathogenic'; Sherloc score: '4P'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF8817911954, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF8817911954 (n=8 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000717",
+    "HP:0000787",
+    "HP:0000956",
+    "HP:0001250",
+    "HP:0003074",
+    "HP:0010566",
+    "HP:0012450",
+    "HP:0031261"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF8817911954",
+   "case_summary": "PTEN (Cowden syndrome 1) + PAX3 (Waardenburg syndrome, type 1); both Likely Pathogenic, both symptomatic with family history.",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1) and contains only 8 terms; notably it contains no pigmentary/hearing terms that would document the Waardenburg phenotype, so the phenotypic support for the PAX3 diagnosis is not visible in the public data.",
+    "Parental samples were not available, so inheritance is unknown for both variants.",
+    "Both variants are Likely Pathogenic rather than Pathogenic."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "9a045a9d376026093131ac1e59ed6facb08c852497b3e3df662c0cb3231829fc",
+    "char_length": 242,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "91f1475638e55e41",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      494524,
+      6
+     ],
+     " ",
+     [
+      0,
+      494530,
+      8
+     ],
+     "/",
+     [
+      0,
+      494538,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      483235,
+      6
+     ],
+     "; ",
+     [
+      0,
+      507117,
+      15
+     ],
+     "; ",
+     [
+      0,
+      500941,
+      10
+     ],
+     " ",
+     [
+      0,
+      500951,
+      9
+     ],
+     "; ",
+     [
+      0,
+      501736,
+      7
+     ],
+     "; ",
+     [
+      0,
+      513090,
+      13
+     ],
+     "; ",
+     [
+      0,
+      503943,
+      9
+     ],
+     "; ",
+     [
+      0,
+      510349,
+      7
+     ],
+     " ",
+     [
+      0,
+      530539,
+      12
+     ],
+     "; ",
+     [
+      0,
+      530814,
+      7
+     ],
+     " ",
+     [
+      0,
+      534369,
+      5
+     ],
+     ""
+    ],
+    "n_words": 28,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "KF5912583469",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Hypogonadotropic hypogonadism 3 w/wo anosmia (244200)",
+     "gene": "PROKR2",
+     "variant": "NM_144773.3:c.58del p.(His20MetfsTer24) NC_000020.11:g.5314313del",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CD065778' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "FOXG1 Duplication",
+     "gene": "14q12 CNV",
+     "variant": "Chr14q12 Deletion involving FOXG1 NC_000014.9:g.28318001_30685000dup",
+     "zygosity_inheritance": "CN=1 ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: 'n/a'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF5912583469, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF5912583469 (n=16 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000565",
+    "HP:0000786",
+    "HP:0001249",
+    "HP:0001256",
+    "HP:0001263",
+    "HP:0001298",
+    "HP:0001945",
+    "HP:0002013",
+    "HP:0002315",
+    "HP:0002342",
+    "HP:0004322",
+    "HP:0004789",
+    "HP:0007018",
+    "HP:0007069",
+    "HP:0030683",
+    "HP:0100021"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF5912583469",
+   "case_summary": "PROKR2 (Hypogonadotropic hypogonadism 3 with/without anosmia) + a pathogenic 14q12 CNV involving FOXG1; both Pathogenic, both symptomatic.",
+   "eligibility_concerns": [
+    "Supplementary Table 8 is internally inconsistent for the CNV: the gene column reads 'Chr14q12 Deletion involving FOXG1' and the copy number is given as CN=1, but the genomic coordinate is written as a duplication (NC_000014.9:g.28318001_30685000dup) and the condition is named 'FOXG1 Duplication'. The direction of the copy-number change is therefore ambiguous in the published data.",
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1), with no narrative clinical description or age at presentation.",
+    "Parental samples were not available, so inheritance is unknown for both findings."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "b53be32eee1d8eae7397b6df7e50c8c906795ed99ffe2bf04c15545b552b9da3",
+    "char_length": 440,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "a5475dc885777a52",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "F"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      468526,
+      5
+     ],
+     "/",
+     {
+      "w": "AA"
+     },
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      495138,
+      9
+     ],
+     "; ",
+     [
+      0,
+      521470,
+      7
+     ],
+     " ",
+     [
+      0,
+      521477,
+      10
+     ],
+     "; ",
+     [
+      0,
+      552748,
+      12
+     ],
+     " ",
+     [
+      0,
+      575097,
+      10
+     ],
+     "; ",
+     [
+      0,
+      579469,
+      12
+     ],
+     " ",
+     [
+      0,
+      450196,
+      10
+     ],
+     ", ",
+     [
+      0,
+      507019,
+      4
+     ],
+     "; ",
+     [
+      0,
+      495437,
+      6
+     ],
+     " ",
+     [
+      0,
+      495443,
+      13
+     ],
+     " ",
+     [
+      0,
+      495456,
+      5
+     ],
+     "; ",
+     [
+      0,
+      501764,
+      14
+     ],
+     "; ",
+     [
+      0,
+      496903,
+      5
+     ],
+     "; ",
+     [
+      0,
+      495664,
+      8
+     ],
+     "; ",
+     [
+      0,
+      499337,
+      8
+     ],
+     "; ",
+     [
+      0,
+      500360,
+      12
+     ],
+     " ",
+     [
+      0,
+      500372,
+      10
+     ],
+     ", ",
+     [
+      0,
+      500382,
+      8
+     ],
+     "; ",
+     [
+      0,
+      528755,
+      5
+     ],
+     " ",
+     [
+      0,
+      552346,
+      7
+     ],
+     "; ",
+     [
+      0,
+      499562,
+      7
+     ],
+     " ",
+     [
+      0,
+      499569,
+      11
+     ],
+     "; ",
+     [
+      0,
+      497369,
+      9
+     ],
+     " ",
+     [
+      0,
+      497378,
+      7
+     ],
+     " ",
+     [
+      0,
+      497385,
+      13
+     ],
+     " ",
+     [
+      0,
+      497398,
+      8
+     ],
+     "; ",
+     [
+      0,
+      500474,
+      8
+     ],
+     " ",
+     [
+      0,
+      500482,
+      6
+     ],
+     " ",
+     [
+      0,
+      500488,
+      14
+     ],
+     "; ",
+     [
+      0,
+      502141,
+      9
+     ],
+     "; ",
+     [
+      0,
+      502204,
+      8
+     ],
+     " ",
+     [
+      0,
+      502212,
+      5
+     ],
+     ""
+    ],
+    "n_words": 48,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "KF3295159045",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Intellectual developmental disorder, X-linked, syndromic, Claes-Jensen type (300534)",
+     "gene": "KDM5C",
+     "variant": "NM_004187.5:c.1541A>T p.(His514Leu) NC_000023.11:g.53210718T>A",
+     "zygosity_inheritance": "hemi ; Inheritance pattern of the condition: XL",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Chromosome 22q Duplication Syndrome",
+     "gene": "22q11.21 CNV",
+     "variant": "Chromosome 22q11.21 Duplication Not called by algorithms; see Table S5",
+     "zygosity_inheritance": "CN=3 ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: 'n/a'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF3295159045, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF3295159045 (n=14 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000028",
+    "HP:0000708",
+    "HP:0001249",
+    "HP:0001256",
+    "HP:0001288",
+    "HP:0001298",
+    "HP:0001508",
+    "HP:0002187",
+    "HP:0002342",
+    "HP:0002445",
+    "HP:0007018",
+    "HP:0010864",
+    "HP:0010865",
+    "HP:0100021"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF3295159045",
+   "case_summary": "KDM5C (Intellectual developmental disorder, X-linked, syndromic, Claes-Jensen type) + a pathogenic 22q11.21 duplication; both Pathogenic, both symptomatic. Explicitly discussed in the main text: 'A child with a 22q11.21 duplication that often results in mild intellectual disability (ID), also carried a KDM5C variant causing ID.'",
+   "eligibility_concerns": [
+    "Phenotypically OVERLAPPING diagnoses - both cause intellectual disability, so the two diagnoses cannot be separated by phenotype; the authors cite this case as an example of a second diagnosis that could have been missed.",
+    "The 22q11.21 duplication was 'Not called by algorithms; see Table S5', i.e. it was not detected by the consensus CNV pipeline and no genomic coordinates are given for it in Supplementary Table 8.",
+    "22q11.21 duplication syndrome is a variably penetrant/mildly penetrant CNV disorder.",
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1), with no narrative clinical description or age at presentation."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "50036b34b9581d1b98884b2a3a898081b10e39670943e3cd179466b6fd4b3eaf",
+    "char_length": 461,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "2b0eedc46ee10ecb",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      547733,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      497878,
+      14
+     ],
+     "; ",
+     [
+      0,
+      499116,
+      10
+     ],
+     " ",
+     [
+      0,
+      499126,
+      11
+     ],
+     "; ",
+     [
+      0,
+      500360,
+      12
+     ],
+     " ",
+     [
+      0,
+      500372,
+      10
+     ],
+     "; ",
+     [
+      0,
+      506997,
+      12
+     ],
+     " ",
+     [
+      0,
+      507009,
+      10
+     ],
+     ", ",
+     [
+      0,
+      507019,
+      4
+     ],
+     "; ",
+     [
+      0,
+      495482,
+      4
+     ],
+     " ",
+     [
+      0,
+      495486,
+      11
+     ],
+     "; ",
+     [
+      0,
+      501764,
+      14
+     ],
+     "; ",
+     [
+      0,
+      541296,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      541305,
+      6
+     ],
+     "; ",
+     [
+      0,
+      552748,
+      12
+     ],
+     " ",
+     [
+      0,
+      575097,
+      10
+     ],
+     ", ",
+     [
+      0,
+      518726,
+      8
+     ],
+     "; ",
+     [
+      0,
+      552748,
+      12
+     ],
+     " ",
+     [
+      0,
+      575097,
+      10
+     ],
+     ", ",
+     [
+      0,
+      500382,
+      8
+     ],
+     "; ",
+     [
+      0,
+      514974,
+      11
+     ],
+     "; ",
+     [
+      0,
+      497369,
+      9
+     ],
+     " ",
+     [
+      0,
+      497378,
+      7
+     ],
+     " ",
+     [
+      0,
+      497385,
+      13
+     ],
+     " ",
+     [
+      0,
+      497398,
+      8
+     ],
+     "; ",
+     [
+      0,
+      500360,
+      12
+     ],
+     " ",
+     [
+      0,
+      500372,
+      10
+     ],
+     ", ",
+     [
+      0,
+      512693,
+      6
+     ],
+     "; ",
+     [
+      0,
+      506098,
+      12
+     ],
+     " ",
+     [
+      0,
+      506110,
+      7
+     ],
+     " ",
+     [
+      0,
+      506117,
+      8
+     ],
+     "; ",
+     [
+      0,
+      506692,
+      8
+     ],
+     " ",
+     [
+      0,
+      542792,
+      5
+     ],
+     ""
+    ],
+    "n_words": 48,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "KF8706348514",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Epilepsy, generalized, with febrile seizures plus, type 2 (604403)",
+     "gene": "SCN1A",
+     "variant": "NM_006920.6:c.5976_5980dup p.(Lys1994MetfsTer9) NC_000002.12:g.165991263_165991267dup",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Likely Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Neurofibromatosis type 2",
+     "gene": "NF2 CNV",
+     "variant": "NF2 multi-exon deletion NC_000022.11:g.29560245_29625716del",
+     "zygosity_inheritance": "CN=1 ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: 'n/a'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF8706348514, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF8706348514 (n=9 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000486",
+    "HP:0000508",
+    "HP:0000508",
+    "HP:0001067",
+    "HP:0002384",
+    "HP:0007777",
+    "HP:0009588",
+    "HP:0009732",
+    "HP:0100008"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF8706348514",
+   "case_summary": "SCN1A (Epilepsy, generalized, with febrile seizures plus, type 2) + an NF2 multi-exon deletion (Neurofibromatosis type 2); Likely Pathogenic and Pathogenic respectively, both symptomatic, phenotypically distinct.",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1), with no narrative clinical description or age at presentation; the term 'Ptosis (HP:0000508)' is duplicated in the list.",
+    "Parental samples were not available, so inheritance and de novo status are unknown for both findings.",
+    "The SCN1A variant is Likely Pathogenic rather than Pathogenic."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "2963b836c6004297e1ae0dd90b66fff63f7cc0a3269a5a2294176ee3e42a3c8f",
+    "char_length": 263,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "51e4344ae9bc86c7",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "F"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      547733,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      495107,
+      10
+     ],
+     "; ",
+     [
+      0,
+      507190,
+      6
+     ],
+     "; ",
+     [
+      0,
+      507190,
+      6
+     ],
+     "; ",
+     [
+      0,
+      500981,
+      13
+     ],
+     "; ",
+     [
+      0,
+      502447,
+      5
+     ],
+     " ",
+     [
+      0,
+      502452,
+      8
+     ],
+     " ",
+     [
+      0,
+      502460,
+      9
+     ],
+     " ",
+     [
+      0,
+      502469,
+      7
+     ],
+     "; ",
+     [
+      0,
+      515559,
+      13
+     ],
+     " ",
+     [
+      0,
+      515572,
+      4
+     ],
+     "; ",
+     [
+      0,
+      524072,
+      10
+     ],
+     " ",
+     [
+      0,
+      528856,
+      10
+     ],
+     "; ",
+     [
+      0,
+      514642,
+      9
+     ],
+     " ",
+     [
+      0,
+      514651,
+      12
+     ],
+     "; ",
+     [
+      0,
+      528856,
+      10
+     ],
+     ""
+    ],
+    "n_words": 30,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "KF3930540119",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Transient neonatal hyperparathyroidism (618188)",
+     "gene": "TRPV6",
+     "variant": "Two variants in trans (inferred): (1) NM_018646.6:c.978_979del p.(Asp328Ter) NC_000007.14:g.142875808_142875809del [Sherloc 5P, Pathogenic, HGMD CD188015]; (2) NM_018646.6:c.607+5G>A p.? NC_000007.14:g.142877137C>T [Sherloc 2P, Pathogenic, HGMD CS187977]",
+     "zygosity_inheritance": "CH inferred ; Inheritance pattern of the condition: AR",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic' for both variants; Sherloc scores: '5P' (c.978_979del) and '2P' (c.607+5G>A) (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No (VOUS)'"
+    },
+    {
+     "label_verbatim": "Alpha-thalassemia trait",
+     "gene": "16p13.11 CNV",
+     "variant": "HBA alpha-0/alpha-0 NC_000016.10:g.172001_176000del",
+     "zygosity_inheritance": "CN=0 ; Inheritance pattern of the condition: AR",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: 'n/a' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'Yes'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF3930540119, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF3930540119 (n=44 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000110",
+    "HP:0000122",
+    "HP:0000238",
+    "HP:0000410",
+    "HP:0000484",
+    "HP:0001250",
+    "HP:0001254",
+    "HP:0001263",
+    "HP:0001297",
+    "HP:0001334",
+    "HP:0001363",
+    "HP:0001649",
+    "HP:0001662",
+    "HP:0001873",
+    "HP:0001894",
+    "HP:0001935",
+    "HP:0001943",
+    "HP:0001945",
+    "HP:0002089",
+    "HP:0002093",
+    "HP:0002098",
+    "HP:0002113",
+    "HP:0002307",
+    "HP:0002652",
+    "HP:0002741",
+    "HP:0002779",
+    "HP:0002789",
+    "HP:0003270",
+    "HP:0005116",
+    "HP:0006528",
+    "HP:0006934",
+    "HP:0008513",
+    "HP:0012412",
+    "HP:0012585",
+    "HP:0012622",
+    "HP:0012623",
+    "HP:0012734",
+    "HP:0012735",
+    "HP:0030828",
+    "HP:0030950",
+    "HP:0031058",
+    "HP:0032326",
+    "HP:0033454",
+    "HP:0200136"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF3930540119",
+   "case_summary": "TRPV6 compound heterozygous (Transient neonatal hyperparathyroidism, AR) + a homozygous 16p13.11 HBA deletion (alpha-0/alpha-0, alpha-thalassemia trait, CN=0); both Pathogenic, both symptomatic; the thalassemia was already recorded in the EMR.",
+   "eligibility_concerns": [
+    "The TRPV6 compound heterozygosity is 'CH inferred' - phase was not confirmed by parental testing.",
+    "Phenotype is available only as a machine-derived HPO term list (44 terms, Supplementary Table 1), with no narrative clinical description or age at presentation; many terms reflect intensive-care complications rather than either genetic diagnosis.",
+    "The condition assigned to the HBA deletion is 'Alpha-thalassemia trait', a mild carrier-level phenotype, although the reported copy number (CN=0) would imply loss of both alpha-globin gene clusters.",
+    "The EMR molecular diagnosis column notes the TRPV6 finding had previously been reported clinically as 'VOUS'."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "9239061cb58d46ec2133e34c768e992420ae726b2c7e4cd1028e659dfb940ef8",
+    "char_length": 1042,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "10d8f9e9060eddd4",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "F"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      468526,
+      5
+     ],
+     "/",
+     {
+      "w": "AA"
+     },
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      450703,
+      5
+     ],
+     " ",
+     [
+      0,
+      450708,
+      9
+     ],
+     "; ",
+     [
+      0,
+      502972,
+      10
+     ],
+     " ",
+     [
+      0,
+      502982,
+      5
+     ],
+     " ",
+     [
+      0,
+      502987,
+      8
+     ],
+     "; ",
+     [
+      0,
+      505510,
+      13
+     ],
+     "; ",
+     [
+      0,
+      525023,
+      5
+     ],
+     " ",
+     [
+      0,
+      525028,
+      7
+     ],
+     " ",
+     [
+      0,
+      525035,
+      10
+     ],
+     "; ",
+     [
+      0,
+      511881,
+      9
+     ],
+     " ",
+     [
+      0,
+      511890,
+      11
+     ],
+     "; ",
+     [
+      0,
+      501736,
+      7
+     ],
+     "; ",
+     [
+      0,
+      528029,
+      8
+     ],
+     "; ",
+     [
+      0,
+      495437,
+      6
+     ],
+     " ",
+     [
+      0,
+      495443,
+      13
+     ],
+     " ",
+     [
+      0,
+      495456,
+      5
+     ],
+     "; ",
+     [
+      0,
+      531606,
+      6
+     ],
+     "; ",
+     [
+      0,
+      532938,
+      13
+     ],
+     " ",
+     [
+      0,
+      532951,
+      13
+     ],
+     "; ",
+     [
+      0,
+      458211,
+      16
+     ],
+     "; ",
+     [
+      0,
+      505215,
+      11
+     ],
+     "; ",
+     [
+      0,
+      508503,
+      11
+     ],
+     "; ",
+     [
+      0,
+      498236,
+      16
+     ],
+     "; ",
+     [
+      0,
+      518267,
+      14
+     ],
+     "; ",
+     [
+      0,
+      499244,
+      10
+     ],
+     " ",
+     [
+      0,
+      499254,
+      6
+     ],
+     "; ",
+     [
+      0,
+      510204,
+      12
+     ],
+     "; ",
+     [
+      0,
+      496903,
+      5
+     ],
+     "; ",
+     [
+      0,
+      507519,
+      9
+     ],
+     " ",
+     [
+      0,
+      513860,
+      10
+     ],
+     "; ",
+     [
+      0,
+      537414,
+      11
+     ],
+     " ",
+     [
+      0,
+      552309,
+      13
+     ],
+     "; ",
+     [
+      0,
+      502407,
+      11
+     ],
+     " ",
+     [
+      0,
+      502418,
+      8
+     ],
+     "; ",
+     [
+      0,
+      507519,
+      9
+     ],
+     " ",
+     [
+      0,
+      537573,
+      11
+     ],
+     "; ",
+     [
+      0,
+      500331,
+      8
+     ],
+     "; ",
+     [
+      0,
+      532985,
+      8
+     ],
+     " ",
+     [
+      0,
+      532993,
+      9
+     ],
+     "; ",
+     [
+      0,
+      533930,
+      9
+     ],
+     " ",
+     [
+      0,
+      537614,
+      8
+     ],
+     " ",
+     [
+      0,
+      537622,
+      10
+     ],
+     " ",
+     [
+      0,
+      537632,
+      10
+     ],
+     "; ",
+     [
+      0,
+      508535,
+      14
+     ],
+     "; ",
+     [
+      0,
+      507340,
+      9
+     ],
+     "; ",
+     [
+      0,
+      508859,
+      9
+     ],
+     " ",
+     [
+      0,
+      517217,
+      10
+     ],
+     "; ",
+     [
+      0,
+      537663,
+      8
+     ],
+     " ",
+     [
+      0,
+      537671,
+      10
+     ],
+     "; ",
+     [
+      0,
+      547343,
+      7
+     ],
+     " ",
+     [
+      0,
+      452315,
+      4
+     ],
+     " ",
+     [
+      0,
+      452333,
+      7
+     ],
+     "; ",
+     [
+      0,
+      465149,
+      10
+     ],
+     " ",
+     [
+      0,
+      504945,
+      9
+     ],
+     "; ",
+     [
+      0,
+      519599,
+      9
+     ],
+     " ",
+     [
+      0,
+      498510,
+      10
+     ],
+     " ",
+     [
+      0,
+      498520,
+      7
+     ],
+     " ",
+     [
+      0,
+      498527,
+      10
+     ],
+     "; ",
+     [
+      0,
+      501902,
+      9
+     ],
+     " ",
+     [
+      0,
+      515429,
+      10
+     ],
+     "; ",
+     [
+      0,
+      518372,
+      5
+     ],
+     " ",
+     [
+      0,
+      520428,
+      7
+     ],
+     "; ",
+     [
+      0,
+      522801,
+      7
+     ],
+     " ",
+     [
+      0,
+      535905,
+      6
+     ],
+     " ",
+     [
+      0,
+      551610,
+      7
+     ],
+     "; ",
+     [
+      0,
+      497232,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      0,
+      497238,
+      7
+     ],
+     " ",
+     [
+      0,
+      497245,
+      6
+     ],
+     " ",
+     [
+      0,
+      497251,
+      7
+     ],
+     "; ",
+     [
+      0,
+      529196,
+      7
+     ],
+     " ",
+     [
+      0,
+      529203,
+      12
+     ],
+     "; ",
+     [
+      0,
+      496026,
+      5
+     ],
+     "; ",
+     [
+      0,
+      498815,
+      8
+     ],
+     "; ",
+     [
+      0,
+      507519,
+      9
+     ],
+     " ",
+     [
+      0,
+      507528,
+      6
+     ],
+     " ",
+     [
+      0,
+      507534,
+      12
+     ],
+     "; ",
+     [
+      0,
+      537735,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      537747,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      537759,
+      5
+     ],
+     " ",
+     [
+      0,
+      537764,
+      6
+     ],
+     "; ",
+     [
+      0,
+      510738,
+      11
+     ],
+     "-",
+     [
+      0,
+      510749,
+      9
+     ],
+     " ",
+     [
+      0,
+      510758,
+      14
+     ],
+     " ",
+     [
+      0,
+      510772,
+      6
+     ],
+     " ",
+     [
+      0,
+      510778,
+      9
+     ],
+     "; ",
+     [
+      0,
+      512368,
+      4
+     ],
+     " ",
+     [
+      0,
+      512372,
+      7
+     ],
+     "; ",
+     [
+      0,
+      518858,
+      4
+     ],
+     "-",
+     [
+      0,
+      460134,
+      10
+     ],
+     " ",
+     [
+      0,
+      504035,
+      9
+     ],
+     ""
+    ],
+    "n_words": 109,
+    "n_literal_words": 7
+   }
+  },
+  {
+   "patient_id_as_published": "KF7390725473 (marked † = trio)",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Wolfram-like syndrome (614296)",
+     "gene": "WFS1",
+     "variant": "NM_006005.3:c.397G>A p.(Ala133Thr) NC_000004.12:g.6289068G>A",
+     "zygosity_inheritance": "het MOTHER ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Likely Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM011517' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Neurofibromatosis type 1 (162200)",
+     "gene": "NF1",
+     "variant": "NM_000267.3:c.6792C>A p.(Tyr2264Ter) NC_000017.11:g.31338739C>A",
+     "zygosity_inheritance": "het FATHER ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM981382' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'Yes'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF7390725473, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF7390725473 (n=33 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000036",
+    "HP:0000316",
+    "HP:0000405",
+    "HP:0000407",
+    "HP:0000957",
+    "HP:0000988",
+    "HP:0001028",
+    "HP:0001067",
+    "HP:0001252",
+    "HP:0001263",
+    "HP:0001276",
+    "HP:0001601",
+    "HP:0001622",
+    "HP:0001824",
+    "HP:0002013",
+    "HP:0002014",
+    "HP:0002015",
+    "HP:0002104",
+    "HP:0002194",
+    "HP:0002474",
+    "HP:0003324",
+    "HP:0008513",
+    "HP:0008619",
+    "HP:0009732",
+    "HP:0010307",
+    "HP:0011968",
+    "HP:0012168",
+    "HP:0012735",
+    "HP:0025267",
+    "HP:0030148",
+    "HP:0200136",
+    "HP:0500049",
+    "HP:4000037"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF7390725473",
+   "case_summary": "WFS1 (Wolfram-like syndrome) + NF1 (Neurofibromatosis type 1); Likely Pathogenic (maternal) and Pathogenic (paternal) respectively, both symptomatic. A trio case with confirmed biparental inheritance of the two diagnoses.",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (33 terms, Supplementary Table 1), with no narrative clinical description or age at presentation.",
+    "The WFS1 variant is Likely Pathogenic rather than Pathogenic; Wolfram-like syndrome (AD) has variable expressivity and the phenotypic support in the HPO list is limited to hearing impairment terms.",
+    "Only the NF1 diagnosis was recorded in the EMR."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "c287fbe4e4624a38a87387bd7b55c54d2378afdb5669e2d9c635ae8535c46988",
+    "char_length": 755,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "6637f1d75c37968c",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      547733,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      495022,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      495035,
+      3
+     ],
+     " ",
+     [
+      0,
+      500854,
+      5
+     ],
+     "; ",
+     [
+      0,
+      522911,
+      13
+     ],
+     "; ",
+     [
+      0,
+      498022,
+      10
+     ],
+     " ",
+     [
+      0,
+      498032,
+      7
+     ],
+     " ",
+     [
+      0,
+      498039,
+      10
+     ],
+     "; ",
+     [
+      0,
+      508893,
+      13
+     ],
+     " ",
+     [
+      0,
+      508906,
+      7
+     ],
+     " ",
+     [
+      0,
+      508913,
+      10
+     ],
+     "; ",
+     [
+      0,
+      508397,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      0,
+      508403,
+      4
+     ],
+     " ",
+     [
+      0,
+      508407,
+      4
+     ],
+     "; ",
+     [
+      0,
+      535618,
+      4
+     ],
+     " ",
+     [
+      0,
+      472867,
+      4
+     ],
+     "; ",
+     [
+      0,
+      498070,
+      10
+     ],
+     "; ",
+     [
+      0,
+      500981,
+      13
+     ],
+     "; ",
+     [
+      0,
+      500188,
+      9
+     ],
+     "; ",
+     [
+      0,
+      495437,
+      6
+     ],
+     " ",
+     [
+      0,
+      495443,
+      13
+     ],
+     " ",
+     [
+      0,
+      495456,
+      5
+     ],
+     "; ",
+     [
+      0,
+      542520,
+      10
+     ],
+     "; ",
+     [
+      0,
+      508468,
+      14
+     ],
+     "; ",
+     [
+      0,
+      514245,
+      9
+     ],
+     " ",
+     [
+      0,
+      514254,
+      5
+     ],
+     "; ",
+     [
+      0,
+      495633,
+      6
+     ],
+     " ",
+     [
+      0,
+      495639,
+      4
+     ],
+     "; ",
+     [
+      0,
+      495664,
+      8
+     ],
+     "; ",
+     [
+      0,
+      496929,
+      8
+     ],
+     "; ",
+     [
+      0,
+      503700,
+      9
+     ],
+     "; ",
+     [
+      0,
+      512130,
+      5
+     ],
+     "; ",
+     [
+      0,
+      523324,
+      7
+     ],
+     " ",
+     [
+      0,
+      509316,
+      5
+     ],
+     " ",
+     [
+      0,
+      509321,
+      5
+     ],
+     " ",
+     [
+      0,
+      509326,
+      11
+     ],
+     "; ",
+     [
+      0,
+      516979,
+      10
+     ],
+     " ",
+     [
+      0,
+      516989,
+      8
+     ],
+     " ",
+     [
+      0,
+      516997,
+      5
+     ],
+     "; ",
+     [
+      0,
+      539177,
+      11
+     ],
+     " ",
+     [
+      0,
+      547502,
+      6
+     ],
+     " ",
+     [
+      0,
+      547508,
+      8
+     ],
+     "; ",
+     [
+      0,
+      498501,
+      9
+     ],
+     " ",
+     [
+      0,
+      498510,
+      10
+     ],
+     " ",
+     [
+      0,
+      498520,
+      7
+     ],
+     " ",
+     [
+      0,
+      498527,
+      10
+     ],
+     "; ",
+     [
+      0,
+      498558,
+      9
+     ],
+     " ",
+     [
+      0,
+      498567,
+      13
+     ],
+     " ",
+     [
+      0,
+      498580,
+      7
+     ],
+     " ",
+     [
+      0,
+      498587,
+      10
+     ],
+     "; ",
+     [
+      0,
+      514642,
+      9
+     ],
+     " ",
+     [
+      0,
+      514651,
+      12
+     ],
+     "; ",
+     [
+      0,
+      498618,
+      7
+     ],
+     "; ",
+     [
+      0,
+      498704,
+      7
+     ],
+     " ",
+     [
+      0,
+      498711,
+      12
+     ],
+     "; ",
+     [
+      0,
+      499337,
+      4
+     ],
+     "-",
+     [
+      0,
+      544620,
+      7
+     ],
+     "; ",
+     [
+      0,
+      496026,
+      5
+     ],
+     "; ",
+     [
+      0,
+      496086,
+      7
+     ],
+     "; ",
+     [
+      0,
+      499054,
+      5
+     ],
+     " ",
+     [
+      0,
+      499059,
+      6
+     ],
+     "; ",
+     [
+      0,
+      503016,
+      4
+     ],
+     "-",
+     [
+      0,
+      504025,
+      10
+     ],
+     " ",
+     [
+      0,
+      504035,
+      9
+     ],
+     "; ",
+     [
+      0,
+      528668,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      528681,
+      11
+     ],
+     "; ",
+     [
+      0,
+      532312,
+      10
+     ],
+     " ",
+     [
+      0,
+      533873,
+      9
+     ],
+     ""
+    ],
+    "n_words": 85,
+    "n_literal_words": 6
+   }
+  },
+  {
+   "patient_id_as_published": "KF3343970482",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis type 1 (162200)",
+     "gene": "NF1",
+     "variant": "NM_000267.3:c.479+5G>C p.? NC_000017.11:g.31163381G>C",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Likely Pathogenic'; Sherloc score: '2P'; HGMD 2022.1 DM/DM?: 'CS072268' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'Yes'"
+    },
+    {
+     "label_verbatim": "Hemochromatosis (2352200)",
+     "gene": "HFE",
+     "variant": "NM_000410.4:c.845G>A p.(Cys282Tyr) NC_000006.12:g.26092913G>A",
+     "zygosity_inheritance": "hom ; Inheritance pattern of the condition: AR",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM960828' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF3343970482, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF3343970482 (n=26 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000031",
+    "HP:0000034",
+    "HP:0000107",
+    "HP:0000421",
+    "HP:0000484",
+    "HP:0000486",
+    "HP:0000540",
+    "HP:0000646",
+    "HP:0000717",
+    "HP:0000737",
+    "HP:0000957",
+    "HP:0001067",
+    "HP:0001250",
+    "HP:0001541",
+    "HP:0001818",
+    "HP:0001945",
+    "HP:0002013",
+    "HP:0002014",
+    "HP:0002342",
+    "HP:0002671",
+    "HP:0002902",
+    "HP:0004322",
+    "HP:0005244",
+    "HP:0012735",
+    "HP:0200034",
+    "HP:0200040"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF3343970482",
+   "case_summary": "NF1 (Neurofibromatosis type 1) + homozygous HFE p.Cys282Tyr (Hemochromatosis); Likely Pathogenic and Pathogenic respectively, both recorded symptomatic.",
+   "eligibility_concerns": [
+    "HFE p.Cys282Tyr homozygosity is a low-penetrance, adult-onset susceptibility genotype rather than a fully penetrant Mendelian diagnosis, and the patient is a child; the HPO list contains no iron-overload phenotype.",
+    "The NF1 splice variant is Likely Pathogenic (Sherloc 2P) rather than Pathogenic.",
+    "The OMIM number printed for hemochromatosis in Supplementary Table 8 is '2352200', which is not a valid MIM number (presumably 235200).",
+    "Phenotype is available only as a machine-derived HPO term list (Supplementary Table 1), with no narrative clinical description or age at presentation."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "e75eb7c4cb75877c77204009064246e5f28074aa1f7aeaf75f9670d582b3d773",
+    "char_length": 484,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "d42a4692ff7d42bb",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      547733,
+      5
+     ],
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      497913,
+      12
+     ],
+     "; ",
+     [
+      0,
+      535666,
+      9
+     ],
+     " ",
+     [
+      0,
+      535675,
+      6
+     ],
+     "; ",
+     [
+      0,
+      537702,
+      5
+     ],
+     " ",
+     [
+      0,
+      540201,
+      4
+     ],
+     "; ",
+     [
+      0,
+      499086,
+      9
+     ],
+     "; ",
+     [
+      0,
+      511881,
+      9
+     ],
+     " ",
+     [
+      0,
+      511890,
+      11
+     ],
+     "; ",
+     [
+      0,
+      495107,
+      10
+     ],
+     "; ",
+     [
+      0,
+      496699,
+      13
+     ],
+     "; ",
+     [
+      0,
+      495168,
+      9
+     ],
+     "; ",
+     [
+      0,
+      495198,
+      6
+     ],
+     "; ",
+     [
+      0,
+      529001,
+      12
+     ],
+     "; ",
+     [
+      0,
+      508397,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      0,
+      508403,
+      4
+     ],
+     " ",
+     [
+      0,
+      508407,
+      4
+     ],
+     "; ",
+     [
+      0,
+      500981,
+      13
+     ],
+     "; ",
+     [
+      0,
+      501736,
+      7
+     ],
+     "; ",
+     [
+      0,
+      518302,
+      7
+     ],
+     "; ",
+     [
+      0,
+      505634,
+      10
+     ],
+     "; ",
+     [
+      0,
+      496903,
+      5
+     ],
+     "; ",
+     [
+      0,
+      495664,
+      8
+     ],
+     "; ",
+     [
+      0,
+      496929,
+      8
+     ],
+     "; ",
+     [
+      0,
+      500360,
+      12
+     ],
+     " ",
+     [
+      0,
+      500372,
+      10
+     ],
+     ", ",
+     [
+      0,
+      500382,
+      8
+     ],
+     "; ",
+     [
+      0,
+      535702,
+      5
+     ],
+     " ",
+     [
+      0,
+      535707,
+      4
+     ],
+     " ",
+     [
+      0,
+      535711,
+      9
+     ],
+     "; ",
+     [
+      0,
+      510316,
+      12
+     ],
+     "; ",
+     [
+      0,
+      528755,
+      5
+     ],
+     " ",
+     [
+      0,
+      552346,
+      7
+     ],
+     "; ",
+     [
+      0,
+      535741,
+      16
+     ],
+     " ",
+     [
+      0,
+      535757,
+      11
+     ],
+     "; ",
+     [
+      0,
+      496026,
+      5
+     ],
+     "; ",
+     [
+      0,
+      531174,
+      6
+     ],
+     "; ",
+     [
+      0,
+      525107,
+      10
+     ],
+     " ",
+     [
+      0,
+      525117,
+      4
+     ],
+     ""
+    ],
+    "n_words": 54,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "KF0254084222",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Pleuropulmonary blastoma (601200)",
+     "gene": "DICER1",
+     "variant": "NM_030621.4:c.2040+1G>C p.? NC_000014.9:g.95113091C>G",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '4P'; HGMD 2022.1 DM/DM?: 'CS112058' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes (+FH)'; Molecular Diagnosis in EMR: 'Yes (also mother)'"
+    },
+    {
+     "label_verbatim": "Loeys-Dietz syndrome 4 (614816)",
+     "gene": "TGFB2",
+     "variant": "NM_003238.6:c.895C>T p.(Arg299Trp) NC_000001.11:g.218436110C>T",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '4P'; HGMD 2022.1 DM/DM?: 'CM126585' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Arrhythmogenic right ventricular dysplasia 2 (600996)",
+     "gene": "RYR2",
+     "variant": "NM_001035.3:c.3350G>A p.(Trp1117Ter) NC_000001.11:g.237566702G>A",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Likely Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: '.' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF0254084222, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF0254084222 (n=28 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000028",
+    "HP:0000421",
+    "HP:0000486",
+    "HP:0000508",
+    "HP:0000572",
+    "HP:0000577",
+    "HP:0000646",
+    "HP:0001263",
+    "HP:0001627",
+    "HP:0001634",
+    "HP:0001653",
+    "HP:0001824",
+    "HP:0001999",
+    "HP:0002088",
+    "HP:0002740",
+    "HP:0002789",
+    "HP:0003560",
+    "HP:0004370",
+    "HP:0004414",
+    "HP:0004942",
+    "HP:0005948",
+    "HP:0010469",
+    "HP:0012735",
+    "HP:0030828",
+    "HP:0030950",
+    "HP:0100528",
+    "HP:0100694",
+    "HP:0100749"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF0254084222",
+   "case_summary": "TRIPLE finding: DICER1 (Pleuropulmonary blastoma) + TGFB2 (Loeys-Dietz syndrome 4) + RYR2 (Arrhythmogenic right ventricular dysplasia 2); Pathogenic, Pathogenic and Likely Pathogenic respectively, all three recorded symptomatic. Only the DICER1 diagnosis was in the EMR (also present in the mother).",
+   "eligibility_concerns": [
+    "Phenotype is available only as a machine-derived HPO term list (28 terms, Supplementary Table 1), with no narrative clinical description or age at presentation.",
+    "Parental samples were not available (case not marked as a trio); the DICER1 variant is noted as also present in the mother, but inheritance of TGFB2 and RYR2 is unknown.",
+    "TGFB2 and RYR2 are both cardiovascular genes with partly overlapping phenotypes, so their individual contributions cannot be separated from the HPO list alone; the RYR2 diagnosis (ARVD2) is Likely Pathogenic and its phenotypic support in the HPO list is indirect."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "55d11b5b12163252d8dfe11eb06c3021d1b827bafd4bf6e5f9cff5f4fc05dcec",
+    "char_length": 651,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "7f7e8c5185c837ef",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      468526,
+      5
+     ],
+     "/",
+     {
+      "w": "AA"
+     },
+     " || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      497878,
+      14
+     ],
+     "; ",
+     [
+      0,
+      499086,
+      9
+     ],
+     "; ",
+     [
+      0,
+      495107,
+      10
+     ],
+     "; ",
+     [
+      0,
+      507190,
+      6
+     ],
+     "; ",
+     [
+      0,
+      525493,
+      6
+     ],
+     " ",
+     [
+      0,
+      530309,
+      4
+     ],
+     "; ",
+     [
+      0,
+      501643,
+      9
+     ],
+     "; ",
+     [
+      0,
+      495168,
+      9
+     ],
+     "; ",
+     [
+      0,
+      495437,
+      6
+     ],
+     " ",
+     [
+      0,
+      495443,
+      13
+     ],
+     " ",
+     [
+      0,
+      495456,
+      5
+     ],
+     "; ",
+     [
+      0,
+      495550,
+      8
+     ],
+     " ",
+     [
+      0,
+      495558,
+      5
+     ],
+     " ",
+     [
+      0,
+      495563,
+      10
+     ],
+     "; ",
+     [
+      0,
+      498181,
+      6
+     ],
+     " ",
+     [
+      0,
+      498187,
+      5
+     ],
+     " ",
+     [
+      0,
+      498192,
+      8
+     ],
+     "; ",
+     [
+      0,
+      507217,
+      6
+     ],
+     " ",
+     [
+      0,
+      507223,
+      13
+     ],
+     "; ",
+     [
+      0,
+      495633,
+      6
+     ],
+     " ",
+     [
+      0,
+      495639,
+      4
+     ],
+     "; ",
+     [
+      0,
+      496280,
+      8
+     ],
+     " ",
+     [
+      0,
+      502062,
+      6
+     ],
+     " ",
+     [
+      0,
+      507271,
+      5
+     ],
+     "; ",
+     [
+      0,
+      507297,
+      8
+     ],
+     " ",
+     [
+      0,
+      507305,
+      4
+     ],
+     " ",
+     [
+      0,
+      507309,
+      10
+     ],
+     "; ",
+     [
+      0,
+      512755,
+      9
+     ],
+     " ",
+     {
+      "w": "E"
+     },
+     ". ",
+     [
+      0,
+      526434,
+      4
+     ],
+     " ",
+     [
+      0,
+      527998,
+      10
+     ],
+     "; ",
+     [
+      0,
+      507340,
+      9
+     ],
+     "; ",
+     [
+      0,
+      507370,
+      8
+     ],
+     " ",
+     [
+      0,
+      507378,
+      9
+     ],
+     "; ",
+     [
+      0,
+      509007,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      499520,
+      11
+     ],
+     " ",
+     [
+      0,
+      499531,
+      10
+     ],
+     "; ",
+     [
+      0,
+      500631,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      500644,
+      3
+     ],
+     " ",
+     [
+      0,
+      507451,
+      9
+     ],
+     " ",
+     [
+      0,
+      518377,
+      6
+     ],
+     "; ",
+     [
+      0,
+      523803,
+      6
+     ],
+     " ",
+     [
+      0,
+      544903,
+      8
+     ],
+     "; ",
+     [
+      0,
+      545005,
+      8
+     ],
+     " ",
+     [
+      0,
+      453455,
+      9
+     ],
+     " ",
+     [
+      0,
+      507460,
+      5
+     ],
+     "; ",
+     [
+      0,
+      507486,
+      6
+     ],
+     " ",
+     [
+      0,
+      507492,
+      6
+     ],
+     "; ",
+     [
+      0,
+      496026,
+      5
+     ],
+     "; ",
+     [
+      0,
+      498815,
+      8
+     ],
+     "; ",
+     [
+      0,
+      507519,
+      9
+     ],
+     " ",
+     [
+      0,
+      507528,
+      6
+     ],
+     " ",
+     [
+      0,
+      507534,
+      12
+     ],
+     "; ",
+     [
+      0,
+      453449,
+      15
+     ],
+     " ",
+     [
+      0,
+      453464,
+      8
+     ],
+     "; ",
+     [
+      0,
+      507582,
+      6
+     ],
+     " ",
+     [
+      0,
+      507588,
+      7
+     ],
+     "; ",
+     [
+      0,
+      496409,
+      5
+     ],
+     " ",
+     [
+      0,
+      496414,
+      4
+     ],
+     ""
+    ],
+    "n_words": 77,
+    "n_literal_words": 7
+   }
+  },
+  {
+   "patient_id_as_published": "KF3823460130",
+   "location": "Supplementary Table 8 'Cases with multiple findings' (mmc13.xlsx, sheet '8. Multiple findings'); Supplementary Table 1 'HPO terms for cases with molecular diagnoses' (sheet '1. HPO phenotypes'); Results, section 'Patients with multiple findings'; Figure 5",
+   "diagnoses": [
+    {
+     "label_verbatim": "Schopf-Schulz-Passarge syndrome (224750)",
+     "gene": "WNT10A",
+     "variant": "NM_025216.3:c.682T>A p.(Phe228Ile) NC_000002.12:g.218890289T>A",
+     "zygosity_inheritance": "hom ; Inheritance pattern of the condition: AR",
+     "pathogenicity_as_stated": "ACMG/AMP: 'VUS'; Sherloc score: '1.5P'; HGMD 2022.1 DM/DM?: 'CM094237' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Gorlin Syndrome / Basal cell nevus syndrome (109400)",
+     "gene": "PTCH1 CNV",
+     "variant": "Deletion of exons 18-20 NC_000009.12:g.95452867_95458381del",
+     "zygosity_inheritance": "CN=1 ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: 'n/a' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    },
+    {
+     "label_verbatim": "Weyers acrofacial dysostosis (193530)",
+     "gene": "EVC2",
+     "variant": "NM_147127.5:c.1708C>T p.(Gln570Ter) NC_000004.12:g.5631795G>A",
+     "zygosity_inheritance": "het ; Inheritance pattern of the condition: AD",
+     "pathogenicity_as_stated": "ACMG/AMP: 'Pathogenic'; Sherloc score: '5P'; HGMD 2022.1 DM/DM?: 'CM070084' (Supplementary Table 8, 'Cases with multiple findings')",
+     "phenotype_relevant": "Symptomatic (Family History) column: 'Yes'; Molecular Diagnosis in EMR: 'No'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 8, row KF3823460130, columns 'Sex' and 'Self-Reported Race/Ethnicity'",
+    "Supplementary Table 1 ('1. HPO phenotypes'), all rows with KFID = KF3823460130 (n=7 terms)"
+   ],
+   "explicit_hpo_ids": [
+    "HP:0000327",
+    "HP:0000677",
+    "HP:0002671",
+    "HP:0002885",
+    "HP:0006308",
+    "HP:0010603",
+    "HP:0025197"
+   ],
+   "explicit_hpo_ids_location": "Supplementary Table 1 ('1. HPO phenotypes'), column 'HPOnumber', rows with KFID = KF3823460130",
+   "case_summary": "TRIPLE finding: WNT10A homozygous (Schopf-Schulz-Passarge syndrome) + PTCH1 exon 18-20 deletion (Gorlin syndrome / basal cell nevus syndrome) + EVC2 (Weyers acrofacial dysostosis); all three recorded symptomatic. Explicitly discussed in the main text: 'One child carried pathogenic variants for Schopf-Schulz-Passarge syndrome (homozygous WNT10A) and Gorlin Syndrome (PTCH1 multiple-exon deletion), each of which can cause basal cell carcinoma.'",
+   "eligibility_concerns": [
+    "The main text calls the WNT10A finding a 'pathogenic variant' but Supplementary Table 8 classifies it VUS (Sherloc 1.5P); only the PTCH1 deletion and the EVC2 nonsense variant are classified Pathogenic. The dual diagnosis therefore stands on PTCH1 + EVC2 if the strict P/LP criterion is applied.",
+    "Phenotypically OVERLAPPING: Schopf-Schulz-Passarge syndrome and Gorlin syndrome can each cause basal cell carcinoma, and the authors cite this case as one where 'overlapping phenotypes ... could have caused the second molecular diagnosis to be missed'.",
+    "Phenotype is available only as a machine-derived HPO term list (7 terms, Supplementary Table 1), with no narrative clinical description or age at presentation.",
+    "Parental samples were not available, so inheritance and phase (WNT10A homozygosity) are unconfirmed."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "f9de3ed2a11daa308974bd5ffc20871a1d08b8bc088e6546a262372dfec7f14a",
+    "char_length": 306,
+    "parts": [
+     "suppl_zip:mmc13.xlsx",
+     "suppl_zip:mmc3.docx"
+    ],
+    "part_checks": [
+     "46a23f4a0505e680",
+     "89445ea08b55421f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      494408,
+      3
+     ],
+     ": ",
+     {
+      "w": "M"
+     },
+     " || ",
+     [
+      0,
+      494726,
+      4
+     ],
+     "-",
+     [
+      0,
+      494730,
+      8
+     ],
+     " ",
+     [
+      0,
+      494738,
+      4
+     ],
+     "/",
+     [
+      0,
+      494742,
+      9
+     ],
+     ": ",
+     [
+      0,
+      494695,
+      8
+     ],
+     " (",
+     [
+      0,
+      494703,
+      5
+     ],
+     ", ",
+     [
+      0,
+      494708,
+      5
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      0,
+      494715,
+      5
+     ],
+     ") || ",
+     [
+      0,
+      547575,
+      3
+     ],
+     " ",
+     [
+      0,
+      580315,
+      5
+     ],
+     " (",
+     [
+      0,
+      580352,
+      13
+     ],
+     " ",
+     [
+      0,
+      580365,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "verbatim"
+     },
+     " ",
+     [
+      0,
+      547590,
+      7
+     ],
+     " ",
+     [
+      1,
+      139435,
+      6
+     ],
+     "): ",
+     [
+      0,
+      503902,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      503914,
+      3
+     ],
+     " ",
+     [
+      0,
+      517525,
+      7
+     ],
+     "; ",
+     [
+      0,
+      521403,
+      11
+     ],
+     "; ",
+     [
+      0,
+      535702,
+      5
+     ],
+     " ",
+     [
+      0,
+      535707,
+      4
+     ],
+     " ",
+     [
+      0,
+      535711,
+      9
+     ],
+     "; ",
+     [
+      0,
+      470371,
+      15
+     ],
+     "; ",
+     [
+      0,
+      537082,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      537091,
+      8
+     ],
+     " ",
+     [
+      0,
+      537099,
+      6
+     ],
+     "; ",
+     [
+      0,
+      518601,
+      11
+     ],
+     " ",
+     [
+      0,
+      518612,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      518625,
+      3
+     ],
+     " ",
+     [
+      0,
+      518628,
+      3
+     ],
+     "; ",
+     [
+      0,
+      537126,
+      9
+     ],
+     " ",
+     [
+      0,
+      537135,
+      4
+     ],
+     " ",
+     [
+      0,
+      537139,
+      12
+     ],
+     ""
+    ],
+    "n_words": 40,
+    "n_literal_words": 7
+   }
+  }
+ ]
+}

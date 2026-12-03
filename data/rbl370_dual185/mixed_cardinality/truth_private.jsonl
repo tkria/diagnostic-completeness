@@ -1,0 +1,555 @@
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0028", "diagnosis_set": ["OMIM:214800"], "source_case_ids": ["RareBench-LIRICAL-0028"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0242", "diagnosis_set": ["OMIM:103500"], "source_case_ids": ["RareBench-LIRICAL-0242"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_27", "diagnosis_set": ["OMIM:236200", "OMIM:614816"], "source_case_ids": ["RareBench-LIRICAL-0035", "RareBench-LIRICAL-0286"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_36", "diagnosis_set": ["OMIM:268310", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0087", "RareBench-LIRICAL-0312"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0370", "diagnosis_set": ["OMIM:252650"], "source_case_ids": ["RareBench-LIRICAL-0370"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_35", "diagnosis_set": ["OMIM:609053", "OMIM:612940"], "source_case_ids": ["RareBench-LIRICAL-0093", "RareBench-LIRICAL-0225"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_12", "diagnosis_set": ["OMIM:606889", "OMIM:609260"], "source_case_ids": ["RareBench-LIRICAL-0172", "RareBench-LIRICAL-0285"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_61", "diagnosis_set": ["OMIM:601859", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0122", "RareBench-LIRICAL-0197"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0360", "diagnosis_set": ["OMIM:216400"], "source_case_ids": ["RareBench-LIRICAL-0360"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0287", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0287"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_14", "diagnosis_set": ["OMIM:105650", "OMIM:602849"], "source_case_ids": ["RareBench-LIRICAL-0055", "RareBench-LIRICAL-0202"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0191", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0191"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_37", "diagnosis_set": ["OMIM:603553", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0044", "RareBench-LIRICAL-0190"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0359", "diagnosis_set": ["OMIM:257220"], "source_case_ids": ["RareBench-LIRICAL-0359"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0237", "diagnosis_set": ["OMIM:616249"], "source_case_ids": ["RareBench-LIRICAL-0237"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_57", "diagnosis_set": ["OMIM:616900", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0168", "RareBench-LIRICAL-0328"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0239", "diagnosis_set": ["OMIM:608393"], "source_case_ids": ["RareBench-LIRICAL-0239"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_02", "diagnosis_set": ["OMIM:616829", "OMIM:616868"], "source_case_ids": ["RareBench-LIRICAL-0010", "RareBench-LIRICAL-0303"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_58", "diagnosis_set": ["OMIM:167320", "OMIM:214500"], "source_case_ids": ["RareBench-LIRICAL-0178", "RareBench-LIRICAL-0251"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0315", "diagnosis_set": ["OMIM:146000"], "source_case_ids": ["RareBench-LIRICAL-0315"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0147", "diagnosis_set": ["OMIM:214800"], "source_case_ids": ["RareBench-LIRICAL-0147"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_55", "diagnosis_set": ["OMIM:302350", "OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0046", "RareBench-LIRICAL-0326"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0101", "diagnosis_set": ["OMIM:154700"], "source_case_ids": ["RareBench-LIRICAL-0101"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0215", "diagnosis_set": ["OMIM:617527"], "source_case_ids": ["RareBench-LIRICAL-0215"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0166", "diagnosis_set": ["OMIM:256300"], "source_case_ids": ["RareBench-LIRICAL-0166"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_39", "diagnosis_set": ["OMIM:252500", "OMIM:270400"], "source_case_ids": ["RareBench-LIRICAL-0114", "RareBench-LIRICAL-0293"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0183", "diagnosis_set": ["OMIM:160800"], "source_case_ids": ["RareBench-LIRICAL-0183"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0231", "diagnosis_set": ["OMIM:609942"], "source_case_ids": ["RareBench-LIRICAL-0231"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0168", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0168"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0256", "diagnosis_set": ["OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0256"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_15", "diagnosis_set": ["OMIM:614249", "OMIM:616973"], "source_case_ids": ["RareBench-LIRICAL-0006", "RareBench-LIRICAL-0261"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0132", "diagnosis_set": ["OMIM:600920"], "source_case_ids": ["RareBench-LIRICAL-0132"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0078", "diagnosis_set": ["OMIM:614185"], "source_case_ids": ["RareBench-LIRICAL-0078"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0102", "diagnosis_set": ["OMIM:600138"], "source_case_ids": ["RareBench-LIRICAL-0102"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0038", "diagnosis_set": ["OMIM:306955"], "source_case_ids": ["RareBench-LIRICAL-0038"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0298", "diagnosis_set": ["OMIM:108300"], "source_case_ids": ["RareBench-LIRICAL-0298"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0352", "diagnosis_set": ["OMIM:604772"], "source_case_ids": ["RareBench-LIRICAL-0352"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0328", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0328"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0085", "diagnosis_set": ["OMIM:269150"], "source_case_ids": ["RareBench-LIRICAL-0085"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_60", "diagnosis_set": ["OMIM:119600", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0120", "RareBench-LIRICAL-0324"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_09", "diagnosis_set": ["OMIM:616975", "OMIM:617146"], "source_case_ids": ["RareBench-LIRICAL-0011", "RareBench-LIRICAL-0233"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0227", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0227"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0349", "diagnosis_set": ["OMIM:610031"], "source_case_ids": ["RareBench-LIRICAL-0349"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_19", "diagnosis_set": ["OMIM:606693", "OMIM:614739"], "source_case_ids": ["RareBench-LIRICAL-0064", "RareBench-LIRICAL-0254"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0345", "diagnosis_set": ["OMIM:191100"], "source_case_ids": ["RareBench-LIRICAL-0345"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_26", "diagnosis_set": ["OMIM:616900", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0155", "RareBench-LIRICAL-0361"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0253", "diagnosis_set": ["OMIM:259440"], "source_case_ids": ["RareBench-LIRICAL-0253"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0098", "diagnosis_set": ["OMIM:226700"], "source_case_ids": ["RareBench-LIRICAL-0098"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_46", "diagnosis_set": ["OMIM:146000", "OMIM:214800"], "source_case_ids": ["RareBench-LIRICAL-0147", "RareBench-LIRICAL-0315"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_41", "diagnosis_set": ["OMIM:602342", "OMIM:614931"], "source_case_ids": ["RareBench-LIRICAL-0138", "RareBench-LIRICAL-0244"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0070", "diagnosis_set": ["OMIM:131100"], "source_case_ids": ["RareBench-LIRICAL-0070"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_50", "diagnosis_set": ["OMIM:102370", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0095", "RareBench-LIRICAL-0267"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0071", "diagnosis_set": ["OMIM:617478"], "source_case_ids": ["RareBench-LIRICAL-0071"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0084", "diagnosis_set": ["OMIM:615688"], "source_case_ids": ["RareBench-LIRICAL-0084"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_60", "diagnosis_set": ["OMIM:613990", "OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0031", "RareBench-LIRICAL-0335"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0142", "diagnosis_set": ["OMIM:119600"], "source_case_ids": ["RareBench-LIRICAL-0142"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0303", "diagnosis_set": ["OMIM:616868"], "source_case_ids": ["RareBench-LIRICAL-0303"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_25", "diagnosis_set": ["OMIM:617180", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0115", "RareBench-LIRICAL-0230"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_25", "diagnosis_set": ["OMIM:601776", "OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0163", "RareBench-LIRICAL-0209"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0180", "diagnosis_set": ["OMIM:617403"], "source_case_ids": ["RareBench-LIRICAL-0180"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0152", "diagnosis_set": ["OMIM:162200"], "source_case_ids": ["RareBench-LIRICAL-0152"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0295", "diagnosis_set": ["OMIM:616224"], "source_case_ids": ["RareBench-LIRICAL-0295"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0002", "diagnosis_set": ["OMIM:231670"], "source_case_ids": ["RareBench-LIRICAL-0002"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0353", "diagnosis_set": ["OMIM:245200"], "source_case_ids": ["RareBench-LIRICAL-0353"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0037", "diagnosis_set": ["OMIM:613115"], "source_case_ids": ["RareBench-LIRICAL-0037"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_45", "diagnosis_set": ["OMIM:251260", "OMIM:613849"], "source_case_ids": ["RareBench-LIRICAL-0133", "RareBench-LIRICAL-0240"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0104", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0104"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0268", "diagnosis_set": ["OMIM:191100"], "source_case_ids": ["RareBench-LIRICAL-0268"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0072", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0072"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_03", "diagnosis_set": ["OMIM:610915", "OMIM:616974"], "source_case_ids": ["RareBench-LIRICAL-0052", "RareBench-LIRICAL-0187"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_42", "diagnosis_set": ["OMIM:223800", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0073", "RareBench-LIRICAL-0341"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0341", "diagnosis_set": ["OMIM:223800"], "source_case_ids": ["RareBench-LIRICAL-0341"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0286", "diagnosis_set": ["OMIM:614816"], "source_case_ids": ["RareBench-LIRICAL-0286"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0241", "diagnosis_set": ["OMIM:162500"], "source_case_ids": ["RareBench-LIRICAL-0241"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0254", "diagnosis_set": ["OMIM:614739"], "source_case_ids": ["RareBench-LIRICAL-0254"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_56", "diagnosis_set": ["OMIM:135100", "OMIM:259440"], "source_case_ids": ["RareBench-LIRICAL-0089", "RareBench-LIRICAL-0253"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_40", "diagnosis_set": ["OMIM:260000", "OMIM:618000"], "source_case_ids": ["RareBench-LIRICAL-0023", "RareBench-LIRICAL-0211"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0156", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0156"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0211", "diagnosis_set": ["OMIM:260000"], "source_case_ids": ["RareBench-LIRICAL-0211"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_24", "diagnosis_set": ["OMIM:119600", "OMIM:613115"], "source_case_ids": ["RareBench-LIRICAL-0037", "RareBench-LIRICAL-0246"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0095", "diagnosis_set": ["OMIM:102370"], "source_case_ids": ["RareBench-LIRICAL-0095"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_16", "diagnosis_set": ["OMIM:102500", "OMIM:616224"], "source_case_ids": ["RareBench-LIRICAL-0007", "RareBench-LIRICAL-0295"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_19", "diagnosis_set": ["OMIM:214800", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0028", "RareBench-LIRICAL-0227"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0115", "diagnosis_set": ["OMIM:617180"], "source_case_ids": ["RareBench-LIRICAL-0115"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0358", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0358"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_59", "diagnosis_set": ["OMIM:216400", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0106", "RareBench-LIRICAL-0360"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_12", "diagnosis_set": ["OMIM:273900", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0171", "RareBench-LIRICAL-0357"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_48", "diagnosis_set": ["OMIM:200150", "OMIM:304110"], "source_case_ids": ["RareBench-LIRICAL-0077", "RareBench-LIRICAL-0275"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_20", "diagnosis_set": ["OMIM:613454", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0080", "RareBench-LIRICAL-0322"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0036", "diagnosis_set": ["OMIM:609528"], "source_case_ids": ["RareBench-LIRICAL-0036"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0273", "diagnosis_set": ["OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0273"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0140", "diagnosis_set": ["OMIM:610168"], "source_case_ids": ["RareBench-LIRICAL-0140"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0355", "diagnosis_set": ["OMIM:602522"], "source_case_ids": ["RareBench-LIRICAL-0355"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0094", "diagnosis_set": ["OMIM:305400"], "source_case_ids": ["RareBench-LIRICAL-0094"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_04", "diagnosis_set": ["OMIM:616900", "OMIM:617232"], "source_case_ids": ["RareBench-LIRICAL-0020", "RareBench-LIRICAL-0363"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0164", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0164"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_04", "diagnosis_set": ["OMIM:119600", "OMIM:600373"], "source_case_ids": ["RareBench-LIRICAL-0142", "RareBench-LIRICAL-0344"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0099", "diagnosis_set": ["OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0099"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0289", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0289"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0319", "diagnosis_set": ["OMIM:203290"], "source_case_ids": ["RareBench-LIRICAL-0319"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0302", "diagnosis_set": ["OMIM:154700"], "source_case_ids": ["RareBench-LIRICAL-0302"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0045", "diagnosis_set": ["OMIM:613684"], "source_case_ids": ["RareBench-LIRICAL-0045"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0074", "diagnosis_set": ["OMIM:605282"], "source_case_ids": ["RareBench-LIRICAL-0074"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0291", "diagnosis_set": ["OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0291"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_32", "diagnosis_set": ["OMIM:610031", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0096", "RareBench-LIRICAL-0349"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0125", "diagnosis_set": ["OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0125"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_47", "diagnosis_set": ["OMIM:231670", "OMIM:260300"], "source_case_ids": ["RareBench-LIRICAL-0002", "RareBench-LIRICAL-0199"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0082", "diagnosis_set": ["OMIM:230400"], "source_case_ids": ["RareBench-LIRICAL-0082"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_28", "diagnosis_set": ["OMIM:246200", "OMIM:617622"], "source_case_ids": ["RareBench-LIRICAL-0130", "RareBench-LIRICAL-0304"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_16", "diagnosis_set": ["OMIM:150250", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0033", "RareBench-LIRICAL-0342"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0067", "diagnosis_set": ["OMIM:261100"], "source_case_ids": ["RareBench-LIRICAL-0067"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0190", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0190"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0297", "diagnosis_set": ["OMIM:102700"], "source_case_ids": ["RareBench-LIRICAL-0297"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0008", "diagnosis_set": ["OMIM:275400"], "source_case_ids": ["RareBench-LIRICAL-0008"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0015", "diagnosis_set": ["OMIM:616354"], "source_case_ids": ["RareBench-LIRICAL-0015"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_17", "diagnosis_set": ["OMIM:107480", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0050", "RareBench-LIRICAL-0330"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0362", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0362"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0337", "diagnosis_set": ["OMIM:609284"], "source_case_ids": ["RareBench-LIRICAL-0337"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0188", "diagnosis_set": ["OMIM:615878"], "source_case_ids": ["RareBench-LIRICAL-0188"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_58", "diagnosis_set": ["OMIM:144200", "OMIM:228600"], "source_case_ids": ["RareBench-LIRICAL-0022", "RareBench-LIRICAL-0235"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0087", "diagnosis_set": ["OMIM:268310"], "source_case_ids": ["RareBench-LIRICAL-0087"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0077", "diagnosis_set": ["OMIM:200150"], "source_case_ids": ["RareBench-LIRICAL-0077"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_41", "diagnosis_set": ["OMIM:616907", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0051", "RareBench-LIRICAL-0339"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_44", "diagnosis_set": ["OMIM:108300", "OMIM:305400"], "source_case_ids": ["RareBench-LIRICAL-0094", "RareBench-LIRICAL-0298"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0111", "diagnosis_set": ["OMIM:193700"], "source_case_ids": ["RareBench-LIRICAL-0111"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0245", "diagnosis_set": ["OMIM:613254"], "source_case_ids": ["RareBench-LIRICAL-0245"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_01", "diagnosis_set": ["OMIM:252650", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0108", "RareBench-LIRICAL-0370"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0301", "diagnosis_set": ["OMIM:615981"], "source_case_ids": ["RareBench-LIRICAL-0301"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_54", "diagnosis_set": ["OMIM:177170", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0161", "RareBench-LIRICAL-0350"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_42", "diagnosis_set": ["OMIM:154700", "OMIM:601414"], "source_case_ids": ["RareBench-LIRICAL-0101", "RareBench-LIRICAL-0321"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0308", "diagnosis_set": ["OMIM:618089"], "source_case_ids": ["RareBench-LIRICAL-0308"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0346", "diagnosis_set": ["OMIM:617452"], "source_case_ids": ["RareBench-LIRICAL-0346"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0010", "diagnosis_set": ["OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0010"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0194", "diagnosis_set": ["OMIM:266265"], "source_case_ids": ["RareBench-LIRICAL-0194"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_38", "diagnosis_set": ["OMIM:602398", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0104", "RareBench-LIRICAL-0364"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_46", "diagnosis_set": ["OMIM:300707", "OMIM:617527"], "source_case_ids": ["RareBench-LIRICAL-0179", "RareBench-LIRICAL-0210"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0272", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0272"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0178", "diagnosis_set": ["OMIM:167320"], "source_case_ids": ["RareBench-LIRICAL-0178"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_10", "diagnosis_set": ["OMIM:209900", "OMIM:604213"], "source_case_ids": ["RareBench-LIRICAL-0139", "RareBench-LIRICAL-0216"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0069", "diagnosis_set": ["OMIM:604841"], "source_case_ids": ["RareBench-LIRICAL-0069"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_18", "diagnosis_set": ["OMIM:605130", "OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0029", "RareBench-LIRICAL-0311"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0221", "diagnosis_set": ["OMIM:608013"], "source_case_ids": ["RareBench-LIRICAL-0221"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0325", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0325"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_43", "diagnosis_set": ["OMIM:191100", "OMIM:616354"], "source_case_ids": ["RareBench-LIRICAL-0015", "RareBench-LIRICAL-0268"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0093", "diagnosis_set": ["OMIM:609053"], "source_case_ids": ["RareBench-LIRICAL-0093"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_59", "diagnosis_set": ["OMIM:215700", "OMIM:615066"], "source_case_ids": ["RareBench-LIRICAL-0079", "RareBench-LIRICAL-0195"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0003", "diagnosis_set": ["OMIM:147060"], "source_case_ids": ["RareBench-LIRICAL-0003"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_29", "diagnosis_set": ["OMIM:231200", "OMIM:617668"], "source_case_ids": ["RareBench-LIRICAL-0088", "RareBench-LIRICAL-0220"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_49", "diagnosis_set": ["OMIM:191900", "OMIM:250410"], "source_case_ids": ["RareBench-LIRICAL-0001", "RareBench-LIRICAL-0283"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0053", "diagnosis_set": ["OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0053"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_07", "diagnosis_set": ["OMIM:154700", "OMIM:231200"], "source_case_ids": ["RareBench-LIRICAL-0119", "RareBench-LIRICAL-0302"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_55", "diagnosis_set": ["OMIM:122470", "OMIM:133540"], "source_case_ids": ["RareBench-LIRICAL-0076", "RareBench-LIRICAL-0317"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0344", "diagnosis_set": ["OMIM:600373"], "source_case_ids": ["RareBench-LIRICAL-0344"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0228", "diagnosis_set": ["OMIM:617402"], "source_case_ids": ["RareBench-LIRICAL-0228"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0128", "diagnosis_set": ["OMIM:604145"], "source_case_ids": ["RareBench-LIRICAL-0128"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_20", "diagnosis_set": ["OMIM:609284", "OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0099", "RareBench-LIRICAL-0337"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_52", "diagnosis_set": ["OMIM:142946", "OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0174", "RareBench-LIRICAL-0266"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0219", "diagnosis_set": ["OMIM:182290"], "source_case_ids": ["RareBench-LIRICAL-0219"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0004", "diagnosis_set": ["OMIM:256540"], "source_case_ids": ["RareBench-LIRICAL-0004"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_30", "diagnosis_set": ["OMIM:609192", "OMIM:614104"], "source_case_ids": ["RareBench-LIRICAL-0005", "RareBench-LIRICAL-0314"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0058", "diagnosis_set": ["OMIM:616325"], "source_case_ids": ["RareBench-LIRICAL-0058"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0276", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0276"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0348", "diagnosis_set": ["OMIM:182290"], "source_case_ids": ["RareBench-LIRICAL-0348"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0017", "diagnosis_set": ["OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0017"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_13", "diagnosis_set": ["OMIM:133540", "OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0153", "RareBench-LIRICAL-0290"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0158", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0158"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0192", "diagnosis_set": ["OMIM:610968"], "source_case_ids": ["RareBench-LIRICAL-0192"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0205", "diagnosis_set": ["OMIM:137920"], "source_case_ids": ["RareBench-LIRICAL-0205"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0312", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0312"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0126", "diagnosis_set": ["OMIM:615982"], "source_case_ids": ["RareBench-LIRICAL-0126"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0138", "diagnosis_set": ["OMIM:614931"], "source_case_ids": ["RareBench-LIRICAL-0138"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0333", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0333"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0134", "diagnosis_set": ["OMIM:617730"], "source_case_ids": ["RareBench-LIRICAL-0134"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0031", "diagnosis_set": ["OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0031"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0060", "diagnosis_set": ["OMIM:609637"], "source_case_ids": ["RareBench-LIRICAL-0060"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0174", "diagnosis_set": ["OMIM:142946"], "source_case_ids": ["RareBench-LIRICAL-0174"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_17", "diagnosis_set": ["OMIM:208920", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0131", "RareBench-LIRICAL-0354"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_04", "diagnosis_set": ["OMIM:615193", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0100", "RareBench-LIRICAL-0276"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0035", "diagnosis_set": ["OMIM:236200"], "source_case_ids": ["RareBench-LIRICAL-0035"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0173", "diagnosis_set": ["OMIM:613717"], "source_case_ids": ["RareBench-LIRICAL-0173"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0025", "diagnosis_set": ["OMIM:602400"], "source_case_ids": ["RareBench-LIRICAL-0025"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0143", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0143"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0314", "diagnosis_set": ["OMIM:609192"], "source_case_ids": ["RareBench-LIRICAL-0314"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_31", "diagnosis_set": ["OMIM:212050", "OMIM:219100"], "source_case_ids": ["RareBench-LIRICAL-0177", "RareBench-LIRICAL-0299"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0148", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0148"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_31", "diagnosis_set": ["OMIM:160800", "OMIM:161200"], "source_case_ids": ["RareBench-LIRICAL-0183", "RareBench-LIRICAL-0213"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_15", "diagnosis_set": ["OMIM:222470", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0118", "RareBench-LIRICAL-0332"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_10", "diagnosis_set": ["OMIM:270420", "OMIM:607259"], "source_case_ids": ["RareBench-LIRICAL-0145", "RareBench-LIRICAL-0318"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_32", "diagnosis_set": ["OMIM:612690", "OMIM:616247"], "source_case_ids": ["RareBench-LIRICAL-0057", "RareBench-LIRICAL-0189"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0354", "diagnosis_set": ["OMIM:208920"], "source_case_ids": ["RareBench-LIRICAL-0354"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0282", "diagnosis_set": ["OMIM:613750"], "source_case_ids": ["RareBench-LIRICAL-0282"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0210", "diagnosis_set": ["OMIM:617527"], "source_case_ids": ["RareBench-LIRICAL-0210"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_61", "diagnosis_set": ["OMIM:113620", "OMIM:613717"], "source_case_ids": ["RareBench-LIRICAL-0173", "RareBench-LIRICAL-0238"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_45", "diagnosis_set": ["OMIM:309000", "OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0053", "RareBench-LIRICAL-0313"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0005", "diagnosis_set": ["OMIM:614104"], "source_case_ids": ["RareBench-LIRICAL-0005"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_52", "diagnosis_set": ["OMIM:201300", "OMIM:306955"], "source_case_ids": ["RareBench-LIRICAL-0038", "RareBench-LIRICAL-0207"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_05", "diagnosis_set": ["OMIM:159550", "OMIM:250410"], "source_case_ids": ["RareBench-LIRICAL-0167", "RareBench-LIRICAL-0320"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0189", "diagnosis_set": ["OMIM:612690"], "source_case_ids": ["RareBench-LIRICAL-0189"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0137", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0137"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0155", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0155"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0113", "diagnosis_set": ["OMIM:171400"], "source_case_ids": ["RareBench-LIRICAL-0113"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0249", "diagnosis_set": ["OMIM:614959"], "source_case_ids": ["RareBench-LIRICAL-0249"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0304", "diagnosis_set": ["OMIM:246200"], "source_case_ids": ["RareBench-LIRICAL-0304"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_51", "diagnosis_set": ["OMIM:305100", "OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0125", "RareBench-LIRICAL-0306"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0366", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0366"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0120", "diagnosis_set": ["OMIM:119600"], "source_case_ids": ["RareBench-LIRICAL-0120"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0187", "diagnosis_set": ["OMIM:616974"], "source_case_ids": ["RareBench-LIRICAL-0187"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_33", "diagnosis_set": ["OMIM:154700", "OMIM:605282"], "source_case_ids": ["RareBench-LIRICAL-0074", "RareBench-LIRICAL-0217"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0265", "diagnosis_set": ["OMIM:190350"], "source_case_ids": ["RareBench-LIRICAL-0265"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0081", "diagnosis_set": ["OMIM:309300"], "source_case_ids": ["RareBench-LIRICAL-0081"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0288", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0288"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_09", "diagnosis_set": ["OMIM:122470", "OMIM:300352"], "source_case_ids": ["RareBench-LIRICAL-0112", "RareBench-LIRICAL-0336"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0275", "diagnosis_set": ["OMIM:304110"], "source_case_ids": ["RareBench-LIRICAL-0275"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0172", "diagnosis_set": ["OMIM:609260"], "source_case_ids": ["RareBench-LIRICAL-0172"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0046", "diagnosis_set": ["OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0046"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0233", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0233"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0177", "diagnosis_set": ["OMIM:219100"], "source_case_ids": ["RareBench-LIRICAL-0177"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0252", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0252"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0117", "diagnosis_set": ["OMIM:277300"], "source_case_ids": ["RareBench-LIRICAL-0117"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0260", "diagnosis_set": ["OMIM:617694"], "source_case_ids": ["RareBench-LIRICAL-0260"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_06", "diagnosis_set": ["OMIM:615981", "OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0185", "RareBench-LIRICAL-0301"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0332", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0332"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0202", "diagnosis_set": ["OMIM:105650"], "source_case_ids": ["RareBench-LIRICAL-0202"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0175", "diagnosis_set": ["OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0175"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0170", "diagnosis_set": ["OMIM:236200"], "source_case_ids": ["RareBench-LIRICAL-0170"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_11", "diagnosis_set": ["OMIM:105400", "OMIM:131100"], "source_case_ids": ["RareBench-LIRICAL-0070", "RareBench-LIRICAL-0186"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0159", "diagnosis_set": ["OMIM:601399"], "source_case_ids": ["RareBench-LIRICAL-0159"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0157", "diagnosis_set": ["OMIM:159950"], "source_case_ids": ["RareBench-LIRICAL-0157"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0030", "diagnosis_set": ["OMIM:606324"], "source_case_ids": ["RareBench-LIRICAL-0030"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0020", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0020"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0317", "diagnosis_set": ["OMIM:122470"], "source_case_ids": ["RareBench-LIRICAL-0317"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_42", "diagnosis_set": ["OMIM:159550", "OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0175", "RareBench-LIRICAL-0307"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_08", "diagnosis_set": ["OMIM:612653", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0009", "RareBench-LIRICAL-0334"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_49", "diagnosis_set": ["OMIM:609528", "OMIM:610968"], "source_case_ids": ["RareBench-LIRICAL-0036", "RareBench-LIRICAL-0192"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0244", "diagnosis_set": ["OMIM:602342"], "source_case_ids": ["RareBench-LIRICAL-0244"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0321", "diagnosis_set": ["OMIM:601414"], "source_case_ids": ["RareBench-LIRICAL-0321"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_36", "diagnosis_set": ["OMIM:236200", "OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0170", "RareBench-LIRICAL-0198"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0112", "diagnosis_set": ["OMIM:122470"], "source_case_ids": ["RareBench-LIRICAL-0112"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_13", "diagnosis_set": ["OMIM:616900", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0121", "RareBench-LIRICAL-0366"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_30", "diagnosis_set": ["OMIM:277700", "OMIM:617527"], "source_case_ids": ["RareBench-LIRICAL-0123", "RareBench-LIRICAL-0215"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_53", "diagnosis_set": ["OMIM:250410", "OMIM:615982"], "source_case_ids": ["RareBench-LIRICAL-0126", "RareBench-LIRICAL-0193"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_20", "diagnosis_set": ["OMIM:119600", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0024", "RareBench-LIRICAL-0369"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0029", "diagnosis_set": ["OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0029"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0305", "diagnosis_set": ["OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0305"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_62", "diagnosis_set": ["OMIM:230650", "OMIM:601144"], "source_case_ids": ["RareBench-LIRICAL-0150", "RareBench-LIRICAL-0310"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0091", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0091"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0022", "diagnosis_set": ["OMIM:228600"], "source_case_ids": ["RareBench-LIRICAL-0022"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0364", "diagnosis_set": ["OMIM:602398"], "source_case_ids": ["RareBench-LIRICAL-0364"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0310", "diagnosis_set": ["OMIM:601144"], "source_case_ids": ["RareBench-LIRICAL-0310"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0001", "diagnosis_set": ["OMIM:191900"], "source_case_ids": ["RareBench-LIRICAL-0001"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0062", "diagnosis_set": ["OMIM:177170"], "source_case_ids": ["RareBench-LIRICAL-0062"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0181", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0181"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_37", "diagnosis_set": ["OMIM:120970", "OMIM:601553"], "source_case_ids": ["RareBench-LIRICAL-0039", "RareBench-LIRICAL-0247"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0110", "diagnosis_set": ["OMIM:610759"], "source_case_ids": ["RareBench-LIRICAL-0110"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0124", "diagnosis_set": ["OMIM:161800"], "source_case_ids": ["RareBench-LIRICAL-0124"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0218", "diagnosis_set": ["OMIM:611182"], "source_case_ids": ["RareBench-LIRICAL-0218"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_51", "diagnosis_set": ["OMIM:137920", "OMIM:162000"], "source_case_ids": ["RareBench-LIRICAL-0141", "RareBench-LIRICAL-0205"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0116", "diagnosis_set": ["OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0116"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0262", "diagnosis_set": ["OMIM:615120"], "source_case_ids": ["RareBench-LIRICAL-0262"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0103", "diagnosis_set": ["OMIM:203200"], "source_case_ids": ["RareBench-LIRICAL-0103"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_56", "diagnosis_set": ["OMIM:300867", "OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0034", "RareBench-LIRICAL-0331"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0214", "diagnosis_set": ["OMIM:105120"], "source_case_ids": ["RareBench-LIRICAL-0214"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0109", "diagnosis_set": ["OMIM:609200"], "source_case_ids": ["RareBench-LIRICAL-0109"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0080", "diagnosis_set": ["OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0080"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0212", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0212"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_22", "diagnosis_set": ["OMIM:160150", "OMIM:617452"], "source_case_ids": ["RareBench-LIRICAL-0090", "RareBench-LIRICAL-0346"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0199", "diagnosis_set": ["OMIM:260300"], "source_case_ids": ["RareBench-LIRICAL-0199"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0122", "diagnosis_set": ["OMIM:601859"], "source_case_ids": ["RareBench-LIRICAL-0122"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0136", "diagnosis_set": ["OMIM:230740"], "source_case_ids": ["RareBench-LIRICAL-0136"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0226", "diagnosis_set": ["OMIM:231050"], "source_case_ids": ["RareBench-LIRICAL-0226"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0129", "diagnosis_set": ["OMIM:118450"], "source_case_ids": ["RareBench-LIRICAL-0129"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0018", "diagnosis_set": ["OMIM:154700"], "source_case_ids": ["RareBench-LIRICAL-0018"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_22", "diagnosis_set": ["OMIM:612164", "OMIM:617403"], "source_case_ids": ["RareBench-LIRICAL-0180", "RareBench-LIRICAL-0236"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_39", "diagnosis_set": ["OMIM:601098", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0042", "RareBench-LIRICAL-0257"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0064", "diagnosis_set": ["OMIM:606693"], "source_case_ids": ["RareBench-LIRICAL-0064"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_53", "diagnosis_set": ["OMIM:608013", "OMIM:617478"], "source_case_ids": ["RareBench-LIRICAL-0071", "RareBench-LIRICAL-0221"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0185", "diagnosis_set": ["OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0185"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_28", "diagnosis_set": ["OMIM:162200", "OMIM:604173"], "source_case_ids": ["RareBench-LIRICAL-0152", "RareBench-LIRICAL-0200"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0061", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0061"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0329", "diagnosis_set": ["OMIM:277600"], "source_case_ids": ["RareBench-LIRICAL-0329"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0151", "diagnosis_set": ["OMIM:148600"], "source_case_ids": ["RareBench-LIRICAL-0151"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0309", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0309"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0365", "diagnosis_set": ["OMIM:227645"], "source_case_ids": ["RareBench-LIRICAL-0365"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_43", "diagnosis_set": ["OMIM:175200", "OMIM:245000"], "source_case_ids": ["RareBench-LIRICAL-0032", "RareBench-LIRICAL-0234"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_06", "diagnosis_set": ["OMIM:241850", "OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0135", "RareBench-LIRICAL-0284"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0334", "diagnosis_set": ["OMIM:612653"], "source_case_ids": ["RareBench-LIRICAL-0334"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0065", "diagnosis_set": ["OMIM:602875"], "source_case_ids": ["RareBench-LIRICAL-0065"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_59", "diagnosis_set": ["OMIM:102700", "OMIM:612840"], "source_case_ids": ["RareBench-LIRICAL-0068", "RareBench-LIRICAL-0297"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0163", "diagnosis_set": ["OMIM:601776"], "source_case_ids": ["RareBench-LIRICAL-0163"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0066", "diagnosis_set": ["OMIM:600373"], "source_case_ids": ["RareBench-LIRICAL-0066"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_33", "diagnosis_set": ["OMIM:613684", "OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0045", "RareBench-LIRICAL-0273"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0012", "diagnosis_set": ["OMIM:130010"], "source_case_ids": ["RareBench-LIRICAL-0012"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_26", "diagnosis_set": ["OMIM:616900", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0158", "RareBench-LIRICAL-0362"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_22", "diagnosis_set": ["OMIM:616900", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0091", "RareBench-LIRICAL-0368"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0229", "diagnosis_set": ["OMIM:101200"], "source_case_ids": ["RareBench-LIRICAL-0229"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0198", "diagnosis_set": ["OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0198"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0258", "diagnosis_set": ["OMIM:617433"], "source_case_ids": ["RareBench-LIRICAL-0258"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0240", "diagnosis_set": ["OMIM:613849"], "source_case_ids": ["RareBench-LIRICAL-0240"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0165", "diagnosis_set": ["OMIM:604187"], "source_case_ids": ["RareBench-LIRICAL-0165"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0042", "diagnosis_set": ["OMIM:601098"], "source_case_ids": ["RareBench-LIRICAL-0042"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_18", "diagnosis_set": ["OMIM:159550", "OMIM:309300"], "source_case_ids": ["RareBench-LIRICAL-0081", "RareBench-LIRICAL-0287"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0150", "diagnosis_set": ["OMIM:230650"], "source_case_ids": ["RareBench-LIRICAL-0150"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0167", "diagnosis_set": ["OMIM:250410"], "source_case_ids": ["RareBench-LIRICAL-0167"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_38", "diagnosis_set": ["OMIM:230400", "OMIM:606854"], "source_case_ids": ["RareBench-LIRICAL-0082", "RareBench-LIRICAL-0280"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0284", "diagnosis_set": ["OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0284"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0335", "diagnosis_set": ["OMIM:613990"], "source_case_ids": ["RareBench-LIRICAL-0335"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_17", "diagnosis_set": ["OMIM:159550", "OMIM:604772"], "source_case_ids": ["RareBench-LIRICAL-0156", "RareBench-LIRICAL-0352"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0283", "diagnosis_set": ["OMIM:250410"], "source_case_ids": ["RareBench-LIRICAL-0283"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0179", "diagnosis_set": ["OMIM:300707"], "source_case_ids": ["RareBench-LIRICAL-0179"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_27", "diagnosis_set": ["OMIM:216400", "OMIM:614959"], "source_case_ids": ["RareBench-LIRICAL-0097", "RareBench-LIRICAL-0249"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0274", "diagnosis_set": ["OMIM:615516"], "source_case_ids": ["RareBench-LIRICAL-0274"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_14", "diagnosis_set": ["OMIM:616907", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0146", "RareBench-LIRICAL-0347"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0023", "diagnosis_set": ["OMIM:618000"], "source_case_ids": ["RareBench-LIRICAL-0023"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0363", "diagnosis_set": ["OMIM:617232"], "source_case_ids": ["RareBench-LIRICAL-0363"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0281", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0281"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_21", "diagnosis_set": ["OMIM:601399", "OMIM:617616"], "source_case_ids": ["RareBench-LIRICAL-0159", "RareBench-LIRICAL-0277"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_45", "diagnosis_set": ["OMIM:602875", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0065", "RareBench-LIRICAL-0333"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0135", "diagnosis_set": ["OMIM:241850"], "source_case_ids": ["RareBench-LIRICAL-0135"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0051", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0051"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0322", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0322"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0054", "diagnosis_set": ["OMIM:617527"], "source_case_ids": ["RareBench-LIRICAL-0054"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_01", "diagnosis_set": ["OMIM:203290", "OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0017", "RareBench-LIRICAL-0319"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0235", "diagnosis_set": ["OMIM:144200"], "source_case_ids": ["RareBench-LIRICAL-0235"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0248", "diagnosis_set": ["OMIM:616974"], "source_case_ids": ["RareBench-LIRICAL-0248"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0232", "diagnosis_set": ["OMIM:617403"], "source_case_ids": ["RareBench-LIRICAL-0232"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0259", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0259"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0162", "diagnosis_set": ["OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0162"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0021", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0021"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0201", "diagnosis_set": ["OMIM:616638"], "source_case_ids": ["RareBench-LIRICAL-0201"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_39", "diagnosis_set": ["OMIM:602400", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0025", "RareBench-LIRICAL-0191"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_53", "diagnosis_set": ["OMIM:600920", "OMIM:616211"], "source_case_ids": ["RareBench-LIRICAL-0132", "RareBench-LIRICAL-0224"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0311", "diagnosis_set": ["OMIM:605130"], "source_case_ids": ["RareBench-LIRICAL-0311"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0327", "diagnosis_set": ["OMIM:150250"], "source_case_ids": ["RareBench-LIRICAL-0327"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0313", "diagnosis_set": ["OMIM:309000"], "source_case_ids": ["RareBench-LIRICAL-0313"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0356", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0356"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0154", "diagnosis_set": ["OMIM:617433"], "source_case_ids": ["RareBench-LIRICAL-0154"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_43", "diagnosis_set": ["OMIM:148820", "OMIM:182290"], "source_case_ids": ["RareBench-LIRICAL-0086", "RareBench-LIRICAL-0219"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_01", "diagnosis_set": ["OMIM:191100", "OMIM:600373"], "source_case_ids": ["RareBench-LIRICAL-0066", "RareBench-LIRICAL-0345"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0092", "diagnosis_set": ["OMIM:139210"], "source_case_ids": ["RareBench-LIRICAL-0092"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0193", "diagnosis_set": ["OMIM:250410"], "source_case_ids": ["RareBench-LIRICAL-0193"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_34", "diagnosis_set": ["OMIM:174300", "OMIM:617527"], "source_case_ids": ["RareBench-LIRICAL-0054", "RareBench-LIRICAL-0255"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0357", "diagnosis_set": ["OMIM:273900"], "source_case_ids": ["RareBench-LIRICAL-0357"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_31", "diagnosis_set": ["OMIM:256540", "OMIM:616249"], "source_case_ids": ["RareBench-LIRICAL-0004", "RareBench-LIRICAL-0237"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0119", "diagnosis_set": ["OMIM:231200"], "source_case_ids": ["RareBench-LIRICAL-0119"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_10", "diagnosis_set": ["OMIM:616840", "OMIM:616878"], "source_case_ids": ["RareBench-LIRICAL-0162", "RareBench-LIRICAL-0316"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0208", "diagnosis_set": ["OMIM:116920"], "source_case_ids": ["RareBench-LIRICAL-0208"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0264", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0264"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_48", "diagnosis_set": ["OMIM:139210", "OMIM:162500"], "source_case_ids": ["RareBench-LIRICAL-0092", "RareBench-LIRICAL-0241"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0350", "diagnosis_set": ["OMIM:177170"], "source_case_ids": ["RareBench-LIRICAL-0350"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0220", "diagnosis_set": ["OMIM:231200"], "source_case_ids": ["RareBench-LIRICAL-0220"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0318", "diagnosis_set": ["OMIM:270420"], "source_case_ids": ["RareBench-LIRICAL-0318"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0251", "diagnosis_set": ["OMIM:214500"], "source_case_ids": ["RareBench-LIRICAL-0251"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0336", "diagnosis_set": ["OMIM:300352"], "source_case_ids": ["RareBench-LIRICAL-0336"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0075", "diagnosis_set": ["OMIM:617402"], "source_case_ids": ["RareBench-LIRICAL-0075"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_40", "diagnosis_set": ["OMIM:182290", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0143", "RareBench-LIRICAL-0348"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0293", "diagnosis_set": ["OMIM:270400"], "source_case_ids": ["RareBench-LIRICAL-0293"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0079", "diagnosis_set": ["OMIM:615066"], "source_case_ids": ["RareBench-LIRICAL-0079"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0200", "diagnosis_set": ["OMIM:604173"], "source_case_ids": ["RareBench-LIRICAL-0200"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_21", "diagnosis_set": ["OMIM:615688", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0084", "RareBench-LIRICAL-0309"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_03", "diagnosis_set": ["OMIM:187900", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0072", "RareBench-LIRICAL-0340"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_50", "diagnosis_set": ["OMIM:611182", "OMIM:614185"], "source_case_ids": ["RareBench-LIRICAL-0078", "RareBench-LIRICAL-0218"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0141", "diagnosis_set": ["OMIM:162000"], "source_case_ids": ["RareBench-LIRICAL-0141"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0290", "diagnosis_set": ["OMIM:133540"], "source_case_ids": ["RareBench-LIRICAL-0290"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0338", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0338"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0296", "diagnosis_set": ["OMIM:617402"], "source_case_ids": ["RareBench-LIRICAL-0296"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0176", "diagnosis_set": ["OMIM:617333"], "source_case_ids": ["RareBench-LIRICAL-0176"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0182", "diagnosis_set": ["OMIM:242840"], "source_case_ids": ["RareBench-LIRICAL-0182"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0052", "diagnosis_set": ["OMIM:610915"], "source_case_ids": ["RareBench-LIRICAL-0052"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_28", "diagnosis_set": ["OMIM:616900", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0061", "RareBench-LIRICAL-0367"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0243", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0243"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0222", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0222"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0368", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0368"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0347", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0347"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0343", "diagnosis_set": ["OMIM:216550"], "source_case_ids": ["RareBench-LIRICAL-0343"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0123", "diagnosis_set": ["OMIM:277700"], "source_case_ids": ["RareBench-LIRICAL-0123"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0307", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0307"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0016", "diagnosis_set": ["OMIM:616395"], "source_case_ids": ["RareBench-LIRICAL-0016"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_18", "diagnosis_set": ["OMIM:220400", "OMIM:617730"], "source_case_ids": ["RareBench-LIRICAL-0134", "RareBench-LIRICAL-0269"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_41", "diagnosis_set": ["OMIM:609200", "OMIM:616638"], "source_case_ids": ["RareBench-LIRICAL-0109", "RareBench-LIRICAL-0201"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_03", "diagnosis_set": ["OMIM:159950", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0157", "RareBench-LIRICAL-0259"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0006", "diagnosis_set": ["OMIM:616973"], "source_case_ids": ["RareBench-LIRICAL-0006"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0107", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0107"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_44", "diagnosis_set": ["OMIM:158810", "OMIM:617402"], "source_case_ids": ["RareBench-LIRICAL-0049", "RareBench-LIRICAL-0228"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0247", "diagnosis_set": ["OMIM:120970"], "source_case_ids": ["RareBench-LIRICAL-0247"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_29", "diagnosis_set": ["OMIM:614321", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0063", "RareBench-LIRICAL-0222"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0316", "diagnosis_set": ["OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0316"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_55", "diagnosis_set": ["OMIM:609942", "OMIM:613224"], "source_case_ids": ["RareBench-LIRICAL-0169", "RareBench-LIRICAL-0231"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_24", "diagnosis_set": ["OMIM:617425", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0107", "RareBench-LIRICAL-0358"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_32", "diagnosis_set": ["OMIM:147060", "OMIM:617403"], "source_case_ids": ["RareBench-LIRICAL-0003", "RareBench-LIRICAL-0232"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0033", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0033"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_05", "diagnosis_set": ["OMIM:613162", "OMIM:613684"], "source_case_ids": ["RareBench-LIRICAL-0048", "RareBench-LIRICAL-0271"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0184", "diagnosis_set": ["OMIM:130600"], "source_case_ids": ["RareBench-LIRICAL-0184"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0088", "diagnosis_set": ["OMIM:617668"], "source_case_ids": ["RareBench-LIRICAL-0088"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0026", "diagnosis_set": ["OMIM:215470"], "source_case_ids": ["RareBench-LIRICAL-0026"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_34", "diagnosis_set": ["OMIM:615120", "OMIM:616395"], "source_case_ids": ["RareBench-LIRICAL-0016", "RareBench-LIRICAL-0262"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_38", "diagnosis_set": ["OMIM:615502", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0014", "RareBench-LIRICAL-0338"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_50", "diagnosis_set": ["OMIM:604804", "OMIM:609285"], "source_case_ids": ["RareBench-LIRICAL-0144", "RareBench-LIRICAL-0223"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_34", "diagnosis_set": ["OMIM:604841", "OMIM:616974"], "source_case_ids": ["RareBench-LIRICAL-0069", "RareBench-LIRICAL-0248"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0013", "diagnosis_set": ["OMIM:271640"], "source_case_ids": ["RareBench-LIRICAL-0013"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_23", "diagnosis_set": ["OMIM:275400", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0008", "RareBench-LIRICAL-0264"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_07", "diagnosis_set": ["OMIM:600138", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0102", "RareBench-LIRICAL-0289"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0271", "diagnosis_set": ["OMIM:613684"], "source_case_ids": ["RareBench-LIRICAL-0271"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0089", "diagnosis_set": ["OMIM:135100"], "source_case_ids": ["RareBench-LIRICAL-0089"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0114", "diagnosis_set": ["OMIM:252500"], "source_case_ids": ["RareBench-LIRICAL-0114"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_62", "diagnosis_set": ["OMIM:159550", "OMIM:271640"], "source_case_ids": ["RareBench-LIRICAL-0013", "RareBench-LIRICAL-0272"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0121", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0121"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0171", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0171"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_52", "diagnosis_set": ["OMIM:101200", "OMIM:269150"], "source_case_ids": ["RareBench-LIRICAL-0085", "RareBench-LIRICAL-0229"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_37", "diagnosis_set": ["OMIM:118450", "OMIM:615983"], "source_case_ids": ["RareBench-LIRICAL-0129", "RareBench-LIRICAL-0294"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0139", "diagnosis_set": ["OMIM:604213"], "source_case_ids": ["RareBench-LIRICAL-0139"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0261", "diagnosis_set": ["OMIM:614249"], "source_case_ids": ["RareBench-LIRICAL-0261"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0351", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0351"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0076", "diagnosis_set": ["OMIM:133540"], "source_case_ids": ["RareBench-LIRICAL-0076"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0223", "diagnosis_set": ["OMIM:604804"], "source_case_ids": ["RareBench-LIRICAL-0223"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_47", "diagnosis_set": ["OMIM:245200", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0148", "RareBench-LIRICAL-0353"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_21", "diagnosis_set": ["OMIM:159550", "OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0137", "RareBench-LIRICAL-0356"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_27", "diagnosis_set": ["OMIM:131300", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0019", "RareBench-LIRICAL-0212"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_48", "diagnosis_set": ["OMIM:268310", "OMIM:608776"], "source_case_ids": ["RareBench-LIRICAL-0059", "RareBench-LIRICAL-0292"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0367", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0367"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0320", "diagnosis_set": ["OMIM:159550"], "source_case_ids": ["RareBench-LIRICAL-0320"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0206", "diagnosis_set": ["OMIM:610687"], "source_case_ids": ["RareBench-LIRICAL-0206"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0146", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0146"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_07", "diagnosis_set": ["OMIM:234200", "OMIM:610168"], "source_case_ids": ["RareBench-LIRICAL-0140", "RareBench-LIRICAL-0263"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_26", "diagnosis_set": ["OMIM:301040", "OMIM:610217"], "source_case_ids": ["RareBench-LIRICAL-0149", "RareBench-LIRICAL-0270"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0269", "diagnosis_set": ["OMIM:220400"], "source_case_ids": ["RareBench-LIRICAL-0269"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0130", "diagnosis_set": ["OMIM:617622"], "source_case_ids": ["RareBench-LIRICAL-0130"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0056", "diagnosis_set": ["OMIM:617403"], "source_case_ids": ["RareBench-LIRICAL-0056"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0266", "diagnosis_set": ["OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0266"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0161", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0161"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0153", "diagnosis_set": ["OMIM:616829"], "source_case_ids": ["RareBench-LIRICAL-0153"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0280", "diagnosis_set": ["OMIM:606854"], "source_case_ids": ["RareBench-LIRICAL-0280"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0330", "diagnosis_set": ["OMIM:107480"], "source_case_ids": ["RareBench-LIRICAL-0330"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_51", "diagnosis_set": ["OMIM:190350", "OMIM:277300"], "source_case_ids": ["RareBench-LIRICAL-0117", "RareBench-LIRICAL-0265"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0063", "diagnosis_set": ["OMIM:614321"], "source_case_ids": ["RareBench-LIRICAL-0063"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0145", "diagnosis_set": ["OMIM:607259"], "source_case_ids": ["RareBench-LIRICAL-0145"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0009", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0009"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_02", "diagnosis_set": ["OMIM:608393", "OMIM:617478"], "source_case_ids": ["RareBench-LIRICAL-0127", "RareBench-LIRICAL-0239"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0048", "diagnosis_set": ["OMIM:613162"], "source_case_ids": ["RareBench-LIRICAL-0048"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_11", "diagnosis_set": ["OMIM:130000", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0041", "RareBench-LIRICAL-0252"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0369", "diagnosis_set": ["OMIM:119600"], "source_case_ids": ["RareBench-LIRICAL-0369"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_08", "diagnosis_set": ["OMIM:616829", "OMIM:617333"], "source_case_ids": ["RareBench-LIRICAL-0176", "RareBench-LIRICAL-0256"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0027", "diagnosis_set": ["OMIM:149400"], "source_case_ids": ["RareBench-LIRICAL-0027"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0057", "diagnosis_set": ["OMIM:616247"], "source_case_ids": ["RareBench-LIRICAL-0057"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0034", "diagnosis_set": ["OMIM:616840"], "source_case_ids": ["RareBench-LIRICAL-0034"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0106", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0106"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0118", "diagnosis_set": ["OMIM:222470"], "source_case_ids": ["RareBench-LIRICAL-0118"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_58", "diagnosis_set": ["OMIM:154700", "OMIM:277600"], "source_case_ids": ["RareBench-LIRICAL-0018", "RareBench-LIRICAL-0329"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0073", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0073"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0279", "diagnosis_set": ["OMIM:614833"], "source_case_ids": ["RareBench-LIRICAL-0279"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0024", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0024"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0216", "diagnosis_set": ["OMIM:209900"], "source_case_ids": ["RareBench-LIRICAL-0216"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0326", "diagnosis_set": ["OMIM:302350"], "source_case_ids": ["RareBench-LIRICAL-0326"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0160", "diagnosis_set": ["OMIM:616516"], "source_case_ids": ["RareBench-LIRICAL-0160"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0097", "diagnosis_set": ["OMIM:216400"], "source_case_ids": ["RareBench-LIRICAL-0097"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_23", "diagnosis_set": ["OMIM:231050", "OMIM:232700"], "source_case_ids": ["RareBench-LIRICAL-0083", "RareBench-LIRICAL-0226"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_25", "diagnosis_set": ["OMIM:150250", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0181", "RareBench-LIRICAL-0327"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0294", "diagnosis_set": ["OMIM:615983"], "source_case_ids": ["RareBench-LIRICAL-0294"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0339", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0339"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_16", "diagnosis_set": ["OMIM:171400", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0113", "RareBench-LIRICAL-0243"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0149", "diagnosis_set": ["OMIM:610217"], "source_case_ids": ["RareBench-LIRICAL-0149"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_30", "diagnosis_set": ["OMIM:193700", "OMIM:613454"], "source_case_ids": ["RareBench-LIRICAL-0111", "RareBench-LIRICAL-0291"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_08", "diagnosis_set": ["OMIM:609637", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0060", "RareBench-LIRICAL-0325"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0292", "diagnosis_set": ["OMIM:268310"], "source_case_ids": ["RareBench-LIRICAL-0292"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0238", "diagnosis_set": ["OMIM:113620"], "source_case_ids": ["RareBench-LIRICAL-0238"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_14", "diagnosis_set": ["OMIM:257220", "OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0105", "RareBench-LIRICAL-0359"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0342", "diagnosis_set": ["OMIM:150250"], "source_case_ids": ["RareBench-LIRICAL-0342"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_44", "diagnosis_set": ["OMIM:159550", "OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0116", "RareBench-LIRICAL-0281"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0047", "diagnosis_set": ["OMIM:614021"], "source_case_ids": ["RareBench-LIRICAL-0047"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_24", "diagnosis_set": ["OMIM:101200", "OMIM:230740"], "source_case_ids": ["RareBench-LIRICAL-0136", "RareBench-LIRICAL-0204"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0195", "diagnosis_set": ["OMIM:215700"], "source_case_ids": ["RareBench-LIRICAL-0195"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_09", "diagnosis_set": ["OMIM:130600", "OMIM:614833"], "source_case_ids": ["RareBench-LIRICAL-0184", "RareBench-LIRICAL-0279"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_35", "diagnosis_set": ["OMIM:116920", "OMIM:226700"], "source_case_ids": ["RareBench-LIRICAL-0098", "RareBench-LIRICAL-0208"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0197", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0197"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0299", "diagnosis_set": ["OMIM:212050"], "source_case_ids": ["RareBench-LIRICAL-0299"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0285", "diagnosis_set": ["OMIM:606889"], "source_case_ids": ["RareBench-LIRICAL-0285"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0011", "diagnosis_set": ["OMIM:617146"], "source_case_ids": ["RareBench-LIRICAL-0011"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_54", "diagnosis_set": ["OMIM:121050", "OMIM:617402"], "source_case_ids": ["RareBench-LIRICAL-0075", "RareBench-LIRICAL-0300"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_23", "diagnosis_set": ["OMIM:614021", "OMIM:617433"], "source_case_ids": ["RareBench-LIRICAL-0047", "RareBench-LIRICAL-0258"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0014", "diagnosis_set": ["OMIM:615502"], "source_case_ids": ["RareBench-LIRICAL-0014"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0196", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0196"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0203", "diagnosis_set": ["OMIM:240300"], "source_case_ids": ["RareBench-LIRICAL-0203"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_35", "diagnosis_set": ["OMIM:227645", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0021", "RareBench-LIRICAL-0365"], "tier": "low_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_56", "diagnosis_set": ["OMIM:105120", "OMIM:604187"], "source_case_ids": ["RareBench-LIRICAL-0165", "RareBench-LIRICAL-0214"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0250", "diagnosis_set": ["OMIM:163800"], "source_case_ids": ["RareBench-LIRICAL-0250"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_61", "diagnosis_set": ["OMIM:613750", "OMIM:617433"], "source_case_ids": ["RareBench-LIRICAL-0154", "RareBench-LIRICAL-0282"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_54", "diagnosis_set": ["OMIM:103500", "OMIM:606324"], "source_case_ids": ["RareBench-LIRICAL-0030", "RareBench-LIRICAL-0242"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0225", "diagnosis_set": ["OMIM:612940"], "source_case_ids": ["RareBench-LIRICAL-0225"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_60", "diagnosis_set": ["OMIM:163800", "OMIM:604145"], "source_case_ids": ["RareBench-LIRICAL-0128", "RareBench-LIRICAL-0250"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0246", "diagnosis_set": ["OMIM:119600"], "source_case_ids": ["RareBench-LIRICAL-0246"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0083", "diagnosis_set": ["OMIM:232700"], "source_case_ids": ["RareBench-LIRICAL-0083"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0255", "diagnosis_set": ["OMIM:174300"], "source_case_ids": ["RareBench-LIRICAL-0255"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0144", "diagnosis_set": ["OMIM:609285"], "source_case_ids": ["RareBench-LIRICAL-0144"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_12", "diagnosis_set": ["OMIM:256300", "OMIM:618089"], "source_case_ids": ["RareBench-LIRICAL-0166", "RareBench-LIRICAL-0308"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0257", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0257"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_49", "diagnosis_set": ["OMIM:115150", "OMIM:610759"], "source_case_ids": ["RareBench-LIRICAL-0110", "RareBench-LIRICAL-0278"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0270", "diagnosis_set": ["OMIM:301040"], "source_case_ids": ["RareBench-LIRICAL-0270"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0105", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0105"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0267", "diagnosis_set": ["OMIM:617560"], "source_case_ids": ["RareBench-LIRICAL-0267"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0361", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0361"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_13", "diagnosis_set": ["OMIM:161800", "OMIM:266265"], "source_case_ids": ["RareBench-LIRICAL-0124", "RareBench-LIRICAL-0194"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_19", "diagnosis_set": ["OMIM:602522", "OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0043", "RareBench-LIRICAL-0355"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0133", "diagnosis_set": ["OMIM:251260"], "source_case_ids": ["RareBench-LIRICAL-0133"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0049", "diagnosis_set": ["OMIM:158810"], "source_case_ids": ["RareBench-LIRICAL-0049"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0090", "diagnosis_set": ["OMIM:160150"], "source_case_ids": ["RareBench-LIRICAL-0090"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0019", "diagnosis_set": ["OMIM:131300"], "source_case_ids": ["RareBench-LIRICAL-0019"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_47", "diagnosis_set": ["OMIM:149400", "OMIM:617694"], "source_case_ids": ["RareBench-LIRICAL-0027", "RareBench-LIRICAL-0260"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0204", "diagnosis_set": ["OMIM:101200"], "source_case_ids": ["RareBench-LIRICAL-0204"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0263", "diagnosis_set": ["OMIM:234200"], "source_case_ids": ["RareBench-LIRICAL-0263"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_06", "diagnosis_set": ["OMIM:242840", "OMIM:617402"], "source_case_ids": ["RareBench-LIRICAL-0182", "RareBench-LIRICAL-0296"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_15", "diagnosis_set": ["OMIM:216550", "OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0164", "RareBench-LIRICAL-0343"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_11", "diagnosis_set": ["OMIM:130010", "OMIM:615516"], "source_case_ids": ["RareBench-LIRICAL-0012", "RareBench-LIRICAL-0274"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0331", "diagnosis_set": ["OMIM:300867"], "source_case_ids": ["RareBench-LIRICAL-0331"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0324", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0324"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_46", "diagnosis_set": ["OMIM:148600", "OMIM:613254"], "source_case_ids": ["RareBench-LIRICAL-0151", "RareBench-LIRICAL-0245"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0236", "diagnosis_set": ["OMIM:612164"], "source_case_ids": ["RareBench-LIRICAL-0236"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0041", "diagnosis_set": ["OMIM:130000"], "source_case_ids": ["RareBench-LIRICAL-0041"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0068", "diagnosis_set": ["OMIM:612840"], "source_case_ids": ["RareBench-LIRICAL-0068"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0209", "diagnosis_set": ["OMIM:617516"], "source_case_ids": ["RareBench-LIRICAL-0209"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_05", "diagnosis_set": ["OMIM:203200", "OMIM:610687"], "source_case_ids": ["RareBench-LIRICAL-0103", "RareBench-LIRICAL-0206"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0278", "diagnosis_set": ["OMIM:115150"], "source_case_ids": ["RareBench-LIRICAL-0278"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0096", "diagnosis_set": ["OMIM:616907"], "source_case_ids": ["RareBench-LIRICAL-0096"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0207", "diagnosis_set": ["OMIM:201300"], "source_case_ids": ["RareBench-LIRICAL-0207"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0186", "diagnosis_set": ["OMIM:105400"], "source_case_ids": ["RareBench-LIRICAL-0186"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0055", "diagnosis_set": ["OMIM:602849"], "source_case_ids": ["RareBench-LIRICAL-0055"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_57", "diagnosis_set": ["OMIM:608716", "OMIM:615220"], "source_case_ids": ["RareBench-LIRICAL-0040", "RareBench-LIRICAL-0323"], "tier": "moderate_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_29", "diagnosis_set": ["OMIM:215470", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0026", "RareBench-LIRICAL-0196"], "tier": "high_overlap"}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_40", "diagnosis_set": ["OMIM:616878", "OMIM:617403"], "source_case_ids": ["RareBench-LIRICAL-0056", "RareBench-LIRICAL-0305"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0039", "diagnosis_set": ["OMIM:601553"], "source_case_ids": ["RareBench-LIRICAL-0039"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0032", "diagnosis_set": ["OMIM:245000"], "source_case_ids": ["RareBench-LIRICAL-0032"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_02", "diagnosis_set": ["OMIM:159550", "OMIM:177170"], "source_case_ids": ["RareBench-LIRICAL-0062", "RareBench-LIRICAL-0351"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0127", "diagnosis_set": ["OMIM:617478"], "source_case_ids": ["RareBench-LIRICAL-0127"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0300", "diagnosis_set": ["OMIM:121050"], "source_case_ids": ["RareBench-LIRICAL-0300"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0050", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0050"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_HIGH_36", "diagnosis_set": ["OMIM:261100", "OMIM:615878"], "source_case_ids": ["RareBench-LIRICAL-0067", "RareBench-LIRICAL-0188"], "tier": "high_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0100", "diagnosis_set": ["OMIM:615193"], "source_case_ids": ["RareBench-LIRICAL-0100"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0044", "diagnosis_set": ["OMIM:603553"], "source_case_ids": ["RareBench-LIRICAL-0044"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0340", "diagnosis_set": ["OMIM:187900"], "source_case_ids": ["RareBench-LIRICAL-0340"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0217", "diagnosis_set": ["OMIM:154700"], "source_case_ids": ["RareBench-LIRICAL-0217"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0169", "diagnosis_set": ["OMIM:613224"], "source_case_ids": ["RareBench-LIRICAL-0169"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0224", "diagnosis_set": ["OMIM:616211"], "source_case_ids": ["RareBench-LIRICAL-0224"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0007", "diagnosis_set": ["OMIM:102500"], "source_case_ids": ["RareBench-LIRICAL-0007"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0040", "diagnosis_set": ["OMIM:608716"], "source_case_ids": ["RareBench-LIRICAL-0040"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0230", "diagnosis_set": ["OMIM:617425"], "source_case_ids": ["RareBench-LIRICAL-0230"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0059", "diagnosis_set": ["OMIM:608776"], "source_case_ids": ["RareBench-LIRICAL-0059"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0131", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0131"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0213", "diagnosis_set": ["OMIM:161200"], "source_case_ids": ["RareBench-LIRICAL-0213"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0306", "diagnosis_set": ["OMIM:305100"], "source_case_ids": ["RareBench-LIRICAL-0306"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0043", "diagnosis_set": ["OMIM:616975"], "source_case_ids": ["RareBench-LIRICAL-0043"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0234", "diagnosis_set": ["OMIM:175200"], "source_case_ids": ["RareBench-LIRICAL-0234"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0108", "diagnosis_set": ["OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0108"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_LOW_57", "diagnosis_set": ["OMIM:616516", "OMIM:616900"], "source_case_ids": ["RareBench-LIRICAL-0160", "RareBench-LIRICAL-0288"], "tier": "low_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0323", "diagnosis_set": ["OMIM:615220"], "source_case_ids": ["RareBench-LIRICAL-0323"]}
+{"cardinality": 2, "case_id": "MIX_RBL185_MODERATE_33", "diagnosis_set": ["OMIM:240300", "OMIM:616325"], "source_case_ids": ["RareBench-LIRICAL-0058", "RareBench-LIRICAL-0203"], "tier": "moderate_overlap"}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0086", "diagnosis_set": ["OMIM:148820"], "source_case_ids": ["RareBench-LIRICAL-0086"]}
+{"cardinality": 1, "case_id": "MIX_RareBench-LIRICAL-0277", "diagnosis_set": ["OMIM:617616"], "source_case_ids": ["RareBench-LIRICAL-0277"]}

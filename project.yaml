@@ -1,0 +1,33 @@
+# Source of truth for stage-aware framework checks.
+framework_version: "6.4"
+toolkit_version: "1.2.0"
+name: "diagnostic-completeness"
+objective: "Release the code and frozen data that regenerate the synthetic and literature-derived multilocus rare-disease benchmarks of 'Finding One, Missing Another' (AgenticLS, NeurIPS 2026)."
+owner: "Rafael Peres da Silva"
+stage: collaborative
+project_types:
+  - benchmark
+status: active
+visibility: public
+reuse_status: reusable
+data_sensitivity: public
+# SPDX identifier or "Proprietary"; empty means the licence decision is still open.
+license: "Apache-2.0"
+main_entry_point: "Makefile"
+validation_command: "make all"
+# GitHub metadata, completed by the framework skills after the repository exists.
+repository_url: "https://github.com/tkria/diagnostic-completeness"
+project_registry_url: "https://github.com/tkria/translational-intelligence"
+mcp: not-applicable
+mcp_test_command: ""
+governance:
+  branch_protection_enabled: false
+  one_human_review_required: false
+release:
+  tag: "v1.0.0"
+  archive_status: planned
+  independent_reproduction:
+    completed: false
+    reviewer: ""
+    date: ""
+exceptions: []

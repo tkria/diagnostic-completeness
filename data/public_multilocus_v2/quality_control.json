@@ -1,0 +1,50 @@
+{
+ "all23_frozen_cases": 23,
+ "candidate_patients": 172,
+ "cases_where_all_diagnoses_have_a_stated_variant_class": 62,
+ "cases_with_prose_withheld": 16,
+ "codex_v2_cases": 11,
+ "duplicate_status_counts": {
+  "independent": 98,
+  "same_patient_also_in_codex_v2": 7,
+  "same_source_also_in_codex_v2": 4
+ },
+ "exactly_two_diagnoses": 97,
+ "excluded_patients": 63,
+ "generated_utc": "2026-09-09T01:16:35.899453+00:00",
+ "hpo_obo_sha256": "a5092cbdf605f568403cf7380d9173014015692433b2cc631bc5c1b053876b1b",
+ "hpo_release": "hp/releases/2026-06-23 (data/raw/rescue/hp.obo)",
+ "hpo_terms_per_case": {
+  "max": 53,
+  "median": 8,
+  "min": 1
+ },
+ "included_patients": 109,
+ "mapping_rows": 6386,
+ "mutational_origin_counts": {
+  "independent_loci": 102,
+  "single_mutational_event": 7
+ },
+ "phenotype_source_type_counts": {
+  "MAPPED_FREE_TEXT": 96,
+  "SOURCE_HPO": 13
+ },
+ "positive_mapping_confidence_counts": {
+  "HIGH": 1186,
+  "LOW": 83,
+  "MEDIUM": 431
+ },
+ "reuse_class_counts": {
+  "DERIVED_ONLY": 16,
+  "OPEN_REDISTRIBUTABLE": 62,
+  "OPEN_WITH_RESTRICTIONS": 31
+ },
+ "sources_with_extraction_records": 87,
+ "table_derived_phenotype_cases": 39,
+ "three_or_more_diagnoses": 12,
+ "tier_counts": {
+  "A": 13,
+  "B": 78,
+  "C": 18
+ }
+}

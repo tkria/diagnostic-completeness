@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these datasets or this code, please cite the paper below, and cite the original publications of any literature-derived patients you use."
+title: "diagnostic-completeness: synthetic and literature-derived multilocus rare-disease benchmarks"
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/tkria/diagnostic-completeness"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - family-names: "Peres da Silva"
+    given-names: "Rafael"
+    affiliation: "The Kids Research Institute Australia; UWA Centre for Child Health Research, The University of Western Australia"
+  - family-names: "Lassmann"
+    given-names: "Timo"
+    affiliation: "The Kids Research Institute Australia; UWA Centre for Child Health Research, The University of Western Australia"
+keywords:
+  - rare disease
+  - multilocus
+  - dual diagnosis
+  - explanatory completeness
+  - benchmark
+  - Human Phenotype Ontology
+preferred-citation:
+  type: conference-paper
+  title: "Finding One, Missing Another: Explanatory Completeness in Rare-Disease Diagnosis"
+  authors:
+    - family-names: "Peres da Silva"
+      given-names: "Rafael"
+      affiliation: "The Kids Research Institute Australia; UWA Centre for Child Health Research, The University of Western Australia"
+    - family-names: "Lassmann"
+      given-names: "Timo"
+      affiliation: "The Kids Research Institute Australia; UWA Centre for Child Health Research, The University of Western Australia"
+  collection-title: "Agentic AI for Biological Discovery (AgenticLS) Workshop, 40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  year: 2026
+  url: "https://openreview.net/forum?id=ErJRzdb79k"
+references:
+  - type: data
+    title: RareBench
+    url: "https://huggingface.co/datasets/chenxz/RareBench"
+  - type: data
+    title: "Human Phenotype Ontology, release 2026-06-23"
+    url: "https://hpo.jax.org"

@@ -1,0 +1,1666 @@
+{
+ "pmcid": "PMC6916397",
+ "title": "Clinical exome sequencing in 509 Middle Eastern families with suspected Mendelian diseases: The Qatari experience",
+ "doi": "10.1002/ajmg.a.61126",
+ "license_as_stated": "Creative Commons Attribution-NonCommercial-NoDerivs 4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/); 'permits use and distribution in any medium, provided the original work is properly cited, the use is non-commercial and no modifications or adaptations are made.'",
+ "verdict": "has_usable_patients",
+ "notes": "Main text: 'Eleven (2.1%) patients had two molecularly-identified genetic disorders consistent with their original clinical presentation (Table 9)'. Table 9 lists gene pairs, inheritance, and disease names but no patient IDs or variants. Per-patient clinical presentations found in Supplementary Table 3 ('Detailed clinical features in diagnostic cases', AJMG-179-927-s001.docx) - the 11 dual-gene rows were matched to Table 9 by unique gene pairs. Variants are listed in Supplementary Tables 1-2 by gene only, without patient identifiers, so per-patient variant assignment is not directly published (several genes have multiple listed variants); variant fields below are left unassigned. Discussion attributes the low dual-diagnosis rate to 'strict use of ACMG guidelines to call pathogenic variants'. Table 9 SN 10 (TUBA3E) and SN 11 (LAMTOR4) second genes are explicitly labeled '(candidate)' and thus fail the P/LP criterion. LICENSE CAUTION: CC BY-NC-ND (non-commercial, no derivatives).",
+ "patients": [
+  {
+   "patient_id_as_published": "Table 9 SN 1 / Supplementary Table 3 Patient 167",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Gray platelet syndrome",
+     "gene": "NBEAL2",
+     "variant": "not reported per patient (Suppl Table 1 lists NBEAL2 p.Q1198X / c.3592 C>T without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation; cohort-level: ACMG pathogenic/likely pathogenic in diagnostic cases",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Primary Ciliary dyskinesia",
+     "gene": "DNAH5",
+     "variant": "not reported per patient (Suppl Table 1 lists DNAH5 p.Q1835X and a Partial Gene Duplication without patient IDs)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: recurrent infections could fit PCD, but no respiratory/ciliary features are itemized in the clinical presentation text"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 167, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Patient-to-Table-9 linkage made by matching the unique gene pair (NBEAL2, DNAH5) between Table 9 and Supplementary Table 3",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "b92f309f396e79a2c3b1197529bf3ed2d426f9fdcf107dbfd92a6a0af7e7f58b",
+    "char_length": 68,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "75be9a1ab2184456"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1481856,
+      16
+     ],
+     ", ",
+     [
+      0,
+      1481872,
+      11
+     ],
+     ", ",
+     [
+      0,
+      1481883,
+      11
+     ],
+     ", ",
+     [
+      0,
+      1481894,
+      3
+     ],
+     " ",
+     [
+      0,
+      1481897,
+      9
+     ],
+     " ",
+     [
+      0,
+      1481906,
+      10
+     ],
+     ""
+    ],
+    "n_words": 6,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 2 / Supplementary Table 3 Patient 74",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Mandibulofacial dysostosis",
+     "gene": "EFTUD2",
+     "variant": "not reported per patient (Suppl Table 1 lists EFTUD2 p.E463K / c.1387 G>A without patient ID)",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Adams–Oliver syndrome 5",
+     "gene": "NOTCH1",
+     "variant": "not reported per patient",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: bicuspid aortic valve is consistent with NOTCH1 disease; classic Adams-Oliver limb/scalp defects not itemized"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 74, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Patient-to-Table-9 linkage by unique gene pair (EFTUD2, NOTCH1)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "90d74dcb7fd752581c0100354e367412265966b825856c51afc50d40a520cfe5",
+    "char_length": 169,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "33ec8bd331e327ff"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "Left"
+     },
+     " ",
+     [
+      0,
+      1325791,
+      8
+     ],
+     ", ",
+     [
+      0,
+      1325799,
+      4
+     ],
+     " ",
+     [
+      0,
+      1325803,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1325815,
+      3
+     ],
+     " ",
+     [
+      0,
+      1325818,
+      3
+     ],
+     " ",
+     [
+      0,
+      1325821,
+      8
+     ],
+     ", ",
+     [
+      0,
+      1325829,
+      8
+     ],
+     " ",
+     [
+      0,
+      1325837,
+      6
+     ],
+     " ",
+     [
+      0,
+      1325843,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1325848,
+      8
+     ],
+     " ",
+     [
+      0,
+      1325856,
+      11
+     ],
+     ", ",
+     [
+      0,
+      1325867,
+      3
+     ],
+     " ",
+     [
+      0,
+      1325870,
+      9
+     ],
+     ". ",
+     [
+      0,
+      1325879,
+      6
+     ],
+     " ",
+     [
+      0,
+      1325885,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      1325894,
+      11
+     ],
+     " ",
+     [
+      0,
+      1325905,
+      3
+     ],
+     " ",
+     [
+      0,
+      1325908,
+      8
+     ],
+     " ",
+     [
+      0,
+      1325916,
+      13
+     ],
+     "."
+    ],
+    "n_words": 22,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 3 / Supplementary Table 3 Patient 87",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "RYR1 related disorder (neuromuscular)",
+     "gene": "RYR1",
+     "variant": "not reported per patient (Suppl Tables list RYR1 p.E2078X and p.R4861H without patient IDs)",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: deceased hydropic fetus; fetal akinesia/hydrops can be RYR1-related but no neuromuscular features are itemized"
+    },
+    {
+     "label_verbatim": "Lymphatic dysplasia with nonimmune hydrops fetalis",
+     "gene": "PIEZO1",
+     "variant": "not reported per patient (Suppl Tables list several PIEZO1 variants without patient IDs)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 87, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Fetal case (deceased at 18 weeks) - limited phenotype depth",
+    "Both diagnoses can explain hydrops; independence of the two phenotypes is hard to assess from the brief description",
+    "Patient-to-Table-9 linkage by unique gene pair (RYR1, PIEZO1)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "d485a28cdfb4b2badf4e7e9d6239ac9f20a667d3ecd6f50dfb4bec995d5c24e7",
+    "char_length": 102,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "f4021e796307975d"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1234539,
+      8
+     ],
+     " ",
+     [
+      0,
+      1279142,
+      6
+     ],
+     " ",
+     [
+      0,
+      1348405,
+      5
+     ],
+     " ",
+     [
+      0,
+      1348410,
+      4
+     ],
+     " ",
+     [
+      0,
+      1348414,
+      7
+     ],
+     ". ",
+     [
+      0,
+      1348421,
+      3
+     ],
+     " ",
+     [
+      0,
+      1348424,
+      6
+     ],
+     " ",
+     [
+      0,
+      1348430,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      1348439,
+      7
+     ],
+     " ",
+     [
+      0,
+      1348446,
+      3
+     ],
+     " ",
+     [
+      0,
+      1348449,
+      8
+     ],
+     " ",
+     [
+      0,
+      1348457,
+      13
+     ],
+     ". ",
+     {
+      "w": "18"
+     },
+     " ",
+     [
+      0,
+      1348472,
+      5
+     ],
+     ""
+    ],
+    "n_words": 15,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 4 / Supplementary Table 3 Patient 124",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Van Buchem disease Type 2",
+     "gene": "LRP5",
+     "variant": "not reported per patient (Suppl Table 1 lists LRP5 Partial Gene Deletion without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: Van Buchem type 2 is a hyperostosis, yet the phenotype lists recurrent fractures and osteoporosis (more consistent with LRP5 loss-of-function osteoporosis-pseudoglioma spectrum); the printed disease label may not match the observed bone phenotype"
+    },
+    {
+     "label_verbatim": "Platelet-activating factor acetylhydrolase deficiency",
+     "gene": "PLA2G7",
+     "variant": "not reported per patient (Suppl Table 1 lists PLA2G7 IVS2+2T>C / c.109+2T>C without patient ID)",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: PAF-AH deficiency is a susceptibility factor (atopy/asthma severity) rather than a classic Mendelian disease; eczema is the only possibly related feature"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 124, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "PLA2G7 deficiency is generally regarded as a biochemical susceptibility trait, not an independent Mendelian disease - second diagnosis questionable",
+    "Table 9 inheritance labels (LRP5 AR, PLA2G7 AD) are atypical for the named diseases",
+    "Patient-to-Table-9 linkage by unique gene pair (LRP5, PLA2G7)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "40c40c4779bc20943eca5ce44c6ecb4905335714b321e86d55248eba98d425c6",
+    "char_length": 85,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "8e8cbed63886d46f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1267517,
+      12
+     ],
+     ", ",
+     [
+      0,
+      1410175,
+      5
+     ],
+     " ",
+     [
+      0,
+      1410180,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1410187,
+      9
+     ],
+     " ",
+     [
+      0,
+      1410196,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1410205,
+      12
+     ],
+     ", ",
+     [
+      0,
+      1410217,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1410226,
+      3
+     ],
+     " ",
+     [
+      0,
+      1410229,
+      6
+     ],
+     ""
+    ],
+    "n_words": 9,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 5 / Supplementary Table 3 Patient 146",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Arthrogryposis",
+     "gene": "TPM2",
+     "variant": "not reported per patient (Suppl Tables list TPM2 p.E117K / c.349 G>A without patient ID)",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: hypotonia may fit TPM2-related myopathy, but arthrogryposis itself is not itemized in the clinical presentation text"
+    },
+    {
+     "label_verbatim": "Leber hereditary optic neuropathy",
+     "gene": "MT-CYB",
+     "variant": "not reported per patient (Suppl Table 1 lists MT-CYB p.Gly167Asp (G167D) Heteroplasmy 66% / m.15246 G>A without patient ID)",
+     "zygosity_inheritance": "Mitochondrial",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: no visual/optic features itemized in the clinical presentation; LHON attribution to MT-CYB is atypical"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 146, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Second diagnosis is mitochondrial (MT-CYB), not a nuclear Mendelian locus; LHON attribution not supported by itemized phenotype",
+    "Neither printed disease label (arthrogryposis, LHON) is clearly reflected in the phenotype text",
+    "Patient-to-Table-9 linkage by unique gene pair (TPM2, MT-CYB)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "037daf220928ea9c74d408984cc9e1b0dfc3470d3d4ca714c2ca9c85cdf14fe4",
+    "char_length": 102,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "49eee788534c2a4d"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1243034,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1254814,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      1254823,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1254829,
+      13
+     ],
+     " ",
+     [
+      0,
+      1254842,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1257208,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1446933,
+      13
+     ],
+     ", ",
+     [
+      0,
+      1446946,
+      3
+     ],
+     " ",
+     [
+      0,
+      1446949,
+      12
+     ],
+     " ",
+     [
+      0,
+      1446961,
+      8
+     ],
+     ""
+    ],
+    "n_words": 12,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 6 / Supplementary Table 3 Patient 47",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Episodic ataxia Type 6",
+     "gene": "SLC1A3",
+     "variant": "not reported per patient (Suppl Table 1 lists SLC1A3 VS6+5G>A / c.860+5G>A without patient ID)",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: epilepsy/hemiparesis may overlap episodic ataxia type 6 spectrum (hemiplegia reported), but ataxia not itemized"
+    },
+    {
+     "label_verbatim": "Methylmalonic aciduria",
+     "gene": "MCEE",
+     "variant": "not reported per patient (Suppl Table 2 lists MCEE p.K60Q / c.178 A>C without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation; MCEE variant listed among 'Previously reported P/LP variants'",
+     "phenotype_relevant": "unclear: no metabolic features itemized in the truncated clinical presentation text"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 47, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Clinical presentation text is truncated mid-sentence in the published supplement ('Child died from')",
+    "Patient-to-Table-9 linkage by unique gene pair (SLC1A3, MCEE)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "09c673492e77c15cfdd3d3fa0d0769447590bf45f68ec22abe4df0f6d7432265",
+    "char_length": 64,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "2be6e1927184bf3e"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1280969,
+      8
+     ],
+     ", ",
+     [
+      0,
+      1280977,
+      11
+     ],
+     " ",
+     [
+      0,
+      1280988,
+      3
+     ],
+     " ",
+     [
+      0,
+      1280991,
+      11
+     ],
+     " ",
+     [
+      0,
+      1281002,
+      9
+     ],
+     ". ",
+     [
+      0,
+      1281011,
+      5
+     ],
+     " ",
+     [
+      0,
+      1281016,
+      4
+     ],
+     " ",
+     [
+      0,
+      1281020,
+      4
+     ],
+     ""
+    ],
+    "n_words": 8,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 7 / Supplementary Table 3 Patient 161",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Lethal congenital contracture Syndrome-1",
+     "gene": "GLE1",
+     "variant": "not reported per patient (Suppl Table 1 lists GLE1 p.F695S / c.2084 T>C without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Ataxia telangiectasia",
+     "gene": "ATM",
+     "variant": "not reported per patient (Suppl Table 2 lists ATM p.V2716A / c.8147 T>C without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation; ATM variant listed among 'Previously reported P/LP variants'",
+     "phenotype_relevant": "unclear: ataxia telangiectasia features are not observable in a hydropic fetus; second diagnosis may be phenotypically silent at this stage"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 161, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Fetal/perinatal case; ataxia telangiectasia phenotype not assessable, so the second diagnosis may function as a predictive rather than phenotype-relevant finding",
+    "Patient-to-Table-9 linkage by unique gene pair (GLE1, ATM)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "b342849e8f40df39ece67b2265062dfae0ae317bb90def0667f17dd9fa3243cd",
+    "char_length": 130,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "5bcca08411cb2a4e"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1243034,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1391738,
+      3
+     ],
+     "-",
+     [
+      0,
+      1391741,
+      6
+     ],
+     " ",
+     [
+      0,
+      1391747,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1413642,
+      6
+     ],
+     " ",
+     [
+      0,
+      1471895,
+      11
+     ],
+     " ",
+     [
+      0,
+      1471906,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1471911,
+      6
+     ],
+     " ",
+     [
+      0,
+      1471917,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1471924,
+      9
+     ],
+     " ",
+     [
+      0,
+      1471933,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1471940,
+      9
+     ],
+     " ",
+     [
+      0,
+      1471949,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1471954,
+      3
+     ],
+     " ",
+     [
+      0,
+      1471957,
+      9
+     ],
+     " ",
+     [
+      0,
+      1471966,
+      7
+     ],
+     ""
+    ],
+    "n_words": 17,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 8 / Supplementary Table 3 Patient 176",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Muscular dystrophy, congenital merosin-deficient",
+     "gene": "LAMA2",
+     "variant": "not reported per patient (Suppl Table 2 lists LAMA2 p.K2163RfsX12 / c.6488delA without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation; LAMA2 variant listed among 'Previously reported P/LP variants'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Cerebral atrophy",
+     "gene": "TMPRSS4",
+     "variant": "not reported per patient (Suppl Table 1 lists TMPRSS4 p.A44V / c.131 C>T without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: TMPRSS4 has no established Mendelian disease association; 'Cerebral atrophy' is not an OMIM phenotype for this gene"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 176, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "TMPRSS4 gene-disease validity not established - second diagnosis is effectively a candidate-gene assertion",
+    "Patient-to-Table-9 linkage by unique gene pair (LAMA2, TMPRSS4)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "42a920e768b96bf9833c8002e289433daa0a0e14ced827c0efe5c707ad638572",
+    "char_length": 475,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "404f5f7424ab9269"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1206069,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1234570,
+      4
+     ],
+     " ",
+     [
+      0,
+      1236307,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496722,
+      4
+     ],
+     ", ",
+     [
+      0,
+      1496726,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496732,
+      8
+     ],
+     ", ",
+     [
+      0,
+      1496740,
+      5
+     ],
+     " ",
+     [
+      0,
+      1496745,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1496750,
+      11
+     ],
+     " ",
+     [
+      0,
+      1496761,
+      13
+     ],
+     ", ",
+     [
+      0,
+      1496774,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      1496783,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1496789,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1496798,
+      3
+     ],
+     " ",
+     [
+      0,
+      1496801,
+      10
+     ],
+     " ",
+     [
+      0,
+      1496811,
+      8
+     ],
+     ". ",
+     [
+      0,
+      1496819,
+      3
+     ],
+     " ",
+     [
+      0,
+      1496822,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496828,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      1496837,
+      11
+     ],
+     " ",
+     [
+      0,
+      1496848,
+      3
+     ],
+     " ",
+     [
+      0,
+      1496851,
+      8
+     ],
+     " ",
+     [
+      0,
+      1496859,
+      13
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      1496873,
+      8
+     ],
+     " ",
+     [
+      0,
+      1496881,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496887,
+      4
+     ],
+     " ",
+     [
+      0,
+      1496891,
+      7
+     ],
+     " ",
+     [
+      0,
+      1496898,
+      8
+     ],
+     ", ",
+     [
+      0,
+      1496906,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      1496910,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496916,
+      4
+     ],
+     " ",
+     [
+      0,
+      1496920,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496926,
+      13
+     ],
+     " ",
+     [
+      0,
+      1496939,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1496944,
+      6
+     ],
+     " ",
+     [
+      0,
+      1496950,
+      11
+     ],
+     " ",
+     [
+      0,
+      1496961,
+      11
+     ],
+     ", ",
+     [
+      0,
+      1496972,
+      12
+     ],
+     " ",
+     [
+      0,
+      1496984,
+      10
+     ],
+     ", ",
+     [
+      0,
+      1496994,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      1497003,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1497009,
+      6
+     ],
+     " ",
+     [
+      0,
+      1497015,
+      11
+     ],
+     ", ",
+     [
+      0,
+      1497026,
+      12
+     ],
+     ", ",
+     [
+      0,
+      1497038,
+      4
+     ],
+     "-",
+     [
+      0,
+      1497042,
+      10
+     ],
+     " ",
+     [
+      0,
+      1497052,
+      8
+     ],
+     ", ",
+     [
+      0,
+      1497060,
+      10
+     ],
+     ", ",
+     [
+      0,
+      1497070,
+      12
+     ],
+     ", ",
+     [
+      0,
+      1497082,
+      3
+     ],
+     " ",
+     [
+      0,
+      1497085,
+      10
+     ],
+     " ",
+     [
+      0,
+      1497095,
+      8
+     ],
+     ""
+    ],
+    "n_words": 57,
+    "n_literal_words": 5
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 9 / Supplementary Table 3 Patient 37",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Nemaline myopathy",
+     "gene": "NEB",
+     "variant": "not reported per patient (Suppl Table 1 lists three NEB variants without patient IDs)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: fetal demise with cystic hygroma and short long bones; fetal akinesia can be NEB-related but myopathy features not directly itemized"
+    },
+    {
+     "label_verbatim": "Krabbe disease",
+     "gene": "GALC",
+     "variant": "not reported per patient (Suppl Table 2 lists GALC p.G286D / c.857 G>A without patient ID)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation; GALC variant listed among 'Previously reported P/LP variants'",
+     "phenotype_relevant": "unclear: Krabbe disease is postnatal-onset; not assessable in a fetus deceased at 13 weeks gestation"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 37, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Fetal case deceased at 13 weeks - neither disease phenotype directly observable; diagnoses largely molecular/predictive",
+    "Patient-to-Table-9 linkage by unique gene pair (NEB, GALC)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "4b68c4a5785b45a015d3abd035e9962f825c9a9eedef2974ec61e83b5983f236",
+    "char_length": 176,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "b3bf0603f7e0d8e3"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1264130,
+      6
+     ],
+     " ",
+     [
+      0,
+      1264136,
+      7
+     ],
+     " ",
+     [
+      0,
+      1264143,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "13"
+     },
+     " ",
+     [
+      0,
+      1264155,
+      5
+     ],
+     " ",
+     [
+      0,
+      1264160,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1264169,
+      8
+     ],
+     " ",
+     [
+      0,
+      1264177,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1264186,
+      5
+     ],
+     " ",
+     [
+      0,
+      1264191,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "33"
+     },
+     " ",
+     [
+      0,
+      1264201,
+      5
+     ],
+     ": ",
+     [
+      0,
+      1264206,
+      5
+     ],
+     " ",
+     [
+      0,
+      1264211,
+      4
+     ],
+     " ",
+     [
+      0,
+      1264215,
+      15
+     ],
+     ", ",
+     [
+      0,
+      1264230,
+      6
+     ],
+     " ",
+     [
+      0,
+      1264236,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1264243,
+      9
+     ],
+     " ",
+     [
+      0,
+      1264252,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1264259,
+      3
+     ],
+     " ",
+     [
+      0,
+      1264262,
+      5
+     ],
+     " ",
+     [
+      0,
+      1264267,
+      4
+     ],
+     " ",
+     [
+      0,
+      1264271,
+      5
+     ],
+     ""
+    ],
+    "n_words": 26,
+    "n_literal_words": 5
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 10 / Supplementary Table 3 Patient 93",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Ellis–van Creveld syndrome",
+     "gene": "EVC",
+     "variant": "not reported per patient (Suppl Table 1 lists EVC p.Q58X / c.172 C>T without patient ID)",
+     "zygosity_inheritance": "AD",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "unclear: limb reduction defects are not classic EVC (chondroectodermal dysplasia/polydactyly); Table 9 lists EVC as AD though the disease is typically AR"
+    },
+    {
+     "label_verbatim": "Global developmental delay, primary microcephaly, lissencephaly, epilepsy (candidate gene)",
+     "gene": "TUBA3E",
+     "variant": "not reported per patient (Suppl Table 1 lists TUBA3E p.A150V and p.R215C without patient IDs)",
+     "zygosity_inheritance": "AD (candidate)",
+     "pathogenicity_as_stated": "explicitly labeled '(candidate)' in Table 9 - NOT asserted pathogenic/likely pathogenic",
+     "phenotype_relevant": "unclear: migration defect on MRI fits a tubulinopathy, but the gene is a candidate"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 93, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Second locus (TUBA3E) is explicitly a candidate gene - fails the pathogenic/likely-pathogenic criterion",
+    "Patient-to-Table-9 linkage by unique gene pair (EVC, TUBA3E)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "7e502f0c72c25581aa29a78351e021eeb5fae9ca787536f90ae64b3b68bbdb83",
+    "char_length": 91,
+    "parts": [
+     "suppl_zip:AJMG-179-927-s001.docx"
+    ],
+    "part_checks": [
+     "38c628238e0a6afe"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1320755,
+      9
+     ],
+     " ",
+     [
+      0,
+      1358440,
+      4
+     ],
+     " ",
+     [
+      0,
+      1358444,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1358453,
+      9
+     ],
+     " ",
+     [
+      0,
+      1358462,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1358468,
+      11
+     ],
+     " ",
+     [
+      0,
+      1358479,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1358485,
+      3
+     ],
+     " ",
+     [
+      0,
+      1358488,
+      9
+     ],
+     " ",
+     [
+      0,
+      1358497,
+      6
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      1358505,
+      3
+     ],
+     ""
+    ],
+    "n_words": 12,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "Table 9 SN 11 / Supplementary Table 3 Patient 224",
+   "location": "Table 9; Supplementary Table 3 (AJMG-179-927-s001.docx)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Ribose-5-phosphate isomerase deficiency",
+     "gene": "RPIA",
+     "variant": "not reported per patient (Suppl Table 1 lists RPIA p.N66S and p.A25P without patient IDs)",
+     "zygosity_inheritance": "AR",
+     "pathogenicity_as_stated": "molecularly-identified genetic disorder consistent with clinical presentation",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Candidate gene",
+     "gene": "LAMTOR4",
+     "variant": "not reported per patient (Suppl Table 1 lists LAMTOR4 p.Q90GfsX42 / c.265_266dupAG without patient ID)",
+     "zygosity_inheritance": "AR (candidate)",
+     "pathogenicity_as_stated": "explicitly labeled 'Candidate gene' in Table 9 - NOT asserted pathogenic/likely pathogenic",
+     "phenotype_relevant": "unclear: gene is a candidate with no established disease association"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3 (AJMG-179-927-s001.docx), Patient 224, 'Clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "Second locus (LAMTOR4) is explicitly a candidate gene - fails the pathogenic/likely-pathogenic criterion",
+    "Patient-to-Table-9 linkage by unique gene pair (RPIA, LAMTOR4)",
+    "Variants not published per patient",
+    "License is CC BY-NC-ND"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "ce622214019e1a599b3013422b18a393cbc4fce55b39512e4bda801e5f247f1f",
+    "char_length": 119,
+    "parts": [
+     "fulltext_block:0b5295a48c5d476f"
+    ],
+    "part_checks": [
+     "f80517dcf150fbde"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      52,
+      12
+     ],
+     ", ",
+     [
+      0,
+      64,
+      13
+     ],
+     " ",
+     [
+      0,
+      77,
+      5
+     ],
+     ", ",
+     [
+      0,
+      82,
+      10
+     ],
+     ", ",
+     [
+      0,
+      92,
+      8
+     ],
+     " ",
+     [
+      0,
+      100,
+      15
+     ],
+     ", ",
+     [
+      0,
+      115,
+      8
+     ],
+     " ",
+     [
+      0,
+      123,
+      5
+     ],
+     " ",
+     [
+      0,
+      128,
+      6
+     ],
+     ", ",
+     [
+      0,
+      134,
+      3
+     ],
+     " ",
+     [
+      0,
+      137,
+      10
+     ],
+     " ",
+     [
+      0,
+      147,
+      8
+     ],
+     ""
+    ],
+    "n_words": 12,
+    "n_literal_words": 0
+   }
+  }
+ ]
+}

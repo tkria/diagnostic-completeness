@@ -1,0 +1,50 @@
+{
+  "composition": {
+    "distinct_sources": 44,
+    "duplicate_status": {
+      "independent": 75,
+      "same_patient_also_in_codex_v2": 5,
+      "same_source_also_in_codex_v2": 1
+    },
+    "hpo_source_group": {
+      "explicit_hpo": 13,
+      "mapped_patient_text": 68
+    },
+    "mutational_origin": {
+      "independent_loci": 75,
+      "single_mutational_event": 6
+    },
+    "n_established_diagnoses": {
+      "2": 71,
+      "3": 10
+    },
+    "phenotype_quality_tier": {
+      "A": 13,
+      "B": 68
+    },
+    "positive_hpo_max": 53,
+    "positive_hpo_min": 5
+  },
+  "generated_utc": "2026-09-09T03:33:47.589362+00:00",
+  "git_sha": "8e1c8e0ae8e24ad943c4999c89342aaffe575c1c",
+  "primary_cohort_n": 81,
+  "primary_contract": {
+    "min_established_diagnoses": 2,
+    "min_positive_hpo_terms": 5,
+    "phenotype_quality_tier_in": [
+      "A",
+      "B"
+    ]
+  },
+  "rejected_strict_core_definition": {
+    "intersection_with_primary": 46,
+    "reason_rejected": "not nested in the primary cohort: 16 of its members are Tier C or carry fewer than 5 positive HPO terms",
+    "report_molecular_stratum_n": 62
+  },
+  "strict_core_contract": "primary contract AND n_diagnoses_with_stated_variant_class >= n_established_diagnoses",
+  "strict_core_is_subset_of_primary": true,
+  "strict_core_n": 46,
+  "upstream_included_cases_sha256": "3ce144e85cfa47ffee88710f7d2622f6bed26cf28024ffe405a4178d2b3fb963",
+  "upstream_release": "data/public_multilocus_v2",
+  "upstream_released_patients": 109
+}

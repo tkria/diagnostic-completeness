@@ -1,0 +1,2077 @@
+{
+ "pmcid": "PMC13023965",
+ "title": "Resolving Diagnostic Uncertainty in Neurodevelopmental Disorders Using Exome Sequencing Supported by Literature-Based Multi-Omics Evidence",
+ "doi": "10.3390/biom16030399",
+ "license_as_stated": "© 2026 by the authors. 2026 https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+ "verdict": "has_usable_patients",
+ "notes": "COHORT PAPER (20 NDD patients from University Medical Centre Maribor, Slovenia, trio ES in 19/20). Screened as requested: the cohort reports exactly TWO patients with two asserted molecular diagnoses each - 'In patients 13 and 20, additional variants were identified that were concordant with the reported clinical features, resulting in a dual molecular diagnosis' (Results) and 'Two patients had dual molecular diagnoses' (Abstract). BOTH have full per-patient phenotype: a narrative clinical paragraph plus an HPO-term list in Supplementary Table S1 (data/public_multilocus_v2/supplements_x/PMC13023965/ods_x/content.xml, extracted from biomolecules-16-00399-s001.zip), and a 'Key Clinical Features' cell in Table 2. Patient 13: LP VAMP2 frameshift insertion (NDD) + homozygous P TRPM1 stop-gain (AR congenital stationary night blindness, OMIM #613216). Patient 20: de novo P ZNF462 frameshift (Weiss-Kruszka syndrome) + compound heterozygous P GJB2 variants (AR deafness 1A, OMIM #220290). The other 18 patients each have a single candidate variant (8 VUS, 9 LP, 3 P across the cohort) and are not extracted. Note the paper reports the primary NDD gene variants in Tables 1-2 but gives the second-diagnosis variants only in prose and in the 'Comment' column of Supplementary Table S1; the second-diagnosis variants are not ACMG-classified in the tables, only called 'pathogenic' in the text.",
+ "patients": [
+  {
+   "patient_id_as_published": "Patient 13",
+   "location": "Results section 3.2.5 'Patient 13'; Table 2 row 13; Discussion section 4.2.5 'Patient 13—VAMP2'; Supplementary Table S1 row 'Patient 13'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurodevelopmental disorder with hypo-tonia and autistic features with or without hyperkinetic movements #618760 AD (VAMP2-related NDD)",
+     "gene": "VAMP2",
+     "variant": "NM_014232.3:c.29dupC (p.Ala11CysfsTer19); genomic 17-8065660-A-AG; frameshift insertion; gnomADv4.1.0 frequency 0.000003",
+     "zygosity_inheritance": "heterozygous; inheritance 'not tasted' [sic, Table 2] / 'not tested' (Supplementary Table S1) - 'Segregation analysis was not performed for this patient.'",
+     "pathogenicity_as_stated": "'LIKELY PATHOGENIC (PVS1_vstr, PM2_sup)' (Supplementary Table S1); Table 2 ACMG/ACGS criteria 'PVS1_vstr, PM2_sup', Phenotype–Genotype Match 'Strong', Clinical Interpretation 'Truncating VAMP2 variants cause AD NDD; phenotype consistent with known syndrome.'",
+     "phenotype_relevant": "yes - 'The patient's neurodevelopmental phenotype aligns well with previously described VAMP2-related NDDs.'"
+    },
+    {
+     "label_verbatim": "autosomal recessive congenital stationary night blindness (CSNB) (OMIM #613216)",
+     "gene": "TRPM1",
+     "variant": "TRPM1:c.2684G>A; p.(Trp.895Ter) [as printed] - 'a homozygous stop gain mutation in the TRPM1 gene'",
+     "zygosity_inheritance": "homozygous; segregation not performed",
+     "pathogenicity_as_stated": "'Patient 13 is one of two patients in our cohort with a dual diagnosis. Specifically, a homozygous pathogenic variant in TRPM1 accounts for the presence of autosomal recessive congenital stationary night blindness (CSNB) (OMIM #613216).' (Results 3.2.5); 'A second diagnosis (TRPM1-related CSNB) explains the night blindness.' (Discussion 4.2.5). No explicit ACMG criteria are listed for this variant.",
+     "phenotype_relevant": "yes - complete congenital stationary night blindness confirmed by electrophysiological testing"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table S1, row 'Patient 13', column 'Clinical infomation' [sic]",
+    "Supplementary Table S1, row 'Patient 13', column 'Key clinical features in HPO terms'",
+    "Supplementary Table S1, row 'Patient 13', columns 'Age [years]' and 'Sex [F/M]'",
+    "Results, section 3.2.5 'Patient 13', paragraph 1",
+    "Table 2, row 13, column 'Key Clinical Features'"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "The paper gives HPO term NAMES ('Developmental delay', 'Night blindness, congenital stationary') in Supplementary Table S1 but never prints HPO IDs, so explicit_hpo_ids is empty",
+    "No segregation/parental testing was performed for this patient (WES singleton; 'Mother declined further genetic testing'), so neither the de novo status of the VAMP2 variant nor the trans configuration of the TRPM1 homozygosity is confirmed",
+    "The TRPM1 variant is asserted as 'pathogenic' in prose only; no ACMG/ACGS criteria, no genomic coordinates, no transcript and no gnomAD frequency are given for it, and the protein nomenclature is printed with a typo as 'p.(Trp.895Ter)'",
+    "The primary VAMP2 diagnosis is Likely Pathogenic (not Pathogenic) and rests on PVS1_vstr + PM2_sup without segregation data"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "db5a1c819f50e72ce9e0a505d268cfeb5aad4b31b001e066ff84cf5b9f68cd2a",
+    "char_length": 1159,
+    "parts": [
+     "suppl_zip:biomolecules-16-00399-s001.zip!biomolecules-4138034-supplementary.ods!content.xml",
+     "fulltext_block:38af76651ca4a65f",
+     "fulltext_block:144e3786775f4acf"
+    ],
+    "part_checks": [
+     "6103e9176a0cd388",
+     "1416e1433c679b95",
+     "51b1ef43868d015e"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "A"
+     },
+     " ",
+     {
+      "w": "12"
+     },
+     "-",
+     [
+      0,
+      24134,
+      4
+     ],
+     "-",
+     [
+      0,
+      26765,
+      3
+     ],
+     " ",
+     [
+      0,
+      29185,
+      3
+     ],
+     " ",
+     [
+      0,
+      29188,
+      3
+     ],
+     " ",
+     [
+      0,
+      29191,
+      9
+     ],
+     " ",
+     [
+      0,
+      29200,
+      3
+     ],
+     " ",
+     [
+      0,
+      54261,
+      11
+     ],
+     " ",
+     [
+      0,
+      54272,
+      6
+     ],
+     " ",
+     [
+      0,
+      54278,
+      10
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      54290,
+      3
+     ],
+     " ",
+     [
+      0,
+      54293,
+      4
+     ],
+     " ",
+     [
+      0,
+      54297,
+      3
+     ],
+     " ",
+     [
+      0,
+      54300,
+      4
+     ],
+     " ",
+     [
+      0,
+      54304,
+      6
+     ],
+     " ",
+     [
+      0,
+      54310,
+      4
+     ],
+     " ",
+     [
+      0,
+      54314,
+      4
+     ],
+     " ",
+     [
+      0,
+      54318,
+      6
+     ],
+     " ",
+     [
+      0,
+      54324,
+      5
+     ],
+     " ",
+     [
+      0,
+      54329,
+      12
+     ],
+     " ",
+     [
+      0,
+      54341,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      54346,
+      13
+     ],
+     " ",
+     [
+      0,
+      54359,
+      8
+     ],
+     " ",
+     [
+      0,
+      54367,
+      6
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      0,
+      54375,
+      3
+     ],
+     " ",
+     [
+      0,
+      54378,
+      6
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      0,
+      54386,
+      3
+     ],
+     " ",
+     [
+      0,
+      54389,
+      12
+     ],
+     " ",
+     [
+      0,
+      54401,
+      3
+     ],
+     " ",
+     [
+      0,
+      54404,
+      9
+     ],
+     " ",
+     [
+      0,
+      54413,
+      13
+     ],
+     " ",
+     [
+      0,
+      54426,
+      5
+     ],
+     ", ",
+     [
+      0,
+      54431,
+      7
+     ],
+     " ",
+     [
+      0,
+      54438,
+      4
+     ],
+     " ",
+     [
+      0,
+      54442,
+      4
+     ],
+     " ",
+     [
+      0,
+      54446,
+      7
+     ],
+     ", ",
+     [
+      0,
+      54453,
+      7
+     ],
+     " ",
+     [
+      0,
+      54460,
+      7
+     ],
+     ", ",
+     [
+      0,
+      54467,
+      11
+     ],
+     " ",
+     [
+      0,
+      54478,
+      9
+     ],
+     ", ",
+     [
+      0,
+      54487,
+      3
+     ],
+     " ",
+     [
+      0,
+      54490,
+      10
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      54502,
+      5
+     ],
+     " ",
+     [
+      0,
+      54507,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      54517,
+      3
+     ],
+     " ",
+     [
+      0,
+      54520,
+      5
+     ],
+     ", ",
+     [
+      0,
+      54525,
+      3
+     ],
+     " ",
+     [
+      0,
+      54528,
+      8
+     ],
+     " ",
+     [
+      0,
+      54536,
+      11
+     ],
+     " ",
+     [
+      0,
+      54547,
+      3
+     ],
+     " ",
+     [
+      0,
+      54550,
+      8
+     ],
+     " ",
+     [
+      0,
+      54558,
+      4
+     ],
+     " ",
+     [
+      0,
+      54562,
+      3
+     ],
+     " ",
+     [
+      0,
+      54565,
+      6
+     ],
+     " ",
+     [
+      0,
+      54571,
+      12
+     ],
+     ". ",
+     [
+      0,
+      54583,
+      6
+     ],
+     " ",
+     [
+      0,
+      54589,
+      12
+     ],
+     " ",
+     [
+      0,
+      54601,
+      6
+     ],
+     " ",
+     [
+      0,
+      54607,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      54617,
+      5
+     ],
+     " ",
+     [
+      0,
+      54622,
+      5
+     ],
+     ", ",
+     [
+      0,
+      54627,
+      3
+     ],
+     " ",
+     [
+      0,
+      54630,
+      20
+     ],
+     " ",
+     [
+      0,
+      54650,
+      7
+     ],
+     " ",
+     [
+      0,
+      54657,
+      3
+     ],
+     " ",
+     [
+      0,
+      54660,
+      10
+     ],
+     " ",
+     [
+      0,
+      54670,
+      4
+     ],
+     " ",
+     [
+      0,
+      54674,
+      8
+     ],
+     " ",
+     [
+      0,
+      54682,
+      10
+     ],
+     " ",
+     [
+      0,
+      54692,
+      10
+     ],
+     " ",
+     [
+      0,
+      54702,
+      5
+     ],
+     " ",
+     [
+      0,
+      54707,
+      9
+     ],
+     ". ",
+     [
+      0,
+      54716,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      54725,
+      6
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      54733,
+      9
+     ],
+     " ",
+     [
+      0,
+      54742,
+      8
+     ],
+     " ",
+     [
+      0,
+      54750,
+      10
+     ],
+     " ",
+     [
+      0,
+      54760,
+      6
+     ],
+     " ",
+     [
+      0,
+      54766,
+      3
+     ],
+     " ",
+     [
+      0,
+      54769,
+      3
+     ],
+     " ",
+     [
+      0,
+      54772,
+      7
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      54781,
+      7
+     ],
+     " ",
+     [
+      0,
+      54788,
+      11
+     ],
+     " ",
+     [
+      0,
+      54799,
+      7
+     ],
+     ". ",
+     [
+      0,
+      54806,
+      6
+     ],
+     " ",
+     [
+      0,
+      54812,
+      7
+     ],
+     " ",
+     [
+      0,
+      54819,
+      7
+     ],
+     ", ",
+     [
+      0,
+      54826,
+      4
+     ],
+     " ",
+     [
+      0,
+      54830,
+      8
+     ],
+     " ",
+     [
+      0,
+      54838,
+      12
+     ],
+     ". ",
+     [
+      0,
+      54850,
+      7
+     ],
+     " ",
+     [
+      0,
+      54857,
+      6
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      54865,
+      4
+     ],
+     ", ",
+     [
+      0,
+      54869,
+      6
+     ],
+     " ",
+     {
+      "w": "he"
+     },
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      54879,
+      8
+     ],
+     " ",
+     [
+      0,
+      54887,
+      10
+     ],
+     ". ",
+     [
+      0,
+      54897,
+      8
+     ],
+     " ",
+     [
+      0,
+      54905,
+      11
+     ],
+     " ",
+     [
+      0,
+      54916,
+      8
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      54926,
+      5
+     ],
+     " ",
+     [
+      0,
+      54931,
+      10
+     ],
+     " ",
+     [
+      0,
+      54941,
+      8
+     ],
+     ". ",
+     [
+      0,
+      54949,
+      6
+     ],
+     " ",
+     [
+      0,
+      54955,
+      8
+     ],
+     " ",
+     [
+      0,
+      54963,
+      7
+     ],
+     " ",
+     [
+      0,
+      54970,
+      7
+     ],
+     " ",
+     [
+      0,
+      54977,
+      7
+     ],
+     ". || ",
+     [
+      0,
+      29050,
+      13
+     ],
+     " ",
+     [
+      0,
+      29216,
+      5
+     ],
+     ", ",
+     [
+      0,
+      53282,
+      5
+     ],
+     " ",
+     [
+      0,
+      53287,
+      9
+     ],
+     ", ",
+     [
+      0,
+      53296,
+      10
+     ],
+     " ",
+     [
+      0,
+      53306,
+      10
+     ],
+     " || ",
+     {
+      "w": "12"
+     },
+     " | ",
+     {
+      "w": "M"
+     },
+     " || ",
+     {
+      "w": "An"
+     },
+     " ",
+     {
+      "w": "LP"
+     },
+     " ",
+     [
+      1,
+      4,
+      12
+     ],
+     " ",
+     [
+      1,
+      16,
+      5
+     ],
+     "-",
+     [
+      1,
+      21,
+      5
+     ],
+     " ",
+     [
+      1,
+      26,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      37,
+      3
+     ],
+     " ",
+     [
+      1,
+      40,
+      5
+     ],
+     " ",
+     [
+      1,
+      45,
+      4
+     ],
+     " ",
+     [
+      1,
+      49,
+      3
+     ],
+     " ",
+     [
+      1,
+      52,
+      10
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "12"
+     },
+     "-",
+     [
+      1,
+      67,
+      4
+     ],
+     "-",
+     [
+      1,
+      71,
+      3
+     ],
+     " ",
+     [
+      1,
+      74,
+      3
+     ],
+     " ",
+     [
+      1,
+      77,
+      4
+     ],
+     " ",
+     {
+      "w": "DD"
+     },
+     " ",
+     [
+      1,
+      83,
+      3
+     ],
+     " ",
+     [
+      1,
+      86,
+      10
+     ],
+     " ",
+     [
+      1,
+      96,
+      10
+     ],
+     " ",
+     [
+      1,
+      106,
+      5
+     ],
+     " ",
+     [
+      1,
+      111,
+      9
+     ],
+     ". || ",
+     {
+      "w": "DD"
+     },
+     "; ",
+     [
+      2,
+      2,
+      10
+     ],
+     " ",
+     [
+      2,
+      12,
+      10
+     ],
+     " ",
+     [
+      2,
+      22,
+      5
+     ],
+     " ",
+     [
+      2,
+      27,
+      9
+     ],
+     ""
+    ],
+    "n_words": 160,
+    "n_literal_words": 26
+   }
+  },
+  {
+   "patient_id_as_published": "Patient 20",
+   "location": "Results section 3.3.7 'Patient 20'; Table 2 row 20; Discussion section 4.3.7 'Patient 20—ZNF462'; Supplementary Table S1 row 'Patient 20'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Weiss-Kruszka syndrome #618619 AD / autosomal dominant Weiss–Kruszka syndrome",
+     "gene": "ZNF462",
+     "variant": "NM_021224.6:c.429del p.(Val144SerfsTer5); genomic 9-10968662 -CT-C; frameshift deletion; gnomADv4.1.0 frequency Absent",
+     "zygosity_inheritance": "heterozygous, de novo",
+     "pathogenicity_as_stated": "'PATHOGENIC (PVS1_vstr, PM2_sup, PS2_sup)' (Supplementary Table S1); Table 2 Phenotype–Genotype Match 'Strong', Clinical Interpretation 'Variant consistent with Weiss–Kruszka syndrome; phenotype highly consistent.'; 'we identified a de novo P frameshift deletion in ZNF462'",
+     "phenotype_relevant": "yes - 'The patient's presentation is consistent with Weiss–Kruszka syndrome'; DD, ASD, microcephaly, speech delay"
+    },
+    {
+     "label_verbatim": "autosomal recessive deafness, 1A (OMIM #220290)",
+     "gene": "GJB2",
+     "variant": "GJB2:c.269T>C (maternally inherited) and GJB2:c.35del (paternally inherited) - 'two heterozygous P GJB2 variants'",
+     "zygosity_inheritance": "compound heterozygous, biparentally inherited (c.269T>C maternal, c.35del paternal)",
+     "pathogenicity_as_stated": "'In addition, two heterozygous P GJB2 variants were detected: GJB2:c.269T>C (maternally inherited) and GJB2:c.35del (paternally inherited).' (Results 3.3.7); Supplementary Table S1 Comment: 'A copound heterozygous pathogenic variants in GJB2 probably accounts for the presence of autosomal recessive deafness, 1A (OMIM #220290).' [sic] No explicit ACMG criteria are listed for these variants.",
+     "phenotype_relevant": "yes - hearing impairment"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table S1, row 'Patient 20', column 'Clinical infomation' [sic]",
+    "Supplementary Table S1, row 'Patient 20', column 'Key clinical features in HPO terms'",
+    "Supplementary Table S1, row 'Patient 20', columns 'Age [years]' and 'Sex [F/M]'",
+    "Results, section 3.3.7 'Patient 20', paragraph 1",
+    "Table 2, row 20, column 'Key Clinical Features'"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "The paper gives HPO term NAMES ('Microcephaly - Mild', 'Language delayed', 'Autism spectrum disorder', 'Hearing impairment') in Supplementary Table S1 but never prints HPO IDs, so explicit_hpo_ids is empty",
+    "The GJB2 second diagnosis is hedged in the supplement ('probably accounts for the presence of autosomal recessive deafness, 1A'), and no ACMG/ACGS criteria, transcript, protein nomenclature or genomic coordinates are given for either GJB2 variant",
+    "The narrative clinical description in Supplementary Table S1 does not itself mention the hearing impairment (it appears only in the HPO-term column and in the Results/Table 2 feature list)"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "774703cced172f6d4a1e83a59d18d42989b950612e57b144cd6db1e6d637162e",
+    "char_length": 1275,
+    "parts": [
+     "suppl_zip:biomolecules-16-00399-s001.zip!biomolecules-4138034-supplementary.ods!content.xml",
+     "fulltext_block:90096ff4f6ef90a8",
+     "fulltext_block:a0028018f22a69ed"
+    ],
+    "part_checks": [
+     "d806e1135c61a151",
+     "666ab51b661c1334",
+     "dd1ae3ff4df81c87"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "A"
+     },
+     " ",
+     {
+      "w": "4"
+     },
+     "-",
+     [
+      0,
+      24134,
+      4
+     ],
+     "-",
+     [
+      0,
+      26765,
+      3
+     ],
+     " ",
+     [
+      0,
+      33728,
+      4
+     ],
+     " ",
+     [
+      0,
+      33732,
+      3
+     ],
+     " ",
+     [
+      0,
+      33735,
+      9
+     ],
+     " ",
+     [
+      0,
+      33744,
+      3
+     ],
+     " ",
+     [
+      0,
+      35031,
+      6
+     ],
+     " ",
+     [
+      0,
+      35037,
+      13
+     ],
+     " ",
+     [
+      0,
+      35050,
+      5
+     ],
+     " ",
+     [
+      0,
+      36113,
+      4
+     ],
+     " ",
+     [
+      0,
+      49873,
+      6
+     ],
+     " ",
+     [
+      0,
+      50168,
+      6
+     ],
+     " ",
+     [
+      0,
+      50174,
+      3
+     ],
+     " ",
+     [
+      0,
+      54528,
+      8
+     ],
+     " ",
+     [
+      0,
+      69345,
+      10
+     ],
+     ". ",
+     [
+      0,
+      70286,
+      3
+     ],
+     " ",
+     [
+      0,
+      70289,
+      3
+     ],
+     " ",
+     [
+      0,
+      70292,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      70298,
+      4
+     ],
+     " ",
+     [
+      0,
+      70302,
+      4
+     ],
+     " ",
+     [
+      0,
+      70306,
+      6
+     ],
+     " ",
+     [
+      0,
+      70312,
+      6
+     ],
+     " ",
+     [
+      0,
+      70318,
+      12
+     ],
+     ", ",
+     [
+      0,
+      70330,
+      3
+     ],
+     " ",
+     [
+      0,
+      70333,
+      6
+     ],
+     " ",
+     [
+      0,
+      70339,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      70348,
+      12
+     ],
+     ". ",
+     [
+      0,
+      70360,
+      13
+     ],
+     " ",
+     [
+      0,
+      70373,
+      10
+     ],
+     " ",
+     [
+      0,
+      70383,
+      4
+     ],
+     " ",
+     [
+      0,
+      70387,
+      6
+     ],
+     ", ",
+     [
+      0,
+      70393,
+      4
+     ],
+     " ",
+     [
+      0,
+      70397,
+      10
+     ],
+     " ",
+     [
+      0,
+      70407,
+      5
+     ],
+     " ",
+     [
+      0,
+      70412,
+      4
+     ],
+     " ",
+     [
+      0,
+      70416,
+      13
+     ],
+     ". ",
+     [
+      0,
+      70429,
+      3
+     ],
+     " ",
+     [
+      0,
+      70432,
+      3
+     ],
+     " ",
+     [
+      0,
+      70435,
+      4
+     ],
+     " ",
+     [
+      0,
+      70439,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      70450,
+      13
+     ],
+     " ",
+     [
+      0,
+      70463,
+      6
+     ],
+     " ",
+     [
+      0,
+      70469,
+      5
+     ],
+     " ",
+     {
+      "w": "18"
+     },
+     " ",
+     [
+      0,
+      70476,
+      6
+     ],
+     " ",
+     [
+      0,
+      70482,
+      3
+     ],
+     " ",
+     [
+      0,
+      70485,
+      8
+     ],
+     " ",
+     [
+      0,
+      70493,
+      17
+     ],
+     " ",
+     [
+      0,
+      70510,
+      7
+     ],
+     ". ",
+     [
+      0,
+      70517,
+      10
+     ],
+     " ",
+     [
+      0,
+      70527,
+      8
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      70537,
+      6
+     ],
+     ", ",
+     [
+      0,
+      70543,
+      3
+     ],
+     " ",
+     [
+      0,
+      70546,
+      3
+     ],
+     " ",
+     [
+      0,
+      70549,
+      12
+     ],
+     " ",
+     [
+      0,
+      70561,
+      4
+     ],
+     " ",
+     [
+      0,
+      70565,
+      6
+     ],
+     " ",
+     [
+      0,
+      70571,
+      5
+     ],
+     " ",
+     [
+      0,
+      70576,
+      3
+     ],
+     " ",
+     [
+      0,
+      70579,
+      8
+     ],
+     ". ",
+     [
+      0,
+      70587,
+      10
+     ],
+     " ",
+     [
+      0,
+      70597,
+      8
+     ],
+     " ",
+     [
+      0,
+      70605,
+      10
+     ],
+     " ",
+     [
+      0,
+      70615,
+      4
+     ],
+     " ",
+     [
+      0,
+      70619,
+      6
+     ],
+     " ",
+     [
+      0,
+      70625,
+      8
+     ],
+     " ",
+     [
+      0,
+      70633,
+      8
+     ],
+     " ",
+     [
+      0,
+      70641,
+      7
+     ],
+     " ",
+     [
+      0,
+      70648,
+      7
+     ],
+     " ",
+     [
+      0,
+      70655,
+      11
+     ],
+     ", ",
+     [
+      0,
+      70666,
+      8
+     ],
+     " ",
+     [
+      0,
+      70674,
+      4
+     ],
+     " ",
+     [
+      0,
+      70678,
+      7
+     ],
+     ", ",
+     [
+      0,
+      70685,
+      3
+     ],
+     " ",
+     [
+      0,
+      70688,
+      11
+     ],
+     " ",
+     [
+      0,
+      70699,
+      9
+     ],
+     ". ",
+     [
+      0,
+      70708,
+      3
+     ],
+     " ",
+     [
+      0,
+      70711,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      70722,
+      3
+     ],
+     " ",
+     [
+      0,
+      70725,
+      7
+     ],
+     ". ",
+     {
+      "w": "On"
+     },
+     " ",
+     [
+      0,
+      70734,
+      11
+     ],
+     ", ",
+     [
+      0,
+      70745,
+      3
+     ],
+     " ",
+     [
+      0,
+      70748,
+      3
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      70753,
+      10
+     ],
+     " ",
+     [
+      0,
+      70763,
+      8
+     ],
+     ", ",
+     [
+      0,
+      70771,
+      3
+     ],
+     " ",
+     [
+      0,
+      70774,
+      3
+     ],
+     " ",
+     [
+      0,
+      70777,
+      5
+     ],
+     ", ",
+     [
+      0,
+      70782,
+      3
+     ],
+     " ",
+     [
+      0,
+      70785,
+      3
+     ],
+     " ",
+     [
+      0,
+      70788,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      70799,
+      6
+     ],
+     ". ",
+     [
+      0,
+      70805,
+      5
+     ],
+     " ",
+     [
+      0,
+      70810,
+      3
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      0,
+      70817,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      70824,
+      3
+     ],
+     " ",
+     [
+      0,
+      70827,
+      5
+     ],
+     " ",
+     [
+      0,
+      70832,
+      10
+     ],
+     " ",
+     [
+      0,
+      70842,
+      11
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      70855,
+      3
+     ],
+     " ",
+     [
+      0,
+      70858,
+      8
+     ],
+     " ",
+     [
+      0,
+      70866,
+      5
+     ],
+     " ",
+     [
+      0,
+      70871,
+      10
+     ],
+     " ",
+     [
+      0,
+      70881,
+      3
+     ],
+     " ",
+     [
+      0,
+      70884,
+      4
+     ],
+     " ",
+     [
+      0,
+      70888,
+      5
+     ],
+     " ",
+     [
+      0,
+      70893,
+      6
+     ],
+     " ",
+     [
+      0,
+      70899,
+      11
+     ],
+     " ",
+     [
+      0,
+      70910,
+      3
+     ],
+     " ",
+     [
+      0,
+      70913,
+      3
+     ],
+     " ",
+     [
+      0,
+      70916,
+      4
+     ],
+     " ",
+     [
+      0,
+      70920,
+      6
+     ],
+     ". ",
+     [
+      0,
+      70926,
+      6
+     ],
+     " ",
+     [
+      0,
+      70932,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      70941,
+      12
+     ],
+     ", ",
+     [
+      0,
+      70953,
+      4
+     ],
+     " ",
+     [
+      0,
+      70957,
+      7
+     ],
+     " ",
+     [
+      0,
+      70964,
+      7
+     ],
+     " ",
+     [
+      0,
+      70971,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      70976,
+      5
+     ],
+     " ",
+     [
+      0,
+      70981,
+      7
+     ],
+     ". || ",
+     [
+      0,
+      60163,
+      12
+     ],
+     " - ",
+     [
+      0,
+      62413,
+      4
+     ],
+     ", ",
+     [
+      0,
+      69301,
+      8
+     ],
+     " ",
+     [
+      0,
+      69309,
+      7
+     ],
+     ", ",
+     [
+      0,
+      69316,
+      6
+     ],
+     " ",
+     [
+      0,
+      69322,
+      8
+     ],
+     " ",
+     [
+      0,
+      69330,
+      8
+     ],
+     ", ",
+     [
+      0,
+      69338,
+      7
+     ],
+     " ",
+     [
+      0,
+      69345,
+      10
+     ],
+     " || ",
+     {
+      "w": "4"
+     },
+     " | ",
+     {
+      "w": "F"
+     },
+     " || ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      1,
+      78,
+      4
+     ],
+     " ",
+     {
+      "w": "4"
+     },
+     "-",
+     [
+      1,
+      83,
+      4
+     ],
+     "-",
+     [
+      1,
+      87,
+      3
+     ],
+     " ",
+     [
+      1,
+      90,
+      4
+     ],
+     " ",
+     [
+      1,
+      94,
+      10
+     ],
+     " ",
+     [
+      1,
+      104,
+      4
+     ],
+     " ",
+     [
+      1,
+      108,
+      4
+     ],
+     " ",
+     [
+      1,
+      112,
+      12
+     ],
+     ", ",
+     [
+      1,
+      124,
+      8
+     ],
+     " ",
+     [
+      1,
+      132,
+      5
+     ],
+     ", ",
+     [
+      1,
+      137,
+      3
+     ],
+     ", ",
+     [
+      1,
+      140,
+      3
+     ],
+     " ",
+     [
+      1,
+      143,
+      7
+     ],
+     " ",
+     [
+      1,
+      150,
+      10
+     ],
+     ", ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      1,
+      162,
+      10
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "de"
+     },
+     " ",
+     [
+      1,
+      175,
+      4
+     ],
+     " ",
+     {
+      "w": "P"
+     },
+     " ",
+     [
+      1,
+      180,
+      10
+     ],
+     " ",
+     [
+      1,
+      190,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      200,
+      6
+     ],
+     ". || ",
+     [
+      2,
+      0,
+      4
+     ],
+     " ",
+     [
+      2,
+      4,
+      12
+     ],
+     "; ",
+     [
+      2,
+      16,
+      8
+     ],
+     " ",
+     [
+      2,
+      24,
+      5
+     ],
+     "; ",
+     [
+      2,
+      29,
+      3
+     ],
+     "; ",
+     [
+      2,
+      32,
+      7
+     ],
+     " ",
+     [
+      2,
+      39,
+      10
+     ],
+     "; ",
+     [
+      2,
+      49,
+      3
+     ],
+     ""
+    ],
+    "n_words": 184,
+    "n_literal_words": 28
+   }
+  }
+ ]
+}

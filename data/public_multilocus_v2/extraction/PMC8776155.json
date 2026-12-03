@@ -1,0 +1,9 @@
+{
+ "pmcid": "PMC8776155",
+ "title": "De Novo ACTG1 Variant Expands the Phenotype and Genotype of Partial Deafness and Baraitser–Winter Syndrome",
+ "doi": "10.3390/ijms23020692",
+ "license_as_stated": "© 2022 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).",
+ "verdict": "no_multilocus_patients",
+ "notes": "Single-patient report of a de novo ACTG1 missense variant c.542C > T (NM_001614.5), p.Ala181Val (NP_001605.1) causing Baraitser-Winter syndrome with sensorineural hearing loss, presented as a phenotypic/genotypic expansion of a SINGLE-gene disorder. The paper mentions dual molecular diagnosis only to EXCLUDE it: 'Additional microarray analysis uncover no further mutational basis for dual molecular diagnosis in our patient' (Abstract) and 'The patient's ES data revealed no additional pathogenic or likely pathogenic mutations to support dual molecular diagnoses for the patient's phenotype' (Results 2.3 Molecular Analyses). Array CGH was normal: 'Our patient shows a normal genomic copy number and genomic content.' The authors' argument is that the patient's combined deafness + B-WS features arise from ONE ACTG1 allele (and they further argue that ACTG1-related non-syndromic DFNA20/A26 deafness is itself an under-recognised manifestation of ACTG1-related B-WS) - i.e. one gene, one mechanism, which is explicitly not eligible under protocol criterion 1. No patient in this paper has two or more independent molecular diagnoses. Excluded; likely retrieved by a 'dual molecular diagnosis' keyword match on the exclusion sentence.",
+ "patients": []
+}

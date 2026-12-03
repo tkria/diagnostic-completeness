@@ -1,0 +1,588 @@
+{
+ "pmcid": "PMC11390182",
+ "title": "Intellectual Disability and Blended Phenotypes: Insights from a Centre in North India",
+ "doi": "10.1155/2024/6009569",
+ "license_as_stated": "Creative Commons Attribution License (CC BY 4.0)",
+ "verdict": "has_usable_patients",
+ "notes": "15-patient ID case series from a North India centre. Three patients have two variants in two genes (Cases 10, 14, 15). Only Case 10 has BOTH variants asserted pathogenic/likely pathogenic: 'The targeted NGS testing revealed two pathogenic variants associated with ID in ANKRD11 and EP300 genes (Table 1), confirming a blended phenotype.' Case 14 (KMT2A LP + AUTS2 VUS) and Case 15 (GABRA2 VUS + FLNA LP) each depend on a VUS for one locus -> excluded by criterion 2 (recorded, not extracted as includable). NB the article has a published Correction (PMC12755902) - see source_provenance.",
+ "patients": [
+  {
+   "patient_id_as_published": "10 (Case 10)",
+   "location": "Table 1 row 10; Results/Discussion narrative ('A two-year-old girl was brought to the outpatient clinic...'; 'Blended phenotype was observed in Case 10...')",
+   "diagnoses": [
+    {
+     "label_verbatim": "KBG syndrome",
+     "gene": "ANKRD11",
+     "variant": "NM_001256183.2: c.1388_1389del (p.Lys463Argfs*29)",
+     "zygosity_inheritance": "Heterozygous",
+     "pathogenicity_as_stated": "'Likely pathogenic' (Table 1: Likely pathogenic; narrative: 'A “Likely pathogenic” variant causing KBG syndrome'); also 'two pathogenic variants associated with ID in ANKRD11 and EP300 genes'",
+     "phenotype_relevant": "yes (coarse facies, thick eyebrows, hirsutism suggestive of KBG per authors)"
+    },
+    {
+     "label_verbatim": "Rubinstein-Taybi syndrome (RSTS)",
+     "gene": "EP300",
+     "variant": "NM_001429.4: c.4261dup (p.Tyr1421Leufs*22)",
+     "zygosity_inheritance": "Heterozygous (null variant)",
+     "pathogenicity_as_stated": "'Pathogenic' (Table 1); narrative: 'a novel pathogenic variant as per ACMG guidelines'",
+     "phenotype_relevant": "yes (microcephaly and short stature consistent with RSTS per authors)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Clinical features' column, row 10",
+    "Narrative case description in Results/Discussion"
+   ],
+   "eligibility_concerns": [
+    "Table 1 lists the patient as '2 year/F' with diagnosis label 'ID_Dual diagnosis'",
+    "ANKRD11 variant is Likely pathogenic (not Pathogenic); the narrative nonetheless calls both 'two pathogenic variants'"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "0650b6e16e1a3efe93fe3f45ac875386c513f4f57e19e98e93381d716931015e",
+    "char_length": 693,
+    "parts": [
+     "fulltext_block:5420fbe4fefb782a",
+     "fulltext_block:c2f1c1e2a629509a"
+    ],
+    "part_checks": [
+     "86c0515874a239f4",
+     "0913397e6ed9910b"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      13
+     ],
+     " ",
+     [
+      0,
+      13,
+      5
+     ],
+     ", ",
+     [
+      0,
+      18,
+      13
+     ],
+     ", ",
+     [
+      0,
+      31,
+      10
+     ],
+     " ",
+     [
+      0,
+      41,
+      6
+     ],
+     ", ",
+     [
+      0,
+      47,
+      12
+     ],
+     ", ",
+     [
+      0,
+      59,
+      5
+     ],
+     " ",
+     [
+      0,
+      64,
+      8
+     ],
+     ", ",
+     [
+      0,
+      72,
+      10
+     ],
+     " ",
+     [
+      0,
+      82,
+      5
+     ],
+     ", ",
+     [
+      0,
+      87,
+      9
+     ],
+     ", ",
+     [
+      0,
+      96,
+      12
+     ],
+     ", ",
+     [
+      0,
+      108,
+      4
+     ],
+     " ",
+     [
+      0,
+      112,
+      4
+     ],
+     " || ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      1,
+      1,
+      3
+     ],
+     "-",
+     [
+      1,
+      4,
+      4
+     ],
+     "-",
+     [
+      1,
+      8,
+      3
+     ],
+     " ",
+     [
+      1,
+      11,
+      4
+     ],
+     " ",
+     [
+      1,
+      15,
+      3
+     ],
+     " ",
+     [
+      1,
+      18,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      27,
+      3
+     ],
+     " ",
+     [
+      1,
+      30,
+      10
+     ],
+     " ",
+     [
+      1,
+      40,
+      6
+     ],
+     " ",
+     [
+      1,
+      46,
+      4
+     ],
+     " ",
+     [
+      1,
+      50,
+      6
+     ],
+     " ",
+     [
+      1,
+      56,
+      13
+     ],
+     " ",
+     [
+      1,
+      69,
+      5
+     ],
+     " ",
+     [
+      1,
+      74,
+      3
+     ],
+     " ",
+     [
+      1,
+      77,
+      13
+     ],
+     ". ",
+     [
+      1,
+      90,
+      5
+     ],
+     " ",
+     [
+      1,
+      95,
+      3
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      1,
+      100,
+      8
+     ],
+     " ",
+     [
+      1,
+      108,
+      6
+     ],
+     " ",
+     [
+      1,
+      114,
+      7
+     ],
+     " ",
+     [
+      1,
+      121,
+      3
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      1,
+      126,
+      13
+     ],
+     ". ",
+     [
+      1,
+      139,
+      11
+     ],
+     " ",
+     [
+      1,
+      150,
+      8
+     ],
+     " ",
+     [
+      1,
+      158,
+      5
+     ],
+     " ",
+     [
+      1,
+      163,
+      7
+     ],
+     ", ",
+     [
+      1,
+      170,
+      10
+     ],
+     " ",
+     [
+      1,
+      180,
+      6
+     ],
+     ", ",
+     [
+      1,
+      186,
+      12
+     ],
+     ", ",
+     [
+      1,
+      198,
+      6
+     ],
+     " ",
+     [
+      1,
+      204,
+      6
+     ],
+     ", ",
+     [
+      1,
+      210,
+      5
+     ],
+     " ",
+     [
+      1,
+      215,
+      8
+     ],
+     ", ",
+     [
+      1,
+      223,
+      10
+     ],
+     " ",
+     [
+      1,
+      233,
+      5
+     ],
+     ", ",
+     [
+      1,
+      238,
+      12
+     ],
+     ", ",
+     [
+      1,
+      250,
+      3
+     ],
+     " ",
+     [
+      1,
+      253,
+      11
+     ],
+     " ",
+     [
+      1,
+      264,
+      9
+     ],
+     ". ",
+     [
+      1,
+      273,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      279,
+      3
+     ],
+     " ",
+     [
+      1,
+      282,
+      8
+     ],
+     " ",
+     [
+      1,
+      290,
+      4
+     ],
+     " ",
+     [
+      1,
+      294,
+      12
+     ],
+     " ",
+     [
+      1,
+      306,
+      3
+     ],
+     " ",
+     [
+      1,
+      309,
+      5
+     ],
+     " ",
+     [
+      1,
+      314,
+      7
+     ],
+     " ",
+     [
+      1,
+      321,
+      4
+     ],
+     " ",
+     [
+      1,
+      325,
+      10
+     ],
+     " ",
+     [
+      1,
+      335,
+      4
+     ],
+     " ",
+     [
+      1,
+      339,
+      10
+     ],
+     "-",
+     [
+      1,
+      349,
+      5
+     ],
+     " ",
+     [
+      1,
+      354,
+      8
+     ],
+     " (",
+     [
+      1,
+      362,
+      4
+     ],
+     ") ",
+     [
+      1,
+      366,
+      7
+     ],
+     " ",
+     [
+      1,
+      373,
+      6
+     ],
+     " ",
+     [
+      1,
+      379,
+      6
+     ],
+     ", ",
+     [
+      1,
+      385,
+      5
+     ],
+     " ",
+     [
+      1,
+      390,
+      8
+     ],
+     ", ",
+     [
+      1,
+      398,
+      3
+     ],
+     " ",
+     [
+      1,
+      401,
+      9
+     ],
+     " ",
+     [
+      1,
+      410,
+      4
+     ],
+     " ",
+     [
+      1,
+      414,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      426,
+      8
+     ],
+     " ",
+     [
+      1,
+      434,
+      15
+     ],
+     " ",
+     [
+      1,
+      449,
+      4
+     ],
+     " ",
+     [
+      1,
+      453,
+      3
+     ],
+     " ",
+     [
+      1,
+      456,
+      8
+     ],
+     "."
+    ],
+    "n_words": 88,
+    "n_literal_words": 6
+   }
+  }
+ ],
+ "excluded_within_source": [
+  {
+   "patient_id_as_published": "14",
+   "reason": "second locus AUTS2 p.His535_Thr542del classified VUS (KMT2A likely pathogenic) - suspected but unconfirmed second diagnosis"
+  },
+  {
+   "patient_id_as_published": "15",
+   "reason": "GABRA2 p.Gly152Glu classified VUS; only FLNA likely pathogenic - unconfirmed second diagnosis"
+  },
+  {
+   "patient_id_as_published": "8",
+   "reason": "PURA pathogenic plus HERC2 compound heterozygous missense variants mentioned in narrative but not asserted as a second diagnosis / not in Table 1 as a diagnosis"
+  }
+ ]
+}

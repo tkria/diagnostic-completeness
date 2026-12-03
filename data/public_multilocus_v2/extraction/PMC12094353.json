@@ -1,0 +1,2046 @@
+{
+ "pmcid": "PMC12094353",
+ "title": "Blended Phenotypes From a SERPINA 11 Pathogenic Variant Over Underlying Immune Fetal Hydrops: A Rare Case Report and Literature Review",
+ "doi": "10.1097/FM9.0000000000000250",
+ "license_as_stated": "Copyright © 2024 The Chinese Medical Association, published by Wolters Kluwer Health, Inc. This is an open-access article distributed under the terms of the Creative Commons Attribution-Non Commercial-No Derivatives License 4.0 (CCBY-NC-ND), where it is permissible to download and share the work provided it is properly cited. The work cannot be changed in any way or used commercially without permission from the journal.",
+ "verdict": "second_dx_not_confirmed",
+ "notes": "Single affected fetus (of a 33-year-old G5P2 woman in a third-degree consanguineous marriage) with fetal hydrops. The 'blended phenotype' the authors describe is genetic PLUS a NON-GENETIC immune cause (Rhesus alloimmunization), which fails the protocol requirement that both conditions be genetic diseases: 'this case is notable for presenting a rare instance where a blended phenotype is exacerbated by an underlying nongenetic immune cause, namely, Rhesus isoimmunization.' Considering only the two GENETIC loci: (1) SERPINA11 c.436C > T (p.Arg146 > Ter) homozygous is classified 'Pathogenic' in Table 1 and 'This novel variant is classified as pathogenic according to current American College of Medical Genetics guidelines', BUT the gene has 'No OMIM entry' (Table 1) and is described only as one that 'has recently been recognized as a candidate gene for nonimmune hydrops fetalis' — i.e. a candidate gene, excluded by protocol criterion 1. (2) PIEZO1 compound heterozygous c.2132 T > A (p.Met711Lys) and c.5691_6705del (p.glu1898_Glu1902del) are BOTH classified 'Uncertain significance' in Table 1 and in the text: 'Both variants are classified as variants of unknown significance due to either insufficient or conflicting evidence.' Neither genetic locus is a confirmed pathogenic/likely-pathogenic diagnosis in the protocol sense (one candidate gene, one VUS pair), so the paper is recorded but not counted as a usable dual-diagnosis patient.",
+ "patients": [
+  {
+   "patient_id_as_published": "the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",
+   "location": "Section 'Case presentation' (paragraphs 1-8); Table 1 'Rapid exome sequencing of the fetus.'; Figure 2 and Figure 3 captions; Discussion",
+   "diagnoses": [
+    {
+     "label_verbatim": "nonimmune hydrops fetalis (SERPINA11 has 'No OMIM entry'; described as 'a candidate gene for nonimmune hydrops fetalis')",
+     "gene": "SERPINA11 (transcript ENST00000334708.4), Exon 2",
+     "variant": "c.436C > T(p.Arg146 > Ter) — printed thus in Table 1; the Discussion prints it as 'exon 2, c.436C > T, p.Arg146Ter, homozygous nonsense'",
+     "zygosity_inheritance": "Homozygous; Table 1 Inheritance column: '—' (Not applicable). 'Sanger sequencing confirmed that the parents were heterozygous carriers of the SERPINA11 variant as well as the PIEZO1 variant (Table 1).' Third-degree consanguineous marriage.",
+     "pathogenicity_as_stated": "Table 1 Classification column: 'Pathogenic'. Discussion: 'The SERPINA11 nonsense variant results in a premature truncation of the protein at codon 146 in the 422-amino-acid chain. This novel variant is classified as pathogenic according to current American College of Medical Genetics guidelines.3' Abstract: 'Exome sequencing of fetal DNA revealed the fetus was homozygous for a pathogenic variant in the SERPINA11 gene'. BUT gene-disease validity is only candidate-level: Table 1 Disease(OMIM) column reads 'No OMIM entry', and the Discussion says SERPINA11 'has recently been recognized as a candidate gene for nonimmune hydrops fetalis2'; also 'Further research is needed to provide a clearer understanding of the SERPINA11 protein's function and its potential impact when coexisting with PIEZO1 variants.'",
+     "phenotype_relevant": "asserted in general terms only: 'Rapid exome sequencing of the fetal blood sample identified variants in two distinct disease-causing genes associated with nonimmune hydrops fetalis (Table 1)'; the SERPINA11 comparison case cited is 'a SERPINA11 phenotype associated with a homozygous missense variant'"
+    },
+    {
+     "label_verbatim": "Lymphatic malformation 6(OMIM#16843) [Table 1]; 'lymphatic malformation 6 (OMIM #616843)' [Discussion]",
+     "gene": "PIEZO1 (transcript ENST00000301015.14), Exon 16 and Exon 40",
+     "variant": "Exon 16: c.2132 T > A(p.Met711Lys); Exon 40: c.5691_6705del(p.glu1898_Glu1902del) — both as printed in Table 1. The Discussion prints these inconsistently as 'exon 16, c.436C > T, p.Met711Lys, exon 40, c.5691_5705del, p.Glu1898_Glu1902del' (the exon 16 cDNA is erroneously repeated from SERPINA11 and the exon 40 deletion end coordinate differs from Table 1).",
+     "zygosity_inheritance": "Compound heterozygous (Table 1, both rows); Inheritance column 'Autosomal recessive'. 'Segregation analysis confirmed that both parents were heterozygous carriers of the aforementioned variants in transconfiguration.'",
+     "pathogenicity_as_stated": "NOT pathogenic — Table 1 Classification column reads 'Uncertain significance' for BOTH PIEZO1 variants. Discussion: 'The PIEZO1 exon 16 and exon 40 variants have minor allele frequencies of 0.02% and 0.0056%, respectively, in the 1000 Genomes database. Both variants are classified as variants of unknown significance due to either insufficient or conflicting evidence.' The Abstract nonetheless claims 'compound heterozygous for a pathogenic variant in the PIEZO1 gene' and 'the combination of pathogenic variants in SERPINA11 and PIEZO1 genes has not been described in cases of fetal hydrops before'; the Discussion likewise says 'the presence of pathogenic variants in the PIEZO1 and SERPINA 11 genes' — these statements CONTRADICT the paper's own Table 1 classification.",
+     "phenotype_relevant": "indirect/family-based only: 'However, the couple's second male child was affected by bilateral lower limb lymphedema in early infancy, a phenotype consistent with PIEZO1 lymphatic malformation type 6 (OMIM#616843).' — that phenotype is in a previous SIBLING, not in this fetus. For this fetus the authors note fetal chylothorax and axillary/nuchal lymphatic masses."
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Case presentation, paragraph 3 (21-week morphology scan and detailed ultrasound)",
+    "Case presentation, paragraph 5 (cord blood, IUT, subsequent scans)",
+    "Case presentation, paragraph 6 (thoracocentesis/chylothorax, thoracoamniotic shunt)",
+    "Case presentation, paragraph 8 (intrauterine fetal demise, autopsy)",
+    "Discussion, paragraph on fetal autopsy findings",
+    "Figure 3 caption"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "PIEZO1 c.2132 T > A (p.Met711Lys) and c.5691_6705del (p.glu1898_Glu1902del) are BOTH classified 'Uncertain significance' in Table 1 — 'Both variants are classified as variants of unknown significance due to either insufficient or conflicting evidence.' This is the paper's own classification and it excludes PIEZO1 as a confirmed second diagnosis.",
+    "The Abstract and parts of the Discussion contradict Table 1 by calling the PIEZO1 findings 'pathogenic variants' ('compound heterozygous for a pathogenic variant in the PIEZO1 gene'; 'the presence of pathogenic variants in the PIEZO1 and SERPINA 11 genes'). The tabulated ACMG classification is the more specific statement and reads VUS.",
+    "SERPINA11 has 'No OMIM entry' (Table 1) and is described as a gene that 'has recently been recognized as a candidate gene for nonimmune hydrops fetalis' — a candidate gene, explicitly excluded by protocol criterion 1, even though the variant itself is classified Pathogenic.",
+    "The 'blended phenotype' the authors emphasise combines a genetic cause with a NON-GENETIC acquired/immune cause (Rhesus alloimmunization: 'These findings led to a diagnosis of immune hydrops secondary to Rhesus isoimmunization'), which does not satisfy the two-genetic-diseases requirement.",
+    "The PIEZO1-consistent lymphedema phenotype is documented in a previous SIBLING ('the couple's second male child was affected by bilateral lower limb lymphedema in early infancy'), not directly in this fetus.",
+    "SERPINA11 and PIEZO1 both map to overlapping hydrops/lymphatic phenotypes, and the authors state 'there are no prior case reports documenting an overlap between PIEZO1 and SERPINA11 phenotypes, making it challenging to determine the exact consequences of a blended phenotype involving variants in both genes.'",
+    "Variant nomenclature is internally inconsistent: Table 1 exon 40 deletion is 'c.5691_6705del' while the Discussion prints 'c.5691_5705del'; the Discussion also mis-prints the PIEZO1 exon 16 cDNA as 'c.436C > T' (the SERPINA11 change) instead of Table 1's 'c.2132 T > A'. Protein notation 'p.Arg146 > Ter' and 'p.glu1898_Glu1902del' are non-standard as printed.",
+    "OMIM number for lymphatic malformation 6 is printed inconsistently: 'OMIM#16843' in Table 1 vs 'OMIM #616843' in the Discussion.",
+    "The fetus died in utero at 26+5 weeks; the phenotype is prenatal/autopsy only, with no postnatal evaluation."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "c1018772812a13be1b3ee53c1f9b686dd782a299f4b2566c2add967ee6feba87",
+    "char_length": 2402,
+    "parts": [
+     "fulltext_block:9871422d3f36a5ef",
+     "fulltext_block:493d76f582e15057",
+     "fulltext_block:7204e2fe8a527c45",
+     "fulltext_block:a404e1a65bba3e8e",
+     "fulltext_block:c516644301618578",
+     "fulltext_block:fec4e65714282eb0"
+    ],
+    "part_checks": [
+     "7bf6759e10ce8143",
+     "cc36430f88d386ff",
+     "da669fba5b70a58a",
+     "44b716f409383485",
+     "f7d12f417b2c51d5",
+     "0a74dc2fd695af63"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      0,
+      365,
+      10
+     ],
+     " ",
+     [
+      0,
+      375,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "21"
+     },
+     " ",
+     [
+      0,
+      383,
+      5
+     ],
+     " ",
+     [
+      0,
+      388,
+      8
+     ],
+     " ",
+     [
+      0,
+      396,
+      5
+     ],
+     " ",
+     [
+      0,
+      401,
+      7
+     ],
+     ", ",
+     [
+      0,
+      408,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      418,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      428,
+      3
+     ],
+     " ",
+     [
+      0,
+      431,
+      6
+     ],
+     ". ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      0,
+      438,
+      8
+     ],
+     " ",
+     [
+      0,
+      446,
+      10
+     ],
+     " ",
+     [
+      0,
+      456,
+      10
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      468,
+      3
+     ],
+     " ",
+     [
+      0,
+      471,
+      8
+     ],
+     " ",
+     [
+      0,
+      479,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      489,
+      6
+     ],
+     " ",
+     [
+      0,
+      495,
+      4
+     ],
+     " ",
+     [
+      0,
+      499,
+      12
+     ],
+     " ",
+     [
+      0,
+      511,
+      9
+     ],
+     " ",
+     [
+      0,
+      520,
+      4
+     ],
+     " ",
+     [
+      0,
+      524,
+      5
+     ],
+     " ",
+     [
+      0,
+      529,
+      8
+     ],
+     " ",
+     [
+      0,
+      537,
+      10
+     ],
+     " ",
+     [
+      0,
+      547,
+      4
+     ],
+     " ",
+     [
+      0,
+      551,
+      3
+     ],
+     " ",
+     [
+      0,
+      554,
+      11
+     ],
+     " ",
+     [
+      0,
+      565,
+      3
+     ],
+     ". ",
+     [
+      0,
+      568,
+      3
+     ],
+     " ",
+     [
+      0,
+      571,
+      5
+     ],
+     " ",
+     [
+      0,
+      576,
+      9
+     ],
+     " ",
+     [
+      0,
+      585,
+      4
+     ],
+     " ",
+     [
+      0,
+      589,
+      5
+     ],
+     "-",
+     [
+      0,
+      594,
+      5
+     ],
+     " ",
+     [
+      0,
+      599,
+      7
+     ],
+     " ",
+     [
+      0,
+      606,
+      8
+     ],
+     ", ",
+     [
+      0,
+      614,
+      7
+     ],
+     " ",
+     [
+      0,
+      621,
+      7
+     ],
+     ", ",
+     [
+      0,
+      628,
+      3
+     ],
+     " ",
+     {
+      "w": "7"
+     },
+     " ",
+     {
+      "w": "mm"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      636,
+      12
+     ],
+     " ",
+     [
+      0,
+      648,
+      5
+     ],
+     " (",
+     [
+      0,
+      653,
+      4
+     ],
+     ". ",
+     {
+      "w": "2A"
+     },
+     ", ",
+     {
+      "w": "B"
+     },
+     "). ",
+     [
+      0,
+      659,
+      5
+     ],
+     " ",
+     [
+      0,
+      664,
+      4
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      670,
+      5
+     ],
+     " ",
+     [
+      0,
+      675,
+      10
+     ],
+     " ",
+     [
+      0,
+      685,
+      9
+     ],
+     ", ",
+     [
+      0,
+      694,
+      3
+     ],
+     " ",
+     [
+      0,
+      697,
+      3
+     ],
+     " ",
+     [
+      0,
+      700,
+      5
+     ],
+     " ",
+     [
+      0,
+      705,
+      6
+     ],
+     " ",
+     [
+      0,
+      711,
+      8
+     ],
+     " ",
+     [
+      0,
+      719,
+      6
+     ],
+     " ",
+     [
+      0,
+      725,
+      4
+     ],
+     " ",
+     [
+      0,
+      729,
+      8
+     ],
+     " ",
+     [
+      0,
+      737,
+      8
+     ],
+     " (",
+     [
+      0,
+      745,
+      3
+     ],
+     " ",
+     [
+      0,
+      748,
+      3
+     ],
+     ") ",
+     [
+      0,
+      751,
+      3
+     ],
+     " ",
+     [
+      0,
+      754,
+      6
+     ],
+     " ",
+     [
+      0,
+      760,
+      6
+     ],
+     " ",
+     [
+      0,
+      766,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "18"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     "/",
+     {
+      "w": "s"
+     },
+     " (<",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      0,
+      781,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      792,
+      3
+     ],
+     " ",
+     [
+      0,
+      795,
+      6
+     ],
+     " (",
+     [
+      0,
+      801,
+      3
+     ],
+     ")). || ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      1,
+      1,
+      4
+     ],
+     " ",
+     [
+      1,
+      5,
+      5
+     ],
+     " ",
+     [
+      1,
+      10,
+      6
+     ],
+     " ",
+     [
+      1,
+      16,
+      4
+     ],
+     " ",
+     [
+      1,
+      20,
+      3
+     ],
+     " ",
+     [
+      1,
+      23,
+      5
+     ],
+     " ",
+     [
+      1,
+      28,
+      8
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     {
+      "w": "O"
+     },
+     "-",
+     [
+      1,
+      39,
+      8
+     ],
+     " ",
+     [
+      1,
+      47,
+      5
+     ],
+     " ",
+     [
+      1,
+      52,
+      5
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      58,
+      8
+     ],
+     " ",
+     [
+      1,
+      66,
+      6
+     ],
+     " ",
+     [
+      1,
+      72,
+      6
+     ],
+     " ",
+     [
+      1,
+      78,
+      4
+     ],
+     " (",
+     {
+      "w": "4"
+     },
+     "+), ",
+     [
+      1,
+      83,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      87,
+      10
+     ],
+     " ",
+     [
+      1,
+      97,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     {
+      "w": "g"
+     },
+     "/",
+     {
+      "w": "dL"
+     },
+     ", ",
+     [
+      1,
+      109,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      121,
+      6
+     ],
+     ". ",
+     [
+      1,
+      127,
+      3
+     ],
+     " ",
+     [
+      1,
+      130,
+      5
+     ],
+     " ",
+     [
+      1,
+      135,
+      9
+     ],
+     " ",
+     [
+      1,
+      144,
+      3
+     ],
+     " ",
+     [
+      1,
+      147,
+      6
+     ],
+     ", ",
+     [
+      1,
+      153,
+      3
+     ],
+     " ",
+     [
+      1,
+      156,
+      5
+     ],
+     " ",
+     [
+      1,
+      161,
+      3
+     ],
+     " ",
+     [
+      1,
+      164,
+      3
+     ],
+     " ",
+     [
+      1,
+      167,
+      4
+     ],
+     " ",
+     [
+      1,
+      171,
+      3
+     ],
+     " ",
+     [
+      1,
+      174,
+      5
+     ],
+     " ",
+     [
+      1,
+      179,
+      10
+     ],
+     ". ",
+     {
+      "w": "An"
+     },
+     " ",
+     [
+      1,
+      191,
+      12
+     ],
+     " ",
+     [
+      1,
+      203,
+      11
+     ],
+     " (",
+     [
+      1,
+      214,
+      3
+     ],
+     ") ",
+     [
+      1,
+      217,
+      4
+     ],
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "mL"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      227,
+      5
+     ],
+     " ",
+     {
+      "w": "O"
+     },
+     "-",
+     [
+      1,
+      233,
+      8
+     ],
+     " ",
+     [
+      1,
+      241,
+      3
+     ],
+     " ",
+     [
+      1,
+      244,
+      5
+     ],
+     " ",
+     [
+      1,
+      249,
+      3
+     ],
+     " ",
+     [
+      1,
+      252,
+      9
+     ],
+     ", ",
+     [
+      1,
+      261,
+      7
+     ],
+     " ",
+     [
+      1,
+      268,
+      3
+     ],
+     " ",
+     [
+      1,
+      271,
+      15
+     ],
+     " ",
+     [
+      1,
+      286,
+      10
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "17"
+     },
+     " ",
+     {
+      "w": "g"
+     },
+     "/",
+     {
+      "w": "dL"
+     },
+     ". ",
+     [
+      1,
+      303,
+      4
+     ],
+     " ",
+     [
+      1,
+      307,
+      12
+     ],
+     " ",
+     [
+      1,
+      319,
+      3
+     ],
+     " ",
+     [
+      1,
+      322,
+      8
+     ],
+     " ",
+     [
+      1,
+      330,
+      5
+     ],
+     " ",
+     {
+      "w": "48"
+     },
+     " ",
+     [
+      1,
+      337,
+      5
+     ],
+     ". ",
+     [
+      1,
+      342,
+      7
+     ],
+     ", ",
+     [
+      1,
+      349,
+      10
+     ],
+     " ",
+     [
+      1,
+      359,
+      5
+     ],
+     " ",
+     [
+      1,
+      364,
+      6
+     ],
+     " ",
+     [
+      1,
+      370,
+      9
+     ],
+     " ",
+     [
+      1,
+      379,
+      12
+     ],
+     " ",
+     [
+      1,
+      391,
+      5
+     ],
+     ", ",
+     [
+      1,
+      396,
+      9
+     ],
+     " ",
+     [
+      1,
+      405,
+      11
+     ],
+     ", ",
+     [
+      1,
+      416,
+      3
+     ],
+     " ",
+     [
+      1,
+      419,
+      3
+     ],
+     " ",
+     [
+      1,
+      422,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      435,
+      8
+     ],
+     " ",
+     [
+      1,
+      443,
+      3
+     ],
+     " ",
+     [
+      1,
+      446,
+      6
+     ],
+     " ",
+     [
+      1,
+      452,
+      6
+     ],
+     " (",
+     [
+      1,
+      458,
+      4
+     ],
+     ". ",
+     {
+      "w": "2C"
+     },
+     ", ",
+     {
+      "w": "D"
+     },
+     "), ",
+     [
+      1,
+      464,
+      7
+     ],
+     " ",
+     [
+      1,
+      471,
+      3
+     ],
+     " ",
+     [
+      1,
+      474,
+      5
+     ],
+     " ",
+     [
+      1,
+      479,
+      3
+     ],
+     " ",
+     [
+      1,
+      482,
+      3
+     ],
+     " ",
+     [
+      1,
+      485,
+      8
+     ],
+     " ",
+     [
+      1,
+      493,
+      6
+     ],
+     ". || ",
+     [
+      2,
+      0,
+      5
+     ],
+     " ",
+     [
+      2,
+      5,
+      3
+     ],
+     " ",
+     [
+      2,
+      8,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      14,
+      11
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      27,
+      5
+     ],
+     " ",
+     [
+      2,
+      32,
+      7
+     ],
+     " ",
+     [
+      2,
+      39,
+      9
+     ],
+     " ",
+     [
+      2,
+      48,
+      3
+     ],
+     ", ",
+     [
+      2,
+      51,
+      11
+     ],
+     " ",
+     [
+      2,
+      62,
+      9
+     ],
+     " ",
+     [
+      2,
+      71,
+      4
+     ],
+     " ",
+     [
+      2,
+      75,
+      10
+     ],
+     ". ",
+     [
+      2,
+      85,
+      5
+     ],
+     " ",
+     [
+      2,
+      90,
+      15
+     ],
+     " ",
+     [
+      2,
+      105,
+      8
+     ],
+     " ",
+     [
+      2,
+      113,
+      15
+     ],
+     " ",
+     [
+      2,
+      128,
+      10
+     ],
+     " ",
+     [
+      2,
+      138,
+      4
+     ],
+     " ",
+     [
+      2,
+      142,
+      11
+     ],
+     ", ",
+     [
+      2,
+      153,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      163,
+      5
+     ],
+     " ",
+     [
+      2,
+      168,
+      9
+     ],
+     " ",
+     [
+      2,
+      177,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "350"
+     },
+     "/μ",
+     {
+      "w": "L"
+     },
+     " ",
+     [
+      2,
+      188,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      193,
+      11
+     ],
+     " ",
+     [
+      2,
+      204,
+      10
+     ],
+     " ",
+     [
+      2,
+      214,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "94"
+     },
+     "%. ",
+     {
+      "w": "To"
+     },
+     " ",
+     [
+      2,
+      225,
+      7
+     ],
+     " ",
+     [
+      2,
+      232,
+      3
+     ],
+     " ",
+     [
+      2,
+      235,
+      11
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      247,
+      15
+     ],
+     " ",
+     [
+      2,
+      262,
+      5
+     ],
+     " ",
+     [
+      2,
+      267,
+      3
+     ],
+     " ",
+     [
+      2,
+      270,
+      6
+     ],
+     ", ",
+     [
+      2,
+      276,
+      3
+     ],
+     " ",
+     [
+      2,
+      279,
+      3
+     ],
+     " ",
+     [
+      2,
+      282,
+      9
+     ],
+     " ",
+     [
+      2,
+      291,
+      3
+     ],
+     " ",
+     [
+      2,
+      294,
+      11
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      2,
+      307,
+      5
+     ],
+     " ",
+     [
+      2,
+      312,
+      9
+     ],
+     ". || ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "26"
+     },
+     "+",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      3,
+      5,
+      5
+     ],
+     ", ",
+     [
+      3,
+      10,
+      3
+     ],
+     " ",
+     [
+      3,
+      13,
+      7
+     ],
+     " ",
+     [
+      3,
+      20,
+      9
+     ],
+     " ",
+     [
+      3,
+      29,
+      4
+     ],
+     " ",
+     [
+      3,
+      33,
+      12
+     ],
+     " ",
+     [
+      3,
+      45,
+      5
+     ],
+     " ",
+     [
+      3,
+      50,
+      6
+     ],
+     " ",
+     [
+      3,
+      56,
+      3
+     ],
+     " ",
+     [
+      3,
+      59,
+      12
+     ],
+     " ",
+     [
+      3,
+      71,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      3,
+      81,
+      9
+     ],
+     " ",
+     [
+      3,
+      90,
+      9
+     ],
+     " ",
+     [
+      3,
+      99,
+      4
+     ],
+     " ",
+     [
+      3,
+      103,
+      6
+     ],
+     " ",
+     [
+      3,
+      109,
+      8
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     ". ",
+     {
+      "w": "An"
+     },
+     " ",
+     [
+      3,
+      123,
+      7
+     ],
+     " ",
+     [
+      3,
+      130,
+      8
+     ],
+     " ",
+     [
+      3,
+      138,
+      5
+     ],
+     " ",
+     [
+      3,
+      143,
+      8
+     ],
+     " ",
+     [
+      3,
+      151,
+      10
+     ],
+     " ",
+     [
+      3,
+      161,
+      4
+     ],
+     " ",
+     [
+      3,
+      165,
+      7
+     ],
+     " ",
+     [
+      3,
+      172,
+      3
+     ],
+     " ",
+     [
+      3,
+      175,
+      14
+     ],
+     " ",
+     [
+      3,
+      189,
+      13
+     ],
+     " (",
+     [
+      3,
+      202,
+      4
+     ],
+     ". ",
+     {
+      "w": "3A"
+     },
+     ", ",
+     {
+      "w": "B"
+     },
+     "). || ",
+     [
+      4,
+      0,
+      5
+     ],
+     " ",
+     [
+      4,
+      5,
+      7
+     ],
+     " ",
+     [
+      4,
+      12,
+      8
+     ],
+     " ",
+     [
+      4,
+      20,
+      12
+     ],
+     " ",
+     [
+      4,
+      32,
+      3
+     ],
+     " ",
+     [
+      4,
+      35,
+      10
+     ],
+     " ",
+     [
+      4,
+      45,
+      7
+     ],
+     ", ",
+     [
+      4,
+      52,
+      9
+     ],
+     " ",
+     [
+      4,
+      61,
+      12
+     ],
+     " ",
+     [
+      4,
+      73,
+      12
+     ],
+     " ",
+     [
+      4,
+      85,
+      8
+     ],
+     " ",
+     [
+      4,
+      93,
+      3
+     ],
+     " ",
+     [
+      4,
+      96,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      103,
+      3
+     ],
+     " ",
+     [
+      4,
+      106,
+      6
+     ],
+     " ",
+     [
+      4,
+      112,
+      7
+     ],
+     " ",
+     [
+      4,
+      119,
+      3
+     ],
+     " ",
+     [
+      4,
+      122,
+      11
+     ],
+     ". ",
+     [
+      4,
+      133,
+      5
+     ],
+     " ",
+     [
+      4,
+      138,
+      3
+     ],
+     " ",
+     [
+      4,
+      141,
+      4
+     ],
+     " ",
+     [
+      4,
+      145,
+      8
+     ],
+     " ",
+     [
+      4,
+      153,
+      11
+     ],
+     ", ",
+     [
+      4,
+      164,
+      9
+     ],
+     " ",
+     [
+      4,
+      173,
+      9
+     ],
+     " ",
+     [
+      4,
+      182,
+      7
+     ],
+     " ",
+     [
+      4,
+      189,
+      8
+     ],
+     " ",
+     [
+      4,
+      197,
+      3
+     ],
+     " ",
+     [
+      4,
+      200,
+      7
+     ],
+     ". ",
+     [
+      4,
+      207,
+      17
+     ],
+     " ",
+     [
+      4,
+      224,
+      11
+     ],
+     " ",
+     [
+      4,
+      235,
+      9
+     ],
+     " ",
+     [
+      4,
+      244,
+      14
+     ],
+     " ",
+     [
+      4,
+      258,
+      13
+     ],
+     " ",
+     [
+      4,
+      271,
+      10
+     ],
+     " ",
+     [
+      4,
+      281,
+      4
+     ],
+     " ",
+     [
+      4,
+      285,
+      5
+     ],
+     " ",
+     [
+      4,
+      290,
+      6
+     ],
+     ", ",
+     [
+      4,
+      296,
+      8
+     ],
+     " ",
+     [
+      4,
+      304,
+      4
+     ],
+     " ",
+     [
+      4,
+      308,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      318,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      329,
+      10
+     ],
+     " ",
+     [
+      4,
+      339,
+      8
+     ],
+     " ",
+     [
+      4,
+      347,
+      6
+     ],
+     "-",
+     [
+      4,
+      353,
+      7
+     ],
+     " ",
+     [
+      4,
+      360,
+      7
+     ],
+     " ",
+     [
+      4,
+      367,
+      7
+     ],
+     " ",
+     [
+      4,
+      374,
+      5
+     ],
+     ".",
+     {
+      "w": "5"
+     },
+     " || ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      5,
+      1,
+      7
+     ],
+     " ",
+     [
+      5,
+      8,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      5,
+      15,
+      3
+     ],
+     " ",
+     [
+      5,
+      18,
+      9
+     ],
+     " ",
+     [
+      5,
+      27,
+      5
+     ],
+     " ",
+     [
+      5,
+      32,
+      4
+     ],
+     " ",
+     [
+      5,
+      36,
+      8
+     ],
+     " ",
+     [
+      5,
+      44,
+      3
+     ],
+     " ",
+     [
+      5,
+      47,
+      6
+     ],
+     " ",
+     [
+      5,
+      53,
+      6
+     ],
+     ". ",
+     {
+      "w": "B"
+     },
+     " ",
+     [
+      5,
+      60,
+      3
+     ],
+     " ",
+     [
+      5,
+      63,
+      9
+     ],
+     " ",
+     [
+      5,
+      72,
+      9
+     ],
+     " ",
+     [
+      5,
+      81,
+      3
+     ],
+     " ",
+     [
+      5,
+      84,
+      8
+     ],
+     " ",
+     [
+      5,
+      92,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      5,
+      102,
+      3
+     ],
+     " ",
+     [
+      5,
+      105,
+      9
+     ],
+     " ",
+     [
+      5,
+      114,
+      5
+     ],
+     "."
+    ],
+    "n_words": 353,
+    "n_literal_words": 75
+   }
+  }
+ ]
+}

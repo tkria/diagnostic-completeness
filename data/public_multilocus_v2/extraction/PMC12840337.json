@@ -1,0 +1,1625 @@
+{
+ "pmcid": "PMC12840337",
+ "title": "Dual Genetic Diagnosis of Prader–Willi Syndrome and TMC1-Related Severe Congenital Hearing Loss: Diagnostic Challenges and Cochlear Implant Outcomes",
+ "doi": "10.3390/diagnostics16020300",
+ "license_as_stated": "© 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license.",
+ "verdict": "has_usable_patients",
+ "notes": "Case report of a single male infant with two independent molecular diagnoses asserted by the authors as 'a genuine dual genetic diagnosis with a well-demonstrated molecular basis': Prader–Willi syndrome due to a paternal 15q11.2–q13 deletion (Table 1: Pathogenic) and autosomal recessive DFNB7/11 congenital SNHL due to compound heterozygous TMC1 variants in trans (Pathogenic + Likely pathogenic). Two additional heterozygous VUS (SERPINB6 c.983C>T p.(Thr328Met); EPS8L2 c.616G>T p.(Ala206Ser)) were explicitly insufficient for pathogenicity and NOT counted as diagnoses. CNV/imprinting deletion plus a distinct gene qualifies as two independent loci/mechanisms.",
+ "patients": [
+  {
+   "patient_id_as_published": "proband",
+   "location": "Section 2 Case Presentation (2.1 Clinical Overview, 2.2 Audiological Assessment, 2.3 Imaging, 2.4 Genetic Analysis, 2.7 Additional Clinical Notes); Table 1",
+   "diagnoses": [
+    {
+     "label_verbatim": "PWS due to paternal deletion of the 15q11.2–q13 region",
+     "gene": "15q11.2–q13 region (loss of paternally expressed genes)",
+     "variant": "Table 1: Gene/Region '15q11.2–q13', Variant 'Loss of paternally expressed genes (deletion)'",
+     "zygosity_inheritance": "Heterozygous (Table 1); de novo/inheritance not otherwise stated",
+     "pathogenicity_as_stated": "Table 1 Pathogenicity: 'Pathogenic'; Notes: 'Consistent with molecular diagnosis of Prader–Willi syndrome'; text: 'Genetic testing shortly after birth confirmed PWS due to paternal deletion of the 15q11.2–q13 region' (Section 2.1)",
+     "phenotype_relevant": "yes: marked neonatal hypotonia, weak suck, feeding difficulties, delayed motor development attributed to PWS"
+    },
+    {
+     "label_verbatim": "autosomal recessive DFNB7/11",
+     "gene": "TMC1",
+     "variant": "c.1114G>A, p.(Val372Met) [heterozygous, Pathogenic] and c.332G>A, p.(Trp111) [heterozygous, Likely pathogenic] (as printed in Section 2.4 and Table 1); compound heterozygous",
+     "zygosity_inheritance": "Compound heterozygous; 'Parental segregation analysis revealed that the variants were inherited in trans, confirming autosomal recessive DFNB7/11' (Section 2.4)",
+     "pathogenicity_as_stated": "Section 2.4: 'c.1114G>A, p.(Val372Met)—classified as pathogenic' and 'c.332G>A, p.(Trp111)—classified as likely pathogenic'; Table 1 Pathogenicity: 'Pathogenic' (Notes: 'Well-established cause of autosomal recessive DFNB7/11 hearing loss') and 'Likely pathogenic' (Notes: 'Associated with congenital severe-to-profound SNHL; ACMG LP'); 'Variant classification was performed following the American College of Medical Genetics and Genomics (ACMG) guidelines'",
+     "phenotype_relevant": "yes: 'the biallelic TMC1 variants provide a biologically plausible, hair-cell-based explanation for the profound congenital SNHL, independent of PWS pathophysiology' (Discussion)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Section 2.1 Clinical Overview, paragraph 1",
+    "Section 2.1 Clinical Overview, paragraph 2",
+    "Section 2.2 Audiological Assessment",
+    "Section 2.3 Imaging",
+    "Section 2.7 Additional Clinical Notes"
+   ],
+   "eligibility_concerns": [
+    "One of the two TMC1 alleles is Likely pathogenic rather than Pathogenic (still meets protocol threshold)",
+    "TMC1 protein notation printed as 'p.(Trp111)' with no explicit consequence character (likely a typesetting truncation of a stop-gain notation); copied verbatim as published"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "5c852324fddf05533ddb49ac816d347cc800eec3a088a4e1f311c662b8700e06",
+    "char_length": 2010,
+    "parts": [
+     "fulltext_block:4c58a323e1da1270",
+     "fulltext_block:4739d84cc158e687",
+     "fulltext_block:aba9f6a424da0fc5",
+     "fulltext_block:dcce839dd823cd4d",
+     "fulltext_block:7b8d7595fbc776ff",
+     "fulltext_block:e717244ab7fcefb2"
+    ],
+    "part_checks": [
+     "f784b5403836a2c3",
+     "ef178584dd9908e5",
+     "3b89a83841f80c5a",
+     "dab08b57edec0f9c",
+     "e63dc8941cafe2e7",
+     "a43bda844739aaa4"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "A"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     "-",
+     [
+      0,
+      2,
+      5
+     ],
+     "-",
+     [
+      0,
+      7,
+      3
+     ],
+     " ",
+     [
+      0,
+      10,
+      4
+     ],
+     " ",
+     [
+      0,
+      14,
+      6
+     ],
+     " ",
+     [
+      0,
+      20,
+      3
+     ],
+     " ",
+     [
+      0,
+      23,
+      8
+     ],
+     " ",
+     [
+      0,
+      31,
+      3
+     ],
+     " ",
+     [
+      0,
+      34,
+      12
+     ],
+     " ",
+     [
+      0,
+      46,
+      10
+     ],
+     " ",
+     [
+      0,
+      56,
+      5
+     ],
+     " ",
+     [
+      0,
+      61,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      70,
+      7
+     ],
+     " ",
+     [
+      0,
+      77,
+      9
+     ],
+     "-",
+     [
+      0,
+      86,
+      6
+     ],
+     " ",
+     [
+      0,
+      92,
+      11
+     ],
+     " ",
+     [
+      0,
+      103,
+      9
+     ],
+     " (",
+     [
+      0,
+      112,
+      5
+     ],
+     ") ",
+     [
+      0,
+      117,
+      9
+     ],
+     ". ",
+     [
+      0,
+      126,
+      9
+     ],
+     " ",
+     [
+      0,
+      135,
+      3
+     ],
+     " ",
+     [
+      0,
+      138,
+      8
+     ],
+     " ",
+     [
+      0,
+      146,
+      4
+     ],
+     " ",
+     [
+      0,
+      150,
+      10
+     ],
+     ". ",
+     [
+      0,
+      160,
+      3
+     ],
+     " ",
+     [
+      0,
+      163,
+      6
+     ],
+     " ",
+     [
+      0,
+      169,
+      3
+     ],
+     " ",
+     [
+      0,
+      172,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      178,
+      4
+     ],
+     " ",
+     [
+      0,
+      182,
+      3
+     ],
+     " ",
+     [
+      0,
+      185,
+      11
+     ],
+     " ",
+     [
+      0,
+      196,
+      7
+     ],
+     " ",
+     [
+      0,
+      203,
+      8
+     ],
+     " ",
+     [
+      0,
+      211,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      216,
+      5
+     ],
+     " ",
+     [
+      0,
+      221,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     ".",
+     {
+      "w": "1"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      235,
+      9
+     ],
+     " ",
+     [
+      0,
+      244,
+      6
+     ],
+     " ",
+     [
+      0,
+      250,
+      8
+     ],
+     " ",
+     [
+      0,
+      258,
+      9
+     ],
+     ", ",
+     [
+      0,
+      267,
+      4
+     ],
+     " ",
+     [
+      0,
+      271,
+      4
+     ],
+     ", ",
+     [
+      0,
+      275,
+      3
+     ],
+     " ",
+     [
+      0,
+      278,
+      7
+     ],
+     " ",
+     [
+      0,
+      285,
+      12
+     ],
+     ", ",
+     [
+      0,
+      297,
+      9
+     ],
+     " ",
+     [
+      0,
+      306,
+      8
+     ],
+     " ",
+     [
+      0,
+      314,
+      7
+     ],
+     " ",
+     [
+      0,
+      321,
+      10
+     ],
+     ". ",
+     [
+      0,
+      331,
+      7
+     ],
+     " ",
+     [
+      0,
+      338,
+      7
+     ],
+     " ",
+     [
+      0,
+      345,
+      7
+     ],
+     " ",
+     [
+      0,
+      352,
+      5
+     ],
+     " ",
+     [
+      0,
+      357,
+      5
+     ],
+     " ",
+     [
+      0,
+      362,
+      9
+     ],
+     " ",
+     [
+      0,
+      371,
+      3
+     ],
+     " ",
+     [
+      0,
+      374,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      379,
+      8
+     ],
+     " ",
+     [
+      0,
+      387,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      397,
+      3
+     ],
+     " ",
+     [
+      0,
+      400,
+      5
+     ],
+     ".",
+     {
+      "w": "2"
+     },
+     "–",
+     [
+      0,
+      406,
+      3
+     ],
+     " ",
+     [
+      0,
+      409,
+      6
+     ],
+     ". || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " ",
+     [
+      1,
+      3,
+      6
+     ],
+     " ",
+     [
+      1,
+      9,
+      7
+     ],
+     " ",
+     [
+      1,
+      16,
+      3
+     ],
+     " ",
+     [
+      1,
+      19,
+      8
+     ],
+     " ",
+     [
+      1,
+      27,
+      3
+     ],
+     " ",
+     [
+      1,
+      30,
+      7
+     ],
+     " ",
+     [
+      1,
+      37,
+      4
+     ],
+     ", ",
+     [
+      1,
+      41,
+      10
+     ],
+     " ",
+     [
+      1,
+      51,
+      9
+     ],
+     ", ",
+     [
+      1,
+      60,
+      18
+     ],
+     " ",
+     [
+      1,
+      78,
+      9
+     ],
+     ", ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      1,
+      89,
+      5
+     ],
+     " ",
+     [
+      1,
+      94,
+      7
+     ],
+     " ",
+     [
+      1,
+      101,
+      10
+     ],
+     ". ",
+     [
+      1,
+      111,
+      7
+     ],
+     " ",
+     [
+      1,
+      118,
+      6
+     ],
+     " ",
+     [
+      1,
+      124,
+      8
+     ],
+     " ",
+     [
+      1,
+      132,
+      8
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      1,
+      142,
+      8
+     ],
+     " ",
+     [
+      1,
+      150,
+      7
+     ],
+     " ",
+     [
+      1,
+      157,
+      10
+     ],
+     ". ",
+     [
+      1,
+      167,
+      3
+     ],
+     " ",
+     [
+      1,
+      170,
+      6
+     ],
+     " ",
+     [
+      1,
+      176,
+      3
+     ],
+     " ",
+     [
+      1,
+      179,
+      9
+     ],
+     " ",
+     [
+      1,
+      188,
+      11
+     ],
+     " ",
+     [
+      1,
+      199,
+      3
+     ],
+     " ",
+     [
+      1,
+      202,
+      9
+     ],
+     " ",
+     [
+      1,
+      211,
+      10
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      1,
+      223,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      229,
+      8
+     ],
+     " ",
+     [
+      1,
+      237,
+      3
+     ],
+     " ",
+     [
+      1,
+      240,
+      10
+     ],
+     ". ",
+     [
+      1,
+      250,
+      5
+     ],
+     " ",
+     [
+      1,
+      255,
+      11
+     ],
+     " ",
+     [
+      1,
+      266,
+      3
+     ],
+     " ",
+     [
+      1,
+      269,
+      7
+     ],
+     " ",
+     [
+      1,
+      276,
+      3
+     ],
+     " ",
+     [
+      1,
+      279,
+      9
+     ],
+     " ",
+     [
+      1,
+      288,
+      4
+     ],
+     " ",
+     [
+      1,
+      292,
+      5
+     ],
+     " ",
+     [
+      1,
+      297,
+      13
+     ],
+     ". || ",
+     [
+      2,
+      0,
+      7
+     ],
+     " ",
+     [
+      2,
+      7,
+      9
+     ],
+     " ",
+     [
+      2,
+      16,
+      4
+     ],
+     " ",
+     [
+      2,
+      20,
+      5
+     ],
+     " ",
+     [
+      2,
+      25,
+      8
+     ],
+     " ",
+     [
+      2,
+      33,
+      4
+     ],
+     " ",
+     [
+      2,
+      37,
+      9
+     ],
+     " ",
+     [
+      2,
+      46,
+      4
+     ],
+     " ",
+     [
+      2,
+      50,
+      6
+     ],
+     " ",
+     [
+      2,
+      56,
+      11
+     ],
+     ". ",
+     [
+      2,
+      67,
+      12
+     ],
+     " ",
+     [
+      2,
+      79,
+      8
+     ],
+     " ",
+     [
+      2,
+      87,
+      4
+     ],
+     " ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      2,
+      92,
+      6
+     ],
+     ", ",
+     [
+      2,
+      98,
+      10
+     ],
+     " ",
+     [
+      2,
+      108,
+      6
+     ],
+     " ",
+     [
+      2,
+      114,
+      6
+     ],
+     "-",
+     [
+      2,
+      120,
+      3
+     ],
+     " ",
+     [
+      2,
+      123,
+      8
+     ],
+     " ",
+     [
+      2,
+      131,
+      7
+     ],
+     " ",
+     [
+      2,
+      138,
+      8
+     ],
+     ". ",
+     [
+      2,
+      146,
+      10
+     ],
+     " ",
+     [
+      2,
+      156,
+      8
+     ],
+     " ",
+     [
+      2,
+      164,
+      9
+     ],
+     " ",
+     [
+      2,
+      173,
+      8
+     ],
+     " (",
+     [
+      2,
+      181,
+      3
+     ],
+     ") ",
+     [
+      2,
+      184,
+      3
+     ],
+     " ",
+     [
+      2,
+      187,
+      8
+     ],
+     " ",
+     [
+      2,
+      195,
+      6
+     ],
+     "-",
+     [
+      2,
+      201,
+      5
+     ],
+     " ",
+     [
+      2,
+      206,
+      8
+     ],
+     " (",
+     [
+      2,
+      214,
+      4
+     ],
+     ") ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      2,
+      221,
+      6
+     ],
+     " ",
+     [
+      2,
+      227,
+      9
+     ],
+     " ",
+     [
+      2,
+      236,
+      9
+     ],
+     " ",
+     [
+      2,
+      245,
+      6
+     ],
+     "-",
+     {
+      "w": "to"
+     },
+     "-",
+     [
+      2,
+      253,
+      8
+     ],
+     " ",
+     [
+      2,
+      261,
+      4
+     ],
+     ". ",
+     [
+      2,
+      265,
+      3
+     ],
+     " ",
+     [
+      2,
+      268,
+      7
+     ],
+     " ",
+     [
+      2,
+      275,
+      12
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      2,
+      289,
+      10
+     ],
+     " ",
+     [
+      2,
+      299,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      2,
+      310,
+      7
+     ],
+     " ",
+     [
+      2,
+      317,
+      6
+     ],
+     " ",
+     [
+      2,
+      323,
+      6
+     ],
+     ", ",
+     [
+      2,
+      329,
+      10
+     ],
+     " ",
+     [
+      2,
+      339,
+      4
+     ],
+     " ",
+     [
+      2,
+      343,
+      6
+     ],
+     "-",
+     {
+      "w": "to"
+     },
+     "-",
+     [
+      2,
+      351,
+      8
+     ],
+     " ",
+     [
+      2,
+      359,
+      4
+     ],
+     ". ",
+     [
+      2,
+      363,
+      4
+     ],
+     " ",
+     [
+      2,
+      367,
+      10
+     ],
+     " ",
+     [
+      2,
+      377,
+      4
+     ],
+     " ",
+     [
+      2,
+      381,
+      4
+     ],
+     " ",
+     [
+      2,
+      385,
+      3
+     ],
+     " ",
+     [
+      2,
+      388,
+      9
+     ],
+     " ",
+     [
+      2,
+      397,
+      6
+     ],
+     " ",
+     [
+      2,
+      403,
+      6
+     ],
+     " ",
+     [
+      2,
+      409,
+      11
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      422,
+      4
+     ],
+     " ",
+     [
+      2,
+      426,
+      4
+     ],
+     ", ",
+     [
+      2,
+      430,
+      10
+     ],
+     " ",
+     [
+      2,
+      440,
+      8
+     ],
+     " ",
+     [
+      2,
+      448,
+      9
+     ],
+     " ",
+     [
+      2,
+      457,
+      4
+     ],
+     " (",
+     [
+      3,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "). || ",
+     [
+      4,
+      0,
+      4
+     ],
+     "-",
+     [
+      4,
+      4,
+      10
+     ],
+     " ",
+     [
+      4,
+      14,
+      8
+     ],
+     " ",
+     [
+      4,
+      22,
+      10
+     ],
+     " (",
+     {
+      "w": "CT"
+     },
+     ") ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      36,
+      3
+     ],
+     " ",
+     [
+      4,
+      39,
+      8
+     ],
+     " ",
+     [
+      4,
+      47,
+      5
+     ],
+     " ",
+     [
+      4,
+      52,
+      12
+     ],
+     " ",
+     [
+      4,
+      64,
+      6
+     ],
+     " ",
+     [
+      4,
+      70,
+      8
+     ],
+     " ",
+     [
+      4,
+      78,
+      3
+     ],
+     " ",
+     [
+      4,
+      81,
+      10
+     ],
+     " ",
+     [
+      4,
+      91,
+      7
+     ],
+     ", ",
+     [
+      4,
+      98,
+      6
+     ],
+     " ",
+     [
+      4,
+      104,
+      12
+     ],
+     " ",
+     [
+      4,
+      116,
+      6
+     ],
+     ", ",
+     [
+      4,
+      122,
+      6
+     ],
+     " ",
+     [
+      4,
+      128,
+      6
+     ],
+     "-",
+     [
+      4,
+      134,
+      3
+     ],
+     " ",
+     [
+      4,
+      137,
+      10
+     ],
+     ", ",
+     [
+      4,
+      147,
+      3
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      4,
+      152,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      162,
+      4
+     ],
+     " ",
+     [
+      4,
+      166,
+      9
+     ],
+     ". ",
+     [
+      4,
+      175,
+      8
+     ],
+     " ",
+     [
+      4,
+      183,
+      9
+     ],
+     " ",
+     [
+      4,
+      192,
+      7
+     ],
+     " (",
+     [
+      4,
+      199,
+      3
+     ],
+     ") ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      204,
+      3
+     ],
+     " ",
+     [
+      4,
+      207,
+      8
+     ],
+     " ",
+     [
+      4,
+      215,
+      8
+     ],
+     " ",
+     [
+      4,
+      223,
+      6
+     ],
+     " ",
+     [
+      4,
+      229,
+      9
+     ],
+     " ",
+     [
+      4,
+      238,
+      6
+     ],
+     " ",
+     [
+      4,
+      244,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      256,
+      3
+     ],
+     " ",
+     [
+      4,
+      259,
+      8
+     ],
+     " ",
+     [
+      4,
+      267,
+      6
+     ],
+     " ",
+     [
+      4,
+      273,
+      3
+     ],
+     " ",
+     [
+      4,
+      276,
+      17
+     ],
+     " ",
+     [
+      4,
+      293,
+      10
+     ],
+     " (",
+     [
+      3,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     "). || ",
+     [
+      5,
+      0,
+      3
+     ],
+     " ",
+     [
+      5,
+      3,
+      5
+     ],
+     "’",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      5,
+      9,
+      9
+     ],
+     " ",
+     [
+      5,
+      18,
+      3
+     ],
+     " ",
+     [
+      5,
+      21,
+      11
+     ],
+     " ",
+     [
+      5,
+      32,
+      10
+     ],
+     " ",
+     [
+      5,
+      42,
+      8
+     ],
+     " ",
+     [
+      5,
+      50,
+      10
+     ],
+     " ",
+     [
+      5,
+      60,
+      4
+     ],
+     " ",
+     [
+      5,
+      64,
+      3
+     ],
+     " ",
+     [
+      5,
+      67,
+      4
+     ],
+     "-",
+     [
+      5,
+      71,
+      8
+     ],
+     " ",
+     [
+      5,
+      79,
+      10
+     ],
+     ". ",
+     [
+      5,
+      89,
+      14
+     ],
+     " ",
+     [
+      5,
+      103,
+      11
+     ],
+     " ",
+     [
+      5,
+      114,
+      3
+     ],
+     " ",
+     [
+      5,
+      117,
+      12
+     ],
+     ". ",
+     {
+      "w": "No"
+     },
+     " ",
+     [
+      5,
+      131,
+      10
+     ],
+     " ",
+     [
+      5,
+      141,
+      12
+     ],
+     " ",
+     [
+      5,
+      153,
+      13
+     ],
+     " ",
+     [
+      5,
+      166,
+      4
+     ],
+     " ",
+     [
+      5,
+      170,
+      10
+     ],
+     "."
+    ],
+    "n_words": 271,
+    "n_literal_words": 35
+   }
+  }
+ ]
+}

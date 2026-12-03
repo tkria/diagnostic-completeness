@@ -1,0 +1,639 @@
+pmcid,patient,fragment_index,status,detail,token_coverage,fragment_preview
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",0,PASS_CONTIGUOUS,,,sha256:a65206256b5d2a9c6a23e37b36a86b00a3995d6d075a06d2f5942a67743f8c5b
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",1,PASS_CONTIGUOUS,,,sha256:54fffad10a220d20ff22e665ba8ae9e22c7fc8a0408e0ada813355e348f6c91f
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",2,PASS_CONTIGUOUS,,,sha256:700f4d2294fa173cc49abe665604bbd2eeba0da7205a694bd68439a29947462c
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",3,PASS_CONTIGUOUS,,,sha256:237a9e84a2d8500a8ced96006e471086ea0e877f4c444f3993fbfaf6c7e8ed70
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",4,PASS_CONTIGUOUS,,,sha256:f38ed265495a2dbe108dc815803e791923dd00cc43f22f51bffb027de19a20c0
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",5,PASS_CONTIGUOUS,,,sha256:cdfa2df3f5a75cbc622601913497d2bcf0893b83befaaa09e298ded40706847e
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",6,PASS_CONTIGUOUS,,,sha256:1b85ad66c3e2a0d6bfb44f7eb9f97816e4cb0ee6048dc15b63131886038bbf98
+PMC10418305,"Patient D. (also 'patient D.', 'the proband')",7,PASS_CONTIGUOUS,,,sha256:1648fa98ebc0bb7ccae8db7323d2d497e26c10fc199bb5d5f360252b622d6d22
+PMC10448386,proband,0,PASS_CONTIGUOUS,,,sha256:ef0e6a5c3f165b455f6b820a80cb214479143d1b8709d6cafd1eea6997c6bc0a
+PMC10448386,proband,1,PASS_CONTIGUOUS,,,sha256:65a37e4cdd5b2799b16d7b968593205ddae052ee4bbb86ea4f8d7028d9bd8cf6
+PMC10448386,proband,2,PASS_CONTIGUOUS,,,sha256:cb34d25615efc0c5b57579b846f401b44f343003b945f02de7cb3677504b22e2
+PMC10448386,proband,3,PASS_CONTIGUOUS,,,sha256:66f8a58cb069a358f390f7d882efae32c328320d4a6c993c5369acfcfd85c633
+PMC10448386,proband,4,PASS_CONTIGUOUS,,,sha256:835e30ef0c8ff638e0399069de3ab1039f37b366d925f5ac1c82fc6c5cf3ecf8
+PMC10448386,proband,5,PASS_CONTIGUOUS,,,sha256:c470a1cec5286b2856f829e82819bbc332f22a76ba3c8089edce86301f715a19
+PMC10778870,proband (referred to throughout as 'our patient' / 'the patient'; III-5 in the Figure 1a pedigree),0,PASS_CONTIGUOUS,,,sha256:741813b1065215e11e75dcd35c20e9faf77ccbf237091a9d2786d2320960f0b8
+PMC10778870,proband (referred to throughout as 'our patient' / 'the patient'; III-5 in the Figure 1a pedigree),1,PASS_CONTIGUOUS,,,sha256:edb7dd82864528cfafc72568db4263fc3c1d376c48b8969e11e7a10b426506eb
+PMC10778870,proband (referred to throughout as 'our patient' / 'the patient'; III-5 in the Figure 1a pedigree),2,PASS_CONTIGUOUS,,,sha256:9f55a5c4900f364288f2247b1dd8b51bef43a38d8f170af1121a79d81aa0750b
+PMC10778870,proband (referred to throughout as 'our patient' / 'the patient'; III-5 in the Figure 1a pedigree),3,PASS_CONTIGUOUS,,,sha256:801722f4c40d1b969943441a8f0804d71f29f72e7316e067eb14d2eb54d1409b
+PMC10778870,proband (referred to throughout as 'our patient' / 'the patient'; III-5 in the Figure 1a pedigree),4,PASS_CONTIGUOUS,,,sha256:9c8d7739d4d71458550752dee7b838837ad209a902b87f4ea5c48451b1ab3c59
+PMC10803213,"the proband (also 'our proband', 'our patient', 'a female patient'); single unnamed patient",0,PASS_CONTIGUOUS,,,sha256:a1abcc48ff1b663ac48f02d9f3efdd360d0103c899b671ae47e1570daacd3d94
+PMC10803213,"the proband (also 'our proband', 'our patient', 'a female patient'); single unnamed patient",1,PASS_CONTIGUOUS,,,sha256:ad6fb57f6319e9e442b80af44d05c12bdbc55b8c058416122caf989b0c21abf3
+PMC10803213,"the proband (also 'our proband', 'our patient', 'a female patient'); single unnamed patient",2,PASS_CONTIGUOUS,,,sha256:7780659ada8035563fd3cc34a524109d226989690428f5c3b38a48c5cfbe2c71
+PMC10803213,"the proband (also 'our proband', 'our patient', 'a female patient'); single unnamed patient",3,PASS_CONTIGUOUS,,,sha256:e83faad45ffff1def2b6625b15b3135c5399c6895b71d113d367a973db508d1f
+PMC10900262,V:15,0,PASS_CONTIGUOUS,,,sha256:d921445b0d0cdec9a047043503e66e0f8c8989d8d91374a56da9c9b6c390f63e
+PMC10900262,V:15,1,PASS_CONTIGUOUS,,,sha256:1a8c856d293c80f28e2c70d9cf8b94f5647c80517435d9b3dbc909b9c44f54fe
+PMC10900262,V:15,2,PASS_CONTIGUOUS,,,sha256:f4817642a39255f46e34286d1a7f3700ba2cb3b2d693794a9096b65289ddee23
+PMC10900262,V:15,3,PASS_CONTIGUOUS,,,sha256:cbc4d49e386f605ce47c735e53f27a312f35334d8af924147f338fe136242a7b
+PMC10900262,V:15,4,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d2a1df768a45d64c1d43ca8cb381a27ff97efb01c4f86113b19cad62675765f7
+PMC10978702,P81,0,PASS_CONTIGUOUS,,,sha256:43ac7593c399deb4631292dba91709be1fd484612f85cded698abdc079229614
+PMC10978702,P81,1,TOO_SHORT_TO_VERIFY,3 chars,,sha256:d2cb347f4525064fd4fa392d16cd09874861c9408286ac98dc992bc2eecb5435
+PMC11015677,Case 1 (Patient 1),0,PASS_CONTIGUOUS,,,sha256:d2c1eb0df25237d5b5d1f4e6413761f64436d3ee96a8c689bb50b7be6f336742
+PMC11015677,Case 1 (Patient 1),1,PASS_CONTIGUOUS,,,sha256:bb1b0f169d021c395f1f3458b7bfe350fb67464728a0e5038b28ffbe7f334e08
+PMC11015677,Case 1 (Patient 1),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:5d8ccfd777476aea58916909cfb2fc4b12e875a818f4180205ef10ef67b446dd
+PMC11015677,Case 2 (Patient 2),0,PASS_CONTIGUOUS,,,sha256:f1a5810a3fea902c5e0b7ad0fd920f69b2ccc4bec6e2b69bd82360e24b3f3a49
+PMC11015677,Case 2 (Patient 2),1,PASS_CONTIGUOUS,,,sha256:7c0e0ed42e315c09e5e5b24727503c99109b97bdaf8e034f8f22c8849e0e6494
+PMC11015677,Case 2 (Patient 2),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:b9bc1f04746063c458f80d8b9f07830b5f4288f5e44a6d27d4ce500442baf179
+PMC11015677,Case 3 (Patient 3),0,PASS_CONTIGUOUS,,,sha256:8aa45f44005433b6be289c7f66c0f66048513a13d094b81affd9ad76c2c20b3f
+PMC11015677,Case 3 (Patient 3),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:64780dfade848162ae65538d659fe1b7d29f045503ee633ed2aa5b6321dc8481
+PMC11015677,Case 4 (Patient 4),0,PASS_CONTIGUOUS,,,sha256:693b39380a35e09bb546a1d1e2ace1675be351724893ad994de746e22b8b4024
+PMC11015677,Case 4 (Patient 4),1,PASS_CONTIGUOUS,,,sha256:a5013ee54f94484e1edb5052e348cdf6d8974abd9f165e53aef02f8686f13fe6
+PMC11015677,Case 4 (Patient 4),2,PASS_CONTIGUOUS,,,sha256:2d8803b9b7caea39b00536bf89060253bda18a1c02a0d91dc54e148a428dfbbd
+PMC11015677,Case 4 (Patient 4),3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:1ce0e1b4f5de372e104d7236c3a60bd2513866bba66a4145108f140b2838e9be
+PMC11015677,Case 5 (Patient 5),0,PASS_CONTIGUOUS,,,sha256:52e82bb61f6d390031c6a380e3a53ecb5d6b55c05c7735cc56eeb90e107a312c
+PMC11015677,Case 5 (Patient 5),1,PASS_CONTIGUOUS,,,sha256:c9e506aa09b28e1ba464e4fc42a29557a7ab7f71ea6c0165fac4a03933796b85
+PMC11015677,Case 5 (Patient 5),2,PASS_CONTIGUOUS,,,sha256:07ccdc90235bec6bed0850b9468b84595709048d870126be9f995bbc4626f23d
+PMC11015677,Case 5 (Patient 5),3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:1043c6924ffca456c76748dc55e7e80fb98207034b5c8f492ba9bcc9bc4463b3
+PMC11296045,proband,0,PASS_CONTIGUOUS,,,sha256:20b72ebbb4d6420be87f6fbff2794c1f9c2798443983b7fc0ce1c7dc88ed73ea
+PMC11296045,proband,1,PASS_CONTIGUOUS,,,sha256:a388e339d5a5c1927836933a9929571b4b8e01d6de4f518673c2e9cd58bf0298
+PMC11296045,proband,2,PASS_CONTIGUOUS,,,sha256:f97f78b373f68592c0c5ce794c9e054a7669258658d1c437f57ac2e49b473481
+PMC11296045,proband,3,PASS_CONTIGUOUS,,,sha256:c0dab1afec5b2c43ffe75c6dcc07919853606dc8f223fe11b2f55539302ccf32
+PMC11296045,proband,4,PASS_CONTIGUOUS,,,sha256:6f5ecce6441687f688fb925443cf9a68154e10b1f2eb9caf806a877376712a9f
+PMC11296045,proband,5,PASS_CONTIGUOUS,,,sha256:d1ab16ca8b3213cb4b727ce82fecd7c94b02015b4d9f4591943183e2de795569
+PMC11296045,proband,6,PASS_CONTIGUOUS,,,sha256:af25011e9aa76c96f31406324f303a0a3cebcdb525e2a07187458433ff0c1d69
+PMC11296045,proband,7,PASS_CONTIGUOUS,,,sha256:1a8eb1cfec7925e05e34c8814c57d1ab8f6773a583363998661a1fbd1731e19c
+PMC11378366,proband,0,PASS_CONTIGUOUS,,,sha256:a08def4a2b88407db23a0a32b6c04674d29b8e0935429f39b7de87f3cab9adff
+PMC11378366,proband,1,PASS_CONTIGUOUS,,,sha256:3f41420c330cc14493cc7403e701c5e730cc9eca3311c4d2517d24e40c41d63d
+PMC11378366,proband,2,PASS_CONTIGUOUS,,,sha256:33e9166513bd1b018560a3ca94b530bd64d44c19f72128f4e6d82b5f0f0ee86e
+PMC11378366,proband,3,PASS_CONTIGUOUS,,,sha256:6fcdbecf4e4d7732569b488877502996372b76208c381f4adfad4c60214cc47d
+PMC11378366,proband,4,PASS_CONTIGUOUS,,,sha256:bc5e9b78670c44a3b6e6c0b0ab4670f522c0e4905d3d48b453216674d0e3a4dd
+PMC11378366,proband,5,PASS_CONTIGUOUS,,,sha256:714ed1f873aee5af4668bd5bfd604c4e2c54c67c0087728730aa70330fda4ad3
+PMC11378366,proband,6,PASS_CONTIGUOUS,,,sha256:febb57753d1c4579a622816e2ea49aa16bc56b710e83550259e707c6f1e7142b
+PMC11378366,proband,7,TOO_SHORT_TO_VERIFY,6 chars,,sha256:50df82a71f438db23299d069ae6d10502623e462f81dc689f9cd457f967962fa
+PMC11378366,proband,8,TOO_SHORT_TO_VERIFY,2 chars,,sha256:1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d
+PMC11378366,proband,9,PASS_CONTIGUOUS,,,sha256:165dc16f8f06a6219dfca6a1ee3e3b064986461737bb67c42ea08813863a9d18
+PMC11378366,proband,10,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,11,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,12,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,13,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,14,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,15,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,16,TOO_SHORT_TO_VERIFY,3 chars,,sha256:85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e
+PMC11378366,proband,17,PASS_CONTIGUOUS,,,sha256:6417eec48cf032feaf8d58056ddf7eb7d74f144dc7af82ec8e733ec9f21f7b82
+PMC11378366,proband,18,PASS_CONTIGUOUS,,,sha256:5bf9568ee192c8e1c120468b7f3180c8472ee01f96b5d7cca885e66d35e2b414
+PMC11378366,proband,19,PASS_CONTIGUOUS,,,sha256:b5f1629443cd188313499cd21cc53cd4483f2a7cf0c42945f466b46624a393ec
+PMC11384340,proband,0,PASS_CONTIGUOUS,,,sha256:477b1d9ce4d58701cd371faf2ae9c89cc0b21ea373494f616655ef20a23505d0
+PMC11384340,proband,1,PASS_CONTIGUOUS,,,sha256:a22a16a6fb774c17b33735d33a563eb56b2f8f5ea0c0f98062dac60c141bd99a
+PMC11384340,proband,2,PASS_CONTIGUOUS,,,sha256:0d78f02f8e47a56d073b7b9a406596674078d629cfd22b0501a6951363bf4777
+PMC11390182,10 (Case 10),0,PASS_CONTIGUOUS,,,sha256:1b7e958fd21a087cfd10a6ceb044fd2cecc8b9642b86952c43dce3ac099cadfd
+PMC11390182,10 (Case 10),1,PASS_CONTIGUOUS,,,sha256:986ee65f9edd2168a82a4a8190d801210630d8a4ce2cf7ed739855f75385a48c
+PMC11484756,the proband,0,PASS_CONTIGUOUS,,,sha256:b55ddd8bc336952bcbeeed213de46c8fd1cc6547b1a3ffe35504264993bcf170
+PMC11484756,the proband,1,PASS_CONTIGUOUS,,,sha256:df61297039164d7deeeb177348a36bb1806563c9511af634e116ee0ad0c07945
+PMC11484756,the proband,2,PASS_CONTIGUOUS,,,sha256:99a246936bf3c3321d6d4a1582bd2347719ef34e5a7f53ea79de00da3fcf63e8
+PMC11484756,the proband,3,PASS_CONTIGUOUS,,,sha256:962dceabba56914af743d8be54832a198cbe58cee507b7234888f2bc62247555
+PMC11484756,the proband,4,PASS_CONTIGUOUS,,,sha256:10c0aea6e16186ead1340ab3bcd8b11dd0e9315d4d61d22e6ca5218b69c16a86
+PMC11484756,the proband,5,PASS_CONTIGUOUS,,,sha256:26bf0a0a5d0ba021cc59651944149faff2e07f576304c1a84450eeedd4e92e4f
+PMC11484756,the proband,6,PASS_CONTIGUOUS,,,sha256:0fa6db56f4b9f732d920f892ec1b917b76cf280cf985a94327e225d9e17b95ce
+PMC11610623,the patient / our patient (single unnamed proband),0,PASS_CONTIGUOUS,,,sha256:d29ffe7d67c20085761a12367fa702d5fb6bbdffe5119d8e09c634c88a941668
+PMC11610623,the patient / our patient (single unnamed proband),1,PASS_CONTIGUOUS,,,sha256:5c7548a79b34ee2404937330b77f1bc916c4099b9cf08b0cd4b35d434c32fd64
+PMC11610623,the patient / our patient (single unnamed proband),2,PASS_CONTIGUOUS,,,sha256:fa756a7a4a027811862002e997c3a2db8d3001a71c06d8e37e5136a36a7abe12
+PMC11610623,the patient / our patient (single unnamed proband),3,PASS_CONTIGUOUS,,,sha256:e8056c878f317125481a3cec26e080c92322d22792b939f20412996e11524a41
+PMC11610623,the patient / our patient (single unnamed proband),4,PASS_CONTIGUOUS,,,sha256:6d48b24750bc44fbd2efbf40e92c3012f7ec5551988e8fe8b60da4ac4d047e22
+PMC11610623,the patient / our patient (single unnamed proband),5,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d10db005c9117defde15fe74b78b4b9a609441194a31d6a8388e5cd66bfeea8b
+PMC11610623,the patient / our patient (single unnamed proband),6,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.988,sha256:7e4a7947c7896846d641f933cf956aee662e7adc9680e10ad0387b58e3f781f1
+PMC11679737,Patient IV-1 (also written 'patient iv-1' and 'IV−1'; 'the affected brothers'; 'proband'),0,PASS_CONTIGUOUS,,,sha256:eb185202af5fca202c6ba3b3e638421c4b0996acb7311334e3aa27d5a87005a8
+PMC11679737,Patient IV-1 (also written 'patient iv-1' and 'IV−1'; 'the affected brothers'; 'proband'),1,PASS_CONTIGUOUS,,,sha256:ff80d58cd91428c86b52c7292bd07494fde38474b3ddda11179add3101d4d2c0
+PMC11679737,Patient IV-1 (also written 'patient iv-1' and 'IV−1'; 'the affected brothers'; 'proband'),2,PASS_CONTIGUOUS,,,sha256:243043a87d8236af00d3609c732b773103aaf39c15a2c08e60108737edf59495
+PMC11679737,Patient IV-1 (also written 'patient iv-1' and 'IV−1'; 'the affected brothers'; 'proband'),3,PASS_CONTIGUOUS,,,sha256:565ac19271e2d6ae8cdd71486670b04d37b09fda37b3dfd1cb640905b0021453
+PMC11679737,Patient IV-1 (also written 'patient iv-1' and 'IV−1'; 'the affected brothers'; 'proband'),4,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.974,sha256:f0dd7d61e41bf0c738fc8fe06ca6692f75cd5b7c92a70de127b2811d4c7e7640
+PMC11679737,Patient IV-2 (also written 'IV−2'; 'the affected brothers'),0,PASS_CONTIGUOUS,,,sha256:0da875c09c2b169efd262d1e570aa5431935dc44b970baa8e2a5c35ecec4e8a1
+PMC11679737,Patient IV-2 (also written 'IV−2'; 'the affected brothers'),1,PASS_CONTIGUOUS,,,sha256:01ea2eabd51e229bb6e7cdbd18172f020a1034fe3ff59e8f863463d78bdb6c3b
+PMC11679737,Patient IV-2 (also written 'IV−2'; 'the affected brothers'),2,PASS_CONTIGUOUS,,,sha256:14fca129ce09705bed93a1880284b812287bf8768c2a9c7df59a2ae5c41c97eb
+PMC11679737,Patient IV-2 (also written 'IV−2'; 'the affected brothers'),3,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.969,sha256:cb63bce4a523358441160b268aeebb973e3e74f490c44958c3cbfa49eb758da1
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,0,PASS_CONTIGUOUS,,,sha256:9483665a71956a9654c7a41cbbf722d77ff83ba44ffd16c0d21a022a0caa1017
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,1,PASS_CONTIGUOUS,,,sha256:677e4aa50c853d527573bd70b26ca53c0b52bcb66fc26150d66c1ba5afa9a511
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,2,PASS_CONTIGUOUS,,,sha256:8c20713554fb4a6785e86d90f3a34fe8bb8b83c64b5423892fe992e2ad69a464
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,3,PASS_CONTIGUOUS,,,sha256:a9fa564dcd650c8fee78d5a6053e61b46339f9116d71999dbb892eb74fc32a2b
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,4,PASS_CONTIGUOUS,,,sha256:0fcd53e03d6a27187453a577717b1cc0c5e78c370972c56af8fe6f17bb214a13
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,5,PASS_CONTIGUOUS,,,sha256:66c6ac4d7c12aea66d8cdae66ee7cf94d43b6c5a7288e8169bb488cff59f2201
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,6,PASS_CONTIGUOUS,,,sha256:cfeb86041a13e33c474c13f1afe9690dd5dcb4a904b6064b8aad46a38338bfa0
+PMC11797297,the patient (also referred to as 'our patient' and 'The proband'); single unnamed patient,7,PASS_CONTIGUOUS,,,sha256:667a1e2513d3657dcd03665afc03d2c5d765f5a7b4ba3089ebe2860a3b82cbac
+PMC11847699,the proband,0,PASS_CONTIGUOUS,,,sha256:7bc69d7a1b8d1bd654f308dcad9d76146de119736441c8e5f46605a2893ceaa3
+PMC11847699,the proband,1,PASS_CONTIGUOUS,,,sha256:227e51a4e7cbe3c06e9007f203a61a0a644e752446b26785023615696afdd3f6
+PMC11889135,F71 (index patient of family F71; the supplement identifies patients only by family code),0,TOO_SHORT_TO_VERIFY,1 chars,,sha256:08f271887ce94707da822d5263bae19d5519cb3614e0daedc4c7ce5dab7473f1
+PMC11889135,F71 (index patient of family F71; the supplement identifies patients only by family code),1,TOO_SHORT_TO_VERIFY,9 chars,,sha256:a3d3aa680c5c539505c9d0b7c7d90210547efd1e3877305f8aac7ff20d07398b
+PMC11889135,F71 (index patient of family F71; the supplement identifies patients only by family code),2,PASS_CONTIGUOUS,,,sha256:7c9d778861e64910fb7faf6a96709653ba687dcb841dca52d6b9c37107b3ae39
+PMC11889135,F71 (index patient of family F71; the supplement identifies patients only by family code),3,TOO_SHORT_TO_VERIFY,6 chars,,sha256:eb858c458b64e0a89a5f814287a0bba9bf543f8e83289b18278257645914cb13
+PMC11919036,PKIG00155,0,PASS_CONTIGUOUS,,,sha256:7784740ddf530b541a5140c0de7930f195c58a389d5754b062b9f2e6af836ec9
+PMC11919036,PKIG00180,0,PASS_CONTIGUOUS,,,sha256:8950bac24ce577f174b68f6c13adaa02835e4a039899c9fa0301304901badd07
+PMC11919036,PKIG00282,0,PASS_CONTIGUOUS,,,sha256:0dc197afac682c810953f57fd87329b517bb806d06ded935fd4c3edf903d64f4
+PMC11919036,PKIG00374,0,PASS_CONTIGUOUS,,,sha256:b5815e1e05a93f330d9596e2fe986edf28baa434a6c2437d30e5a4e7c4462f17
+PMC11919036,PKIG00405,0,PASS_CONTIGUOUS,,,sha256:b71ceaba6561ba368966c645f36ef02ac7496735f677af8225d0d10d83dfdb79
+PMC11919036,PKIG00596,0,PASS_CONTIGUOUS,,,sha256:2850e5cbe3099241bca2c993138180d0756779685fa1d42a315f04630030efe6
+PMC11919036,PKIG01041,0,PASS_CONTIGUOUS,,,sha256:23e1922f55a5e2bdd0726afdb0713b20ec92eda31c3b568cebb3afcd17551090
+PMC11919036,PKIG01194,0,PASS_CONTIGUOUS,,,sha256:6fa9801942ea7edeca60fe7e4596644a41494dad6d2abd58242aefe3cf09c779
+PMC11919036,PKIG01276,0,PASS_CONTIGUOUS,,,sha256:0c743757fe302e27a30acc357d46f30bc94c7fadb6da09d6c5ae207aba1e1623
+PMC11919036,PKIG01425,0,PASS_CONTIGUOUS,,,sha256:68c6d64354618c844dd16ea6cc99e0a04d780028bb7e3c006d1403521305c3b7
+PMC11919036,PKIG01849,0,PASS_CONTIGUOUS,,,sha256:5bb97b2be65b5212baf4084e31fa88dd2029c168ce1670d8db3ae55a59670249
+PMC11919036,PKIG02092,0,PASS_CONTIGUOUS,,,sha256:7389cf14dd602a8745aa00d88e4032009673b94303bb9e9fffe7dd76d4ef2f15
+PMC11919036,PKIG02101,0,PASS_CONTIGUOUS,,,sha256:d16f934fe6ad1f0d94eeb497b3219ab2b681dd586ca99a8464e9de5853b514bc
+PMC11919036,PKIG00063,0,PASS_CONTIGUOUS,,,sha256:0b288f9fe8db5c1ef0bc9252fcb8067c0cbd7034f3421599c6ad4617014d9847
+PMC11919036,PKIG00099,0,PASS_CONTIGUOUS,,,sha256:9c340cd6bd5ca03e953969bcdd0abb6f6d4c06ef7ee71bd99dbb73d8ba220ed2
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),0,PASS_CONTIGUOUS,,,sha256:764606dee390e6bc15fb2578949918c0ed3a2e1b24878fd8c451576515cdddab
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),1,PASS_CONTIGUOUS,,,sha256:5182b08ffeea64f84fcb363bb5dcfbbb086c31cfcaa7600acf3325382563577f
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),2,PASS_CONTIGUOUS,,,sha256:6916989eebf532e6ef84e2158636403278e7cacb72b6f48d7507d60e909a7767
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),3,PASS_CONTIGUOUS,,,sha256:0e4123421e814c5c864c5225e6949c26bb2113d190c2cb3758690d309a09603c
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),4,PASS_CONTIGUOUS,,,sha256:18bb1cf95f82b9c409700a421aaf153a6dc499fa008142dacc46917a89c93f08
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),5,PASS_CONTIGUOUS,,,sha256:927fb2114776c845d51c52c613bff3b0518f63855b4730d84bb2305b0cc50415
+PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),6,PASS_CONTIGUOUS,,,sha256:a13d20a7484c416651f905d0fd047a4da56861cac32e6a17c264143b83d278c0
+PMC12094353,"the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",0,PASS_CONTIGUOUS,,,sha256:ea610c9d70f42705ecfa8d7f9d25830841313ffc00d36d8f2e9b26d8b954f4ba
+PMC12094353,"the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",1,PASS_CONTIGUOUS,,,sha256:17150191aed894b7b6bb44834fc4c37fa891da022c0862096530851660a92c06
+PMC12094353,"the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",2,PASS_CONTIGUOUS,,,sha256:8770a8ead465183883e9848afb2c6786f5bfed7b21bdef00f4afdae7cababd9c
+PMC12094353,"the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",3,PASS_CONTIGUOUS,,,sha256:42133412461f0666f1b2c418eb5b68800f69c257d3a646312ef19563b7f096c3
+PMC12094353,"the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",4,PASS_CONTIGUOUS,,,sha256:77617c27afe3ac9e941d6a33bf54b82017e466b00d1d69591f744d5bccf917e4
+PMC12094353,"the fetus (also 'the current fetus', later 'a macerated stillborn male infant'); no numbered patient ID is used",5,PASS_CONTIGUOUS,,,sha256:55e1e55a7b80d31e47bdd88e3f104b0a9754fd00e123b69f5ea63ce6747e63ef
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),0,TOO_SHORT_TO_VERIFY,1 chars,,sha256:ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),1,TOO_SHORT_TO_VERIFY,1 chars,,sha256:08f271887ce94707da822d5263bae19d5519cb3614e0daedc4c7ce5dab7473f1
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),2,TOO_SHORT_TO_VERIFY,8 chars,,sha256:d4b659c43a2e1018feee60d4a1a1c877d1c51ed08b39bc871fcfa9050896b8f3
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),3,TOO_SHORT_TO_VERIFY,4 chars,,sha256:663ffaf32ba428a9c05209c5a868610635adde44487d320a873e1116af740cd2
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),4,PASS_CONTIGUOUS,,,sha256:540ece62f6a9664acf0d29e61a4be6cac3437f81c2bd19918b3351163e859582
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),5,PASS_CONTIGUOUS,,,sha256:6f7ddc89890206b2547e51c91963bb25700968c34bec81b61a05a667a1b28499
+PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),6,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:4c26fa57c0245c092393067b675058c18076354cce5082ed4310cc6ef653990e
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),0,TOO_SHORT_TO_VERIFY,2 chars,,sha256:8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),1,TOO_SHORT_TO_VERIFY,1 chars,,sha256:08f271887ce94707da822d5263bae19d5519cb3614e0daedc4c7ce5dab7473f1
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),2,TOO_SHORT_TO_VERIFY,8 chars,,sha256:4d8f54cae3d372e6dabb11839f974030fb96bc867b66ae7fe819d3c0a7c87535
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),3,TOO_SHORT_TO_VERIFY,4 chars,,sha256:663ffaf32ba428a9c05209c5a868610635adde44487d320a873e1116af740cd2
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),4,PASS_CONTIGUOUS,,,sha256:7b489eb8d24dbb853d1ca7e803b1cc103c24cf4946d006659ab85d3c92b40c7e
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),5,PASS_CONTIGUOUS,,,sha256:64613106128d5105a4bf7ce1d304db79deb625c293ca48f0d83b47482f0b14d0
+PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),6,PASS_CONTIGUOUS,,,sha256:30d893948c9c5a66f548731af11c2562e18587b7c8aa4040787b5572895ea8d9
+PMC12405443,P1 (the index patient),0,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:caf63c014cbead47046fb18907845a0be23a73f3a03e3cca5fbaddda53e8c7f8
+PMC12405443,P1 (the index patient),1,PASS_CONTIGUOUS,,,sha256:e31d45d65c8e56bb7a7bec9296b606ee9361ec9f53ec218512aeb8fbcee414b4
+PMC12405443,P1 (the index patient),2,PASS_CONTIGUOUS,,,sha256:9fe4354b897618f7fd45dd78a9dde84164e92be20bbe17a47d13bad28dbbb191
+PMC12405443,P1 (the index patient),3,PASS_CONTIGUOUS,,,sha256:97f28dee46f400dfc1d5d343ef1e664be7748a7aef5c62354c22696425db114b
+PMC12405443,P1 (the index patient),4,PASS_CONTIGUOUS,,,sha256:90ec1ba9a50f6d8c33012b2d487c0034a1145ca2fdc2998edb53574d598cf8bb
+PMC12405443,P1 (the index patient),5,PASS_CONTIGUOUS,,,sha256:9032ac8f9e261835806879bda82b18e3a050f39d670b674e1e6d518125b0aba8
+PMC12405443,P1 (the index patient),6,PASS_CONTIGUOUS,,,sha256:ec408de731ae54091ec7766174524e0d5a122c79f40dbf447eca6057082d9700
+PMC12405443,P1 (the index patient),7,PASS_CONTIGUOUS,,,sha256:6d3446d1595c70319490253fd6425823997dcbd5f163b87b9934e1900b5fc4d9
+PMC12432288,the patient (referred to as 'an 18-year-old male patient'); no numbered patient ID is used,0,PASS_CONTIGUOUS,,,sha256:f13706d031c5df054a9f7a907185efb1daea417b259e1d1e2f6485ebf08d47c0
+PMC12432288,the patient (referred to as 'an 18-year-old male patient'); no numbered patient ID is used,1,PASS_CONTIGUOUS,,,sha256:edf2f7d01eadafa5b2d818c610b94e3d358e3c535b938278a5cacb6096861d20
+PMC12432288,the patient (referred to as 'an 18-year-old male patient'); no numbered patient ID is used,2,PASS_CONTIGUOUS,,,sha256:1bf8ad7689449edfd4763cb38a1377ae9f2126dc82af07417526662d8acdbba5
+PMC12531231,the patient (referred to as 'a 17-year-old girl' in the Case summary and 'The patient is a Tunisian girl' in the Case description); no numbered patient ID is used,0,PASS_CONTIGUOUS,,,sha256:fed4d849712f84c3dfb01866d771ed3e0b90ea7aa93670ab41f2446e62d39b03
+PMC12531231,the patient (referred to as 'a 17-year-old girl' in the Case summary and 'The patient is a Tunisian girl' in the Case description); no numbered patient ID is used,1,PASS_CONTIGUOUS,,,sha256:0d97014e35930b07c30c75680db3652b9b82ace2bcee5cd3529b6a45625ca51b
+PMC12531231,the patient (referred to as 'a 17-year-old girl' in the Case summary and 'The patient is a Tunisian girl' in the Case description); no numbered patient ID is used,2,PASS_CONTIGUOUS,,,sha256:1a98be102e2e4808e87451097b9803664fd58c9f3b02ba741e7a7af77a412fb1
+PMC12531231,the patient (referred to as 'a 17-year-old girl' in the Case summary and 'The patient is a Tunisian girl' in the Case description); no numbered patient ID is used,3,PASS_CONTIGUOUS,,,sha256:f07352cee84c48deee8326bb1d21627caa7007e384fc2a7bc4321659aabf9e05
+PMC12531231,the patient (referred to as 'a 17-year-old girl' in the Case summary and 'The patient is a Tunisian girl' in the Case description); no numbered patient ID is used,4,PASS_CONTIGUOUS,,,sha256:d7b3ebf664d435db7c783e51e506915e0dd2bd760b50b9d4d8c0561986ad3f7b
+PMC12531231,the patient (referred to as 'a 17-year-old girl' in the Case summary and 'The patient is a Tunisian girl' in the Case description); no numbered patient ID is used,5,PASS_CONTIGUOUS,,,sha256:19bcbbea079363eb89d319b152ea607f85d088e90b1f64e69695ceb464953345
+PMC12571453,IV.2,0,PASS_CONTIGUOUS,,,sha256:48600ffa873d55de57136e8b67189f6faa73e6f17ff6a007f942dacc3d8cce34
+PMC12571453,IV.2,1,PASS_CONTIGUOUS,,,sha256:6160cbd8e2840b32596b8c31be8ba5fbc7ac4a3ae41e4626d05cda7769fee6c0
+PMC12571453,IV.2,2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:84836dce7d46f08fe0f846ae88d6e6c2bc2192e2278e5ee8bd45a290ebabbb98
+PMC12571453,V.3,0,PASS_CONTIGUOUS,,,sha256:05f73de192f7c4c2f3248d4b153f8ca5fce4ea6fd311af29a2ff8338675496dd
+PMC12571453,V.3,1,PASS_CONTIGUOUS,,,sha256:fa484fc1b835fc041a64a4958a9ac26404600919589f83de23d46ea795d31997
+PMC12571453,V.3,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['afteradd'],0.970,sha256:3a85c9449affaa517cdc25ec043f89916be4e540016b480182131f5e359e8078
+PMC12571453,V.4,0,PASS_CONTIGUOUS,,,sha256:05f73de192f7c4c2f3248d4b153f8ca5fce4ea6fd311af29a2ff8338675496dd
+PMC12571453,V.4,1,PASS_TOKENS,table-derived reconstruction; missing tokens: ['afteradd'],0.970,sha256:344f294fd5a2f5dcd97c81996dbfe0c4db2b630fe3ca54bb05b4db5f8d63877a
+PMC12571453,IV.1,0,PASS_CONTIGUOUS,,,sha256:a84991930eacda8b259657677af641d3d482b0135b34fa5580ec1697454ba009
+PMC12571453,IV.1,1,PASS_TOKENS,table-derived reconstruction; missing tokens: ['afterrosuvastatin'],0.958,sha256:fde88046ef38436100e890480dedbc1243f131fcec55849ab52940664b906a8c
+PMC12609313,the patient / the proband (IV-1),0,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:47e8dc3517bda5bfcbdc0850a82e8db27795c83ff75a0b593d980b1bee0efb10
+PMC12609313,the patient / the proband (IV-1),1,PASS_CONTIGUOUS,,,sha256:59d31109940b6e411610dc995dc660fa7b559adb86d3f65b4218f7c0afb288b2
+PMC12609313,the patient / the proband (IV-1),2,PASS_CONTIGUOUS,,,sha256:3a8a348ab7f49b7658f6e735043f22616c6c5a7aebda93559707c90d9be2dad5
+PMC12609313,the patient / the proband (IV-1),3,PASS_CONTIGUOUS,,,sha256:4740d78c9abe1e88cba1d31f37c4297a90550c4f100cde928388c39f471bc872
+PMC12609313,the patient / the proband (IV-1),4,PASS_CONTIGUOUS,,,sha256:2366cb3109b343d72d645ff42b52c12c2a74af52e6c25c9418664756e1ef79b8
+PMC12609313,the patient / the proband (IV-1),5,PASS_CONTIGUOUS,,,sha256:387abd0cda3e40700f37e358341a4011b91dd6b98f40b9b21f40e497d7f60b34
+PMC12609313,the patient / the proband (IV-1),6,PASS_CONTIGUOUS,,,sha256:274aa62ba9c150fe6da4577a47253648846cd6cc34167b8887e07393e1ccb840
+PMC12609313,the patient / the proband (IV-1),7,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.973,sha256:3922e2968d38976845900b33195f41cf0262ffbe3672be4c267e9b01a2232cb5
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",0,PASS_CONTIGUOUS,,,sha256:ebddfc0c123dc836de999294da6c7ce22db45f56616f9eda486039b74636ca80
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",1,PASS_CONTIGUOUS,,,sha256:0a508aed6e8dfcb327be89a0359cf34b7edfe9e32b49454aa603969bf558a73c
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",2,PASS_CONTIGUOUS,,,sha256:8889bf34b277c46c7006f665656a9048848629508a78cefaf7850b23466566bf
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",3,PASS_CONTIGUOUS,,,sha256:caff30359542148885ad677e78c221ec7b72959847f120b97485387f1fd01153
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",4,PASS_CONTIGUOUS,,,sha256:66ba2a89c7f05e8527e6162ac7f4fd45a95a8c42fe759bd7650d3580b8d0139f
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",5,PASS_CONTIGUOUS,,,sha256:9bc8d6cc4efb75246ba6f721993f3150bbdd830b09cf57fda53db4fbb103cc62
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",6,PASS_CONTIGUOUS,,,sha256:43500025bbc9cdea1ec4e6de44284ce8a42eadd1fb2ef3cd5a1f73dfa57b39f4
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",7,PASS_CONTIGUOUS,,,sha256:a739e3e360d6939ee0322a5ff3ca6754d1a94a507c5854a440355c900f606caf
+PMC12716291,"Case #1 (section heading 'Case description #1'; also 'Case 1', 'case # 1')",8,PASS_CONTIGUOUS,,,sha256:9f7c7d25eb39b670ca586d486c801a1b5acde20cdc2b1ec9997f37c89133c4bc
+PMC12716291,"Case #2 (section heading 'Case description #2'; also 'Case 2', 'case # 2')",0,PASS_CONTIGUOUS,,,sha256:54e97d16b6eadb67d03b35c0de9865d1da30fefd5c07ed2a4277d662d11b1c38
+PMC12716291,"Case #2 (section heading 'Case description #2'; also 'Case 2', 'case # 2')",1,PASS_CONTIGUOUS,,,sha256:36f35a592835e6af1576c1bcfd10dfe09c75679f4c1b523fc405acabfaa17c5b
+PMC12716291,"Case #2 (section heading 'Case description #2'; also 'Case 2', 'case # 2')",2,PASS_CONTIGUOUS,,,sha256:2f8978b2fe677af0355cce9650b16763a81fb5806d859da4d5826419094f077e
+PMC12716291,"Case #2 (section heading 'Case description #2'; also 'Case 2', 'case # 2')",3,PASS_CONTIGUOUS,,,sha256:5f1ba98e98144e4da5c600ce20267a01168192e04201e4f4d991dc7c512e1bfb
+PMC12739649,The proband,0,PASS_CONTIGUOUS,,,sha256:a63a3c0d8c3cb30dbd3553bf79fb4f2abb329cde24cc645d9856142f8b6e381d
+PMC12739649,The proband,1,PASS_CONTIGUOUS,,,sha256:8dd03c84f8af90b540698a1d202feddd74a83f5698dc86fac7f61afb25f67472
+PMC12739649,The proband,2,PASS_CONTIGUOUS,,,sha256:7a2d034ded8a2d0fb9d8e1bb28fc48acef8e46743065d415f302db7c9391e06c
+PMC12739649,The proband,3,PASS_CONTIGUOUS,,,sha256:1f50ff8f2e6e5b2c599d926b3db084987eb191a70682ee87188f5a500f598d4b
+PMC12739649,The proband,4,PASS_CONTIGUOUS,,,sha256:ab3c82829f6462f3d2be63e00b88b5920345461c23663378f72cecd2182bc494
+PMC12739649,The proband,5,PASS_CONTIGUOUS,,,sha256:8242cd3de854ee65f08693f0532e5988e961dd7d581d13d5b27fa82be025ace0
+PMC12739649,The proband,6,PASS_CONTIGUOUS,,,sha256:58a27795b1b38cedf7f7166b0f44a9ab23403d53841b91d532dd2480e21e50dd
+PMC12739649,The proband,7,PASS_CONTIGUOUS,,,sha256:150d3f649d18d87d3b470973296fff529bdd994f9f7604c9957e1cef607bf58f
+PMC12739649,The proband,8,PASS_CONTIGUOUS,,,sha256:9f7ddc3b6f51e135c2461396c38c0c50f65b2875a289bc2333eb04a02176fd7c
+PMC12739649,The proband,9,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.982,sha256:55eb71694d6f47f466f1f33907fdde3b915c693ce1c960ae46706a6df6168b88
+PMC12813934,the index patient,0,PASS_CONTIGUOUS,,,sha256:8042ad434b6885b93f9d832d8f9b3909917f7dbbd6de425ec51f38fbed1674c3
+PMC12813934,the index patient,1,PASS_CONTIGUOUS,,,sha256:4626dd76c572030a58649dc86ad877be5318093dea7b18ced9636d17a140dc83
+PMC12813934,the index patient,2,PASS_CONTIGUOUS,,,sha256:b2df16df23bfa7fa60e5a482a4188a444ad7f178567579cc5592617ba104a6a8
+PMC12813934,the index patient,3,PASS_CONTIGUOUS,,,sha256:2e82aeb42db9c9d394bbc40707474bc469bb9094ba2b0fdbd29f3fd805e9468a
+PMC12813934,the index patient,4,PASS_CONTIGUOUS,,,sha256:9c667fafe9211371b138a4c1d0dea9990da4eebc0a1f9b54e36495c8ce2ed047
+PMC12813934,the index patient,5,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:86d9e5c8e32142fd09032814676136072a899e2367b58f70c373738ff6272c7a
+PMC12813934,the index patient,6,PASS_CONTIGUOUS,,,sha256:a29120b216d906b6de7e5a212bc2aa98c2f8d8fb2ec3a700d1231c6730d975a6
+PMC12813934,the index patient,7,PASS_CONTIGUOUS,,,sha256:399503297cc29fb9b8e83528eda953ed364069648c53f6ca9976cbc552fa39ea
+PMC12813934,the index patient,8,PASS_CONTIGUOUS,,,sha256:790588dbd1e510c008c306827e2f237c1e7d2bcbea2805ec192e3601def721aa
+PMC12813934,the index patient,9,PASS_CONTIGUOUS,,,sha256:2bc7fbe3667426cfc5c07d5b1052f27516765229797882145688735d621585cc
+PMC12813934,the index patient,10,PASS_CONTIGUOUS,,,sha256:769f41ecc2f4ff04ee32bcdba20ba628a778be7e761c2ea1615e2007dd0b0945
+PMC12840337,proband,0,PASS_CONTIGUOUS,,,sha256:016a3ff041d8dc0b8b9016edc044ca53a4cf95b8be4741e9d15a74f75556a22c
+PMC12840337,proband,1,PASS_CONTIGUOUS,,,sha256:a6b1be16d38f47f54e27c7a4504973b2f18e20c7d06d2a51604f22278d1a5f25
+PMC12840337,proband,2,PASS_CONTIGUOUS,,,sha256:d95878f250a759a71308cb32f9642c8045110d81b5edab629f384ee218db3765
+PMC12840337,proband,3,PASS_CONTIGUOUS,,,sha256:02628bdcd275ff76e7f0f351108677794a1759bc5a8f4b3394220359e7b2177d
+PMC12840337,proband,4,PASS_CONTIGUOUS,,,sha256:724b316f46dcff7f67e61dafe5419e73475618bb496c3d9443895c8c683f0156
+PMC12885802,proband,0,PASS_CONTIGUOUS,,,sha256:353afdf7ca1bd9daddb4632315bbb80049d648791f3e39970558659e9a5a729d
+PMC12885802,proband,1,PASS_CONTIGUOUS,,,sha256:12db71d582ce8e3ff3a030fad0cf3e258008b820b3f6a12c28663c98480c6e1a
+PMC12885802,proband,2,PASS_CONTIGUOUS,,,sha256:2a14405087de3fbc89fe5191532c8964a5c1e948b03b283d674799c2f4782d34
+PMC12885802,proband,3,PASS_CONTIGUOUS,,,sha256:2d708c9d640e2a5b036fe8b05e0816a4945c228c5364e59745cb8a56970d7ff8
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",0,PASS_CONTIGUOUS,,,sha256:2ce35cb5e948e8403067356b72a41c0496fc394121ca27e8cfc73e49df3910d1
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",1,PASS_CONTIGUOUS,,,sha256:8dbdcf5a45d005dd75e064ba4a135ffd8f136256cc73a80e76ef5f709bf8f04d
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",2,PASS_CONTIGUOUS,,,sha256:f6a2a35ca3a8f193da099bc5474ca5d643cf55a6d7e0b896ae8ac50294cfc5e1
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",3,PASS_CONTIGUOUS,,,sha256:3c96997791ef92eabe71c8e8d747270bbfe5c334e501df8ab6367e0ad25352c7
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",4,PASS_CONTIGUOUS,,,sha256:27a687e13af702f9e404a9128a830517743f040ab6ecd12096699e396b1350b9
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",5,PASS_CONTIGUOUS,,,sha256:0171c86ce5f10e4e3f884cf56e364f88a34463f2536fc0d214dcf5af6347bb89
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",6,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:dac51a0bfa9a1c1722222a84421cc22fb5c854e30cb2d23047eb171a0db9713c
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",7,PASS_CONTIGUOUS,,,sha256:2d31f3ee12787632ced45298e41124df6feafd18373eda378a0f263cea0814b7
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",8,PASS_CONTIGUOUS,,,sha256:87b7ab47ae5072600deaeffd3cb80ca7ad8f540bce1939dd80651c87b10c43ea
+PMC12940567,"The patient / our patient (single unnamed proband, 4-year-old female)",9,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:211fac55f7a0238ab27679b19917fb1360d411b2b4fd99cb0ec0c2181aedfceb
+PMC12951314,The proband,0,PASS_CONTIGUOUS,,,sha256:a856a7ed549b8d56d60f9b5a829525b741b3a679fee1fa6862e16b90a9f99cec
+PMC12951314,The proband,1,PASS_CONTIGUOUS,,,sha256:3ebbbfdd1eba9baf806a5ba0bda7f54674fe6eca7d5bc70f929b99db12359b30
+PMC12951314,The proband,2,PASS_CONTIGUOUS,,,sha256:c537ea2811b5e9384d5f1314ab8a075a914092e402e5d3448086c26cd0e87c69
+PMC12951314,The proband,3,PASS_CONTIGUOUS,,,sha256:3aef74b274974faf949577cbe28ef0abe09760f9f1cc9528dc8403a066544fbe
+PMC12951314,The proband,4,PASS_CONTIGUOUS,,,sha256:f1bda8bbe3f93c80996117470870a0dd4304fb5bfd7acf9689efe9a6b2d698a2
+PMC12951314,The proband,5,PASS_CONTIGUOUS,,,sha256:571d52ef9ef16655cc81f75059f09a67fa3048b1e571e49fcd6e8f1764a73dc4
+PMC12951314,The proband,6,PASS_CONTIGUOUS,,,sha256:976e8d2e2ad424dd3913d8eadd7e44905f2ecf7785bb6d84d8140fda15d7edfa
+PMC12951314,The proband,7,PASS_CONTIGUOUS,,,sha256:aeeefee492ba814cd8cc9419da922286373efe7aa2747522abc1078bd6aedd99
+PMC12951314,The proband,8,PASS_CONTIGUOUS,,,sha256:06879408bae078ec39a8ced7c0484b797711e7db268cc9cef2fea994728cefc2
+PMC12954329,KF7811793953,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF7811793953,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:9e9290b79001350fa9f3c709fdd23ed5ea4e0883883aa972cca60ca7b98ec3e7
+PMC12954329,KF7811793953,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.973,sha256:2f86ce6da74064b4c9d2216489dfa621f15f74cf3c8784b0c6837445892fb0df
+PMC12954329,KF4689489340,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF4689489340,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:9e9290b79001350fa9f3c709fdd23ed5ea4e0883883aa972cca60ca7b98ec3e7
+PMC12954329,KF4689489340,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.971,sha256:9677be4ee1ae0aeede3d562198a29ac1511e3a50940a42a5fcbafd63b6ee46e0
+PMC12954329,KF4922217935,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF4922217935,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d5ed8d730706338228c59d11cc2189f1b05d49a05ee849ad61f2aeac807d2c79
+PMC12954329,KF4922217935,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.958,sha256:04728b62af0ef3d29e41e3253748ba0ebeb4b2804d039c6101a43657a260473f
+PMC12954329,KF8817911954,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF8817911954,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:950c58ba8f7d8c4a8aa4e47619ac7e5175bf2a57aeb0e23fb920324ebea2e4c9
+PMC12954329,KF8817911954,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.944,sha256:c82ebbef405c620540777127571e396676d9c06a416036039d5aa2546b3eaa51
+PMC12954329,KF5912583469,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:1c83b971751ba9f19d40bfdbabbd83b42a8aff6ddccc431204bf9cf3314a037a
+PMC12954329,KF5912583469,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d5ed8d730706338228c59d11cc2189f1b05d49a05ee849ad61f2aeac807d2c79
+PMC12954329,KF5912583469,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.974,sha256:85fd8c7a9b767c62702369e81bae733f5f8b07ed9f0f76c2d84ec83b836e88a9
+PMC12954329,KF3295159045,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF3295159045,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:9e9290b79001350fa9f3c709fdd23ed5ea4e0883883aa972cca60ca7b98ec3e7
+PMC12954329,KF3295159045,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.974,sha256:ff12e4cacbcf9f186d46643c4f3a30de3ea8462e4cd6eb665b2c4c8614550ad0
+PMC12954329,KF8706348514,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:1c83b971751ba9f19d40bfdbabbd83b42a8aff6ddccc431204bf9cf3314a037a
+PMC12954329,KF8706348514,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:9e9290b79001350fa9f3c709fdd23ed5ea4e0883883aa972cca60ca7b98ec3e7
+PMC12954329,KF8706348514,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.955,sha256:c54ba2b880a291b3b854bbc85b8a5a579f36f272f2a360deece5a8e6caa853cc
+PMC12954329,KF3930540119,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:1c83b971751ba9f19d40bfdbabbd83b42a8aff6ddccc431204bf9cf3314a037a
+PMC12954329,KF3930540119,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d5ed8d730706338228c59d11cc2189f1b05d49a05ee849ad61f2aeac807d2c79
+PMC12954329,KF3930540119,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.990,sha256:5d1b482a3be453608ae0d414f749ce753bd6f3e49edb3dcd3502d08987425393
+PMC12954329,KF7390725473 (marked † = trio),0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF7390725473 (marked † = trio),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:9e9290b79001350fa9f3c709fdd23ed5ea4e0883883aa972cca60ca7b98ec3e7
+PMC12954329,KF7390725473 (marked † = trio),2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.986,sha256:970e3e286206828c17ea353ecf0627e73f28b4b0a9ca91814a04ad5fa5237b38
+PMC12954329,KF3343970482,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF3343970482,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:9e9290b79001350fa9f3c709fdd23ed5ea4e0883883aa972cca60ca7b98ec3e7
+PMC12954329,KF3343970482,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.978,sha256:69164d5e54c31e61d578aa626453f35a2e1b5315eb0f63942788669d3bca33ca
+PMC12954329,KF0254084222,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF0254084222,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d5ed8d730706338228c59d11cc2189f1b05d49a05ee849ad61f2aeac807d2c79
+PMC12954329,KF0254084222,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.984,sha256:2ed5fb41d89fcd19f4480e10a6f22f3a26bd5469bc6da80323099eafcc5cf6fe
+PMC12954329,KF3823460130,0,TOO_SHORT_TO_VERIFY,6 chars,,sha256:9143f959d7e9da4954d437dfa21f88b289f59bd8e071f904f268a9a8e448d789
+PMC12954329,KF3823460130,1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:c7045ffc7350a4b163526e5f73e90d935145e680deb3a04d4379c2189c8fa7b0
+PMC12954329,KF3823460130,2,PASS_TOKENS,table-derived reconstruction; missing tokens: ['verbatim'],0.955,sha256:e6fd23a4a8b70e5699ecb61a4f02bef96df08c70a17979af20681aa6838b8899
+PMC12995185,the proband,0,PASS_CONTIGUOUS,,,sha256:1fad84aad43fbd4b215aceeadb2484b9ab159380bcfa2d25339738bb8b91e1d0
+PMC12995185,the proband,1,PASS_CONTIGUOUS,,,sha256:856f64408eb8d1e28cbfe463ccf3c6fa15e1b3c1f3e767931ebae35452bfff9e
+PMC13020123,proband,0,PASS_CONTIGUOUS,,,sha256:70c86317be5a3311966be287d203d244834647aa021154174a5a68e441e4040c
+PMC13020123,proband,1,PASS_CONTIGUOUS,,,sha256:ce06af27b746f05da12887ef1656ccf1b8b4d8d017b00a2d04b663484742fcd1
+PMC13020123,proband,2,PASS_CONTIGUOUS,,,sha256:2e0bb471347fd17f67a697b8563f32881468341674d3c2c5e3413ead99816c4c
+PMC13020123,proband,3,PASS_CONTIGUOUS,,,sha256:40696591d7031c2cddb948cfccf424f242b594c6ce121f697109396512a8c6ca
+PMC13020123,proband,4,PASS_CONTIGUOUS,,,sha256:33d80515966ef99c07613d100216882c09d907c24efc63bc11df95cc86ef95bd
+PMC13020123,proband,5,PASS_CONTIGUOUS,,,sha256:0a75c1ceb054cef6a1add85d4502aa1acd62361d22f5c0f1f5d5b94c075da700
+PMC13020123,proband,6,PASS_CONTIGUOUS,,,sha256:415a62d98bc3ce45d3e200fc3e35ade848fff64e8ade0c4672d137289a15d89a
+PMC13020123,proband,7,PASS_CONTIGUOUS,,,sha256:6c440b545376b1ddbca0d51f6dbcc18a6a9bf6c09d551c6eb7d48363bbeb19cc
+PMC13023965,Patient 13,0,PASS_CONTIGUOUS,,,sha256:7e98d5d438784e4d7882b54d8b8d8b7704eceae4f19caa835f5aff2edd435aca
+PMC13023965,Patient 13,1,PASS_CONTIGUOUS,,,sha256:78d71cd2ab5b9adca252fdcda891f0301ceece34f8e61883369bac7d78c90750
+PMC13023965,Patient 13,2,TOO_SHORT_TO_VERIFY,6 chars,,sha256:e7535a933f49905a79152d4b40acb0cd4058b2c58c2487416f60ee92c31bffba
+PMC13023965,Patient 13,3,PASS_CONTIGUOUS,,,sha256:b21b6369b8efe3f17b3dc008614f6327df690f8094faffd4d8b5457c87aee34e
+PMC13023965,Patient 13,4,PASS_CONTIGUOUS,,,sha256:2f4cc60b31c7c39c1dc1970e2b15ec038370f74aec92a2caf2c21e2f6dd4c7e6
+PMC13023965,Patient 20,0,PASS_CONTIGUOUS,,,sha256:9e66c9143a2ae15ec62d2154c5882597bb733e4e7b4fffdff442eebc500221ed
+PMC13023965,Patient 20,1,PASS_CONTIGUOUS,,,sha256:6ede17e11852a261cee26dbc921bfaa16d3bf2b97b1e214151b31d7dcb5f4052
+PMC13023965,Patient 20,2,TOO_SHORT_TO_VERIFY,5 chars,,sha256:ec7b40c0e3114ee6f2750f03258ea2806ace99dfead4e98e566bddd3654dbb76
+PMC13023965,Patient 20,3,PASS_CONTIGUOUS,,,sha256:967d7e02dead92d79b04f90ec0fbc89f5aa06d0dbb5080fe5ac75dfa9e00a4d1
+PMC13023965,Patient 20,4,PASS_CONTIGUOUS,,,sha256:59946ecc568f71dc8e87f3b168fd00ccca314af2e2f1b45f2b79cf29836da058
+PMC13070642,"the proband in family 1 (Figure 1A, III:1); also 'Family 1 proband (III:1)' in Table 1",0,PASS_CONTIGUOUS,,,sha256:dad6cad9ca5e81d9b566e57e1a6639ecec267395a833fda6a24e47d842f79898
+PMC13070642,"the proband in family 2 (Figure 1B, IV:4); also 'Family 2 proband (IV:4)' in Table 1",0,PASS_CONTIGUOUS,,,sha256:55d291290f90de57d6503c5727c55eeecb34edbb913217a3c9e3a21b8ee1a95c
+PMC13070642,"the proband in family 2 (Figure 1B, IV:4); also 'Family 2 proband (IV:4)' in Table 1",1,PASS_CONTIGUOUS,,,sha256:fd50badf4bda1af21013adb05695e7222c0d0c41d8c505d67ab382f3f997cfed
+PMC13134829,proband (referred to throughout as 'a 35-year-old man' / 'the patient'),0,PASS_CONTIGUOUS,,,sha256:2d2c62619f4d589d9e5e5d5afe4593bcd364abd7c13eafce06141455495d8363
+PMC13134829,proband (referred to throughout as 'a 35-year-old man' / 'the patient'),1,PASS_CONTIGUOUS,,,sha256:2b2281b9bbe899a9a07756bece3ed03244bb882c6ef07a79c005a5e1076247b4
+PMC13134829,proband (referred to throughout as 'a 35-year-old man' / 'the patient'),2,PASS_CONTIGUOUS,,,sha256:697c120c21e30fc2acd79efda574fabac8ab37a271792b7ccf5ce73965afac19
+PMC13134829,proband (referred to throughout as 'a 35-year-old man' / 'the patient'),3,PASS_CONTIGUOUS,,,sha256:d2b692ff173fb70602ea21b5cb1ed9781f58abec0072375d720efc833dea80b6
+PMC13134829,proband (referred to throughout as 'a 35-year-old man' / 'the patient'),4,PASS_CONTIGUOUS,,,sha256:4eb0c6e2569420f33bd9ac8237dd764780f7a6f4b13e03e0411192910e12037a
+PMC13399297,"Patient 9 (Table 1S: 'Family/patient 9, Proband')",0,PASS_CONTIGUOUS,,,sha256:b1e18f02f38f112e0d12a089d76ff1bd5d10813351b488705f021639235fc51a
+PMC13399297,"Patient 9 (Table 1S: 'Family/patient 9, Proband')",1,PASS_CONTIGUOUS,,,sha256:9a8137eb112d23fb72918c56728a9b25b5460342f9e40f651b4f68ec6f6a8af1
+PMC13399297,"Patient 9 (Table 1S: 'Family/patient 9, Proband')",2,PASS_CONTIGUOUS,,,sha256:2f03f588194557acb1e5c186a86395586e35fe6a02aa1e4cbf654f665e74c149
+PMC13399297,"Patient 9 (Table 1S: 'Family/patient 9, Proband')",3,PASS_CONTIGUOUS,,,sha256:dd556757a55982727ec27560e7da0c6fe8f640c294e8580cb2d44204d9f8b535
+PMC13399297,"Patient 9 (Table 1S: 'Family/patient 9, Proband')",4,PASS_CONTIGUOUS,,,sha256:9000a75bb506cc752f27b056b51a6f2c3571df5d16cbf777beb230631b5758a1
+PMC13399297,"Patient 9 (Table 1S: 'Family/patient 9, Proband')",5,PASS_CONTIGUOUS,,,sha256:1187dc1ba077c1affb388ac6e18a7d63fa04a07b6b038ac02c9dc48bbba3652d
+PMC13399297,"Patient 30 (Table 1S: 'Family/patient 30, Proband')",0,PASS_CONTIGUOUS,,,sha256:52bd696184c18b5e966ef4c87589a4548c2b6e7c79db09e66ec9f40351d9ef4e
+PMC13399297,"Patient 30 (Table 1S: 'Family/patient 30, Proband')",1,PASS_CONTIGUOUS,,,sha256:9a8137eb112d23fb72918c56728a9b25b5460342f9e40f651b4f68ec6f6a8af1
+PMC13399297,"Patient 30 (Table 1S: 'Family/patient 30, Proband')",2,PASS_CONTIGUOUS,,,sha256:8edd727b427ef4b3c8e21cb9a7f104b051339c53846920bbdb6032adab0862db
+PMC13399297,"Patient 30 (Table 1S: 'Family/patient 30, Proband')",3,PASS_CONTIGUOUS,,,sha256:06139f616b775c49d091bc9456b5d0d363fd631f5bb2f89d3051c509c18bfeee
+PMC13402516,proband,0,PASS_CONTIGUOUS,,,sha256:7558e8dcbf23e76797d6d8cfa23f158df94870bbdf6f0e4f72c940662202aa73
+PMC13402516,proband,1,PASS_CONTIGUOUS,,,sha256:374da749e43a5daa2fab104fa2ca1370e476ae3da13e5f5bc2bb14fa06586171
+PMC13402516,proband,2,PASS_CONTIGUOUS,,,sha256:5624a5b0a84e30d2065c5e143d0766dcdc81c6320845c29f28c4d7b8123a7bf7
+PMC13402516,proband,3,PASS_CONTIGUOUS,,,sha256:b2b93a64800b2c35f8550d41fe462f577dfedbd33ad3793ee45df6b1252fd54f
+PMC13402516,proband,4,PASS_CONTIGUOUS,,,sha256:cdb812a773892df4e081fecd89ed941ee74eee1151e5311dce6150a2d90e686d
+PMC13402516,proband,5,PASS_CONTIGUOUS,,,sha256:f3ce0925b55e17b6c8c1788be63b4dcb36644eafe4ee499814cfc2d8c9c71885
+PMC13402516,proband,6,PASS_CONTIGUOUS,,,sha256:b145329af7cc2f0994e4439502158be0e39be2ac007f3ee1cb172cbd02868a1e
+PMC5295561,Patient 1,0,PASS_CONTIGUOUS,,,sha256:a742caa023a5ca1e5e08a78a44b1d19e118920ab15e81f0beb5002e29769ac5a
+PMC5295561,Patient 1,1,PASS_CONTIGUOUS,,,sha256:6181b99efde6b8865762bcc7ce20c2d40a0b47db805886d99df9cbfa13b534a6
+PMC5295561,Patient 1,2,PASS_CONTIGUOUS,,,sha256:e718e1600cbd9f7d132e166215a1e6eafba124b0b359b9eeb518ead94c4c5d31
+PMC5295561,Patient 1,3,PASS_CONTIGUOUS,,,sha256:ab98a3b6dcbfd20b0e5ac1bdc414569a4856e3d0bf79527150eeca25c05b920a
+PMC5295561,Patient 3,0,PASS_CONTIGUOUS,,,sha256:619cc4c974d648e71fdfa359d5b78d3c523561dfc18b811d1435eb58b8e55c89
+PMC5295561,Patient 3,1,PASS_CONTIGUOUS,,,sha256:a683ed3da1ec90e5632c18e44a92a302d1e6fadf144c47bf358d5c51c1724095
+PMC5361813,BH6435_1 (referred to in the main text as 'an individual' / 'The first individual'; 'proband'),0,PASS_CONTIGUOUS,,,sha256:d712fdd2f08b9912171d860b1d14e3a8cdc1a569e4ac512cb4a11ed8adb4493e
+PMC5361813,BH6435_1 (referred to in the main text as 'an individual' / 'The first individual'; 'proband'),1,PASS_CONTIGUOUS,,,sha256:9c557650026106968372127a6010a4cb27da313da819558209cf37b909bed580
+PMC5361813,BH6435_1 (referred to in the main text as 'an individual' / 'The first individual'; 'proband'),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:3fae6231e5acbccfbc2321cf6e03f9b2b88d85a6f95f5bb119877feb78953bb6
+PMC5361813,BH6435_1 (referred to in the main text as 'an individual' / 'The first individual'; 'proband'),3,PASS_CONTIGUOUS,,,sha256:d91bc36510788f4b115a856aa9e600e59e8532783e176026446b1d616b07d3b1
+PMC5361813,"BH4975_1 ('a male proband'; the family is listed in Table S2 as 'BH4975_1, BH4975_4' and analysed as a quartet)",0,PASS_CONTIGUOUS,,,sha256:ccec217ec54c4b47d65b07c1c79f50396f670fa7fde977a6d683d98b259db0a3
+PMC5361813,"BH4975_1 ('a male proband'; the family is listed in Table S2 as 'BH4975_1, BH4975_4' and analysed as a quartet)",1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:b580fe927af5de51dee61d7223130ff94d4031b99cc60f43c1c932fea51e7828
+PMC5361813,"BH4975_1 ('a male proband'; the family is listed in Table S2 as 'BH4975_1, BH4975_4' and analysed as a quartet)",2,PASS_CONTIGUOUS,,,sha256:582cc09e14f9a9c8f32196cc1a38b8b4a041ad5e7f5e19967dff9b7ccec2883b
+PMC5361813,"'His sister' (the second affected sibling of family BH4975; Table S2 lists the family as 'BH4975_1, BH4975_4', so this individual is presumably BH4975_4, but the paper never states the mapping explicitly)",0,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:54472fa4367db9ff4216493d5e1df6e90ded208f8b192b3b933610692a307b18
+PMC5502059,16-2491,0,PASS_CONTIGUOUS,,,sha256:52d1d96b402ae34c977e93be09ff16580eee5e37d4c024f30e347bc13e123e4a
+PMC5502059,16-2491,1,TOO_SHORT_TO_VERIFY,10 chars,,sha256:e1d75a0e16766769bc0539067b6bc822c50695586551d746da8fbe087585afab
+PMC5502059,16-2491,2,TOO_SHORT_TO_VERIFY,10 chars,,sha256:b38aebf7da8708aa357ecef32ca9ec1b4ea4f438800eb6fa4092d3675d9103cc
+PMC5502059,16W-0328,0,PASS_CONTIGUOUS,,,sha256:09e3bd24ab4c17da768e4a1fcb61dba09c54855e75e5f8a8a11dfda1d0dde60e
+PMC5502059,16W-0328,1,PASS_CONTIGUOUS,,,sha256:51bb55ad27d0accb60a8df6216161c2c10ae611f7ae9f6285a8a6eae9fa6a482
+PMC5502059,16W-0328,2,PASS_CONTIGUOUS,,,sha256:a03906e57451bf291d8208240b4f9d86349cf7225ac808bd8543836529d2c6a7
+PMC5502059,16-2752,0,PASS_CONTIGUOUS,,,sha256:b583610671fbfd2854994c7bdb29eadf671ebbed325c51fa046054a3cd4c0333
+PMC5502059,16-2752,1,PASS_CONTIGUOUS,,,sha256:c4082100ad1865fe3a9c6652e1545ef965b2d784a03e3992a016f08a5beb515c
+PMC5502059,16-2752,2,TOO_SHORT_TO_VERIFY,8 chars,,sha256:abc26c607b5713ae08baf1740252e630e3a3fde66ee1d7d83e0550865faa6462
+PMC5502059,16-2775,0,PASS_CONTIGUOUS,,,sha256:8db500f6c6775ef065f9d16fc4909f64bab2dc48a6c580bf4d2ff1f19b48acfe
+PMC5502059,16-2775,1,TOO_SHORT_TO_VERIFY,3 chars,,sha256:db522219962fbd315d7b80019229e27a3a67e9e12e633ed69181b887408d3e7d
+PMC5502059,16-2775,2,PASS_CONTIGUOUS,,,sha256:bf9431122c4d3958d3de6c12d202fc6162abd4b86e0d7582660693cf5bf70b7f
+PMC5502059,16W-0261,0,PASS_CONTIGUOUS,,,sha256:7f05a106bfba288100e551891b0519668720791d34108a40f8174821af301dac
+PMC5502059,16W-0261,1,PASS_CONTIGUOUS,,,sha256:c4082100ad1865fe3a9c6652e1545ef965b2d784a03e3992a016f08a5beb515c
+PMC5502059,16W-0261,2,TOO_SHORT_TO_VERIFY,2 chars,,sha256:3843971dcfdee5083e6289e1bbdbb003e538b5a8a668fc43ae4f19d415ac18a2
+PMC5771904,the proband,0,PASS_CONTIGUOUS,,,sha256:418df981482a851876e3a5cbf24d423dbf8b08b795df46a6fad076f81b76c39f
+PMC5771904,the proband,1,PASS_CONTIGUOUS,,,sha256:8bb309975c6d1b172ba3319cffc6d8285f70776e7f1086be0448149a65784972
+PMC5771904,the proband,2,PASS_CONTIGUOUS,,,sha256:49944806f1e0919557e1f5b78ae989c9d0f6dac1e279ab2d6aece72fd9461692
+PMC5771904,the proband,3,PASS_CONTIGUOUS,,,sha256:1447c6b734edf345f31bcae90aad1270f49722c8aefd28539702bf2755575daa
+PMC5771904,the proband,4,PASS_CONTIGUOUS,,,sha256:476f12a1e99d8eb6715b8a2b47ab628661db4fc9a1e9ed470eb526ad576b5070
+PMC5771904,the proband,5,PASS_CONTIGUOUS,,,sha256:edb726a9416def77c01bdd49a3f02171708b7a6eacafb3b55ad1389ed49a5608
+PMC5771904,the proband,6,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:1a4990ca099126ea926c063526e8bcf430c191d89e6aed9315f965c40cf2e911
+PMC5771904,the proband,7,PASS_CONTIGUOUS,,,sha256:89892b9b994de8a1dddf22c9c9e37851e788b4b40d76d2b2242730f55cfee1a6
+PMC5956920,"The proband (Fig. 1a, II.4)",0,PASS_CONTIGUOUS,,,sha256:d5e65ab94b3d5860f131734431815577b5747a6b9efd8080f48efb8383db0ba5
+PMC5956920,"The proband (Fig. 1a, II.4)",1,PASS_CONTIGUOUS,,,sha256:fe1cd033727ea58c96c274858628e9b5b71ca52b9c7acc0df0457cc166501d2a
+PMC5956920,"The proband (Fig. 1a, II.4)",2,PASS_CONTIGUOUS,,,sha256:42caccbf50d24bce4317283a8179e7a87fc30f437a2be700f9dc1be017c1e837
+PMC5956920,"The proband (Fig. 1a, II.4)",3,PASS_CONTIGUOUS,,,sha256:07e34a81d1872d04c44ed7202ff969f9ffd7567f475af4434c627fcf9dac9363
+PMC5956920,"The proband (Fig. 1a, II.4)",4,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.976,sha256:3059aa40f0505d628a9a42101f77289552ca12cdf8372477f5db5df1b4f4001a
+PMC6028413,the patient (single unnamed patient; 'a 3-year-old boy'),0,PASS_CONTIGUOUS,,,sha256:f743613efd00deced13f6c4984fcbf8e0048572c12bc9df2df6b23c36cf4d8b9
+PMC6028413,the patient (single unnamed patient; 'a 3-year-old boy'),1,PASS_CONTIGUOUS,,,sha256:88cde98b416372aedc94698d19cd0bf28bb7f60cb70956a2549960e925eb9182
+PMC6028413,the patient (single unnamed patient; 'a 3-year-old boy'),2,PASS_CONTIGUOUS,,,sha256:4cf34f6fec9ac2dce64be9fa0f305328eb17a373b4b48292f726956dda6b2c9c
+PMC6289717,Patient 1,0,PASS_CONTIGUOUS,,,sha256:ffa46936ac44769c1a0e6a7762df9ada2155e2fc9d088bf2b75480200f42c7f0
+PMC6289717,Patient 1,1,PASS_CONTIGUOUS,,,sha256:7350b6465d854597cc4c8550d7375fab990db3b27d7b4ffed55d44d702d32042
+PMC6289717,Patient 1,2,PASS_CONTIGUOUS,,,sha256:d3c9ef4d457ace20ce6909625f66db318433ac963a265dd92eab8138f5aaab16
+PMC6289717,Patient 1,3,PASS_CONTIGUOUS,,,sha256:fef5cd9031fcbb28d8804e682f28c9c7e5a9f6c4d6a79cd94f0b06b67c044615
+PMC6289717,Patient 2,0,PASS_CONTIGUOUS,,,sha256:05281532f9cc3525db9edcb4352ec38b43993c6a56a40228b285f3217fa0b0f2
+PMC6289717,Patient 2,1,PASS_CONTIGUOUS,,,sha256:7f6f562af4e1b1cca41e77e3fe6518fd0eafa8334bc4258e01c58c20ec1e58a6
+PMC6289717,Patient 2,2,PASS_CONTIGUOUS,,,sha256:1c230daf65afe3b4b375a2072ecf59ebfb74b46050f6a8952713ecd6cce62beb
+PMC6289717,Patient 3,0,PASS_CONTIGUOUS,,,sha256:36c26b6e79fff7f815041e702cad32c6943c27c1fb4f701ed15afd99238de88c
+PMC6289717,Patient 3,1,PASS_CONTIGUOUS,,,sha256:0a15b5378ef4e1d714f8b714b5b5fa05daefafa9c4884f838a36410a5bc17273
+PMC6289717,Patient 4,0,PASS_CONTIGUOUS,,,sha256:4b89c2002018c6952e5be5384ea8408dcf2eb67918c2c0fc105b6e696cae7149
+PMC6289717,Patient 4,1,PASS_CONTIGUOUS,,,sha256:3b61c6063f57dee82b1bca2f94b3afb05e167a8290ea741c277205680c6c5017
+PMC6289717,Patient 4,2,PASS_CONTIGUOUS,,,sha256:f478ab7b8b26d8d2fa594ff2f7776278a783193f5ac49803515a20746826c99f
+PMC6289717,Patient 4,3,PASS_CONTIGUOUS,,,sha256:8b54eaec8d2ef6de1ffc01db7858eb17d9e76fa4d611954d39ee7c5228bd5336
+PMC6289717,Patient 5,0,PASS_CONTIGUOUS,,,sha256:257aa41d79b62b78fac0722ac596d116dbce8cae2a9b34761631677981b8c782
+PMC6289717,Patient 5,1,PASS_CONTIGUOUS,,,sha256:b4fc7999b45d0f1a2e2a105d767b773e7c9e0caa2cec4c98ce76bbfe514a5d49
+PMC6289717,Patient 5,2,PASS_CONTIGUOUS,,,sha256:dba93ae5fb213abf1b5ee7a6bf4a232a8f55215d30840febeb73a7d5392b405a
+PMC6289717,Patient 5,3,PASS_CONTIGUOUS,,,sha256:5b688951e471e2f7cad1b8f5794b2ac26bc4dfbe099a46bd82dcf1aedb995090
+PMC6327496,proband,0,PASS_CONTIGUOUS,,,sha256:4cd306d36313e6cae615650440aa13d08f6ad5a6d8e83fd29a93799804320fa3
+PMC6327496,proband,1,PASS_CONTIGUOUS,,,sha256:1e491344589ad3590d44ed03a7c79d3840dbaa598e58b293afd8b73ed9b00cf8
+PMC6327496,proband,2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:47f82e4174e7b94a1192335b90434f2f18b9b7cf7bd84ba4b2a6559f3c7b3758
+PMC6327496,proband,3,PASS_CONTIGUOUS,,,sha256:4b88f4067eea55a9143382632bf3b5018575b8398ece9e53ce4f5ffdbec8079d
+PMC6327496,proband,4,PASS_CONTIGUOUS,,,sha256:4b4b35581ac2d5c4490169b85f0dfa6414566a86de127fdeb159d790cdfab183
+PMC6327496,proband,5,PASS_CONTIGUOUS,,,sha256:5d8f891f408c75a0468a91bfb7304966bddb2982068471aef8115a772e9bc494
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),0,PASS_CONTIGUOUS,,,sha256:e642bdc9abda9d7dd7fe03af964c251a61b781d89493679fdd7a24772bdd63d2
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),1,PASS_CONTIGUOUS,,,sha256:2ec796226107ead59953aaea6e8ad803d4f26b6847f7a961a6858d7038271bed
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d4bcbebe71f7f1e5d99c5a94506429b25f657bda3df59f6595600f9cd4c5c120
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),3,PASS_CONTIGUOUS,,,sha256:bfb4638b88c023ba751790c54e753ada70e4cf68d976d8ab857f668094d80542
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),4,PASS_CONTIGUOUS,,,sha256:4b9422eace8bd3022a9c51e4a481deeb4c1e08acee1d6838c104e05f48899b3e
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),5,PASS_CONTIGUOUS,,,sha256:8862150a58715ceb8ac13f709af579d1209b7c1be8c4d12ab22610b96aff5aac
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),6,PASS_CONTIGUOUS,,,sha256:f379e2e8ca389f2e26fe9cc2c160e43a12d70428bdf2c9eba47d3578ed7c29bd
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),7,PASS_CONTIGUOUS,,,sha256:340df5a5726e4248e87509655df94eaf669be2e8a84465d01bbcd2b0f6cad862
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),8,PASS_CONTIGUOUS,,,sha256:1e26ccdd8cbf3260bcbe10dab1d62e61d22e1632c02bc1baa23365f7ae8f8fe0
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),9,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:010a0d538f8b749a5e35bd2b9b67d0bfdc93268f48cad6abad678146c2c7172e
+PMC6330566,the patient / our patient (single unnamed proband; 'an Afro-Caribbean woman who died at age 54 years'),10,PASS_TOKENS,"table-derived reconstruction; missing tokens: ['109', '109', '109', '109']",0.963,sha256:dd27ae0045430748706b32d4d6e659317200ad3515d10a4b4ce627ea21abb895
+PMC6332862,Case II-1 (also written 'case II.1'),0,PASS_CONTIGUOUS,,,sha256:73f00dd71aa042785d4b34b9d13c6cbb201860fa03a1891e6e1376e21a5c1467
+PMC6332862,Case II-1 (also written 'case II.1'),1,PASS_CONTIGUOUS,,,sha256:8d57fe1e523008027295ca974bd70a5051583a5794a73ebecb6227309350a39f
+PMC6332862,Case II-1 (also written 'case II.1'),2,PASS_CONTIGUOUS,,,sha256:8289276916daf22287607eed60e22b4ce0d0f39f5d44214214fc39f122dbf91a
+PMC6332862,Case II-1 (also written 'case II.1'),3,PASS_CONTIGUOUS,,,sha256:823ee64a80e703e70fcd0d3adac3a4d56072180d64ba90de332b1edfc899de4f
+PMC6332862,Case II-1 (also written 'case II.1'),4,PASS_CONTIGUOUS,,,sha256:b75fc87da66e73dd6885352f30f575c72e57f8b32dae4ffc2e003375b1f52630
+PMC6450542,BAB3405 (HOU1341),0,PASS_CONTIGUOUS,,,sha256:602f4ff0cbb99e9d944266d2f79d9a82266563396cee161d32725d622aa817aa
+PMC6450542,BAB4474 (HOU1838),0,PASS_CONTIGUOUS,,,sha256:7f125cb24c728dbd8ff96f6c1e4f3f5393f9e0b60950c36a8a414044e5135183
+PMC6450542,BAB4635 / BAB4636 (HOU1857),0,PASS_CONTIGUOUS,,,sha256:8840443b52c567320cb29d8f69cd044d05d3e8c78797f13c17d3750107640d82
+PMC6450542,BAB4918 / BAB4919 (HOU1965),0,PASS_CONTIGUOUS,,,sha256:53578b61d08c8e4ce0c4e1efea356ede0cd2ae18f19495fb94dedce4e16bba09
+PMC6450542,BAB3640 (HOU2293),0,PASS_CONTIGUOUS,,,sha256:899eb8b62817bbbcea1c34d161782d6baea886634096cbe9610c65e7eec75de8
+PMC6450542,BAB6228 (HOU2337),0,PASS_CONTIGUOUS,,,sha256:d05036efcaf4dc8b1167af11729fab600669f613cd46f1de7fad15dd1c99a885
+PMC6450542,BAB6530 (HOU2442),0,PASS_CONTIGUOUS,,,sha256:1d330e196a036bba776304402913dee8de3b904435dc625cbbe9826b859354ee
+PMC6450542,BAB5804 / BAB5805 (HOU2215),0,PASS_CONTIGUOUS,,,sha256:dbebb65ce260b6260118b115f0d77447dbf3bcb25f2a577aac135f93dd98208d
+PMC6450542,BAB5866 / BAB5867 (HOU2231),0,PASS_CONTIGUOUS,,,sha256:9b5627b2dee60f85a0c4d4d6756e2e3332ae4c10924b92aab248638e88d6978e
+PMC6450542,BAB5481 (HOU2124),0,PASS_CONTIGUOUS,,,sha256:427e7ea00b313bf95170de0735f4e64b4ef11b4fe8bf64dae75acfe0f77e3ee5
+PMC6486584,"patient 2 (also 'The younger sibling (patient 2)', 'the younger sister', 'the sister'; III-3 in Fig. 1a)",0,PASS_CONTIGUOUS,,,sha256:e8658fc0955877cd80880de850d41041c10f8ce219bf13b7b40a2dd0626f1a84
+PMC6486584,"patient 2 (also 'The younger sibling (patient 2)', 'the younger sister', 'the sister'; III-3 in Fig. 1a)",1,PASS_CONTIGUOUS,,,sha256:d3f3befee4dc7270948ff3c932b4d38b35869fc5ac5aa43120037eb50d4afa2b
+PMC6486584,"patient 2 (also 'The younger sibling (patient 2)', 'the younger sister', 'the sister'; III-3 in Fig. 1a)",2,PASS_CONTIGUOUS,,,sha256:ea9587e2a11088139ae79f2d2faea02997d0a3226e7db8ce334af38940c79fef
+PMC6774997,the 'Case example' proband ('a deceased 3-month-old girl'); uniquely matches Table 1 patient 16 (LRP5 + MT-ND5 is the only such gene pair in Table 1). The paper assigns her no name or ID in the narrative.,0,PASS_CONTIGUOUS,,,sha256:7a89dc4bdf1986adbdf33e9be00a24a3df0820218d9dcbe51f8a8fb2698ff6a1
+PMC6774997,the 'Case example' proband ('a deceased 3-month-old girl'); uniquely matches Table 1 patient 16 (LRP5 + MT-ND5 is the only such gene pair in Table 1). The paper assigns her no name or ID in the narrative.,1,PASS_CONTIGUOUS,,,sha256:e1bb066a86961b1e459e8212d8e66e61c0b4fc39f5ca8d2054ff0bc62f735435
+PMC6774997,the 'Case example' proband ('a deceased 3-month-old girl'); uniquely matches Table 1 patient 16 (LRP5 + MT-ND5 is the only such gene pair in Table 1). The paper assigns her no name or ID in the narrative.,2,PASS_CONTIGUOUS,,,sha256:a481a9c7b18c613af70e6a6aedd45b09ad0a3f733c08c197367c831ca69329a1
+PMC6857777,"patient 1-1 (printed 'patient 1–1'; Table 1: Family 1, Patient # (Gender) '1 (F)')",0,TOO_SHORT_TO_VERIFY,8 chars,,sha256:7bc6bb3a4723dead988b107aea0939ab272f481ba53c1c42299b97372fdcc93a
+PMC6857777,"patient 1-1 (printed 'patient 1–1'; Table 1: Family 1, Patient # (Gender) '1 (F)')",1,PASS_CONTIGUOUS,,,sha256:fc4b58620972a4b75f97bdb7bb35e5e0801211d3069f813bca5b43f4bfa0f114
+PMC6857777,"patient 1-1 (printed 'patient 1–1'; Table 1: Family 1, Patient # (Gender) '1 (F)')",2,PASS_CONTIGUOUS,,,sha256:a871c600289aefb40c056e4baacd9c0e7a62b8798ff56b9f7f0a8a51ad541b28
+PMC6857777,"patient 2-1 (printed 'patient 2–1'; Table 1: Family 2, Patient # (Gender) '1 (F)')",0,PASS_CONTIGUOUS,,,sha256:86600d5740138d3676d62b0ea83b0a780a5f9082e76e7f38e613eaf3da0898e3
+PMC6857777,"patient 2-1 (printed 'patient 2–1'; Table 1: Family 2, Patient # (Gender) '1 (F)')",1,PASS_CONTIGUOUS,,,sha256:bce02a9fdf7598d6654a4765dce3e3d57ff87c026470a329d4eaaa2bcbd86be7
+PMC6857777,"patient 2-1 (printed 'patient 2–1'; Table 1: Family 2, Patient # (Gender) '1 (F)')",2,PASS_CONTIGUOUS,,,sha256:97f378c9bac95430af665044e6e6c1363ea205e48feb116a95ff01f7a3b86d43
+PMC6857777,"patient 3-1 (printed 'patient 3–1'; Table 1: Family 3, Patient # (Gender) '1 (F)')",0,PASS_CONTIGUOUS,,,sha256:a437974128cb54e65f1558e19b57c406a8a55109518c91d6c6d0364484c23269
+PMC6857777,"patient 3-1 (printed 'patient 3–1'; Table 1: Family 3, Patient # (Gender) '1 (F)')",1,PASS_CONTIGUOUS,,,sha256:fa547fe973bdd8a90a72d4c478a369a0464f5ccd79429160a9bd072c92ef1583
+PMC6857777,"patient 3-1 (printed 'patient 3–1'; Table 1: Family 3, Patient # (Gender) '1 (F)')",2,PASS_CONTIGUOUS,,,sha256:8f9fdb266a0acbf48702f7f3532a80d05ccfc07b1a1ed011a1eb464fa7dcace4
+PMC6857777,"patient 3-1 (printed 'patient 3–1'; Table 1: Family 3, Patient # (Gender) '1 (F)')",3,PASS_CONTIGUOUS,,,sha256:f857bace9356cdb1bf771ecc8eef325183d5b7050854fd3fd3ac5a2000c35ca9
+PMC6857777,"patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",0,PASS_CONTIGUOUS,,,sha256:86600d5740138d3676d62b0ea83b0a780a5f9082e76e7f38e613eaf3da0898e3
+PMC6857777,"patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",1,PASS_CONTIGUOUS,,,sha256:91c5da44ce494e4227641036fc406ff459edefad0dada18d2f810cb1ad51e8c3
+PMC6857777,"patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",2,PASS_CONTIGUOUS,,,sha256:a735f98c1732fe7250d5d8c1a5b1f37b0b79fed8c271b3d39ea6fcaaec6cb991
+PMC6857777,"patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",3,PASS_CONTIGUOUS,,,sha256:cd62123340aa799b827375e102f2ca42974146160ef07d3aa1c8afae94083bbf
+PMC6857777,"patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",4,PASS_CONTIGUOUS,,,sha256:7a217dc43538acff987a4ffb1208332127ac469a8d9b463adfd1eedce125f006
+PMC6857777,"patient 13-1 (printed 'Patient 13–1'; Table 1: Family 13, Patient # (Gender) '1 (F)')",0,TOO_SHORT_TO_VERIFY,8 chars,,sha256:7bc6bb3a4723dead988b107aea0939ab272f481ba53c1c42299b97372fdcc93a
+PMC6857777,"patient 13-1 (printed 'Patient 13–1'; Table 1: Family 13, Patient # (Gender) '1 (F)')",1,PASS_CONTIGUOUS,,,sha256:dc72b67d5359d05f3740cf512623f1f5cf9c8e4121497a4ae44379689fd72ea2
+PMC6857777,"patient 13-1 (printed 'Patient 13–1'; Table 1: Family 13, Patient # (Gender) '1 (F)')",2,PASS_CONTIGUOUS,,,sha256:fbbee9029c5202ad4d05259be7e866c69d0a3a6af0f3bc31cdee5d90e19bd020
+PMC6857777,"patient 13-1 (printed 'Patient 13–1'; Table 1: Family 13, Patient # (Gender) '1 (F)')",3,PASS_CONTIGUOUS,,,sha256:33c31d0c40897a1a60c68247fc5dadb1c2197e9c147db212407d555be4559bce
+PMC6857777,"patient 14-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",0,PASS_CONTIGUOUS,,,sha256:6b7149d9c1ec4c56f8b5fcf09b785ac18a78fb3817bacbf5232d32a4d2526663
+PMC6857777,"patient 14-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",1,PASS_CONTIGUOUS,,,sha256:6b7149d9c1ec4c56f8b5fcf09b785ac18a78fb3817bacbf5232d32a4d2526663
+PMC6857777,"patient 14-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",2,PASS_CONTIGUOUS,,,sha256:57b7c5a5b41f572611dceee740f9f3099f106e12f835cef7c30d73e2d085fd82
+PMC6857777,"patient 14-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",3,PASS_CONTIGUOUS,,,sha256:a6d1366e9634428c29ec6873bd6aa2b3ce3534ad105dca1d6febf3118cf3de8c
+PMC6857777,"patient 15-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",0,PASS_CONTIGUOUS,,,sha256:6b7149d9c1ec4c56f8b5fcf09b785ac18a78fb3817bacbf5232d32a4d2526663
+PMC6857777,"patient 15-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",1,PASS_CONTIGUOUS,,,sha256:6b7149d9c1ec4c56f8b5fcf09b785ac18a78fb3817bacbf5232d32a4d2526663
+PMC6857777,"patient 15-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",2,PASS_CONTIGUOUS,,,sha256:57b7c5a5b41f572611dceee740f9f3099f106e12f835cef7c30d73e2d085fd82
+PMC6857777,"patient 15-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",3,PASS_CONTIGUOUS,,,sha256:a6d1366e9634428c29ec6873bd6aa2b3ce3534ad105dca1d6febf3118cf3de8c
+PMC6916397,Table 9 SN 1 / Supplementary Table 3 Patient 167,0,PASS_CONTIGUOUS,,,sha256:b92f309f396e79a2c3b1197529bf3ed2d426f9fdcf107dbfd92a6a0af7e7f58b
+PMC6916397,Table 9 SN 2 / Supplementary Table 3 Patient 74,0,PASS_CONTIGUOUS,,,sha256:c6aaaddd86f80237e9c129c91b712018affe571f5debce73ee4daad5a1dadc49
+PMC6916397,Table 9 SN 3 / Supplementary Table 3 Patient 87,0,PASS_CONTIGUOUS,,,sha256:d485a28cdfb4b2badf4e7e9d6239ac9f20a667d3ecd6f50dfb4bec995d5c24e7
+PMC6916397,Table 9 SN 4 / Supplementary Table 3 Patient 124,0,PASS_CONTIGUOUS,,,sha256:40c40c4779bc20943eca5ce44c6ecb4905335714b321e86d55248eba98d425c6
+PMC6916397,Table 9 SN 5 / Supplementary Table 3 Patient 146,0,PASS_CONTIGUOUS,,,sha256:037daf220928ea9c74d408984cc9e1b0dfc3470d3d4ca714c2ca9c85cdf14fe4
+PMC6916397,Table 9 SN 6 / Supplementary Table 3 Patient 47,0,PASS_CONTIGUOUS,,,sha256:09c673492e77c15cfdd3d3fa0d0769447590bf45f68ec22abe4df0f6d7432265
+PMC6916397,Table 9 SN 7 / Supplementary Table 3 Patient 161,0,PASS_CONTIGUOUS,,,sha256:b342849e8f40df39ece67b2265062dfae0ae317bb90def0667f17dd9fa3243cd
+PMC6916397,Table 9 SN 8 / Supplementary Table 3 Patient 176,0,PASS_CONTIGUOUS,,,sha256:b6bac73214b5448622209759d53ccb7256cdf63e40c62eac8777f4605ac198b8
+PMC6916397,Table 9 SN 9 / Supplementary Table 3 Patient 37,0,PASS_CONTIGUOUS,,,sha256:778de65ed353378486e9fec6b5dfd516118fecee21ad6f22c68ed7417b342841
+PMC6916397,Table 9 SN 10 / Supplementary Table 3 Patient 93,0,PASS_CONTIGUOUS,,,sha256:7e502f0c72c25581aa29a78351e021eeb5fae9ca787536f90ae64b3b68bbdb83
+PMC6916397,Table 9 SN 11 / Supplementary Table 3 Patient 224,0,PASS_CONTIGUOUS,,,sha256:ce622214019e1a599b3013422b18a393cbc4fce55b39512e4bda801e5f247f1f
+PMC7033498,Patient III-3,0,PASS_CONTIGUOUS,,,sha256:e30bf48450e0dc3aca0fad74c39609c653771b92d6aa49522bd04ef383d8812b
+PMC7033498,Patient III-3,1,PASS_CONTIGUOUS,,,sha256:bcadcdd8b1fd5bafdcbbad1b4a9e3dfc85be98d2f3a70ab85fb85892e3ece3ed
+PMC7033498,Patient III-3,2,PASS_CONTIGUOUS,,,sha256:5593259342292497e550dfb4f84fbb1de862ac017274a99fdaf2a6868591d582
+PMC7033498,Patient III-5,0,PASS_CONTIGUOUS,,,sha256:7827d58497448b0a3c2f7ab9a14fb804e51c4f20a41d622b192f582304d10eac
+PMC7033498,Patient III-5,1,PASS_CONTIGUOUS,,,sha256:2f471d77b95734a635170368909a75d1aa95a619056b8c79c1a806bec8bedb3a
+PMC7033498,Patient III-4,0,PASS_CONTIGUOUS,,,sha256:6f6b8d1836fff65a8b0f78e9031fbe391c66eb6671f37715579239ba296e92c2
+PMC7033498,Patient III-4,1,PASS_CONTIGUOUS,,,sha256:48803fa39f261131ec7c7282cbac97ad1d5a4c02a47286036fc882014970e8e2
+PMC7033498,Patient III-4,2,PASS_CONTIGUOUS,,,sha256:1745fa8c0bd216ad37d4f0e4cbacc56565587990bd4332353efa2c8627d55a83
+PMC7033498,Patient III-4,3,PASS_CONTIGUOUS,,,sha256:c97ebdf4bfc8af160f7e90e7735418d199e0697219a90a1c932df2ef26cd99e6
+PMC7398275,the proband,0,PASS_CONTIGUOUS,,,sha256:f0db4eceb099fbef9fdbb8964ce834f211a784667799f4eb4895cee1638d1996
+PMC7398275,the proband,1,PASS_CONTIGUOUS,,,sha256:c9da0ef6c985c7b8b29f27d4cbfc7567bac174999fad8059dd2485e1d352a8d4
+PMC7398275,the proband,2,PASS_CONTIGUOUS,,,sha256:a5b8ea481685d33ba1ba301a78fb9fa3628ca109ec003974869d2fef21cb07c0
+PMC7398275,the proband,3,PASS_CONTIGUOUS,,,sha256:9016eda2ddd0db6f69d68de7f39b5750074c45e62ebb16b2c1b0388fadb8c489
+PMC7398275,the proband,4,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:6c20bebf44c12328deb860662e97096850f6b3a1442d4252df21fbe294bf4be0
+PMC7398275,the proband,5,PASS_CONTIGUOUS,,,sha256:7f57c9692293c64ef8293f4b1ad84ec3a6619e5ec4ceb000d48979e331d89f59
+PMC7398275,the proband,6,PASS_CONTIGUOUS,,,sha256:d4a5342757f2221ebdaa04bcd839d7ffbdd37c9c3255e6be054dcfe1bf9468db
+PMC7398275,the proband,7,PASS_CONTIGUOUS,,,sha256:c0be6c42a101de5ddfd2ece049901861051eeff656c3e1a4740db63e08847f29
+PMC7398275,the proband,8,PASS_CONTIGUOUS,,,sha256:ac6e8af9860d28c9c16ca09533335df2b28dbc2c45dbd024b3bbbd8c94590adf
+PMC7536406,1307875,0,PASS_CONTIGUOUS,,,sha256:4ffee26316356050f681bc1dfbb43b3ee7dfd56cbdf328d4c87654f6ee9c46aa
+PMC7536406,1333978,0,PASS_CONTIGUOUS,,,sha256:68a2dca421ce26b6f2e4526b1c33099abbcd3421f6c82026814113a8243f170f
+PMC7536406,1361835,0,PASS_CONTIGUOUS,,,sha256:5282b6b123516f2af326592a5d2a09d772364ceacfc3cd4f0d0eaa80890f38d4
+PMC7536406,1362079,0,PASS_CONTIGUOUS,,,sha256:38d340fd0b2b44213a2c8e7ecb052b44f5c21dbf181e3182a4ace01a2ac769ff
+PMC7536406,1390518,0,PASS_CONTIGUOUS,,,sha256:5ad5664c1b1bb140326fab8d0ce8d1667586d4ca461bd615771186ae1cc1cd23
+PMC7536406,1390539,0,PASS_CONTIGUOUS,,,sha256:bb1d7fd9dbf33fa39bdf984db36f0df5d3d9873ae0a90165a1896ec723577a6f
+PMC7577549,the proband,0,PASS_CONTIGUOUS,,,sha256:47a09664b59673f331dfdc7832f4a09c72e2897ff3e82b569941431514b66ae3
+PMC7577549,the proband,1,PASS_CONTIGUOUS,,,sha256:c778c421c140af8f8b83f305689bde98230f82c0409c8cdce473e669f30abb60
+PMC7577549,the proband,2,PASS_CONTIGUOUS,,,sha256:fb0a464adde43ad13107646228ad1f79ed7cbb455c1e0a6e4a9142fcfba3a728
+PMC7577549,the proband,3,PASS_CONTIGUOUS,,,sha256:51a39c2bf506d4c20fe38475848918f5233e684672b7f9a93d929f25084c8062
+PMC7577549,the proband,4,PASS_CONTIGUOUS,,,sha256:753c9e8bae6fb892a1be6c239fc6de17c11ce63839ea080a9d1385b75a00b516
+PMC7765239,Patient A,0,PASS_CONTIGUOUS,,,sha256:82a99a30fe53739341f16eac90925897c7ad7d11770f6e18f683ae10b24436ab
+PMC7765239,Patient A,1,PASS_CONTIGUOUS,,,sha256:e4c4c8ab7ff1abf55973016fb96525462410ac73394541a28be3182a84fcd185
+PMC7765239,Patient A,2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:249631749ea0cacfb5734a2d0c9bdd66ebd1a91c89391afedc1a0fc1e22ef6c8
+PMC7765239,patient B,0,PASS_CONTIGUOUS,,,sha256:a288ad6f93301ec6a4096eb54ad6907d1abecc866f8aa14f160e09370b2e77e3
+PMC7765239,patient B,1,PASS_CONTIGUOUS,,,sha256:997615f4dcc69e26eae6549e50cbc92a873beb4a4c7f5a922f772d7657224eee
+PMC7765239,patient B,2,PASS_CONTIGUOUS,,,sha256:5ca049a5abd4b536e830ee96f2886a8088094b23527af58ff0ad4eaafaa3a74d
+PMC7765239,patient B,3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:fd8081272a1525e08f6be36bae9d3a6e886251f023f1890c1b76d14244a7438c
+PMC7862086,The proband,0,PASS_CONTIGUOUS,,,sha256:69ebad23b6b385d651a30450e5577605de399188bfc849a96f224b32f02410e1
+PMC7862086,The proband,1,PASS_CONTIGUOUS,,,sha256:dd4c3bee2ca5e0fea91f77e730a4ab8a86632acc4d929a8e021596b3a9816343
+PMC7862086,The proband,2,PASS_CONTIGUOUS,,,sha256:fd3a448a0ba6e5a28c31c70f18808b2c590c807928631ed1f85e6bd1ff068394
+PMC7862086,The proband,3,PASS_CONTIGUOUS,,,sha256:498559b62c828727f6f66d830b55244077c9ce2a6c58c1548b194d62ffbfb543
+PMC7862086,The proband,4,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:b3c0ad2c23df325ecf27a15da83b9d41d42a2a22d7cf109d56d7c5a8bf350fde
+PMC7862086,The proband,5,PASS_CONTIGUOUS,,,sha256:b669ed1429f16415a727687a64299f27dc99341a59c72ca33b5f9b261fbef1e6
+PMC7862086,The proband,6,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:6367dc7b05aae58b4e4fab52162fa87eb8ddc489130ab1d39190c3687c10fe34
+PMC8123746,the proband,0,PASS_CONTIGUOUS,,,sha256:d00127655226b8b8765a40407d64584203208c27ad92fa28be9bae0ce406f9a4
+PMC8123746,the proband,1,PASS_CONTIGUOUS,,,sha256:7b3e7c2b8c1aa20367f061822447f94d2065d5eea3a8a1fe9ea1552b3246a9ca
+PMC8123746,the proband,2,PASS_CONTIGUOUS,,,sha256:a0b1a77afaca8801a4c5ef6dcaac2bf368a3a164a7f81ae7519d306882c5d448
+PMC8123746,the proband,3,PASS_CONTIGUOUS,,,sha256:de94ada27b6a8fd7424dc9263df38452bb3cc3a15b22196dfd8084b46ae2caaa
+PMC8123746,the proband,4,PASS_CONTIGUOUS,,,sha256:5e7517d8b36e93f6ae5d208c57d57b15db724cd36101c8b471472cdacfcdf497
+PMC8123746,the proband,5,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:6d476cf13bdacb2d9befbe41d72decedca077e8f29f9a454a9d27f89dd7ac018
+PMC8123746,the proband,6,PASS_CONTIGUOUS,,,sha256:5a2619e89dd807555b4bafb7a6d063a8e1041f1cff5550ca12c12447e8a2b341
+PMC8123746,the proband,7,PASS_CONTIGUOUS,,,sha256:701de09635e2e1bb18622386542b01a4695e39d0faa6cf2b893d8668e6307b59
+PMC8123746,the proband,8,PASS_CONTIGUOUS,,,sha256:7cde85a9675aa213f98bbf4ef207083feda07219b0b04695312000348a70d738
+PMC8123746,the younger sister,0,PASS_CONTIGUOUS,,,sha256:d15ff492ae291343fe4909a389d66bf7cfc4df00bd96414c2c9949c46f2f19b4
+PMC8123746,the younger sister,1,PASS_CONTIGUOUS,,,sha256:de94ada27b6a8fd7424dc9263df38452bb3cc3a15b22196dfd8084b46ae2caaa
+PMC8123746,the younger sister,2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:6d476cf13bdacb2d9befbe41d72decedca077e8f29f9a454a9d27f89dd7ac018
+PMC8123746,the younger sister,3,PASS_CONTIGUOUS,,,sha256:5a2619e89dd807555b4bafb7a6d063a8e1041f1cff5550ca12c12447e8a2b341
+PMC8123746,the younger sister,4,PASS_CONTIGUOUS,,,sha256:701de09635e2e1bb18622386542b01a4695e39d0faa6cf2b893d8668e6307b59
+PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",0,PASS_CONTIGUOUS,,,sha256:43bc13d430da3d9bc84329954451fda1a34693e2af80302b2ce5cb4d4a0eca88
+PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",1,PASS_CONTIGUOUS,,,sha256:9f5aecd88b893d1fd89028dee84e659f49e714821fd511c8c429a9d238e49066
+PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",2,PASS_CONTIGUOUS,,,sha256:464a7adb6e80a01ceb5105539a61491b4d5a9e878a2a5458f9dd0bd0b451b95d
+PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:e519504b08b2e3d8c32751cdf796799527eae1154850d36796b79f92a9eb8e1c
+PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",4,PASS_CONTIGUOUS,,,sha256:b2606be90002fc6c9c415eaf910522d9b8b49b5d59797c2388a266f654f254e9
+PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",5,PASS_CONTIGUOUS,,,sha256:6406999e32ce3239c92f7e1c92036d57bfa30fb5c3cab57264c748106a3840b9
+PMC8599285,proband,0,PASS_CONTIGUOUS,,,sha256:df719fbc505527d283bdb4781c54275afcfee87588a0792e7cf3e6ec22652842
+PMC8599285,proband,1,PASS_CONTIGUOUS,,,sha256:90cc7a095b916eeb92e659dbd4bca226e7a987712c160d823cc19ec369e6e196
+PMC8599285,proband,2,PASS_CONTIGUOUS,,,sha256:fcdd87b50089d05295fa57c39085742cd79d3b19b7feab53ade7273370a274e8
+PMC8599285,proband,3,PASS_CONTIGUOUS,,,sha256:1a7ba2434bab6e8c1428aeae0f430b3efabefb3811b682b0259400b78677dd7a
+PMC8599285,proband,4,PASS_CONTIGUOUS,,,sha256:65603ccc4111a0e333b0e5e992ac792b712dac1efbe3b1c80d0e9058c69cba4b
+PMC8599285,proband,5,PASS_CONTIGUOUS,,,sha256:c0b662ef08485aa52e4e83c656d531c478638e5d3375c188e4a499be3b2226fc
+PMC8599285,proband,6,PASS_CONTIGUOUS,,,sha256:3c36b6bfa2035977c67f7b7784c920be82a7c8eda6b99f5523f99a920ee6c909
+PMC8680898,proband,0,PASS_CONTIGUOUS,,,sha256:8c47ad55e5ce6cf8a63fe3c71d821dfad5ccc2a2e9ad20ba8ac066e48d7c3f99
+PMC8680898,proband,1,PASS_CONTIGUOUS,,,sha256:0ef8233008891c9a590618a01127c9fc2e0a7341a71a5e2f895d30524315d624
+PMC8680898,proband,2,PASS_CONTIGUOUS,,,sha256:48ee44bf25d0201a6c7435653e559dfccda8e78776a773bdf50ebfaf55608ac7
+PMC8680898,proband,3,PASS_CONTIGUOUS,,,sha256:7975bbcd9eab9f099779b4836f4a6550154a469b6dacfa12e16438908efa915f
+PMC8680898,proband,4,PASS_CONTIGUOUS,,,sha256:37c53d83f6ef06d1bc7740b7778b1f695ca1b8b986a4cc0b35f9d9ec4e6d41f7
+PMC8680898,proband,5,PASS_CONTIGUOUS,,,sha256:c946bbd7aca9d081df6bdb74aa730822286e5c33cc8c3385adc46f1dcb889ae9
+PMC8680898,proband,6,PASS_CONTIGUOUS,,,sha256:edc4e41eb1f6c76970d9373391fd300d063269524dd8afc0e9cbf19a7e50afd2
+PMC8751416,the proband,0,PASS_CONTIGUOUS,,,sha256:3872d50a9d1bc940c5338d75f36757c51c3cafb9c553219ceeed617bd21a5e75
+PMC8751416,the proband,1,PASS_CONTIGUOUS,,,sha256:52aba11121dd589067609028dfb11921c68cebb8b9874f7e630f5018969dc4ef
+PMC8751416,the proband,2,PASS_CONTIGUOUS,,,sha256:6ae80d2a00640a93a0259ad461f4381d90d1b83792f104e4aef9a74d7ebaeb5e
+PMC8751416,the proband,3,PASS_CONTIGUOUS,,,sha256:b386e2240be5ad6e4ebc833cac65f93971491d5767597db27674b4e061522e8a
+PMC8751416,the proband,4,PASS_CONTIGUOUS,,,sha256:6434a5108847952aae196f39f8ba7f38c2699db7f5daca62f1a07da688ddf677
+PMC8751416,the proband,5,PASS_CONTIGUOUS,,,sha256:e0ef0aafd6fcd387b9fe5f778428d5810b83e0d74128af696afda0529046a6bb
+PMC8751416,the proband,6,PASS_CONTIGUOUS,,,sha256:74822455bfd38a0cc15b9de1afffe77080d497d2a179607cde3c0de13399a5d1
+PMC8751416,the proband,7,PASS_CONTIGUOUS,,,sha256:93bf4714376e4004c8685eb4145593277a3cc284a9df8a8e898d362aa2735b9f
+PMC8751416,the proband,8,PASS_CONTIGUOUS,,,sha256:fcc2cd8661ca18b2298fa677f1d89486d9d7b272c09a4f22bdc0175ebf3d7e16
+PMC8751416,the proband,9,PASS_TOKENS,table-derived reconstruction; missing tokens: ['column'],0.991,sha256:10089bd4bf045fa6a60504ee40045bf4e4f3f0e66a0517e51346abae31421de2
+PMC8751416,the proband,10,PASS_CONTIGUOUS,,,sha256:c0827a5ff11b913c79241a2c7b08c4c041d9f670f25808da261ddce61aa1d528
+PMC8751416,the proband,11,PASS_CONTIGUOUS,,,sha256:20ff7e9cc26540f6afc3c8d62c90e360b1eb140ac69ffc4fbbc291ccf98aa1dd
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",0,PASS_CONTIGUOUS,,,sha256:fe0af2a9239332e7677c65d950f4b3e01370bade70acaae8d18b35c49ad9805d
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",1,PASS_CONTIGUOUS,,,sha256:eebd7e4e0cedd1ee30d588b34d69024b38bdc5c23ae68f8e5568371835c48e48
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",2,PASS_CONTIGUOUS,,,sha256:d56720f446f7423cbc865192073917d10bd25ed52d1e4800bdc7b7bd0f51c109
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",3,PASS_CONTIGUOUS,,,sha256:989bba89779b4ffb1b1323c1ccf0d7972f73872d7f253fb8ec20939bb34ef1e5
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",4,PASS_CONTIGUOUS,,,sha256:040f643f64446894ae1cea71109325c81857534e99c52c723c266c008b9d474c
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",5,PASS_CONTIGUOUS,,,sha256:fa413f4c2bfd8e3188bbf0652983856262fad35e21e40fd0e2decef2b4979eab
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",6,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:4acf805e3a319a7705e2b4b420000545c995da1b098f0a23f842748ffba0264d
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",7,PASS_CONTIGUOUS,,,sha256:587af6821fdb4c04796f58db91a41812b1a7b2b2ec219f31d1d3c9b39edd8037
+PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",8,PASS_CONTIGUOUS,,,sha256:541d3f60a15cfc6a2c73d000486af4da9415e38dc1f1676cc8b2c3d81a74550e
+PMC8773038,Fam 1 proband (Suppl. Table S1 pedigree ID III:1),0,PASS_CONTIGUOUS,,,sha256:c7bae16a2dc152afdf4044c27d0d89eef2a935a69b3e88f2fe9b0c777be6162a
+PMC8773038,Fam 1 proband (Suppl. Table S1 pedigree ID III:1),1,PASS_CONTIGUOUS,,,sha256:347f0c79202c78a1fdf11116ae797781c7765572d93942e50633b3d3b637df39
+PMC8773038,Fam 1 proband (Suppl. Table S1 pedigree ID III:1),2,PASS_CONTIGUOUS,,,sha256:edcc57cf823a5d02b79a4b0b335924a965169e047ef6b389a832fc9379ba377e
+PMC8773038,Fam 1 proband (Suppl. Table S1 pedigree ID III:1),3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:497165e727c9aaa6b8b71e220d85dc6a8d91fb1dee16ed129cbfceb766d712ac
+PMC8773038,Fam 2 proband (Suppl. Table S1 pedigree ID II:1),0,PASS_CONTIGUOUS,,,sha256:0a09f369c812a6f95add6c73956534bc4e09b2f51ab4ff77faa7e5e289aea589
+PMC8773038,Fam 2 proband (Suppl. Table S1 pedigree ID II:1),1,PASS_CONTIGUOUS,,,sha256:2302a4151688e7f9b23b0a7e525e0b33752d4ad32fb1c9b5ba63e4469ea5700b
+PMC8773038,Fam 2 proband (Suppl. Table S1 pedigree ID II:1),2,PASS_CONTIGUOUS,,,sha256:7c78bede5399a2e677591cf569a9d3c3fa77433b85c205c007eac737fdb52b07
+PMC8773038,Fam 2 proband (Suppl. Table S1 pedigree ID II:1),3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:4d1b27c7b189e8077db76a36d8e5204207709a5aaee91ecb3929acd53fa9b857
+PMC8773038,Fam 3 proband (Suppl. Table S1 pedigree ID III:1),0,PASS_CONTIGUOUS,,,sha256:0cc61163b85fdcd9be23b52ba94693c4840fbedacf9209852b7fccc1f7b76680
+PMC8773038,Fam 3 proband (Suppl. Table S1 pedigree ID III:1),1,PASS_CONTIGUOUS,,,sha256:401b4f72503b529b42861f66c81b816d810cc0132c26a5fd1b53f43456722737
+PMC8773038,Fam 3 proband (Suppl. Table S1 pedigree ID III:1),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:237279afa9b54ffbc112213038d54f1819f0709367bb6c8ea57494d00e89e006
+PMC8773038,Fam 4 proband (Suppl. Table S1 pedigree ID II:1),0,PASS_CONTIGUOUS,,,sha256:e64719c78859074a87f537a90fb78dd784bc795be35f6973e60673c3527ed1bc
+PMC8773038,Fam 4 proband (Suppl. Table S1 pedigree ID II:1),1,PASS_CONTIGUOUS,,,sha256:7b07fd25118fa4cdea2d93b401fa9792c77f6b6612ec6fc58d31d771dbe5e4d4
+PMC8773038,Fam 4 proband (Suppl. Table S1 pedigree ID II:1),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:c19b1ce94226ec65899e56e20eea97677da6770f4a9cc5caf715e3449f86b050
+PMC8773038,Fam 5 proband (Suppl. Table S1 pedigree ID II:1),0,PASS_CONTIGUOUS,,,sha256:d54728730903106a5ff43258786ca911e5d8a5cc78179c8ace5fc1ed02c36df4
+PMC8773038,Fam 5 proband (Suppl. Table S1 pedigree ID II:1),1,PASS_CONTIGUOUS,,,sha256:6cbb10cd7187b21b279d1c3644aa56a95a6282b58e60fe2eeb545caf059fa3f5
+PMC8773038,Fam 5 proband (Suppl. Table S1 pedigree ID II:1),2,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:7fa301078656e8f4ffbb8bafafa6532f7978bf2d0504e8b0b84ec2b444c2b549
+PMC8773038,Fam 6 proband (Suppl. Table S1 pedigree ID III:3),0,PASS_CONTIGUOUS,,,sha256:bdc96b2d732d0054decbf7339d8e5d4dfa8552d9a18aef110850fd29214a8d4e
+PMC8773038,Fam 6 proband (Suppl. Table S1 pedigree ID III:3),1,PASS_CONTIGUOUS,,,sha256:1c64b50542d28ef87d986df2d365493c2eef7d56778ad30072191fc437f398d8
+PMC8773038,Fam 6 proband (Suppl. Table S1 pedigree ID III:3),2,PASS_CONTIGUOUS,,,sha256:1f240268284f63664ed6dc95d25e0182d76ffc03b717c6d2a3b80a2bb38f8a93
+PMC8773038,Fam 6 proband (Suppl. Table S1 pedigree ID III:3),3,PASS_CONTIGUOUS,,,sha256:f55b65bd3b9219a56f3b61867d182653efb3ab45c62189b421fbe97e437d36c2
+PMC8773038,Fam 6 proband (Suppl. Table S1 pedigree ID III:3),4,PASS_CONTIGUOUS,,,sha256:285abae5e630522bfccf22f3d616138bac129ea666871daa11bb61c1160f670c
+PMC8773038,Fam 6 proband (Suppl. Table S1 pedigree ID III:3),5,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:98268bac1aaf4c42aae8e9dd8b308f6b5fc798a0026d969b4202cde5f6ad8b9b
+PMC8773038,Fam 7 proband (Suppl. Table S1 pedigree ID III:3),0,PASS_CONTIGUOUS,,,sha256:bdc96b2d732d0054decbf7339d8e5d4dfa8552d9a18aef110850fd29214a8d4e
+PMC8773038,Fam 7 proband (Suppl. Table S1 pedigree ID III:3),1,PASS_CONTIGUOUS,,,sha256:246f4363ed5a8ca79847f4cb06fc6a7f128394e25f878b963fa42706f732323b
+PMC8773038,Fam 7 proband (Suppl. Table S1 pedigree ID III:3),2,PASS_CONTIGUOUS,,,sha256:5472d3e25926e8f3ca0bedc0d287511721f2b497bb51169354e9116132a8d629
+PMC8773038,Fam 7 proband (Suppl. Table S1 pedigree ID III:3),3,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:aae004b3fe21c17dcefc25f0e65326224fcc3fb4ea4e749b798a94fa5e09696c
+PMC8962553,Case 1 (SCO2003P1972),0,PASS_CONTIGUOUS,,,sha256:1c67fb93bb3ed66daec8b6ea83c11336b46ce315bddf74605efa65d9154e5cbd
+PMC8962553,Case 1 (SCO2003P1972),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:b131624d851933df5f2f5b63270d48e6a9d36fd73cc4615c00358154c0ae52b6
+PMC8962553,Case 1 (SCO2003P1972),2,PASS_CONTIGUOUS,,,sha256:d1d9903201d745dac8e0ed0ec4d050c4acd7b55f0ad66d51edce9453d91f034b
+PMC8962553,Case 2 (SCO1908P0067),0,PASS_CONTIGUOUS,,,sha256:c367bd6ec96f28a65da117da82827591923406bbdc7c8640d0fe4bd45a7e5357
+PMC8962553,Case 2 (SCO1908P0067),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:2f134cf3536a4435cb92d85e9451ba0b4517c2be0c4859724569a19ecf355688
+PMC8962553,Case 2 (SCO1908P0067),2,PASS_CONTIGUOUS,,,sha256:194f2e0de8faf1409b667381496161156c7c6a7e743c7bfe279ce4951c0f99dc
+PMC8962553,Case 3 (PCT2007P0019),0,PASS_CONTIGUOUS,,,sha256:64c6f2185ee2329494ff044554802d0d95e736e5b97ccd7a591dc59045a0f10b
+PMC8962553,Case 3 (PCT2007P0019),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:d05913f8430b42b8b5ebcd17b4e853ea96c84d4b04c4bc407418dd265c15bde1
+PMC8962553,Case 4 (SSS2008P0037),0,PASS_CONTIGUOUS,,,sha256:f8f9c0441d35cd15ec8f906ae754a4aa1bf34d5d1830f9d15b7083269996e291
+PMC8962553,Case 4 (SSS2008P0037),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:e4753e907de9af488adad3d273cf4ec8c08b8578d39c7a09ce9d2dbe8a9e3a53
+PMC8962553,Case 5 (SSS1910P0094),0,PASS_CONTIGUOUS,,,sha256:4b110c77e915f664cb884617b3f7989e9061ee51ced348d7f9520ec2db746763
+PMC8962553,Case 5 (SSS1910P0094),1,PASS_CONTIGUOUS,,,sha256:bb7529d2cd66d97812d2c98079474d37057f0a743b3e8085fe6ef29da18d3132
+PMC8962553,Case 5 (SSS1910P0094),2,PASS_CONTIGUOUS,,,sha256:bb094db16fc0e6e8f02a0edbd6b60bdda5ecc1b43e8cc3c5dc4924981d017048
+PMC8962553,Case 6 (SSS2010P0110),0,PASS_CONTIGUOUS,,,sha256:27b0c10ecb8804b9724f7acf7a63a43a60e4ad506fa886e8561f4d8f7a2c5453
+PMC8962553,Case 6 (SSS2010P0110),1,PASS_CONTIGUOUS,,,sha256:15ec31f4b08259687411f9d69610d1d2ca4f10e4623f0441a81910135316b949
+PMC8962553,Case 7 (RDD2001P0005),0,PASS_CONTIGUOUS,,,sha256:3d06ef46c45e99dafd7c83f04d7e596faa62675270a6270717a6761dd897fb60
+PMC8962553,Case 7 (RDD2001P0005),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:2f5d36c4d146e309bdf443db54772b03249885a9f6a6b2b0cffdcc675c46550d
+PMC8962553,Case 8 (P19009402),0,PASS_CONTIGUOUS,,,sha256:ce2382cec1435648e906ac3594f04abbca26883745682ee49d498f5c65808b41
+PMC8962553,Case 8 (P19009402),1,PASS_TOKENS,table-derived reconstruction; missing tokens: [],1.000,sha256:5fb3723e861c1a9a1f519001aa1c01cb397853e82047871783202940ab285144
+PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",0,PASS_CONTIGUOUS,,,sha256:81583e0714eb1462f81039b9ba09298fcec55ceb899245a3769a73807f5ebfe7
+PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",1,PASS_CONTIGUOUS,,,sha256:6f44f07bc33ba525132a896787f7ed385ae3f0467dee8221103b94b4ab131cfa
+PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",2,PASS_CONTIGUOUS,,,sha256:22653763e8b8829b8f2bdac3a879228af41c366ecf4a7011a80fe507d3b1737f
+PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",3,PASS_CONTIGUOUS,,,sha256:11ec26d627f8e990ef6b2d632e0354dcba53ab9935675f0f20e011c32b1d6edb
+PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",4,PASS_CONTIGUOUS,,,sha256:1ce3cba583c30064326697c5a30c5fe5d2329431c6858d3b627ccaab4b40b548
+PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",5,PASS_CONTIGUOUS,,,sha256:ac81be0ff22f3f6badcbb1b7afbc1bf7078f31b29d2c4aa2f3f0ee20f1d4e98b
+PMC9609164,BAB3097 (family HOU1209; first reported in Liu et al.),0,FAIL,"token coverage 0.597; missing: ['exhibited', 'walk', 'starting', 'vocabulary', 'words', 'commands', 'kidney', 'failure']",0.597,sha256:117018c427ac3d6ab09c218c0f5bababace422d1f509f519d167056578371ffb
+PMC9609164,BAB3097 (family HOU1209; first reported in Liu et al.),1,FAIL,"token coverage 0.667; missing: ['identifier', 'printed']",0.667,sha256:ca4bff3c85e37c63e68aeece6b9e60789436377de7fade6180fa98db18005a89
+PMC9609164,BAB3097 (family HOU1209; first reported in Liu et al.),2,PASS_CONTIGUOUS,,,sha256:ac594c7038853a8e0d1604792606d3ef86afa11fbde9a1bf9ed6285aa159334e
+PMC9609164,BAB9637 (proband of the newly identified MdnCNV family HOU3579),0,FAIL,"token coverage 0.489; missing: ['year', 'born', 'weeks', 'gestational', 'cesarean', 'healthy', 'year', 'year']",0.489,sha256:1b75a7d5f6a35560098c0d2b5c2819df16d31752acf242d8a08a1382aef946bf
+PMC9609164,BAB9637 (proband of the newly identified MdnCNV family HOU3579),1,FAIL,"token coverage 0.667; missing: ['identifier', 'printed']",0.667,sha256:c16fbb57b729f1375e65ced1bb3e23f9361904382a6fef60cc9a81035fb6d080
+PMC9747140,proband (referred to throughout as 'the patient'; single unnamed patient),0,PASS_CONTIGUOUS,,,sha256:1305e522589bcbd5765042c9e1c749cd1b581e784164290fc76bbd1e29b7ed9b
+PMC9747140,proband (referred to throughout as 'the patient'; single unnamed patient),1,PASS_CONTIGUOUS,,,sha256:8aa4757f2be54fee1521c129098db5f2b85f91f29aa913fa57a0f0dee49fc224
+PMC9747140,proband (referred to throughout as 'the patient'; single unnamed patient),2,PASS_CONTIGUOUS,,,sha256:eb0ae8db2573db4c093c2acefad4be4fb90ebcf6406bd97040cb811d3f2a384a
+PMC9747140,proband (referred to throughout as 'the patient'; single unnamed patient),3,PASS_CONTIGUOUS,,,sha256:c7ea60a8ce0b78b0599469c1503baf251234ed4fec031b1c5dc0ba5e6f632c71
+PMC9747140,proband (referred to throughout as 'the patient'; single unnamed patient),4,PASS_CONTIGUOUS,,,sha256:2c4fbef348a9e93af1dfa93e467f4fac09a78223e8fc83355d0ba841d40626b6
+PMC9778442,proband (single unnamed patient; 'The proband is a girl'),0,PASS_CONTIGUOUS,,,sha256:b0e417a3ab7061e91d0e73de57f4ce3a6f072c9a80ac60cbd8bdc580c524e3d8
+PMC9778442,proband (single unnamed patient; 'The proband is a girl'),1,PASS_CONTIGUOUS,,,sha256:3d57cd8c7fee8b10452b460dac2b09ca8344e3ee8769bf9f10c5267e01e74c77
+PMC9778442,proband (single unnamed patient; 'The proband is a girl'),2,PASS_CONTIGUOUS,,,sha256:b06c5c47d8f32234da850f8d26841d3d50f7e95f6e510cfebbe7fa9cccded4f1
+PMC9957527,Case 2,0,PASS_CONTIGUOUS,,,sha256:6bd8fd65d6174835d8536d1b4a257ab66a7aff4fdb114a83c1a70fbf530c5002

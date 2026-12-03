@@ -1,0 +1,1672 @@
+{
+ "pmcid": "PMC11847699",
+ "title": "Functional analysis of a novel homozygous missense IVD gene variant: a case report with dual genetic diagnoses",
+ "doi": "10.3389/fped.2025.1494530",
+ "license_as_stated": "© 2025 Zhu, Wu and Wen. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+ "verdict": "has_usable_patients",
+ "notes": "Single-patient case report explicitly framed as dual genetic diagnoses: 'The boy was diagnosed with the dual genetic disorders of Prader–Willi syndrome and isovaleric acidemia' (Abstract, Conclusion; also Discussion: 'we are the first to report a boy with dual genetic diagnoses of Prader–Willi syndrome and isovaleric acidemia attributed to a segmental isodisomy'). Diagnosis 1 (PWS) is molecularly confirmed by MS-MLPA showing maternal UPD of 15q11.2-q13; diagnosis 2 (IVA) is a homozygous IVD missense variant (NM_002225.5 c.1006T>C, p.Cys336Arg) initially classified as VUS under ACMG and upgraded by the authors to 'likely pathogenic' after their in vitro functional study, with biochemical support (elevated isovaleryl carnitine on newborn screening and at age 5y6m). Mechanisms are distinct (imprinting disorder via maternal UPD vs biallelic IVD deficiency = gene + UPD), satisfying the two-independent-molecular-diagnoses criterion, though both derive from the same segmental isodisomy event (ROH 15q11.2-q21.3) - noted as a concern. No family members are candidate patients (mother is a heterozygous carrier, father normal). No explicit HPO IDs listed in the paper.",
+ "patients": [
+  {
+   "patient_id_as_published": "the proband",
+   "location": "Materials and methods, 'Clinical features' section; Abstract (Background/Conclusion); Results, 'Genetic analysis and confirmation'",
+   "diagnoses": [
+    {
+     "label_verbatim": "isovaleric acidemia",
+     "gene": "IVD",
+     "variant": "(NM_002225.5) c.1006T>C (p.Cys336Arg)",
+     "zygosity_inheritance": "homozygous; 'caused by an ROH of 15q11.2-q21.3'; 'The Sanger sequencing confirmed that the homozygous variant was derived from the boy's heterozygous carrier mother and the boy's father was normal' (Results, 'Genetic analysis and confirmation')",
+     "pathogenicity_as_stated": "Initially: 'this novel variant is classified as a \"variant of uncertain significance (VUS)\" (PP4; PM2; PP3)' (Results, 'Genetic analysis and confirmation'); after functional analysis: 'in the functional study and as per the guidelines of ACMG for interpreting the sequence, this variant was upgraded to \"likely pathogenic.\"' (Discussion, paragraph 2). Clinical assertion: 'The boy was diagnosed with the dual genetic disorders of Prader–Willi syndrome and isovaleric acidemia' (Abstract, Conclusion)",
+     "phenotype_relevant": "yes (IVA detected through newborn screening with elevated isovaleryl carnitine; isovaleryl carnitine 16.08 μmol/L at age 5 years and 6 months, normal range 0.01–0.40 μmol/L)"
+    },
+    {
+     "label_verbatim": "Prader–Willi syndrome",
+     "gene": "15q11-q13 imprinted region (not a single gene; 'PWS ... is caused by the loss of function of paternally expressed genes in 15q11q13')",
+     "variant": "ROH in chromosome 15q11.2-q21.3 (GRCh38, chr15:20534520-58432427); maternal UPD of 15q11.2-q13 revealed by MS-MLPA; described in Discussion as 'a segmental isodisomy'",
+     "zygosity_inheritance": "maternal uniparental disomy (UPD) of chromosome 15q11.2-q13 (segmental isodisomy)",
+     "pathogenicity_as_stated": "Molecularly confirmed: 'The ROH of 15q11.2-q21.3 was further verified by MS-MLPA, which revealed maternal UPD' (Results, 'Genetic analysis and confirmation'); Figure 2 caption: 'the copy number of chromosome 15q11.2-q13 was normal but there was abnormal methylation in this region, which suggested this region was maternal UPD'; asserted causal: 'The boy was diagnosed with the dual genetic disorders of Prader–Willi syndrome and isovaleric acidemia' (Abstract, Conclusion)",
+     "phenotype_relevant": "yes (infantile hypotonia, cryptorchidism, hyperphagia/constant craving for food with rapid weight gain, obesity/overweight, growth retardation, distinctive facial features, developmental delay)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Abstract, 'Background' section",
+    "Materials and methods, 'Clinical features' section (entire paragraph; '(8)' and '(9)' are the paper's inline reference citations; 'P85' printed with subscript 85)"
+   ],
+   "eligibility_concerns": [
+    "Both diagnoses arise from a single genomic event: the maternal segmental isodisomy/ROH of 15q11.2-q21.3 simultaneously causes PWS (maternal UPD of the imprinted 15q11-q13 region) and reduces the maternally inherited IVD variant to homozygosity - the two disease loci/mechanisms are distinct (gene + UPD) but not independent in origin",
+    "The IVD c.1006T>C (p.Cys336Arg) variant was formally classified as a VUS (PP4; PM2; PP3) under ACMG in the initial analysis; the 'likely pathogenic' classification is the authors' upgrade based on their own in vitro functional study",
+    "The functional evidence is partly equivocal: the paper states enzymatic activity 'was slightly reduced' and Figure 4C caption states it 'was not significantly different in the mutant HEK293T cell line and patient's serum compared to normal controls'; the Discussion's description of a homozygous recessive variant as 'associated with haploinsufficiency' is also internally inconsistent",
+    "IVA diagnosis is additionally supported biochemically (newborn screening and persistent isovaleryl carnitine elevation of 16.08 μmol/L vs normal 0.01–0.40), which mitigates but does not remove the VUS-upgrade concern"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "ba1be6933f800beda8c68325da41f42464f3c3366d34b9fcf98121efcc3f8d69",
+    "char_length": 1786,
+    "parts": [
+     "fulltext_block:78b160c2afc60fff",
+     "fulltext_block:8332da74f114a21f"
+    ],
+    "part_checks": [
+     "c9fd18fcbdea9611",
+     "929adca44db0a500"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      123,
+      6
+     ],
+     ", ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      131,
+      3
+     ],
+     " ",
+     [
+      0,
+      134,
+      3
+     ],
+     " ",
+     [
+      0,
+      137,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      144,
+      6
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      0,
+      152,
+      4
+     ],
+     "-",
+     [
+      0,
+      156,
+      3
+     ],
+     " ",
+     [
+      0,
+      159,
+      3
+     ],
+     " ",
+     [
+      0,
+      162,
+      4
+     ],
+     " ",
+     [
+      0,
+      166,
+      3
+     ],
+     " ",
+     [
+      0,
+      169,
+      7
+     ],
+     " ",
+     [
+      0,
+      176,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      188,
+      9
+     ],
+     " ",
+     [
+      0,
+      197,
+      9
+     ],
+     ", ",
+     [
+      0,
+      206,
+      6
+     ],
+     " ",
+     [
+      0,
+      212,
+      18
+     ],
+     " ",
+     [
+      0,
+      230,
+      8
+     ],
+     ", ",
+     [
+      0,
+      238,
+      6
+     ],
+     " ",
+     [
+      0,
+      244,
+      6
+     ],
+     " ",
+     [
+      0,
+      250,
+      10
+     ],
+     ", ",
+     [
+      0,
+      260,
+      14
+     ],
+     ", ",
+     [
+      0,
+      274,
+      7
+     ],
+     ", ",
+     [
+      0,
+      281,
+      11
+     ],
+     " ",
+     [
+      0,
+      292,
+      6
+     ],
+     " ",
+     [
+      0,
+      298,
+      8
+     ],
+     ", ",
+     [
+      0,
+      306,
+      3
+     ],
+     " ",
+     [
+      0,
+      309,
+      8
+     ],
+     " ",
+     [
+      0,
+      317,
+      10
+     ],
+     " ",
+     [
+      0,
+      327,
+      9
+     ],
+     ". || ",
+     [
+      1,
+      140,
+      3
+     ],
+     " ",
+     [
+      1,
+      143,
+      8
+     ],
+     " ",
+     [
+      1,
+      151,
+      4
+     ],
+     " ",
+     [
+      1,
+      155,
+      3
+     ],
+     " ",
+     [
+      1,
+      158,
+      5
+     ],
+     " ",
+     [
+      1,
+      163,
+      5
+     ],
+     " (",
+     [
+      1,
+      168,
+      3
+     ],
+     " ",
+     [
+      1,
+      171,
+      7
+     ],
+     ") ",
+     [
+      1,
+      178,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      1,
+      183,
+      4
+     ],
+     "-",
+     [
+      1,
+      187,
+      3
+     ],
+     " ",
+     [
+      1,
+      190,
+      3
+     ],
+     " ",
+     [
+      1,
+      193,
+      4
+     ],
+     " ",
+     [
+      1,
+      197,
+      4
+     ],
+     " ",
+     [
+      1,
+      201,
+      3
+     ],
+     " (",
+     [
+      1,
+      204,
+      8
+     ],
+     " ",
+     [
+      1,
+      212,
+      7
+     ],
+     " ",
+     [
+      1,
+      219,
+      7
+     ],
+     " ",
+     [
+      1,
+      226,
+      9
+     ],
+     " ",
+     [
+      1,
+      235,
+      4
+     ],
+     " ",
+     [
+      1,
+      239,
+      8
+     ],
+     " ",
+     [
+      1,
+      247,
+      10
+     ],
+     " ",
+     [
+      1,
+      257,
+      9
+     ],
+     "), ",
+     [
+      1,
+      266,
+      6
+     ],
+     " ",
+     [
+      1,
+      272,
+      6
+     ],
+     " ",
+     [
+      1,
+      278,
+      10
+     ],
+     " (",
+     [
+      1,
+      288,
+      3
+     ],
+     "), ",
+     [
+      1,
+      291,
+      9
+     ],
+     " ",
+     [
+      1,
+      300,
+      9
+     ],
+     ", ",
+     [
+      1,
+      309,
+      3
+     ],
+     " ",
+     [
+      1,
+      312,
+      14
+     ],
+     ". ",
+     [
+      1,
+      326,
+      4
+     ],
+     " ",
+     [
+      1,
+      330,
+      3
+     ],
+     " ",
+     [
+      1,
+      333,
+      3
+     ],
+     " ",
+     [
+      1,
+      336,
+      9
+     ],
+     " ",
+     [
+      1,
+      345,
+      9
+     ],
+     " ",
+     [
+      1,
+      354,
+      4
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      360,
+      10
+     ],
+     " ",
+     [
+      1,
+      370,
+      6
+     ],
+     " ",
+     [
+      1,
+      376,
+      9
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      1,
+      387,
+      3
+     ],
+     " ",
+     [
+      1,
+      390,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      1,
+      396,
+      5
+     ],
+     " ",
+     [
+      1,
+      401,
+      3
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      1,
+      405,
+      6
+     ],
+     ", ",
+     [
+      1,
+      411,
+      6
+     ],
+     " ",
+     [
+      1,
+      417,
+      4
+     ],
+     " ",
+     [
+      1,
+      421,
+      12
+     ],
+     " (",
+     {
+      "w": "MS"
+     },
+     ") ",
+     [
+      1,
+      435,
+      8
+     ],
+     " ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      445,
+      5
+     ],
+     " ",
+     [
+      1,
+      450,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      455,
+      10
+     ],
+     " ",
+     [
+      1,
+      465,
+      9
+     ],
+     " ",
+     [
+      1,
+      474,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "16"
+     },
+     ".",
+     {
+      "w": "08"
+     },
+     " μ",
+     [
+      1,
+      485,
+      3
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     " (",
+     {
+      "w": "C5"
+     },
+     ", ",
+     [
+      1,
+      491,
+      6
+     ],
+     " ",
+     [
+      1,
+      497,
+      5
+     ],
+     ": ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "01"
+     },
+     "–",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "40"
+     },
+     " μ",
+     [
+      1,
+      508,
+      3
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     "). ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      1,
+      513,
+      8
+     ],
+     " ",
+     [
+      1,
+      521,
+      11
+     ],
+     " ",
+     [
+      1,
+      532,
+      6
+     ],
+     " ",
+     [
+      1,
+      538,
+      4
+     ],
+     " ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      544,
+      3
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      1,
+      549,
+      7
+     ],
+     " ",
+     [
+      1,
+      556,
+      10
+     ],
+     " ",
+     [
+      1,
+      566,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      576,
+      3
+     ],
+     " ",
+     [
+      1,
+      579,
+      5
+     ],
+     " ",
+     [
+      1,
+      584,
+      3
+     ],
+     " ",
+     [
+      1,
+      587,
+      4
+     ],
+     " ",
+     [
+      1,
+      591,
+      3
+     ],
+     " ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      596,
+      3
+     ],
+     " ",
+     [
+      1,
+      599,
+      11
+     ],
+     " ",
+     [
+      1,
+      610,
+      6
+     ],
+     " ",
+     [
+      1,
+      616,
+      8
+     ],
+     " (",
+     [
+      1,
+      624,
+      6
+     ],
+     "-",
+     [
+      1,
+      630,
+      6
+     ],
+     " ",
+     [
+      1,
+      636,
+      4
+     ],
+     ", ",
+     [
+      1,
+      640,
+      4
+     ],
+     " ",
+     [
+      1,
+      644,
+      5
+     ],
+     " ",
+     [
+      1,
+      649,
+      3
+     ],
+     " ",
+     [
+      1,
+      652,
+      4
+     ],
+     " ",
+     [
+      1,
+      656,
+      10
+     ],
+     " ",
+     [
+      1,
+      666,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      675,
+      3
+     ],
+     " ",
+     [
+      1,
+      678,
+      5
+     ],
+     ", ",
+     [
+      1,
+      683,
+      4
+     ],
+     " ",
+     [
+      1,
+      687,
+      5
+     ],
+     " ",
+     [
+      1,
+      692,
+      6
+     ],
+     ", ",
+     [
+      1,
+      698,
+      3
+     ],
+     " ",
+     [
+      1,
+      701,
+      3
+     ],
+     "-",
+     [
+      1,
+      704,
+      3
+     ],
+     " ",
+     [
+      1,
+      707,
+      4
+     ],
+     "). ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      1,
+      713,
+      3
+     ],
+     " ",
+     [
+      1,
+      716,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      721,
+      13
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      1,
+      735,
+      5
+     ],
+     ", ",
+     [
+      1,
+      740,
+      3
+     ],
+     " ",
+     [
+      1,
+      743,
+      8
+     ],
+     " ",
+     [
+      1,
+      751,
+      7
+     ],
+     " ",
+     [
+      1,
+      758,
+      3
+     ],
+     " ",
+     [
+      1,
+      761,
+      4
+     ],
+     " ",
+     [
+      1,
+      765,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      775,
+      5
+     ],
+     " ",
+     [
+      1,
+      780,
+      6
+     ],
+     " ",
+     [
+      1,
+      786,
+      4
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      1,
+      792,
+      3
+     ],
+     " ",
+     [
+      1,
+      795,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      1,
+      801,
+      5
+     ],
+     " ",
+     [
+      1,
+      806,
+      3
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      1,
+      810,
+      6
+     ],
+     ", ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      818,
+      14
+     ],
+     " ",
+     [
+      1,
+      832,
+      11
+     ],
+     " ",
+     [
+      1,
+      843,
+      8
+     ],
+     " ",
+     [
+      1,
+      851,
+      6
+     ],
+     " ",
+     [
+      1,
+      857,
+      11
+     ],
+     " ",
+     [
+      1,
+      868,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      873,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "102"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     " (",
+     [
+      1,
+      886,
+      3
+     ],
+     " ",
+     [
+      1,
+      889,
+      10
+     ],
+     "), ",
+     [
+      1,
+      899,
+      10
+     ],
+     " ",
+     [
+      1,
+      909,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      914,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "24"
+     },
+     ".",
+     {
+      "w": "6"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     " (",
+     [
+      1,
+      927,
+      4
+     ],
+     " ",
+     [
+      1,
+      931,
+      10
+     ],
+     "), ",
+     [
+      1,
+      941,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      945,
+      4
+     ],
+     " ",
+     [
+      1,
+      949,
+      4
+     ],
+     " ",
+     [
+      1,
+      953,
+      5
+     ],
+     " (",
+     [
+      1,
+      958,
+      3
+     ],
+     ") ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "23"
+     },
+     ".",
+     {
+      "w": "6"
+     },
+     " (>",
+     [
+      1,
+      966,
+      3
+     ],
+     ") (",
+     {
+      "w": "8"
+     },
+     "). ",
+     [
+      1,
+      969,
+      3
+     ],
+     " ",
+     [
+      1,
+      972,
+      12
+     ],
+     " ",
+     [
+      1,
+      984,
+      5
+     ],
+     " ",
+     [
+      1,
+      989,
+      6
+     ],
+     " ",
+     [
+      1,
+      995,
+      3
+     ],
+     " ",
+     [
+      1,
+      998,
+      9
+     ],
+     " ",
+     [
+      1,
+      1007,
+      3
+     ],
+     " ",
+     [
+      1,
+      1010,
+      8
+     ],
+     " ",
+     [
+      1,
+      1018,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      1023,
+      3
+     ],
+     " ",
+     [
+      1,
+      1026,
+      4
+     ],
+     " ",
+     [
+      1,
+      1030,
+      3
+     ],
+     " ",
+     [
+      1,
+      1033,
+      5
+     ],
+     " ",
+     [
+      1,
+      1038,
+      9
+     ],
+     " ",
+     [
+      1,
+      1047,
+      7
+     ],
+     " ",
+     [
+      1,
+      1054,
+      4
+     ],
+     " ",
+     [
+      1,
+      1058,
+      3
+     ],
+     " ",
+     [
+      1,
+      1061,
+      4
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     "/",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      1,
+      1068,
+      12
+     ],
+     " ",
+     [
+      1,
+      1080,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      1088,
+      3
+     ],
+     " ",
+     [
+      1,
+      1091,
+      4
+     ],
+     " ",
+     [
+      1,
+      1095,
+      6
+     ],
+     ", ",
+     [
+      1,
+      1101,
+      8
+     ],
+     " ",
+     [
+      1,
+      1109,
+      19
+     ],
+     " ",
+     [
+      1,
+      1128,
+      5
+     ],
+     ", ",
+     [
+      1,
+      1133,
+      3
+     ],
+     " ",
+     [
+      1,
+      1136,
+      8
+     ],
+     " ",
+     [
+      1,
+      1144,
+      10
+     ],
+     " ",
+     [
+      1,
+      1154,
+      5
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      1,
+      1161,
+      3
+     ],
+     " ",
+     [
+      1,
+      1164,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      1,
+      1170,
+      5
+     ],
+     " ",
+     [
+      1,
+      1175,
+      3
+     ],
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      1,
+      1180,
+      6
+     ],
+     ", ",
+     [
+      1,
+      1186,
+      3
+     ],
+     " ",
+     [
+      1,
+      1189,
+      9
+     ],
+     " ",
+     [
+      1,
+      1198,
+      6
+     ],
+     " ",
+     [
+      1,
+      1204,
+      11
+     ],
+     " ",
+     [
+      1,
+      1215,
+      5
+     ],
+     "-",
+     [
+      1,
+      1220,
+      5
+     ],
+     " (",
+     [
+      1,
+      1225,
+      3
+     ],
+     "-",
+     {
+      "w": "C"
+     },
+     ") (",
+     {
+      "w": "9"
+     },
+     ") ",
+     [
+      1,
+      1229,
+      6
+     ],
+     " ",
+     [
+      1,
+      1235,
+      4
+     ],
+     " ",
+     [
+      1,
+      1239,
+      4
+     ],
+     " ",
+     [
+      1,
+      1243,
+      3
+     ],
+     " ",
+     [
+      1,
+      1246,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      1250,
+      3
+     ],
+     " ",
+     [
+      1,
+      1253,
+      5
+     ],
+     " ",
+     [
+      1,
+      1258,
+      8
+     ],
+     " (",
+     {
+      "w": "GQ"
+     },
+     ") ",
+     [
+      1,
+      1268,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "36"
+     },
+     ", ",
+     [
+      1,
+      1277,
+      5
+     ],
+     " ",
+     [
+      1,
+      1282,
+      9
+     ],
+     " ",
+     [
+      1,
+      1291,
+      4
+     ],
+     " ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      1297,
+      3
+     ],
+     " ",
+     [
+      1,
+      1300,
+      10
+     ],
+     " ",
+     [
+      1,
+      1310,
+      7
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      1319,
+      3
+     ],
+     " ",
+     [
+      1,
+      1322,
+      9
+     ],
+     " ",
+     [
+      1,
+      1331,
+      3
+     ],
+     " ",
+     [
+      1,
+      1334,
+      8
+     ],
+     " ",
+     [
+      1,
+      1342,
+      11
+     ],
+     "."
+    ],
+    "n_words": 292,
+    "n_literal_words": 70
+   }
+  }
+ ]
+}

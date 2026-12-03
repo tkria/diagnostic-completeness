@@ -1,0 +1,65 @@
+{
+  "cases_all_established_diagnoses_scorable": 45,
+  "cases_at_least_one_diagnosis_scorable": 77,
+  "cases_total": 81,
+  "cohort": "data/public_multilocus_natural_eval_v1/cohort_primary81.jsonl",
+  "cohort_sha256": "19c94844423d9ed04a74533dab1f0dcbb88cc01d64bfc3f387e2bbbbf09f7945",
+  "confidence_counts": {
+    "high": 113,
+    "medium": 18,
+    "none": 43
+  },
+  "decision_ladder": [
+    "1 inline_identifier_confirmed_by_gene (high)",
+    "2 inline_identifier (high)",
+    "3 gene_constrained_name_match (high)",
+    "4 gene_constrained_name_match_family (medium)",
+    "5 unique_gene_disease_association (medium)",
+    "6 gene_umbrella_all_subtypes (medium)",
+    "7 name_match_only (medium)",
+    "7b name_match_not_corroborated_by_gene (medium)",
+    "8 conflict / ambiguous / unresolved -> disease_level_scorable = false"
+  ],
+  "evaluator_truth_name_is_derived_presentation_field": true,
+  "generated_utc": "2026-09-09T03:40:10.676804+00:00",
+  "git_sha": "8e1c8e0ae8e24ad943c4999c89342aaffe575c1c",
+  "match_type_counts": {
+    "ambiguous_gene_family_too_wide": 26,
+    "gene_constrained_name_match": 50,
+    "gene_constrained_name_match_family": 1,
+    "gene_umbrella_all_subtypes": 2,
+    "inline_identifier": 9,
+    "inline_identifier_confirmed_by_gene": 54,
+    "name_match_not_corroborated_by_gene": 5,
+    "name_match_only": 2,
+    "unique_gene_disease_association": 8,
+    "unresolved": 17
+  },
+  "max_umbrella_accepts": 6,
+  "name_index_tier_counts": {
+    "hpoa_preferred_title": 60,
+    "none": 79,
+    "repository_disease_alias_table": 35
+  },
+  "rank_blind": true,
+  "rank_blind_assertion": "this script reads only the frozen cohort and the pinned reference resources below; no tool result file is opened",
+  "resource_releases": {
+    "en_product6.xml": "Orphanet 2026-06-23 (CC-BY-4.0)",
+    "phenotype.hpoa": "hp/releases/2026-06-23"
+  },
+  "resources": {
+    "external/cavalri-src/dependencies/Homo_sapiens.gene_info": "38920816a165cdfe54e88e05ec6de48d04e93db995951a5e2aa2207a92fd9b06",
+    "external/lirical/data/en_product6.xml": "f1c039f78683beea7ca5b34d1c01c4ec98f80e8ca488eee69770074db1020e39",
+    "external/lirical/data/mim2gene_medgen": "77d352e6d052e0ae70b2e10b29977239530d1a7d8daf3404cb0b5aa87f4b5827",
+    "external/lirical/data/phenotype.hpoa": "89004f85b253f980ffe84218d2c080665cbf67a57bbb322111d6a2db5eb31dff",
+    "vendor/DeepRare/database/disease_mapping.json": "0d2760f874bbf2716dc950bbaf081919fa465056a834c4c8ff3d7acdb857684f",
+    "vendor/DeepRare/database/orpha2name.json": "d08982d31d5b1ccf00e01524701f96d5309d07b666f632c73c33d9d2e7a0dd3b",
+    "vendor/DeepRare/database/orpha2omim.json": "bcf22a87c1e02b0581803e9b1706ffcdcdc6fabeb2db2c110447b64ab29d015f"
+  },
+  "truth_table": "data/public_multilocus_natural_eval_v1/truth_normalization_natural81.csv",
+  "truth_table_sha256": "e30453a49b261e12b1b040664ac04c677bccb8597e07f8e0bf7e29ccfed63012",
+  "truths_not_scorable": 43,
+  "truths_scorable": 131,
+  "truths_total": 174,
+  "verbatim_source_label_preserved": true
+}

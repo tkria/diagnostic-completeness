@@ -1,0 +1,743 @@
+{
+ "pmcid": "PMC10978702",
+ "title": "Impact of deep phenotyping: high diagnostic yield in a diverse pediatric population of 172 patients through clinical whole-genome sequencing at a single center",
+ "doi": "10.3389/fgene.2024.1347474",
+ "license_as_stated": "Copyright © 2024 Akgun-Dogan, Tuc Bengur, Ay, Ozkose, Kar, Bengur, Bulut, Yigit, Aydin, Esen, Ozdemir, Yesilyurt and Alanay. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+ "verdict": "has_usable_patients",
+ "notes": "Single-centre clinical WGS cohort, 172 pediatric patients, 61.0% diagnostic yield. Results: 'Nine patients (8.5%) had a dual genetic diagnosis (Supplementary Table S3).' The nine are P71, P78, P81, P106, P111, P115, P119, P144, P149 (Supplementary Table S3 = data/public_multilocus_v2/supplements_x/PMC10978702/Table3.XLSX; the same patients also appear in Supplementary Table S2 = Table2.XLSX with a per-variant 'Diagnosis' disease name). ONLY ONE of the nine (P81) is written up as a full case with a real clinical narrative AND has both loci asserted as causal in the main text; it is extracted below. The other EIGHT fail the protocol on ACMG class, on phenotype, or on both: P71 = PCDH19 c.1142A>G VUS (Developmental and epileptic encephalopathy 9) + TBCD c.820del LP / c.1805-17G>A VUS comp. het. (Encephalopathy, progressive, early-onset...) -> only ONE locus reaches LP; P78 = CACNA1F c.3766_3767dup Hem. VUS (Cone-rod dystrophy, X-linked, 3) + EDA c.1133C>T Hem. P (Ectodermal dysplasia 1, hypohidrotic, X-linked) -> this is the 'one male patient presenting with two X-linked phenotypes' of section 3.3, but the second locus is a VUS; P106 = MYH3 c.3695T>C VUS + SOS1 c.2468A>G VUS -> both VUS; P111 = ALDOB c.1013C>T P / c.524C>A P comp. het. (hereditary fructose intolerance) + ATAD3A c.101A>G VUS -> only ONE locus P; P115 = NAGA c.973G>A P / c.103C>T VUS comp. het. (Schindler disease) + HBB c.-31C>T VUS / c.316-106C>G P comp. het. (Thalassemia, beta) -> this is the 'one individual exhibiting two separate biallelic phenotypes' of section 3.3 and is the closest near-miss (each of the two diseases has one P and one VUS allele), but its ONLY published phenotype is the category label 'NDD', so it has no usable patient-level phenotype; P119 = MYO7A c.3793A>G VUS + RERE c.3772G>A VUS -> both VUS; P144 = IKZF1 c.1241T>C VUS + TTC37 c.1927C>T Hom. P (Trichohepatoenteric syndrome 1) -> only ONE locus P; P149 = KLHL7 c.442+752A>G Hom. VUS + OTOG c.2500C>T Hom. P (Deafness, autosomal recessive 18B) -> only ONE locus P. For all eight, the only 'phenotype' published is a coarse organ-system CATEGORY in the Phenotype column of Supplementary Tables S2/S3 ('NDD', 'NDD and Cutaneous', 'Musculoskeletal'), not a clinical description and not HPO. What IS public for those eight: Patient ID, Gene and Variants (HGVS c.), Protein, Zygosity, ACMG Evidence codes, ACMG Classification, Novel/Reported (with ClinVar ID where reported), OMIM number, Mode of Inheritance, Parental Testing (Mother/Father), Phenotype category and (in S2) the OMIM Diagnosis name. NOTE a classification discrepancy for P81: the main-text case describes the SPTB variant as 'likely pathogenic' and the USP9X variant as 'pathogenic', whereas Supplementary Tables S2 and S3 classify SPTB c.-52+1G>A as VUS (PM2) and USP9X c.7237_7241del as LP (PVS1, PM2); both records are transcribed in the patient object. The other five case vignettes in section 3.4 (P41 BRAT1, P107 COX10, P120 SHOX, P162 NPR2, P168 GBE1) are all SINGLE-locus and are not extracted. No HPO IDs anywhere in the paper or supplement.",
+ "patients": [
+  {
+   "patient_id_as_published": "P81",
+   "location": "Results section 3.4.2 'Dual diagnosis, dual inheritance, blended phenotype (P81)'; also Supplementary Table S2 (Table2.XLSX) and Supplementary Table S3 (Table3.XLSX), rows 'Patient ID' 81",
+   "diagnoses": [
+    {
+     "label_verbatim": "hereditary spherocytosis type 2 / 'Spherocytosis, type 2' (Supplementary Table S2 'Diagnosis' column)",
+     "gene": "SPTB (MIM *182870)",
+     "variant": "NM_001355436.1:c.−52 + 1G>A, splice site (main text); 'SPTB (NM_001355436.1): c.-52+1G>A' (Supplementary Tables S2/S3)",
+     "zygosity_inheritance": "heterozygous; de novo ('Segregation analysis showed that both variants were de novo'); Supplementary Table S2 Mode of Inheritance 'Monoallelic', Parental Testing 'De novo'",
+     "pathogenicity_as_stated": "Main text (section 3.4.2): 'a heterozygous, SPTB (MIM *182870), NM_001355436.1:c.−52 + 1G>A, splice site, likely pathogenic variant'. Causality further asserted by reverse phenotyping: 'Reverse phenotyping by pediatric hematology confirmed the diagnosis of hereditary spherocytosis type 2 related to the SPTB variant'. DISCREPANCY: Supplementary Tables S2 and S3 classify this same variant as 'VUS' with ACMG evidence 'PM2'.",
+     "phenotype_relevant": "yes - explains the hemolytic anemia diagnosed at 7 months requiring transfusions every 5 weeks"
+    },
+    {
+     "label_verbatim": "'Intellectual developmental disorder, X-linked 99, syndromic, female-restricted' (Supplementary Table S2 'Diagnosis' column); described in the main text as explaining 'the ID/DD phenotype and most of the dysmorphic features'",
+     "gene": "USP9X (MIM *300072)",
+     "variant": "NM_001039590.2:c.7237_7241del, frameshift (main text); protein p.Arg2413ValfsTer11 (Supplementary Table S3)",
+     "zygosity_inheritance": "described as 'heterozygous' in the main text; Supplementary Tables S2/S3 print zygosity as 'Hem.' with Mode of Inheritance 'XL'; de novo ('Segregation analysis showed that both variants were de novo'), Parental Testing 'De novo'",
+     "pathogenicity_as_stated": "Main text (section 3.4.2): 'a heterozygous, USP9X (MIM *300072), NM_001039590.2:c.7237_7241del, frameshift, pathogenic variant'; and 'the pathogenic variant in USP9X explained the ID/DD phenotype and most of the dysmorphic features'. DISCREPANCY: Supplementary Tables S2 and S3 classify it as 'LP' with ACMG evidence 'PVS1, PM2'.",
+     "phenotype_relevant": "yes - explains the developmental delay, nonverbal status, behavioural features and most of the dysmorphic features"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results section 3.4.2 'Dual diagnosis, dual inheritance, blended phenotype (P81)', sentences 1-10 (everything up to the WGS result sentence; family-member information - 'The parental hematologic evaluations were normal' - retained because it is part of the proband's workup narrative)",
+    "Supplementary Tables S2 and S3 (Table2.XLSX / Table3.XLSX), 'Phenotype' column for Patient ID 81 = 'NDD' (organ-system category only)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "Classification discrepancy between the main text and the supplementary tables: the SPTB variant is called 'likely pathogenic' in the case narrative but 'VUS' (PM2 only) in Supplementary Tables S2/S3; the USP9X variant is called 'pathogenic' in the narrative but 'LP' (PVS1, PM2) in the tables. Under the supplementary-table classification alone, only one locus would reach LP and this patient would not qualify.",
+    "Zygosity discrepancy for USP9X: the narrative says 'heterozygous' (the patient is female) while the tables print 'Hem.'",
+    "Both variants are novel; neither has a ClinVar accession.",
+    "The SPTB diagnosis rests on reverse phenotyping by pediatric haematology rather than on a functional or ACMG-strong line of evidence."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "6f947e4332ca461372013f78c2c5f0d08742f7d1f49e6058d1f035f4ef7c713c",
+    "char_length": 767,
+    "parts": [
+     "fulltext_block:886b9cc9c144b069",
+     "fulltext_block:6235f48f41665b3d"
+    ],
+    "part_checks": [
+     "397264aca2e051c0",
+     "149eae4a2539a5a3"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      4
+     ],
+     ", ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      6,
+      7
+     ],
+     " ",
+     [
+      0,
+      13,
+      3
+     ],
+     " ",
+     [
+      0,
+      16,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "19"
+     },
+     "-",
+     [
+      0,
+      25,
+      5
+     ],
+     "-",
+     [
+      0,
+      30,
+      3
+     ],
+     " ",
+     [
+      0,
+      33,
+      6
+     ],
+     " ",
+     [
+      0,
+      39,
+      6
+     ],
+     ", ",
+     [
+      0,
+      45,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      51,
+      4
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      0,
+      57,
+      3
+     ],
+     " ",
+     [
+      0,
+      60,
+      5
+     ],
+     " ",
+     [
+      0,
+      65,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      72,
+      9
+     ],
+     " ",
+     [
+      0,
+      81,
+      7
+     ],
+     " ",
+     [
+      0,
+      88,
+      7
+     ],
+     ". ",
+     [
+      0,
+      95,
+      3
+     ],
+     " ",
+     [
+      0,
+      98,
+      13
+     ],
+     " ",
+     [
+      0,
+      111,
+      10
+     ],
+     " ",
+     [
+      0,
+      121,
+      4
+     ],
+     " ",
+     [
+      0,
+      125,
+      7
+     ],
+     ". ",
+     [
+      0,
+      132,
+      3
+     ],
+     " ",
+     [
+      0,
+      135,
+      3
+     ],
+     " ",
+     [
+      0,
+      138,
+      9
+     ],
+     ". ",
+     [
+      0,
+      147,
+      3
+     ],
+     " ",
+     [
+      0,
+      150,
+      7
+     ],
+     " ",
+     [
+      0,
+      157,
+      3
+     ],
+     " ",
+     [
+      0,
+      160,
+      3
+     ],
+     " ",
+     [
+      0,
+      163,
+      8
+     ],
+     " ",
+     [
+      0,
+      171,
+      4
+     ],
+     " ",
+     [
+      0,
+      175,
+      7
+     ],
+     ". ",
+     [
+      0,
+      182,
+      3
+     ],
+     " ",
+     [
+      0,
+      185,
+      3
+     ],
+     " ",
+     [
+      0,
+      188,
+      10
+     ],
+     ", ",
+     [
+      0,
+      198,
+      8
+     ],
+     ", ",
+     [
+      0,
+      206,
+      3
+     ],
+     " ",
+     [
+      0,
+      209,
+      5
+     ],
+     " ",
+     [
+      0,
+      214,
+      4
+     ],
+     "-",
+     [
+      0,
+      218,
+      11
+     ],
+     ". ",
+     [
+      0,
+      229,
+      5
+     ],
+     " ",
+     [
+      0,
+      234,
+      3
+     ],
+     " ",
+     [
+      0,
+      237,
+      8
+     ],
+     " ",
+     [
+      0,
+      245,
+      7
+     ],
+     " ",
+     [
+      0,
+      252,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      264,
+      3
+     ],
+     " ",
+     [
+      0,
+      267,
+      5
+     ],
+     " ",
+     [
+      0,
+      272,
+      3
+     ],
+     " ",
+     [
+      0,
+      275,
+      7
+     ],
+     " ",
+     [
+      0,
+      282,
+      10
+     ],
+     ". ",
+     [
+      0,
+      292,
+      3
+     ],
+     " ",
+     [
+      0,
+      295,
+      3
+     ],
+     " ",
+     [
+      0,
+      298,
+      9
+     ],
+     " ",
+     [
+      0,
+      307,
+      4
+     ],
+     " ",
+     [
+      0,
+      311,
+      9
+     ],
+     " ",
+     [
+      0,
+      320,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "7"
+     },
+     " ",
+     [
+      0,
+      329,
+      6
+     ],
+     ", ",
+     [
+      0,
+      335,
+      9
+     ],
+     " ",
+     [
+      0,
+      344,
+      12
+     ],
+     " ",
+     [
+      0,
+      356,
+      4
+     ],
+     " ",
+     [
+      0,
+      360,
+      5
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      0,
+      366,
+      5
+     ],
+     ". ",
+     [
+      0,
+      371,
+      3
+     ],
+     " ",
+     [
+      0,
+      374,
+      8
+     ],
+     " ",
+     [
+      0,
+      382,
+      11
+     ],
+     " ",
+     [
+      0,
+      393,
+      11
+     ],
+     " ",
+     [
+      0,
+      404,
+      4
+     ],
+     " ",
+     [
+      0,
+      408,
+      6
+     ],
+     ". ",
+     [
+      0,
+      414,
+      3
+     ],
+     " ",
+     [
+      0,
+      417,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      422,
+      4
+     ],
+     " ",
+     [
+      0,
+      426,
+      8
+     ],
+     " ",
+     [
+      0,
+      434,
+      10
+     ],
+     ", ",
+     [
+      0,
+      444,
+      9
+     ],
+     " ",
+     [
+      0,
+      453,
+      8
+     ],
+     ", ",
+     [
+      0,
+      461,
+      6
+     ],
+     " ",
+     [
+      0,
+      467,
+      8
+     ],
+     ", ",
+     [
+      0,
+      475,
+      5
+     ],
+     " ",
+     [
+      0,
+      480,
+      5
+     ],
+     " ",
+     [
+      0,
+      485,
+      4
+     ],
+     ", ",
+     [
+      0,
+      489,
+      10
+     ],
+     " ",
+     [
+      0,
+      499,
+      5
+     ],
+     ", ",
+     [
+      0,
+      504,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      508,
+      9
+     ],
+     " ",
+     [
+      0,
+      517,
+      5
+     ],
+     " ",
+     [
+      0,
+      522,
+      3
+     ],
+     ". ",
+     [
+      0,
+      525,
+      3
+     ],
+     " ",
+     [
+      0,
+      528,
+      3
+     ],
+     " ",
+     [
+      0,
+      531,
+      10
+     ],
+     " ",
+     [
+      0,
+      541,
+      6
+     ],
+     " ",
+     [
+      0,
+      547,
+      8
+     ],
+     ", ",
+     [
+      0,
+      555,
+      13
+     ],
+     ", ",
+     [
+      0,
+      568,
+      4
+     ],
+     " ",
+     [
+      0,
+      572,
+      3
+     ],
+     " ",
+     [
+      0,
+      575,
+      4
+     ],
+     ", ",
+     [
+      0,
+      579,
+      5
+     ],
+     " ",
+     [
+      0,
+      584,
+      3
+     ],
+     " ",
+     [
+      0,
+      587,
+      4
+     ],
+     "-",
+     [
+      0,
+      591,
+      5
+     ],
+     " ",
+     [
+      0,
+      596,
+      4
+     ],
+     ", ",
+     [
+      0,
+      600,
+      3
+     ],
+     " ",
+     [
+      0,
+      603,
+      5
+     ],
+     " ",
+     [
+      0,
+      608,
+      5
+     ],
+     " ",
+     [
+      0,
+      613,
+      3
+     ],
+     " ",
+     [
+      0,
+      616,
+      4
+     ],
+     ". || ",
+     [
+      1,
+      464,
+      3
+     ],
+     ""
+    ],
+    "n_words": 118,
+    "n_literal_words": 13
+   }
+  }
+ ]
+}

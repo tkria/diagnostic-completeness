@@ -1,0 +1,3892 @@
+{
+ "pmcid": "PMC6857777",
+ "title": "The co-occurrence of rare non-ocular phenotypes in patients with inherited retinal degenerations",
+ "doi": "not stated in the PMC XML (no DOI article-id present). Citation: Mol Vis. 2019;25:691-702. PMID 31814694.",
+ "license_as_stated": "Copyright © 2019 Molecular Vision. 2019 Molecular Vision https://creativecommons.org/licenses/by-nc-nd/3.0/ This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited, used for non-commercial purposes, and is not altered or transformed.",
+ "verdict": "has_usable_patients",
+ "notes": "Molecular Vision 2019;25:691-702 (Schneider Children's Medical Center of Israel + Laboratory of Visual Genetics, Technion). 25 patients from 15 families with IRD plus one or more rare systemic diseases. ONLY families where ALL findings are molecularly identified qualify: families 1, 2, 3, 4, 13, and the pair 14/15 (which share a single Table 1 row but are TWO separate index patients, 14-1 and 15-1) => 7 qualifying patients extracted. Families 5-12 have '?' in the Table 1 'Second molecular finding' (and/or 'Third molecular finding') column and are listed in excluded_within_source below (recorded, NOT extracted as patients). SOURCE-LEVEL CAVEATS: (a) NO ACMG classification anywhere - grep of the full XML finds 'pathogenic' x8 (all in the abstract/Discussion aggregate statements plus the single sentence about patient 13-1), 'causative' x9, 'novel' x9, and ZERO occurrences of 'ACMG', 'likely pathogenic', 'uncertain significance' or 'VUS'. Causality is asserted by prose ('causative mutation', 'founder mutation', 'each causing one of his diseases', 'thus confirming a diagnosis of'). (b) Patients 13-1, 14-1 and 15-1 have essentially NO narrative clinical description in this paper - 'These families were previously described in detail elsewhere' - their phenotype is available here only as the Table 1 'Suspected diagnosis' / 'Actual diagnosis' cells plus one Discussion sentence for 13-1. (c) The supplement zip data/public_multilocus_v2/supplements/PMC6857777_suppl.zip contains ONLY the pedigree figure (mv-v25-691-f1.gif / .jpg); Appendices 1 (PCR primers), 2 (gene function) and 3 (novel mutations figure) are NOT in the PMC package - they are external molvis.org links; Appendix 3's legend is reproduced in the body and is purely a sequence/IGV/CMA figure, with no classification data. (d) LICENSE IS CC BY-NC-ND 3.0 (non-commercial, NO DERIVATIVES) - notably more restrictive than CC-BY; verbatim reuse in a derived benchmark may be constrained. (e) Internal count inconsistency: abstract and Discussion both say 'Of six patients with complete molecular diagnosis', but the Discussion's own enumeration names SEVEN complete patients (2-1, 4-1, 13-1 by WES; 1-1, 3-1, 14-1, 15-1 by founder-mutation testing). (f) Table 1's 'Reference' column cites [24] for family 13 and [25] for families 14/15, while the body text cites [29] and [30] for the same families - reference-numbering discrepancy in the PMC rendering; both are recorded verbatim.",
+ "excluded_within_source": [
+  {
+   "family": "5",
+   "patient": "5-1 (M)",
+   "reason": "Table 1 'Second molecular finding' = '? (RP)'. Only TJP2 c.2353C>T; p.Glu785* (hom) identified, assigned to BOTH cholestatic liver disease and HL. Body: 'A mutation causing RP was not found.' Not a multilocus diagnosis."
+  },
+  {
+   "family": "6",
+   "patient": "6-1 (M)",
+   "reason": "Table 1 'Second molecular finding' = '? (RP)'. Only NCF2 c.196C>T; p.Arg66* (hom) for CGD. Body: 'The genetic cause of RP remains unknown.'"
+  },
+  {
+   "family": "7",
+   "patient": "7-2 (M)",
+   "reason": "Table 1 'Second molecular finding' = '? (ichtiosis)'. Only BEST1 c.74G>A; p.Arg25Gln (hom) for ARB. Body: 'A causative mutation for ichthyosis was not found'."
+  },
+  {
+   "family": "8",
+   "patient": "8-2 (M)",
+   "reason": "Table 1 'Second molecular finding' = '? (ID)'. Only ABCA4 c.5882G>A; p.Gly1961Glu (hom) for RP. Body: 'The cause of the intellectual disability (ID) remains unknown.'"
+  },
+  {
+   "family": "9",
+   "patient": "9-1 (F)",
+   "reason": "Table 1 'Second molecular finding' = '? (HL)'. Only PRPF31 c.1108G>T; p.Glu370* (het) for RP. Body: 'The cause of the HL currently remains unknown.'"
+  },
+  {
+   "family": "10",
+   "patient": "10-1 (M)",
+   "reason": "Table 1 second AND third molecular findings = '? (ID)' and '? (bradycardia)'. Only ABCA4 c.G3482G>A; p.Arg1161His (hom) for CRD. Body: 'The causes of cardiac disease and cognitive impairment remain unknown.'"
+  },
+  {
+   "family": "11",
+   "patient": "11-1 (F)",
+   "reason": "Table 1 'Second molecular finding' = '? (PCD)'. Only GUCY2D c.389del; p.Pro130Leufs*36 (hom) for juvenile RP. Body: 'The cause of PCD in patient 11-1 remains unknown.'"
+  },
+  {
+   "family": "12",
+   "patient": "12-1 (M)",
+   "reason": "Table 1 second AND third molecular findings = '? (single kidney)' and '? (amelogenesis imperfect)'. Only CACNA1F c.4294-9G>A (IVS36-9G>A) for CSNB, itself a novel predicted-splice variant with no functional confirmation. Body: 'The causes of the kidney and teeth phenotypes are currently unknown.'"
+  }
+ ],
+ "patients": [
+  {
+   "patient_id_as_published": "patient 1-1 (printed 'patient 1–1'; Table 1: Family 1, Patient # (Gender) '1 (F)')",
+   "location": "Table 1 row Family 1; Results 'Family 1'",
+   "diagnoses": [
+    {
+     "label_verbatim": "RP (AR)  [Table 1 'Actual diagnosis (inheritance mode)': 'RP (AR) + HL (AR)']",
+     "gene": "FAM161A (NM_001201543; OMIM: 613596)",
+     "variant": "c.1355_1356del; p.Thr452Serfs*3 (hom)",
+     "zygosity_inheritance": "homozygous; autosomal recessive; both parents heterozygous carriers",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 1': 'FAM161A (NM_001201543; OMIM: 613596) harbored the c.1355_1356del mutation, which is one of the most common RP causative mutations in the Israeli Jewish population [11]'. Covered by the aggregate abstract statement 'Of six patients with complete molecular diagnosis, four (66%) had pathogenic variants in two autosomal recessive (AR) disease genes'.",
+     "phenotype_relevant": "yes (RP)"
+    },
+    {
+     "label_verbatim": "HL (AR)  [hearing loss; Table 1 'Actual diagnosis (inheritance mode)': 'RP (AR) + HL (AR)']",
+     "gene": "TMC1 (NM_138691; OMIM: 606706)",
+     "variant": "c.1939T>C; p.Ser647Pro (hom)",
+     "zygosity_inheritance": "homozygous; autosomal recessive; both parents heterozygous carriers; sister (patient 1-2) also homozygous",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 1': 'TMC1 (NM_138691; OMIM: 606706) harbored the p.Ser647Pro founder mutation, which is prevalent among Moroccan Jews [12] (Table 1)'. Covered by the same aggregate 'pathogenic variants in two autosomal recessive (AR) disease genes' statement.",
+     "phenotype_relevant": "yes (congenital profound neurosensory HL)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for Family 1 (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for Family 1 (verbatim)",
+    "Results 'Family 1', opening sentences (the final clause describes the SISTER, patient 1-2, and is retained only because it is part of the same sentence block establishing the phenotype contrast)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "Very thin phenotype: no age, no BCVA, no ERG, no fundus description for this patient - the clinical description is a single sentence ('RP and congenital profound neurosensory HL').",
+    "No explicit per-variant pathogenicity classification; both alleles asserted causal only via founder-mutation precedent in the Israeli/Moroccan Jewish population. Aggregate abstract wording 'pathogenic variants in two autosomal recessive (AR) disease genes' is the only 'pathogenic' label.",
+    "Two loci both act on sensory organs and together mimic Usher syndrome type 1 - the authors' point is precisely that this is NOT a syndromic unifying diagnosis."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "f6406eedd96e1cebaf843d74455ee44f5cbdf8aaeccd93446652fa45e04ff92c",
+    "char_length": 309,
+    "parts": [
+     "fulltext_block:e85d3a991bf50089",
+     "fulltext_block:bfce8614bb3e354b",
+     "fulltext_block:dcce839dd823cd4d"
+    ],
+    "part_checks": [
+     "efcba552bd72ec1f",
+     "fc05e9ce3b8c02e2",
+     "889393fb69a5b305"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      3
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") || ",
+     {
+      "w": "RP"
+     },
+     " (",
+     {
+      "w": "AR"
+     },
+     ") + ",
+     {
+      "w": "HL"
+     },
+     " (",
+     {
+      "w": "AR"
+     },
+     ") || ",
+     [
+      1,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      10,
+      14
+     ],
+     " ",
+     [
+      1,
+      24,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      32,
+      8
+     ],
+     " ",
+     [
+      1,
+      40,
+      6
+     ],
+     " ",
+     [
+      1,
+      46,
+      6
+     ],
+     ". ",
+     [
+      1,
+      52,
+      7
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      1,
+      61,
+      3
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " ",
+     [
+      1,
+      66,
+      3
+     ],
+     " ",
+     [
+      1,
+      69,
+      10
+     ],
+     " ",
+     [
+      1,
+      79,
+      8
+     ],
+     " ",
+     [
+      1,
+      87,
+      12
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     ". ",
+     [
+      1,
+      101,
+      4
+     ],
+     " ",
+     [
+      1,
+      105,
+      10
+     ],
+     " ",
+     [
+      1,
+      115,
+      11
+     ],
+     " ",
+     [
+      1,
+      126,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      133,
+      7
+     ],
+     " ",
+     [
+      1,
+      140,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      151,
+      4
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      1,
+      156,
+      5
+     ],
+     " ",
+     [
+      1,
+      161,
+      8
+     ],
+     " (",
+     [
+      1,
+      169,
+      4
+     ],
+     "). ",
+     [
+      1,
+      173,
+      7
+     ],
+     ", ",
+     [
+      1,
+      180,
+      3
+     ],
+     " ",
+     [
+      1,
+      183,
+      6
+     ],
+     " (",
+     [
+      1,
+      189,
+      7
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "–",
+     {
+      "w": "2"
+     },
+     ") ",
+     [
+      1,
+      198,
+      3
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     ", ",
+     [
+      1,
+      203,
+      7
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " (",
+     [
+      2,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ")."
+    ],
+    "n_words": 52,
+    "n_literal_words": 22
+   }
+  },
+  {
+   "patient_id_as_published": "patient 2-1 (printed 'patient 2–1'; Table 1: Family 2, Patient # (Gender) '1 (F)')",
+   "location": "Table 1 row Family 2; Results 'Family 2'",
+   "diagnoses": [
+    {
+     "label_verbatim": "RP (AR)  [Table 1 'Actual diagnosis (inheritance mode)': 'RP (AR) + hemifacial microsomia (AD)']; body: 'a known causative gene for arRP'",
+     "gene": "RDH12 (NM_152443; OMIM: 608830)",
+     "variant": "c.164C>T; p.Thr55Met (het) c.295C>A; p.Leu99Ile (het)",
+     "zygosity_inheritance": "compound heterozygous; autosomal recessive",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 2': 'WES revealed that she was compound heterozygous for two mutations in the RDH12 gene (NM_152443; OMIM: 608830), a known causative gene for arRP (Table 1). Both mutations in RDH12 were previously identified in Jewish patients of North African and Oriental descent with RP [14]'.",
+     "phenotype_relevant": "yes (RP confirmed on fundus exam)"
+    },
+    {
+     "label_verbatim": "hemifacial microsomia (AD)",
+     "gene": "OTX2 (NM_021728.3; OMIM: 600037)",
+     "variant": "duplication Arr[hg19]14q22.3 (57269186_57925544)dup (het)  [body: 'a heterozygous 656 kb duplication on chromosome 14q22.3, which includes exons 1–3 of the OTX2 gene']",
+     "zygosity_inheritance": "heterozygous; autosomal dominant; 'This mutation was likely inherited from the patient’s father, who had similar facial features, according to descriptions by the family; unfortunately, he was unavailable for clinical or genetic evaluation.'",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 2': 'OTX2 duplications are a known cause of AD hemifacial microsomia [13].'",
+     "phenotype_relevant": "yes (bilateral microtia, profound micrognathia, bilateral lipodermoid conjunctival lesions)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for Family 2 (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for Family 2 (verbatim)",
+    "Results 'Family 2', first eight sentences (the remainder of the paragraph is molecular)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "No explicit pathogenicity/ACMG classification for either finding; both asserted causal by literature precedent ('a known causative gene for arRP'; 'OTX2 duplications are a known cause of AD hemifacial microsomia').",
+    "The OTX2 duplication's inheritance is inferred, not tested: the father 'was unavailable for clinical or genetic evaluation'.",
+    "She wears a hearing aid in the left ear (part of the microtia/hemifacial microsomia phenotype); this is NOT counted as a separate diagnosis.",
+    "One of the strongest cases in this source: WES + CMA gave a complete molecular explanation and a full clinical narrative."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "c6ff349931f2ca23df6ea87ac086fdf7b62fc9b7d7be9c8a6e94d88fe099bbff",
+    "char_length": 881,
+    "parts": [
+     "fulltext_block:566120c2e97bdfc8",
+     "fulltext_block:95b01f9798036383",
+     "fulltext_block:1ea4f22e1cae35cc"
+    ],
+    "part_checks": [
+     "3a512e01a8d5db98",
+     "3620e317783900c3",
+     "fbd4565d90e269cb"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      9
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " (?) || ",
+     {
+      "w": "RP"
+     },
+     " (",
+     {
+      "w": "AR"
+     },
+     ") + ",
+     [
+      1,
+      4,
+      10
+     ],
+     " ",
+     [
+      1,
+      14,
+      10
+     ],
+     " (",
+     {
+      "w": "AD"
+     },
+     ") || ",
+     [
+      2,
+      0,
+      7
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      12,
+      6
+     ],
+     " ",
+     [
+      2,
+      18,
+      6
+     ],
+     ", ",
+     [
+      2,
+      24,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      30,
+      3
+     ],
+     "-",
+     [
+      2,
+      33,
+      14
+     ],
+     " ",
+     [
+      2,
+      47,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      56,
+      5
+     ],
+     " ",
+     [
+      2,
+      61,
+      7
+     ],
+     "/",
+     [
+      2,
+      68,
+      7
+     ],
+     " ",
+     [
+      2,
+      75,
+      6
+     ],
+     ". ",
+     [
+      2,
+      81,
+      3
+     ],
+     " ",
+     [
+      2,
+      84,
+      3
+     ],
+     " ",
+     [
+      2,
+      87,
+      8
+     ],
+     " ",
+     [
+      2,
+      95,
+      3
+     ],
+     " ",
+     [
+      2,
+      98,
+      10
+     ],
+     " ",
+     [
+      2,
+      108,
+      10
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      2,
+      120,
+      3
+     ],
+     " ",
+     [
+      2,
+      123,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "16"
+     },
+     " ",
+     [
+      2,
+      130,
+      5
+     ],
+     ", ",
+     [
+      2,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      140,
+      10
+     ],
+     " ",
+     [
+      2,
+      150,
+      6
+     ],
+     " ",
+     [
+      2,
+      156,
+      6
+     ],
+     ", ",
+     [
+      2,
+      162,
+      4
+     ],
+     " ",
+     [
+      2,
+      166,
+      4
+     ],
+     " ",
+     [
+      2,
+      170,
+      7
+     ],
+     " ",
+     [
+      2,
+      177,
+      10
+     ],
+     ". ",
+     [
+      2,
+      187,
+      3
+     ],
+     " ",
+     [
+      2,
+      190,
+      5
+     ],
+     " ",
+     [
+      2,
+      195,
+      5
+     ],
+     " ",
+     [
+      2,
+      200,
+      7
+     ],
+     " ",
+     [
+      2,
+      207,
+      4
+     ],
+     " ",
+     [
+      2,
+      211,
+      3
+     ],
+     " ",
+     [
+      2,
+      214,
+      7
+     ],
+     " ",
+     [
+      2,
+      221,
+      6
+     ],
+     " ",
+     [
+      2,
+      227,
+      8
+     ],
+     ", ",
+     [
+      2,
+      235,
+      5
+     ],
+     " ",
+     [
+      2,
+      240,
+      8
+     ],
+     " ",
+     [
+      2,
+      248,
+      9
+     ],
+     " ",
+     [
+      2,
+      257,
+      8
+     ],
+     " ",
+     [
+      2,
+      265,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      270,
+      7
+     ],
+     " ",
+     [
+      2,
+      277,
+      3
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      282,
+      3
+     ],
+     " ",
+     [
+      2,
+      285,
+      4
+     ],
+     " ",
+     [
+      2,
+      289,
+      3
+     ],
+     ", ",
+     [
+      2,
+      292,
+      3
+     ],
+     " ",
+     [
+      2,
+      295,
+      8
+     ],
+     " ",
+     [
+      2,
+      303,
+      12
+     ],
+     ". ",
+     [
+      2,
+      315,
+      3
+     ],
+     " ",
+     [
+      2,
+      318,
+      10
+     ],
+     " ",
+     [
+      2,
+      328,
+      4
+     ],
+     " ",
+     [
+      2,
+      332,
+      3
+     ],
+     " ",
+     [
+      2,
+      335,
+      8
+     ],
+     " ",
+     [
+      2,
+      343,
+      3
+     ],
+     " ",
+     [
+      2,
+      346,
+      9
+     ],
+     " ",
+     [
+      2,
+      355,
+      11
+     ],
+     " ",
+     [
+      2,
+      366,
+      7
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      2,
+      375,
+      3
+     ],
+     " ",
+     [
+      2,
+      378,
+      8
+     ],
+     " ",
+     [
+      2,
+      386,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      394,
+      3
+     ],
+     " ",
+     [
+      2,
+      397,
+      6
+     ],
+     " ",
+     [
+      2,
+      403,
+      11
+     ],
+     ". ",
+     [
+      2,
+      414,
+      4
+     ],
+     " ",
+     [
+      2,
+      418,
+      3
+     ],
+     " ",
+     {
+      "w": "20"
+     },
+     "/",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      427,
+      6
+     ],
+     " ",
+     [
+      2,
+      433,
+      6
+     ],
+     " (",
+     {
+      "w": "OD"
+     },
+     ") ",
+     [
+      2,
+      441,
+      3
+     ],
+     " ",
+     {
+      "w": "20"
+     },
+     "/",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      450,
+      6
+     ],
+     " ",
+     [
+      2,
+      456,
+      8
+     ],
+     " (",
+     {
+      "w": "OS"
+     },
+     "). ",
+     [
+      2,
+      466,
+      3
+     ],
+     " ",
+     [
+      2,
+      469,
+      6
+     ],
+     " ",
+     [
+      2,
+      475,
+      4
+     ],
+     " ",
+     [
+      2,
+      479,
+      8
+     ],
+     " ",
+     [
+      2,
+      487,
+      5
+     ],
+     " ",
+     [
+      2,
+      492,
+      4
+     ],
+     " ",
+     [
+      2,
+      496,
+      6
+     ],
+     ", ",
+     [
+      2,
+      502,
+      7
+     ],
+     " ",
+     [
+      2,
+      509,
+      7
+     ],
+     ", ",
+     [
+      2,
+      516,
+      8
+     ],
+     " ",
+     [
+      2,
+      524,
+      4
+     ],
+     " ",
+     [
+      2,
+      528,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      538,
+      7
+     ],
+     " ",
+     [
+      2,
+      545,
+      12
+     ],
+     ", ",
+     [
+      2,
+      557,
+      3
+     ],
+     " ",
+     [
+      2,
+      560,
+      6
+     ],
+     " ",
+     [
+      2,
+      566,
+      11
+     ],
+     ", ",
+     [
+      2,
+      577,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      587,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     ". ",
+     [
+      2,
+      600,
+      3
+     ],
+     " ",
+     [
+      2,
+      603,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     " ",
+     [
+      2,
+      618,
+      3
+     ],
+     " ",
+     [
+      2,
+      621,
+      6
+     ],
+     " ",
+     [
+      2,
+      627,
+      8
+     ],
+     " ",
+     [
+      2,
+      635,
+      3
+     ],
+     " ",
+     {
+      "w": "us"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      642,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      651,
+      9
+     ],
+     " ",
+     [
+      2,
+      660,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     "."
+    ],
+    "n_words": 141,
+    "n_literal_words": 38
+   }
+  },
+  {
+   "patient_id_as_published": "patient 3-1 (printed 'patient 3–1'; Table 1: Family 3, Patient # (Gender) '1 (F)')",
+   "location": "Table 1 row Family 3; Results 'Family 3'",
+   "diagnoses": [
+    {
+     "label_verbatim": "RP (AR)  [Table 1 'Actual diagnosis (inheritance mode)': 'RP (AR)+ FMF (AR)']",
+     "gene": "FAM161A (NM_001201543; OMIM: 613596)",
+     "variant": "c.1567C>T; p.Arg523* (hom)",
+     "zygosity_inheritance": "homozygous; autosomal recessive (both parents themselves diagnosed with advanced RP)",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 3': 'Molecular testing confirmed she was homozygous for the p.Arg523* mutation in FAM161A, which is a prevalent RP causative mutation among Jews [11].'",
+     "phenotype_relevant": "yes (ERG showed no rod response, with severely decreased cone response, thus confirming a diagnosis of RP)"
+    },
+    {
+     "label_verbatim": "FMF (AR)  [familial Mediterranean fever]",
+     "gene": "MEFV (NM_000243.2; OMIM: 608107)",
+     "variant": "c.2080A>G; p.Met694Val (hom)",
+     "zygosity_inheritance": "homozygous; autosomal recessive",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 3': 'FMF, an AR disease caused by mutations in the MEFV gene (NM_000243.2; OMIM: 608107), is common in the Israeli population and predominantly affects North African Jews [15], with a carrier frequency of approximately 1:5 [16]. Patient 3–1 was found to be homozygous for the common MEFV founder mutation p.Met694Val.'",
+     "phenotype_relevant": "yes (clinically diagnosed with FMF and treated with colchicine)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for Family 3 (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for Family 3 (verbatim)",
+    "Results 'Family 3', first three sentences",
+    "Results 'Family 3', final clinical sentences (the intervening sentences are background on FMF epidemiology)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "No explicit pathogenicity/ACMG classification for either finding; both asserted causal via prevalent-founder-mutation precedent.",
+    "MEFV p.Met694Val is explicitly noted by the authors to be a very common allele in this population ('carrier frequency of approximately 1:5'); FMF was nevertheless a clinical diagnosis under colchicine treatment, so the phenotype is present.",
+    "The two loci are entirely independent (RP inherited from two RP-affected parents; FMF a common recessive founder allele) - the authors use this case to argue such co-occurrence is expected by chance in this population."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "6e58e14e5680d310178b94b7f4def963a04753ff14b3387153b203a4b4fe02b9",
+    "char_length": 732,
+    "parts": [
+     "fulltext_block:3f4037569549ecae",
+     "fulltext_block:e297e20acd118b43",
+     "fulltext_block:f277892906dbc261",
+     "fulltext_block:dcce839dd823cd4d",
+     "fulltext_block:1ea4f22e1cae35cc"
+    ],
+    "part_checks": [
+     "7f804e4a4d345dd8",
+     "411b647be7e2d0db",
+     "7e5c93d8dc151f33",
+     "889393fb69a5b305",
+     "c9802ebf109b71fa"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      3
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") ",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " (?) || ",
+     {
+      "w": "RP"
+     },
+     " (",
+     {
+      "w": "AR"
+     },
+     ")+ ",
+     [
+      1,
+      4,
+      3
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") || ",
+     [
+      2,
+      0,
+      3
+     ],
+     " ",
+     [
+      2,
+      3,
+      5
+     ],
+     " ",
+     [
+      2,
+      8,
+      7
+     ],
+     " (",
+     [
+      2,
+      15,
+      7
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     ") ",
+     {
+      "w": "is"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      27,
+      6
+     ],
+     ", ",
+     [
+      2,
+      33,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      39,
+      10
+     ],
+     " ",
+     [
+      2,
+      49,
+      6
+     ],
+     " ",
+     [
+      2,
+      55,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      64,
+      5
+     ],
+     " ",
+     [
+      2,
+      69,
+      7
+     ],
+     " ",
+     [
+      2,
+      76,
+      6
+     ],
+     " (",
+     [
+      3,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "). ",
+     [
+      4,
+      1143,
+      4
+     ],
+     " ",
+     [
+      4,
+      47,
+      7
+     ],
+     " ",
+     [
+      4,
+      207,
+      4
+     ],
+     " ",
+     [
+      2,
+      97,
+      9
+     ],
+     " ",
+     [
+      2,
+      106,
+      4
+     ],
+     " ",
+     [
+      2,
+      110,
+      8
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     ". ",
+     [
+      2,
+      120,
+      5
+     ],
+     " ",
+     [
+      2,
+      125,
+      8
+     ],
+     " ",
+     [
+      2,
+      133,
+      3
+     ],
+     " ",
+     [
+      2,
+      136,
+      9
+     ],
+     " ",
+     [
+      2,
+      145,
+      4
+     ],
+     " ",
+     [
+      2,
+      149,
+      8
+     ],
+     " ",
+     [
+      2,
+      157,
+      13
+     ],
+     " ",
+     [
+      2,
+      170,
+      5
+     ],
+     " (",
+     [
+      2,
+      175,
+      3
+     ],
+     ") ",
+     [
+      2,
+      178,
+      3
+     ],
+     " ",
+     [
+      2,
+      181,
+      7
+     ],
+     " ",
+     [
+      2,
+      188,
+      4
+     ],
+     " ",
+     [
+      2,
+      192,
+      10
+     ],
+     ". || ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      2,
+      235,
+      3
+     ],
+     " ",
+     [
+      2,
+      449,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      2,
+      456,
+      5
+     ],
+     ", ",
+     [
+      2,
+      461,
+      6
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      2,
+      469,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      478,
+      9
+     ],
+     " ",
+     [
+      2,
+      487,
+      3
+     ],
+     " ",
+     [
+      2,
+      490,
+      8
+     ],
+     ", ",
+     [
+      2,
+      498,
+      3
+     ],
+     " ",
+     [
+      2,
+      501,
+      3
+     ],
+     " ",
+     [
+      2,
+      504,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      514,
+      3
+     ],
+     " ",
+     [
+      2,
+      517,
+      3
+     ],
+     " ",
+     [
+      2,
+      520,
+      6
+     ],
+     " ",
+     [
+      2,
+      526,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      530,
+      6
+     ],
+     " ",
+     [
+      2,
+      536,
+      11
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      549,
+      4
+     ],
+     " ",
+     [
+      2,
+      553,
+      3
+     ],
+     " ",
+     [
+      2,
+      556,
+      11
+     ],
+     " ",
+     [
+      2,
+      567,
+      3
+     ],
+     " ",
+     [
+      2,
+      570,
+      8
+     ],
+     " ",
+     [
+      2,
+      578,
+      12
+     ],
+     " ",
+     [
+      2,
+      590,
+      8
+     ],
+     ". ",
+     [
+      2,
+      598,
+      4
+     ],
+     " ",
+     [
+      2,
+      602,
+      4
+     ],
+     ", ",
+     [
+      2,
+      606,
+      4
+     ],
+     " ",
+     [
+      2,
+      610,
+      3
+     ],
+     " ",
+     {
+      "w": "20"
+     },
+     "/",
+     {
+      "w": "20"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      619,
+      4
+     ],
+     " ",
+     [
+      2,
+      623,
+      3
+     ],
+     ", ",
+     [
+      2,
+      626,
+      3
+     ],
+     " ",
+     [
+      2,
+      629,
+      3
+     ],
+     " ",
+     [
+      2,
+      632,
+      7
+     ],
+     " ",
+     [
+      2,
+      639,
+      12
+     ],
+     " ",
+     [
+      2,
+      651,
+      3
+     ],
+     " ",
+     [
+      2,
+      654,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      661,
+      4
+     ],
+     " ",
+     [
+      2,
+      665,
+      4
+     ],
+     " ",
+     [
+      2,
+      669,
+      13
+     ],
+     " ",
+     [
+      2,
+      682,
+      7
+     ],
+     " ",
+     [
+      2,
+      689,
+      3
+     ],
+     " ",
+     [
+      2,
+      692,
+      3
+     ],
+     " ",
+     [
+      2,
+      695,
+      4
+     ],
+     " ",
+     [
+      2,
+      699,
+      8
+     ],
+     ". ",
+     [
+      2,
+      707,
+      3
+     ],
+     " ",
+     [
+      2,
+      710,
+      6
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      2,
+      718,
+      3
+     ],
+     " ",
+     [
+      2,
+      721,
+      8
+     ],
+     ", ",
+     [
+      2,
+      729,
+      4
+     ],
+     " ",
+     [
+      2,
+      733,
+      8
+     ],
+     " ",
+     [
+      2,
+      741,
+      9
+     ],
+     " ",
+     [
+      2,
+      750,
+      4
+     ],
+     " ",
+     [
+      2,
+      754,
+      8
+     ],
+     ", ",
+     [
+      2,
+      762,
+      4
+     ],
+     " ",
+     [
+      2,
+      766,
+      10
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      777,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     "."
+    ],
+    "n_words": 120,
+    "n_literal_words": 29
+   }
+  },
+  {
+   "patient_id_as_published": "patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",
+   "location": "Table 1 row Family 4; Results 'Family 4'; Discussion",
+   "diagnoses": [
+    {
+     "label_verbatim": "RP (XL)  [Table 1 'Actual diagnosis (inheritance mode)': 'RP (XL) + DI (XL) + HL (AR)']",
+     "gene": "RPGR (NM_001034853.1; OMIM: 312610)",
+     "variant": "c.2272G>T; p.Glu758* (hemi)",
+     "zygosity_inheritance": "hemizygous; X-linked",
+     "pathogenicity_as_stated": "No ACMG class; explicitly described as NOVEL. Results 'Family 4': 'WES revealed that the patient harbors three mutations, each causing one of his diseases (DI, HL, and RP; Table 1). Two mutations are XL: a novel nonsense mutation, p.Glu758*, in RPGR (NM_001034853.1; OMIM: 312610; Appendix 3), and a novel nonsense mutation, p.Cys224*, in AVPR2 (NM_000054.5; OMIM: 300538; causing RP and DI, respectively).'",
+     "phenotype_relevant": "questionable at time of report - the ocular exam was essentially normal (see eligibility_concerns)"
+    },
+    {
+     "label_verbatim": "DI (XL)  [diabetes insipidus]",
+     "gene": "AVPR2 (NM_000054.5; OMIM: 300538)",
+     "variant": "c.672C>A; p.Cys224* (hemi)",
+     "zygosity_inheritance": "hemizygous; X-linked",
+     "pathogenicity_as_stated": "No ACMG class; explicitly described as NOVEL. Same sentence as above: 'a novel nonsense mutation, p.Cys224*, in AVPR2 (NM_000054.5; OMIM: 300538; causing RP and DI, respectively)'; framed by 'the patient harbors three mutations, each causing one of his diseases'.",
+     "phenotype_relevant": "yes (medical history positive for diabetes insipidus)"
+    },
+    {
+     "label_verbatim": "HL (AR)  [hearing loss]; the deletion is additionally linked to 'AR deafness-infertility syndrome (DIS)'",
+     "gene": "STRC (NM_153700.2; OMIM: 606440) – CATSPER2 (NM_172095.3; OMIM: 607249)",
+     "variant": "STRC – CATSPER2 del (hom)  [body: 'a large homozygous deletion on chromosome 15q15, involving the STRC (NM_153700.2; OMIM: 606440) and CATSPER2 (NM_172095.3; OMIM: 607249) genes']",
+     "zygosity_inheritance": "homozygous; autosomal recessive",
+     "pathogenicity_as_stated": "No ACMG class. Results 'Family 4': 'STRC mutations are a known cause of AR HL [17]. Deletions in STRC-CATSPER2 have been previously described in several patients with AR deafness-infertility syndrome (DIS) [18-20]. Due to the patient’s young age, his fertility was not assessed.'",
+     "phenotype_relevant": "yes for HL (medical history positive for HL); the infertility component of DIS is untested"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for Family 4 (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for Family 4 (verbatim)",
+    "Results 'Family 4', first four sentences",
+    "Results 'Family 4', last sentence",
+    "Discussion, paragraph on consanguinity/founder effects"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "THREE molecular findings in one patient (RPGR + AVPR2 + STRC-CATSPER2 deletion) - the paper's own headline triple-diagnosis case: 'One patient was diagnosed with mutations in three different genes, underlying three distinct genetic conditions' (Abstract).",
+    "FLAG: both X-linked variants are described as NOVEL nonsense mutations with no ClinVar/ACMG classification and no functional data; causality is asserted only by 'each causing one of his diseases' plus the nonsense mechanism in established disease genes.",
+    "FLAG: the RP phenotype is not yet clinically established at the time of the report - 'On his exam, BCVA was 20/30 in both eyes, and the fundus exam seemed normal' at age 2.5 years. The RP diagnosis rests on symptoms (progressive myopia and nyctalopia), the family history (maternal grandfather with RP) and the RPGR genotype.",
+    "The STRC-CATSPER2 contiguous deletion carries an infertility component (deafness-infertility syndrome) that could not be evaluated: 'Due to the patient’s young age, his fertility was not assessed.'",
+    "Table 1 gives the RPGR change as c.2272G>T; the Appendix 3 legend describes it as 'a homozygous C>A transversion' on the reverse strand of RPGR exon 15 (ORF15) - consistent (reverse strand), but note the legend says 'homozygous' for a hemizygous X-linked male."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "3418c58e6f0063ea91d76830a8c889ccf4e54f7bf364481a0e27f2397cacde8b",
+    "char_length": 657,
+    "parts": [
+     "fulltext_block:566120c2e97bdfc8",
+     "fulltext_block:f2195a0d5b5e8d7b",
+     "fulltext_block:dcce839dd823cd4d",
+     "fulltext_block:81fb6f0232049f97"
+    ],
+    "part_checks": [
+     "3a512e01a8d5db98",
+     "53fae57e7896fa42",
+     "889393fb69a5b305",
+     "2c22da3fbf6f6e39"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      9
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " (?) || ",
+     {
+      "w": "RP"
+     },
+     " (",
+     {
+      "w": "XL"
+     },
+     ") + ",
+     {
+      "w": "DI"
+     },
+     " (",
+     {
+      "w": "XL"
+     },
+     ") + ",
+     {
+      "w": "HL"
+     },
+     " (",
+     {
+      "w": "AR"
+     },
+     ") || ",
+     {
+      "w": "A"
+     },
+     " ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      1,
+      3,
+      4
+     ],
+     "-",
+     [
+      1,
+      7,
+      3
+     ],
+     " ",
+     [
+      1,
+      10,
+      4
+     ],
+     ", ",
+     [
+      1,
+      14,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      20,
+      3
+     ],
+     "-",
+     [
+      1,
+      23,
+      14
+     ],
+     " ",
+     [
+      1,
+      37,
+      9
+     ],
+     " ",
+     [
+      1,
+      46,
+      6
+     ],
+     " ",
+     [
+      1,
+      52,
+      7
+     ],
+     ", ",
+     [
+      1,
+      59,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      65,
+      3
+     ],
+     " ",
+     [
+      1,
+      68,
+      6
+     ],
+     " ",
+     [
+      1,
+      74,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      79,
+      11
+     ],
+     " ",
+     [
+      1,
+      90,
+      6
+     ],
+     " ",
+     [
+      1,
+      96,
+      3
+     ],
+     " ",
+     [
+      1,
+      99,
+      10
+     ],
+     ". ",
+     [
+      1,
+      109,
+      3
+     ],
+     " ",
+     [
+      1,
+      112,
+      7
+     ],
+     " ",
+     [
+      1,
+      119,
+      7
+     ],
+     " ",
+     [
+      1,
+      126,
+      3
+     ],
+     " ",
+     [
+      1,
+      129,
+      8
+     ],
+     " ",
+     [
+      1,
+      137,
+      3
+     ],
+     " ",
+     [
+      1,
+      140,
+      8
+     ],
+     " ",
+     [
+      1,
+      148,
+      9
+     ],
+     " (",
+     {
+      "w": "DI"
+     },
+     ") ",
+     [
+      1,
+      159,
+      3
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     ", ",
+     [
+      1,
+      164,
+      4
+     ],
+     " ",
+     [
+      1,
+      168,
+      7
+     ],
+     " ",
+     [
+      1,
+      175,
+      3
+     ],
+     " ",
+     [
+      1,
+      178,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      191,
+      9
+     ],
+     " ",
+     [
+      1,
+      200,
+      3
+     ],
+     ". ",
+     {
+      "w": "On"
+     },
+     " ",
+     [
+      1,
+      205,
+      3
+     ],
+     " ",
+     [
+      1,
+      208,
+      4
+     ],
+     ", ",
+     [
+      1,
+      212,
+      4
+     ],
+     " ",
+     [
+      1,
+      216,
+      3
+     ],
+     " ",
+     {
+      "w": "20"
+     },
+     "/",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      225,
+      4
+     ],
+     " ",
+     [
+      1,
+      229,
+      4
+     ],
+     ", ",
+     [
+      1,
+      233,
+      3
+     ],
+     " ",
+     [
+      1,
+      236,
+      3
+     ],
+     " ",
+     [
+      1,
+      239,
+      6
+     ],
+     " ",
+     [
+      1,
+      245,
+      4
+     ],
+     " ",
+     [
+      1,
+      249,
+      6
+     ],
+     " ",
+     [
+      1,
+      255,
+      6
+     ],
+     ". ",
+     [
+      1,
+      261,
+      6
+     ],
+     " ",
+     [
+      1,
+      267,
+      7
+     ],
+     " ",
+     [
+      1,
+      274,
+      8
+     ],
+     " ",
+     [
+      1,
+      282,
+      4
+     ],
+     " ",
+     [
+      1,
+      286,
+      3
+     ],
+     " ",
+     [
+      1,
+      289,
+      8
+     ],
+     " ",
+     [
+      1,
+      297,
+      11
+     ],
+     " ",
+     [
+      1,
+      308,
+      3
+     ],
+     " ",
+     [
+      1,
+      311,
+      4
+     ],
+     " ",
+     [
+      1,
+      315,
+      9
+     ],
+     " ",
+     [
+      1,
+      324,
+      4
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " (",
+     [
+      2,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     "). || ",
+     [
+      1,
+      850,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      855,
+      3
+     ],
+     " ",
+     [
+      1,
+      858,
+      7
+     ],
+     "’",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      1,
+      866,
+      5
+     ],
+     " ",
+     [
+      1,
+      871,
+      3
+     ],
+     ", ",
+     [
+      1,
+      874,
+      3
+     ],
+     " ",
+     [
+      1,
+      877,
+      9
+     ],
+     " ",
+     [
+      1,
+      886,
+      3
+     ],
+     " ",
+     [
+      1,
+      889,
+      3
+     ],
+     " ",
+     [
+      1,
+      892,
+      8
+     ],
+     ". || ",
+     [
+      3,
+      331,
+      3
+     ],
+     " ",
+     [
+      3,
+      530,
+      4
+     ],
+     " ",
+     [
+      3,
+      951,
+      8
+     ],
+     " ",
+     [
+      3,
+      959,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      3,
+      968,
+      7
+     ],
+     " ",
+     {
+      "w": "4"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      3,
+      977,
+      4
+     ],
+     " ",
+     [
+      3,
+      981,
+      5
+     ],
+     " ",
+     [
+      3,
+      986,
+      8
+     ],
+     " ",
+     [
+      3,
+      994,
+      10
+     ],
+     " ",
+     [
+      3,
+      1004,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      3,
+      1009,
+      5
+     ],
+     " ",
+     [
+      3,
+      1014,
+      8
+     ],
+     " ",
+     [
+      3,
+      1022,
+      7
+     ],
+     " ",
+     [
+      3,
+      1029,
+      11
+     ],
+     "."
+    ],
+    "n_words": 109,
+    "n_literal_words": 28
+   }
+  },
+  {
+   "patient_id_as_published": "patient 13-1 (printed 'Patient 13–1'; Table 1: Family 13, Patient # (Gender) '1 (F)')",
+   "location": "Table 1 row Family 13; Results 'Families 13, 14, and 15'; Discussion",
+   "diagnoses": [
+    {
+     "label_verbatim": "USH (AR)  [Usher syndrome; Table 1 'Actual diagnosis (inheritance mode)': 'USH (AR)+ RP (AR)'; Discussion: 'pathogenic mutations causing USH1']",
+     "gene": "MYO7A (NM_000620; OMIM: 276903)",
+     "variant": "c.2308delC; p.Asn769fsX4 (hom)",
+     "zygosity_inheritance": "homozygous; autosomal recessive (consanguineous family)",
+     "pathogenicity_as_stated": "'Patient 13–1 is homozygous for pathogenic mutations in two IRD-related genes (MYO7A (NM_000620; OMIM: 276903) and PDE6B (NM_000283; OMIM: 180072), causing syndromic and non-syndromic RP [29].' (Results). Discussion: 'is homozygous for pathogenic mutations causing USH1 and nonsyndromic RP'. This is the ONLY explicit per-patient 'pathogenic' assertion in the paper. No ACMG code.",
+     "phenotype_relevant": "yes (RP and HL)"
+    },
+    {
+     "label_verbatim": "RP (AR)  [non-syndromic retinitis pigmentosa]",
+     "gene": "PDE6B (NM_000283; OMIM: 180072)",
+     "variant": "c.1417delC; p.Leu473fsX16 (hom)",
+     "zygosity_inheritance": "homozygous; autosomal recessive (consanguineous family)",
+     "pathogenicity_as_stated": "Same sentence: 'homozygous for pathogenic mutations in two IRD-related genes ... causing syndromic and non-syndromic RP [29]'. No ACMG code.",
+     "phenotype_relevant": "yes, but the retinal phenotype is shared with the MYO7A diagnosis - 'RP in this patient is caused simultaneously by two distinct genetic defects'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for Family 13 (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for Family 13 (verbatim)",
+    "Results 'Families 13, 14, and 15' (this is the ONLY narrative sentence about this patient in this paper)",
+    "Discussion, paragraph on consanguinity"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG - NO usable clinical narrative in this paper: 'These families were previously described in detail elsewhere.' The only phenotype content is the Table 1 diagnosis labels plus 'a combination of RP and HL' in the Discussion. No age, no BCVA, no ERG, no fundus description, no HL severity. The detailed phenotype is only in the cited prior publication.",
+    "FLAG - OVERLAPPING phenotype: both diagnoses converge on retinitis pigmentosa ('RP in this patient is caused simultaneously by two distinct genetic defects'), so the second diagnosis adds no new organ system; only the MYO7A/USH1 diagnosis explains the HL.",
+    "Pathogenicity is asserted ('pathogenic mutations') but without any ACMG code and by reference to the prior publication.",
+    "Reference-numbering discrepancy: Table 1 'Reference' column reads '[24]' while the body text cites '[29]' for the same prior report."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "f3b606b23b6711b5c58558ecfd3a0c2e477c74ec806662c1718877674a4dbdf9",
+    "char_length": 526,
+    "parts": [
+     "fulltext_block:e85d3a991bf50089",
+     "fulltext_block:85c6f63c59287296",
+     "fulltext_block:61b480bff1f1e564",
+     "fulltext_block:81fb6f0232049f97"
+    ],
+    "part_checks": [
+     "efcba552bd72ec1f",
+     "efcba552bd72ec1f",
+     "c0a3343c8a3ced24",
+     "7dc2c57aad9c8d2b"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      3
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ")+ ",
+     {
+      "w": "RP"
+     },
+     " (",
+     {
+      "w": "AR"
+     },
+     ") || ",
+     [
+      2,
+      0,
+      5
+     ],
+     " ",
+     [
+      2,
+      5,
+      8
+     ],
+     " ",
+     [
+      2,
+      13,
+      4
+     ],
+     " ",
+     [
+      2,
+      17,
+      10
+     ],
+     " ",
+     [
+      2,
+      27,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      38,
+      6
+     ],
+     " ",
+     [
+      2,
+      44,
+      9
+     ],
+     ". ",
+     [
+      2,
+      53,
+      7
+     ],
+     " ",
+     {
+      "w": "13"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      2,
+      65,
+      10
+     ],
+     " ",
+     [
+      2,
+      75,
+      3
+     ],
+     " ",
+     [
+      2,
+      78,
+      10
+     ],
+     " ",
+     [
+      2,
+      88,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      99,
+      3
+     ],
+     " ",
+     [
+      2,
+      102,
+      3
+     ],
+     "-",
+     [
+      2,
+      105,
+      7
+     ],
+     " ",
+     [
+      2,
+      112,
+      5
+     ],
+     " (",
+     [
+      2,
+      117,
+      5
+     ],
+     " (",
+     {
+      "w": "NM"
+     },
+     "_",
+     {
+      "w": "000620"
+     },
+     "; ",
+     [
+      2,
+      130,
+      4
+     ],
+     ": ",
+     {
+      "w": "276903"
+     },
+     ") ",
+     [
+      2,
+      140,
+      3
+     ],
+     " ",
+     [
+      2,
+      143,
+      5
+     ],
+     " (",
+     {
+      "w": "NM"
+     },
+     "_",
+     {
+      "w": "000283"
+     },
+     "; ",
+     [
+      2,
+      156,
+      4
+     ],
+     ": ",
+     {
+      "w": "180072"
+     },
+     "), ",
+     [
+      2,
+      166,
+      7
+     ],
+     " ",
+     [
+      2,
+      173,
+      9
+     ],
+     " ",
+     [
+      2,
+      182,
+      3
+     ],
+     " ",
+     [
+      2,
+      185,
+      3
+     ],
+     "-",
+     [
+      2,
+      188,
+      9
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     " [",
+     {
+      "w": "29"
+     },
+     "]. || ",
+     [
+      3,
+      215,
+      4
+     ],
+     " ",
+     [
+      3,
+      219,
+      8
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      3,
+      229,
+      7
+     ],
+     " ",
+     {
+      "w": "13"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      3,
+      239,
+      3
+     ],
+     " ",
+     [
+      3,
+      242,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      3,
+      246,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     " ",
+     [
+      3,
+      261,
+      3
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     ", ",
+     [
+      3,
+      266,
+      3
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      3,
+      271,
+      10
+     ],
+     " ",
+     [
+      3,
+      281,
+      3
+     ],
+     " ",
+     [
+      3,
+      284,
+      10
+     ],
+     " ",
+     [
+      3,
+      294,
+      9
+     ],
+     " ",
+     [
+      3,
+      303,
+      7
+     ],
+     " ",
+     [
+      3,
+      310,
+      4
+     ],
+     " ",
+     [
+      3,
+      314,
+      3
+     ],
+     " ",
+     [
+      3,
+      317,
+      12
+     ],
+     " ",
+     {
+      "w": "RP"
+     },
+     ". ",
+     [
+      3,
+      331,
+      9
+     ],
+     ", ",
+     {
+      "w": "RP"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      3,
+      344,
+      4
+     ],
+     " ",
+     [
+      3,
+      348,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      3,
+      357,
+      6
+     ],
+     " ",
+     [
+      3,
+      363,
+      14
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      3,
+      379,
+      3
+     ],
+     " ",
+     [
+      3,
+      382,
+      8
+     ],
+     " ",
+     [
+      3,
+      390,
+      7
+     ],
+     " ",
+     [
+      3,
+      397,
+      7
+     ],
+     " [",
+     {
+      "w": "29"
+     },
+     "]."
+    ],
+    "n_words": 84,
+    "n_literal_words": 31
+   }
+  },
+  {
+   "patient_id_as_published": "patient 14-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",
+   "location": "Table 1 row 'Family 14 and 15' (shared row); Results 'Families 13, 14, and 15'",
+   "diagnoses": [
+    {
+     "label_verbatim": "ESCS (AR)  [enhanced S-cone syndrome; Table 1 'Actual diagnosis (inheritance mode)': 'ESCS (AR) + Early-onset OPMD (AD)']",
+     "gene": "NRL (NM_006177.3; OMIM: 162080)",
+     "variant": "c.91C>T; p.Arg31* (hom)",
+     "zygosity_inheritance": "homozygous for a recessive mutation; autosomal recessive",
+     "pathogenicity_as_stated": "No ACMG class and no 'pathogenic' word. Results: 'Patients 14–1 and 15–1 have a combination of non-syndromic IRD, caused by homozygosity for a recessive mutation in NRL (NM_006177.3; OMIM: 162080)'; causality asserted by 'caused by'. Prior publication cited ([30] in body, '[25]' in the Table 1 Reference column).",
+     "phenotype_relevant": "yes (non-syndromic IRD / ESCS)"
+    },
+    {
+     "label_verbatim": "Early-onset OPMD (AD)  [early-onset oculopharyngeal muscular dystrophy]",
+     "gene": "PABPN1 (NM_004643; OMIM: 602279)",
+     "variant": "(GCN)13 (hom)",
+     "zygosity_inheritance": "homozygous for a dominant mutation; autosomal dominant (the homozygous state is the stated basis for the EARLY-ONSET presentation)",
+     "pathogenicity_as_stated": "No ACMG class and no 'pathogenic' word. Results: 'and early-onset oculopharyngeal muscular dystrophy, caused by homozygosity for a dominant mutation in PABPN1 (NM_004643; OMIM: 602279) [30].'",
+     "phenotype_relevant": "yes (early-onset OPMD)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for the shared row 'Family 14 and 15' (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for the shared row 'Family 14 and 15' (verbatim)",
+    "Results 'Families 13, 14, and 15', first sentence",
+    "Results 'Families 13, 14, and 15', final sentence (describes patients 14-1 AND 15-1 jointly; no per-patient text exists)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG - NO per-patient clinical narrative and NO per-patient molecular detail: patients 14-1 and 15-1 share ONE Table 1 row and ONE sentence; the two individuals are from two DIFFERENT (non-consanguineous) families and cannot be told apart from this paper. Age, sex ('1 and 1' - no gender letter printed) and all clinical findings are absent.",
+    "FLAG - phenotype is only the abbreviations 'ESCS' and 'Early-onset OPMD'; the detailed description is in the prior publication only.",
+    "No 'pathogenic' word and no ACMG class for either variant; causality asserted by 'caused by homozygosity for a recessive/dominant mutation'.",
+    "Reference-numbering discrepancy: Table 1 'Reference' column reads '[25]' while the body text cites '[30]'.",
+    "Note the unusual genetics: a DOMINANT PABPN1 (GCN)13 allele in the HOMOZYGOUS state, which is the stated reason for the early-onset presentation."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "4bb495cbd0834e1f8b6ed3fdf94a6441deae1c2e2a2ba11fd5124e8c8713f9d3",
+    "char_length": 427,
+    "parts": [
+     "fulltext_block:c4212c248ef4491b",
+     "fulltext_block:61b480bff1f1e564"
+    ],
+    "part_checks": [
+     "f247b02ba3e3548b",
+     "ff9f4823830ab8b7"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      4
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") + ",
+     [
+      0,
+      6,
+      5
+     ],
+     "-",
+     [
+      0,
+      11,
+      5
+     ],
+     " ",
+     [
+      0,
+      16,
+      4
+     ],
+     " (",
+     {
+      "w": "AD"
+     },
+     ") || ",
+     [
+      0,
+      0,
+      4
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") + ",
+     [
+      0,
+      6,
+      5
+     ],
+     "-",
+     [
+      0,
+      11,
+      5
+     ],
+     " ",
+     [
+      0,
+      16,
+      4
+     ],
+     " (",
+     {
+      "w": "AD"
+     },
+     ") || ",
+     [
+      1,
+      0,
+      5
+     ],
+     " ",
+     [
+      1,
+      5,
+      8
+     ],
+     " ",
+     [
+      1,
+      13,
+      4
+     ],
+     " ",
+     [
+      1,
+      17,
+      10
+     ],
+     " ",
+     [
+      1,
+      27,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      38,
+      6
+     ],
+     " ",
+     [
+      1,
+      44,
+      9
+     ],
+     ". || ",
+     [
+      1,
+      199,
+      8
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      1,
+      210,
+      3
+     ],
+     " ",
+     {
+      "w": "15"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      1,
+      216,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      221,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      234,
+      3
+     ],
+     "-",
+     [
+      1,
+      237,
+      9
+     ],
+     " ",
+     [
+      1,
+      246,
+      3
+     ],
+     ", ",
+     [
+      1,
+      249,
+      6
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      257,
+      12
+     ],
+     " ",
+     [
+      1,
+      269,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      273,
+      9
+     ],
+     " ",
+     [
+      1,
+      282,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      292,
+      3
+     ],
+     " (",
+     {
+      "w": "NM"
+     },
+     "_",
+     {
+      "w": "006177"
+     },
+     ".",
+     {
+      "w": "3"
+     },
+     "; ",
+     [
+      1,
+      304,
+      4
+     ],
+     ": ",
+     {
+      "w": "162080"
+     },
+     "), ",
+     [
+      1,
+      314,
+      3
+     ],
+     " ",
+     [
+      1,
+      317,
+      5
+     ],
+     "-",
+     [
+      1,
+      322,
+      5
+     ],
+     " ",
+     [
+      1,
+      327,
+      15
+     ],
+     " ",
+     [
+      1,
+      342,
+      8
+     ],
+     " ",
+     [
+      1,
+      350,
+      9
+     ],
+     ", ",
+     [
+      1,
+      359,
+      6
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      367,
+      12
+     ],
+     " ",
+     [
+      1,
+      379,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      383,
+      8
+     ],
+     " ",
+     [
+      1,
+      391,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      401,
+      6
+     ],
+     " (",
+     {
+      "w": "NM"
+     },
+     "_",
+     {
+      "w": "004643"
+     },
+     "; ",
+     [
+      1,
+      415,
+      4
+     ],
+     ": ",
+     {
+      "w": "602279"
+     },
+     ") [",
+     {
+      "w": "30"
+     },
+     "]."
+    ],
+    "n_words": 67,
+    "n_literal_words": 25
+   }
+  },
+  {
+   "patient_id_as_published": "patient 15-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",
+   "location": "Table 1 row 'Family 14 and 15' (shared row); Results 'Families 13, 14, and 15'",
+   "diagnoses": [
+    {
+     "label_verbatim": "ESCS (AR)  [enhanced S-cone syndrome; Table 1 'Actual diagnosis (inheritance mode)': 'ESCS (AR) + Early-onset OPMD (AD)']",
+     "gene": "NRL (NM_006177.3; OMIM: 162080)",
+     "variant": "c.91C>T; p.Arg31* (hom)",
+     "zygosity_inheritance": "homozygous for a recessive mutation; autosomal recessive",
+     "pathogenicity_as_stated": "No ACMG class and no 'pathogenic' word. Results: 'Patients 14–1 and 15–1 have a combination of non-syndromic IRD, caused by homozygosity for a recessive mutation in NRL (NM_006177.3; OMIM: 162080)'.",
+     "phenotype_relevant": "yes (non-syndromic IRD / ESCS)"
+    },
+    {
+     "label_verbatim": "Early-onset OPMD (AD)  [early-onset oculopharyngeal muscular dystrophy]",
+     "gene": "PABPN1 (NM_004643; OMIM: 602279)",
+     "variant": "(GCN)13 (hom)",
+     "zygosity_inheritance": "homozygous for a dominant mutation; autosomal dominant",
+     "pathogenicity_as_stated": "No ACMG class and no 'pathogenic' word. Results: 'and early-onset oculopharyngeal muscular dystrophy, caused by homozygosity for a dominant mutation in PABPN1 (NM_004643; OMIM: 602279) [30].'",
+     "phenotype_relevant": "yes (early-onset OPMD)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Suspected diagnosis (inheritance mode)' cell for the shared row 'Family 14 and 15' (verbatim)",
+    "Table 1, 'Actual diagnosis (inheritance mode)' cell for the shared row 'Family 14 and 15' (verbatim)",
+    "Results 'Families 13, 14, and 15', first sentence",
+    "Results 'Families 13, 14, and 15', final sentence (describes patients 14-1 AND 15-1 jointly; no per-patient text exists)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG - this patient is INDISTINGUISHABLE from patient 14-1 in this source: identical genotype, identical (joint) sentence, no separate phenotype, age or sex. Treating 14-1 and 15-1 as two independent benchmark cases would duplicate the same content.",
+    "FLAG - NO clinical narrative; phenotype reduced to the abbreviations 'ESCS' and 'Early-onset OPMD'.",
+    "No 'pathogenic' word and no ACMG class for either variant.",
+    "Reference-numbering discrepancy: Table 1 'Reference' column reads '[25]' while the body text cites '[30]'."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "4bb495cbd0834e1f8b6ed3fdf94a6441deae1c2e2a2ba11fd5124e8c8713f9d3",
+    "char_length": 427,
+    "parts": [
+     "fulltext_block:c4212c248ef4491b",
+     "fulltext_block:61b480bff1f1e564"
+    ],
+    "part_checks": [
+     "f247b02ba3e3548b",
+     "ff9f4823830ab8b7"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      4
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") + ",
+     [
+      0,
+      6,
+      5
+     ],
+     "-",
+     [
+      0,
+      11,
+      5
+     ],
+     " ",
+     [
+      0,
+      16,
+      4
+     ],
+     " (",
+     {
+      "w": "AD"
+     },
+     ") || ",
+     [
+      0,
+      0,
+      4
+     ],
+     " (",
+     {
+      "w": "AR"
+     },
+     ") + ",
+     [
+      0,
+      6,
+      5
+     ],
+     "-",
+     [
+      0,
+      11,
+      5
+     ],
+     " ",
+     [
+      0,
+      16,
+      4
+     ],
+     " (",
+     {
+      "w": "AD"
+     },
+     ") || ",
+     [
+      1,
+      0,
+      5
+     ],
+     " ",
+     [
+      1,
+      5,
+      8
+     ],
+     " ",
+     [
+      1,
+      13,
+      4
+     ],
+     " ",
+     [
+      1,
+      17,
+      10
+     ],
+     " ",
+     [
+      1,
+      27,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      38,
+      6
+     ],
+     " ",
+     [
+      1,
+      44,
+      9
+     ],
+     ". || ",
+     [
+      1,
+      199,
+      8
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      1,
+      210,
+      3
+     ],
+     " ",
+     {
+      "w": "15"
+     },
+     "–",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      1,
+      216,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      221,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      234,
+      3
+     ],
+     "-",
+     [
+      1,
+      237,
+      9
+     ],
+     " ",
+     [
+      1,
+      246,
+      3
+     ],
+     ", ",
+     [
+      1,
+      249,
+      6
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      257,
+      12
+     ],
+     " ",
+     [
+      1,
+      269,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      273,
+      9
+     ],
+     " ",
+     [
+      1,
+      282,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      292,
+      3
+     ],
+     " (",
+     {
+      "w": "NM"
+     },
+     "_",
+     {
+      "w": "006177"
+     },
+     ".",
+     {
+      "w": "3"
+     },
+     "; ",
+     [
+      1,
+      304,
+      4
+     ],
+     ": ",
+     {
+      "w": "162080"
+     },
+     "), ",
+     [
+      1,
+      314,
+      3
+     ],
+     " ",
+     [
+      1,
+      317,
+      5
+     ],
+     "-",
+     [
+      1,
+      322,
+      5
+     ],
+     " ",
+     [
+      1,
+      327,
+      15
+     ],
+     " ",
+     [
+      1,
+      342,
+      8
+     ],
+     " ",
+     [
+      1,
+      350,
+      9
+     ],
+     ", ",
+     [
+      1,
+      359,
+      6
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      367,
+      12
+     ],
+     " ",
+     [
+      1,
+      379,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      383,
+      8
+     ],
+     " ",
+     [
+      1,
+      391,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      401,
+      6
+     ],
+     " (",
+     {
+      "w": "NM"
+     },
+     "_",
+     {
+      "w": "004643"
+     },
+     "; ",
+     [
+      1,
+      415,
+      4
+     ],
+     ": ",
+     {
+      "w": "602279"
+     },
+     ") [",
+     {
+      "w": "30"
+     },
+     "]."
+    ],
+    "n_words": 67,
+    "n_literal_words": 25
+   }
+  }
+ ]
+}

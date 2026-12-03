@@ -1,0 +1,3614 @@
+{
+ "pmcid": "PMC12571453",
+ "title": "Whole exome sequencing identifies concurrent LDLR and ABCG8 mutations in a Saudi family with familial hypercholesterolemia and Sitosterolaemia",
+ "doi": "10.3389/fgene.2025.1679594",
+ "license_as_stated": "Copyright © 2025 Hummadi, Mutawwam, Banaganapalli, Alsubhi, Aljohani, Alhagawy, Algohani, Fallatah, Daghriry, Alharbi, Alhafaf, Talal and Hassan. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+ "verdict": "second_dx_not_confirmed",
+ "notes": "Consanguineous Saudi family; authors assert a 'dual molecular diagnosis' of familial hypercholesterolemia (LDLR NM_000527.5:c.2171delC, heterozygous, likely pathogenic ACMG Class 4) plus sitosterolemia (ABCG8 NM_022437.2:c.965-1G>C, heterozygous, pathogenic in ClinVar). CONCERN: sitosterolemia is autosomal recessive; every reported carrier is only HETEROZYGOUS for the ABCG8 variant (the paper itself notes ABCG8 expression 'reflecting its autosomal recessive inheritance pattern and carrier state in the cohort'), plant sterols were never measured ('direct measurements of plant sterols were not performed'), and the sitosterolemia diagnosis rests on ezetimibe response. So the second diagnosis is a carrier state / clinically suspected, not molecularly confirmed. Patients recorded anyway per protocol with concerns. Additional problem: patient identifiers are internally inconsistent (Methods/Results describe the index as a 55-year-old male whose treatment sequence matches Table 1 column IV.2 and Figure 2 alt-text 'A black arrow points to individual IV.2', but the Figure 2 caption calls V.3 the index case and the Discussion calls V.3 'the proband' with 'her father (IV.2)' and 'her brother (V.4)').",
+ "patients": [
+  {
+   "patient_id_as_published": "IV.2",
+   "location": "Results 3.1 Case presentation (described as 'A 55-year-old male'); Table 1 column IV.2; Figure 2 (arrow)",
+   "diagnoses": [
+    {
+     "label_verbatim": "familial hypercholesterolemia",
+     "gene": "LDLR",
+     "variant": "NM_000527.5:c.2171delC; p. Thr724Asnfs*6 (novel frameshift deletion in exon 15)",
+     "zygosity_inheritance": "heterozygous; autosomal dominant",
+     "pathogenicity_as_stated": "'classified as \"likely pathogenic (ACMG Class 4 (Likely Pathogenic))' (Results 3.2); 'classified as Likely Pathogenic based on ACMG criteria PVS1 and PM2' (Results 3.5.1)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "sitosterolemia",
+     "gene": "ABCG8",
+     "variant": "NM_022437.2:c.965-1G>C; rs957176669 (canonical splice acceptor variant, intron 9)",
+     "zygosity_inheritance": "heterozygous (sitosterolemia is autosomal recessive)",
+     "pathogenicity_as_stated": "'reported as pathogenic in ClinVar and associated with sitosterolemia' (Results 3.2); 'classified as Pathogenic according to ACMG criteria PVS1, PM2, PM3, and PP5' (Results 3.5.1)",
+     "phenotype_relevant": "unclear: monoallelic variant for a recessive disorder; sitosterolemia attribution rests on ezetimibe response, no plant sterol measurement"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results, 3.1 Case presentation, first paragraph",
+    "Results, 3.1 Case presentation, first paragraph (continuation)",
+    "Table 1, column IV.2"
+   ],
+   "eligibility_concerns": [
+    "Second diagnosis (sitosterolemia) is autosomal recessive but only a heterozygous ABCG8 variant is reported; no plasma plant sterol measurement was performed",
+    "Individual genotype attribution is via WES of the family and Figure 2 pedigree; the text never explicitly states 'IV.2 carries both variants'",
+    "Identifier inconsistency: Figure 2 caption calls V.3 the index case while the case presentation/Table 1 treatment sequence and Figure 2 alt-text indicate IV.2 is the arrowed index",
+    "Phenotype description partly overlaps FH and suspected sitosterolemia; both are lipid disorders with blended phenotype"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "46c0c375cce05bd6366f0ea6f17d0a536f741d31204bede363972e4e63e18e90",
+    "char_length": 1316,
+    "parts": [
+     "fulltext_block:1c1fe623dbaaa665",
+     "fulltext_block:a73fc79b4a861477",
+     "fulltext_block:a4c0439d9dba151c",
+     "fulltext_block:cee052005f809e25",
+     "fulltext_block:3775c7b868e28ab4",
+     "fulltext_block:368e0d992751333a",
+     "fulltext_block:ac9d51b4e5c8d646",
+     "fulltext_block:5304ed68c6cf83b4"
+    ],
+    "part_checks": [
+     "e60328c479283ea0",
+     "298111c7236a84c8",
+     "a7937b64b8caa58f",
+     "f0e68ac26df21840",
+     "563c16a15c5ed967",
+     "9f28033d546494f7",
+     "81d9ada4d6c7a0a9",
+     "7d3ae73c8dff30ef"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "A"
+     },
+     " ",
+     {
+      "w": "55"
+     },
+     "-",
+     [
+      0,
+      197,
+      4
+     ],
+     "-",
+     [
+      0,
+      201,
+      3
+     ],
+     " ",
+     [
+      0,
+      204,
+      4
+     ],
+     " ",
+     [
+      0,
+      208,
+      3
+     ],
+     " ",
+     [
+      0,
+      211,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      221,
+      3
+     ],
+     " ",
+     [
+      0,
+      224,
+      8
+     ],
+     " ",
+     [
+      0,
+      232,
+      3
+     ],
+     " ",
+     [
+      0,
+      235,
+      13
+     ],
+     " ",
+     [
+      0,
+      248,
+      8
+     ],
+     " ",
+     [
+      0,
+      256,
+      5
+     ],
+     ", ",
+     [
+      0,
+      261,
+      5
+     ],
+     " ",
+     [
+      0,
+      266,
+      6
+     ],
+     " ",
+     [
+      0,
+      272,
+      3
+     ],
+     " ",
+     [
+      0,
+      275,
+      7
+     ],
+     " ",
+     [
+      0,
+      282,
+      9
+     ],
+     ". ",
+     [
+      0,
+      291,
+      3
+     ],
+     " ",
+     [
+      0,
+      294,
+      7
+     ],
+     " ",
+     [
+      0,
+      301,
+      3
+     ],
+     " ",
+     [
+      0,
+      304,
+      9
+     ],
+     " ",
+     [
+      0,
+      313,
+      3
+     ],
+     " ",
+     [
+      0,
+      316,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      323,
+      4
+     ],
+     " ",
+     [
+      0,
+      327,
+      4
+     ],
+     " ",
+     [
+      0,
+      331,
+      3
+     ],
+     ". ",
+     [
+      0,
+      334,
+      6
+     ],
+     " ",
+     [
+      0,
+      340,
+      7
+     ],
+     " ",
+     [
+      0,
+      347,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      356,
+      8
+     ],
+     " ",
+     [
+      0,
+      364,
+      5
+     ],
+     "-",
+     [
+      0,
+      369,
+      6
+     ],
+     " ",
+     [
+      0,
+      375,
+      6
+     ],
+     " ",
+     [
+      0,
+      381,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      390,
+      8
+     ],
+     " ",
+     [
+      0,
+      398,
+      5
+     ],
+     " ",
+     [
+      0,
+      403,
+      7
+     ],
+     " ",
+     [
+      0,
+      410,
+      3
+     ],
+     " ",
+     [
+      0,
+      413,
+      9
+     ],
+     " ",
+     [
+      0,
+      422,
+      5
+     ],
+     " (",
+     [
+      0,
+      427,
+      3
+     ],
+     " ",
+     [
+      0,
+      430,
+      7
+     ],
+     ") ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      439,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     [
+      0,
+      446,
+      5
+     ],
+     ". ",
+     [
+      0,
+      451,
+      3
+     ],
+     " ",
+     [
+      0,
+      454,
+      7
+     ],
+     " ",
+     [
+      0,
+      461,
+      3
+     ],
+     " ",
+     [
+      0,
+      464,
+      3
+     ],
+     " ",
+     [
+      0,
+      467,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      474,
+      4
+     ],
+     " ",
+     [
+      0,
+      478,
+      3
+     ],
+     " ",
+     [
+      0,
+      481,
+      7
+     ],
+     " ",
+     [
+      0,
+      488,
+      7
+     ],
+     ". ",
+     [
+      0,
+      495,
+      3
+     ],
+     " ",
+     [
+      0,
+      498,
+      6
+     ],
+     " ",
+     [
+      0,
+      504,
+      3
+     ],
+     " ",
+     [
+      0,
+      507,
+      6
+     ],
+     " ",
+     [
+      0,
+      513,
+      4
+     ],
+     " ",
+     [
+      0,
+      517,
+      7
+     ],
+     "? ",
+     {
+      "w": "On"
+     },
+     " ",
+     [
+      0,
+      526,
+      8
+     ],
+     " ",
+     [
+      0,
+      534,
+      11
+     ],
+     ", ",
+     [
+      0,
+      545,
+      3
+     ],
+     " ",
+     [
+      0,
+      548,
+      6
+     ],
+     " ",
+     [
+      0,
+      554,
+      3
+     ],
+     " ",
+     {
+      "w": "162"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     ", ",
+     [
+      0,
+      562,
+      6
+     ],
+     " ",
+     {
+      "w": "73"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     " ",
+     [
+      0,
+      572,
+      3
+     ],
+     " ",
+     [
+      0,
+      575,
+      4
+     ],
+     " ",
+     [
+      0,
+      579,
+      4
+     ],
+     " ",
+     [
+      0,
+      583,
+      5
+     ],
+     " (",
+     [
+      0,
+      588,
+      3
+     ],
+     ") ",
+     {
+      "w": "27"
+     },
+     ".",
+     {
+      "w": "8"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     "/",
+     {
+      "w": "m2"
+     },
+     " ",
+     [
+      0,
+      598,
+      4
+     ],
+     " ",
+     [
+      0,
+      602,
+      6
+     ],
+     " ",
+     [
+      0,
+      608,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      619,
+      4
+     ],
+     " ",
+     [
+      0,
+      623,
+      4
+     ],
+     " ",
+     [
+      0,
+      627,
+      3
+     ],
+     " ",
+     [
+      0,
+      630,
+      11
+     ],
+     ". ",
+     [
+      0,
+      641,
+      10
+     ],
+     " ",
+     [
+      0,
+      651,
+      5
+     ],
+     " ",
+     [
+      0,
+      656,
+      8
+     ],
+     " ",
+     [
+      0,
+      664,
+      4
+     ],
+     " ",
+     [
+      0,
+      668,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      675,
+      5
+     ],
+     " ",
+     [
+      0,
+      680,
+      11
+     ],
+     ", ",
+     [
+      0,
+      691,
+      3
+     ],
+     " ",
+     [
+      0,
+      694,
+      3
+     ],
+     " ",
+     [
+      0,
+      697,
+      3
+     ],
+     " ",
+     [
+      0,
+      700,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      707,
+      3
+     ],
+     " ",
+     [
+      0,
+      710,
+      4
+     ],
+     " ",
+     [
+      0,
+      714,
+      6
+     ],
+     " ",
+     [
+      0,
+      720,
+      12
+     ],
+     " ",
+     [
+      0,
+      732,
+      3
+     ],
+     " ",
+     [
+      0,
+      735,
+      5
+     ],
+     " ",
+     [
+      0,
+      740,
+      10
+     ],
+     " ",
+     [
+      0,
+      750,
+      10
+     ],
+     ". ",
+     [
+      0,
+      760,
+      3
+     ],
+     " ",
+     [
+      0,
+      763,
+      7
+     ],
+     " ",
+     [
+      0,
+      770,
+      3
+     ],
+     " ",
+     [
+      0,
+      773,
+      7
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      782,
+      9
+     ],
+     " ",
+     [
+      0,
+      791,
+      12
+     ],
+     " ",
+     [
+      0,
+      803,
+      4
+     ],
+     " ",
+     [
+      0,
+      807,
+      4
+     ],
+     " ",
+     [
+      0,
+      811,
+      9
+     ],
+     " ",
+     [
+      0,
+      820,
+      6
+     ],
+     " ",
+     [
+      0,
+      826,
+      12
+     ],
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      842,
+      3
+     ],
+     " ",
+     [
+      0,
+      845,
+      5
+     ],
+     " ",
+     [
+      0,
+      850,
+      10
+     ],
+     " ",
+     [
+      0,
+      860,
+      10
+     ],
+     " ",
+     {
+      "w": "140"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      875,
+      12
+     ],
+     " ",
+     [
+      0,
+      887,
+      5
+     ],
+     " ",
+     [
+      0,
+      892,
+      7
+     ],
+     " ",
+     [
+      0,
+      899,
+      3
+     ],
+     " ",
+     [
+      0,
+      902,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     " ",
+     [
+      0,
+      910,
+      5
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      916,
+      3
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      0,
+      920,
+      6
+     ],
+     ". || ",
+     [
+      0,
+      1001,
+      5
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      0,
+      1007,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1015,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     ", ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      1025,
+      3
+     ],
+     " ",
+     [
+      0,
+      1028,
+      9
+     ],
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1041,
+      3
+     ],
+     " ",
+     [
+      0,
+      1044,
+      7
+     ],
+     " ",
+     [
+      0,
+      1051,
+      4
+     ],
+     " ",
+     [
+      0,
+      1055,
+      3
+     ],
+     " ",
+     [
+      0,
+      1058,
+      9
+     ],
+     ". ",
+     [
+      0,
+      1067,
+      5
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      1073,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1079,
+      5
+     ],
+     " ",
+     [
+      0,
+      1084,
+      3
+     ],
+     " ",
+     [
+      0,
+      1087,
+      6
+     ],
+     " ",
+     [
+      0,
+      1093,
+      11
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      1106,
+      3
+     ],
+     " ",
+     [
+      0,
+      1109,
+      3
+     ],
+     " ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      1114,
+      9
+     ],
+     " ",
+     [
+      0,
+      1123,
+      14
+     ],
+     ". || ",
+     {
+      "w": "Table"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      0,
+      1160,
+      6
+     ],
+     " ",
+     {
+      "w": "IV"
+     },
+     ".",
+     {
+      "w": "2"
+     },
+     ": ",
+     [
+      1,
+      0,
+      11
+     ],
+     " (",
+     [
+      1,
+      11,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "8"
+     },
+     ".",
+     {
+      "w": "6"
+     },
+     " (",
+     [
+      2,
+      81,
+      5
+     ],
+     " ",
+     [
+      3,
+      5,
+      5
+     ],
+     "), ",
+     {
+      "w": "6"
+     },
+     ".",
+     {
+      "w": "6"
+     },
+     " (",
+     [
+      4,
+      0,
+      6
+     ],
+     " ",
+     [
+      4,
+      6,
+      5
+     ],
+     " (",
+     [
+      4,
+      11,
+      5
+     ],
+     " ",
+     [
+      4,
+      16,
+      12
+     ],
+     " ",
+     [
+      4,
+      28,
+      3
+     ],
+     " ",
+     [
+      4,
+      31,
+      10
+     ],
+     ")), ",
+     {
+      "w": "3"
+     },
+     ".",
+     {
+      "w": "7"
+     },
+     " (",
+     [
+      5,
+      0,
+      5
+     ],
+     " ",
+     [
+      5,
+      5,
+      5
+     ],
+     " (",
+     [
+      5,
+      10,
+      5
+     ],
+     " ",
+     [
+      5,
+      15,
+      3
+     ],
+     " ",
+     [
+      5,
+      18,
+      9
+     ],
+     ")); ",
+     [
+      6,
+      0,
+      3
+     ],
+     " (",
+     [
+      6,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "6"
+     },
+     ".",
+     {
+      "w": "4"
+     },
+     ", ",
+     {
+      "w": "5"
+     },
+     ".",
+     {
+      "w": "1"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "9"
+     },
+     "; ",
+     [
+      7,
+      0,
+      3
+     ],
+     " (",
+     [
+      7,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "31"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "19"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "02"
+     },
+     "; ",
+     {
+      "w": "TG"
+     },
+     " (",
+     [
+      7,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "94"
+     },
+     ", ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "88"
+     },
+     ", ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "7"
+     },
+     ""
+    ],
+    "n_words": 231,
+    "n_literal_words": 72
+   }
+  },
+  {
+   "patient_id_as_published": "V.3",
+   "location": "Results 3.1 Case presentation (as 'His daughter 22-year-old'); Table 1 column V.3; Discussion ('The proband (V.3)')",
+   "diagnoses": [
+    {
+     "label_verbatim": "familial hypercholesterolemia",
+     "gene": "LDLR",
+     "variant": "NM_000527.5:c.2171delC; p. Thr724Asnfs*6 (novel frameshift deletion in exon 15)",
+     "zygosity_inheritance": "heterozygous; autosomal dominant",
+     "pathogenicity_as_stated": "'classified as \"likely pathogenic (ACMG Class 4 (Likely Pathogenic))' (Results 3.2); Discussion: 'genetic testing confirmed the presence of the same pathogenic LDLR and ABCG8 variants in both individuals' (V.3 and V.4)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "sitosterolemia",
+     "gene": "ABCG8",
+     "variant": "NM_022437.2:c.965-1G>C; rs957176669 (canonical splice acceptor variant, intron 9)",
+     "zygosity_inheritance": "heterozygous (sitosterolemia is autosomal recessive)",
+     "pathogenicity_as_stated": "'classified as Pathogenic according to ACMG criteria PVS1, PM2, PM3, and PP5' (Results 3.5.1); Discussion: 'genetic testing confirmed the presence of the same pathogenic LDLR and ABCG8 variants in both individuals'",
+     "phenotype_relevant": "unclear: monoallelic variant for a recessive disorder; no plant sterol measurement"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results, 3.1 Case presentation, first paragraph",
+    "Discussion, first paragraph",
+    "Table 1, column V.3"
+   ],
+   "eligibility_concerns": [
+    "Second diagnosis (sitosterolemia) is autosomal recessive but only a heterozygous ABCG8 variant is reported; no plasma plant sterol measurement was performed",
+    "Identifier/sex inconsistency: case presentation implies V.3/V.4 are the index's 22-year-old daughter and 27-year-old son, while the Discussion calls V.3 'the proband' with 'her father (IV.2)'; it is not certain whether V.3 is the daughter or the son",
+    "Discussion attributes tendon xanthomas to V.3, but the case presentation attributes xanthomas to the 55-year-old index; possibly a mislabel",
+    "Phenotype description is minimal (high LDL, lipid values, treatment response)"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "3add2d3d7debd3489e175ef26e5181e4686eccdb9797bec7bde480b0d2b79e68",
+    "char_length": 731,
+    "parts": [
+     "fulltext_block:1c1fe623dbaaa665",
+     "fulltext_block:b2d21d64998c9765",
+     "fulltext_block:a73fc79b4a861477",
+     "fulltext_block:a4c0439d9dba151c",
+     "fulltext_block:cee052005f809e25",
+     "fulltext_block:3775c7b868e28ab4",
+     "fulltext_block:368e0d992751333a",
+     "fulltext_block:5f593c7c769ff5a7",
+     "fulltext_block:ac9d51b4e5c8d646",
+     "fulltext_block:5304ed68c6cf83b4"
+    ],
+    "part_checks": [
+     "0660a8a8ed91368a",
+     "48a336a3f46cdd38",
+     "298111c7236a84c8",
+     "a7937b64b8caa58f",
+     "f0e68ac26df21840",
+     "de5afee0f476a37d",
+     "041b24f80f7bde11",
+     "a45dfcb38c85bd8b",
+     "81d9ada4d6c7a0a9",
+     "7d3ae73c8dff30ef"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      495,
+      3
+     ],
+     " ",
+     [
+      0,
+      1186,
+      8
+     ],
+     " ",
+     {
+      "w": "22"
+     },
+     "-",
+     [
+      0,
+      1273,
+      4
+     ],
+     "-",
+     [
+      0,
+      1277,
+      3
+     ],
+     " ",
+     [
+      0,
+      1280,
+      3
+     ],
+     " ",
+     [
+      0,
+      1283,
+      3
+     ],
+     " ",
+     [
+      0,
+      1286,
+      3
+     ],
+     " ",
+     {
+      "w": "27"
+     },
+     "-",
+     [
+      0,
+      1291,
+      4
+     ],
+     "-",
+     [
+      0,
+      1295,
+      3
+     ],
+     " ",
+     [
+      0,
+      1298,
+      3
+     ],
+     " ",
+     [
+      0,
+      1301,
+      4
+     ],
+     " ",
+     [
+      0,
+      1305,
+      4
+     ],
+     " ",
+     [
+      0,
+      1309,
+      5
+     ],
+     " ",
+     [
+      0,
+      1314,
+      4
+     ],
+     " ",
+     [
+      0,
+      1318,
+      3
+     ],
+     " ",
+     [
+      0,
+      1321,
+      3
+     ],
+     " ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      1326,
+      7
+     ],
+     " ",
+     [
+      0,
+      1333,
+      4
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      1339,
+      9
+     ],
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1352,
+      4
+     ],
+     " ",
+     [
+      0,
+      1356,
+      5
+     ],
+     " ",
+     [
+      0,
+      1361,
+      3
+     ],
+     " ",
+     [
+      0,
+      1364,
+      13
+     ],
+     " ",
+     [
+      0,
+      1377,
+      3
+     ],
+     " ",
+     [
+      0,
+      1380,
+      6
+     ],
+     " ",
+     [
+      0,
+      1386,
+      9
+     ],
+     " ",
+     [
+      0,
+      1395,
+      5
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      1401,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1409,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1418,
+      4
+     ],
+     " ",
+     [
+      0,
+      1422,
+      12
+     ],
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1438,
+      4
+     ],
+     " ",
+     [
+      0,
+      1442,
+      5
+     ],
+     " ",
+     [
+      0,
+      1447,
+      3
+     ],
+     " ",
+     [
+      0,
+      1450,
+      10
+     ],
+     " ",
+     {
+      "w": "140"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1465,
+      4
+     ],
+     " ",
+     [
+      0,
+      1469,
+      5
+     ],
+     " ",
+     [
+      0,
+      1474,
+      3
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      1478,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1484,
+      5
+     ],
+     " ",
+     [
+      0,
+      1489,
+      5
+     ],
+     " ",
+     [
+      0,
+      1494,
+      3
+     ],
+     " ",
+     [
+      0,
+      1497,
+      3
+     ],
+     " ",
+     [
+      0,
+      1500,
+      10
+     ],
+     ". ",
+     [
+      0,
+      1510,
+      3
+     ],
+     " ",
+     [
+      0,
+      1513,
+      5
+     ],
+     " ",
+     [
+      0,
+      1518,
+      3
+     ],
+     " ",
+     [
+      0,
+      1521,
+      6
+     ],
+     " ",
+     [
+      0,
+      1527,
+      11
+     ],
+     " || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " ",
+     [
+      1,
+      175,
+      7
+     ],
+     " (",
+     {
+      "w": "V"
+     },
+     ".",
+     {
+      "w": "3"
+     },
+     ") ",
+     [
+      1,
+      184,
+      9
+     ],
+     " ",
+     [
+      1,
+      193,
+      4
+     ],
+     " ",
+     [
+      1,
+      197,
+      8
+     ],
+     " ",
+     [
+      1,
+      205,
+      8
+     ],
+     " ",
+     [
+      1,
+      213,
+      3
+     ],
+     "-",
+     {
+      "w": "C"
+     },
+     " ",
+     [
+      1,
+      217,
+      6
+     ],
+     " ",
+     [
+      1,
+      223,
+      3
+     ],
+     " ",
+     [
+      1,
+      226,
+      6
+     ],
+     " ",
+     [
+      1,
+      232,
+      9
+     ],
+     ", ",
+     [
+      1,
+      241,
+      9
+     ],
+     " ",
+     [
+      1,
+      250,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      261,
+      12
+     ],
+     " ",
+     {
+      "w": "FH"
+     },
+     " || ",
+     {
+      "w": "Table"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      0,
+      1160,
+      6
+     ],
+     " ",
+     {
+      "w": "V"
+     },
+     ".",
+     {
+      "w": "3"
+     },
+     ": ",
+     [
+      2,
+      0,
+      11
+     ],
+     " (",
+     [
+      2,
+      11,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "8"
+     },
+     ".",
+     {
+      "w": "56"
+     },
+     " (",
+     [
+      3,
+      81,
+      5
+     ],
+     " ",
+     [
+      4,
+      5,
+      5
+     ],
+     "), ",
+     {
+      "w": "6"
+     },
+     ".",
+     {
+      "w": "0"
+     },
+     " (",
+     [
+      5,
+      0,
+      6
+     ],
+     " ",
+     [
+      5,
+      6,
+      5
+     ],
+     " (",
+     [
+      5,
+      11,
+      5
+     ],
+     " ",
+     [
+      6,
+      18,
+      9
+     ],
+     ")), ",
+     {
+      "w": "4"
+     },
+     ".",
+     {
+      "w": "68"
+     },
+     " (",
+     [
+      6,
+      0,
+      5
+     ],
+     " ",
+     [
+      6,
+      5,
+      5
+     ],
+     " (",
+     [
+      7,
+      10,
+      8
+     ],
+     " (",
+     [
+      7,
+      18,
+      5
+     ],
+     " ",
+     [
+      7,
+      23,
+      12
+     ],
+     " ",
+     [
+      7,
+      35,
+      3
+     ],
+     " ",
+     [
+      7,
+      38,
+      10
+     ],
+     ")); ",
+     [
+      8,
+      0,
+      3
+     ],
+     " (",
+     [
+      8,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "6"
+     },
+     ".",
+     {
+      "w": "95"
+     },
+     ", ",
+     {
+      "w": "4"
+     },
+     ".",
+     {
+      "w": "68"
+     },
+     ", ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "767"
+     },
+     "; ",
+     [
+      9,
+      0,
+      3
+     ],
+     " (",
+     [
+      9,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "37"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "01"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     "; ",
+     {
+      "w": "TG"
+     },
+     " (",
+     [
+      9,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "519"
+     },
+     ", ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "72"
+     },
+     ", ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "79"
+     },
+     ""
+    ],
+    "n_words": 135,
+    "n_literal_words": 51
+   }
+  },
+  {
+   "patient_id_as_published": "V.4",
+   "location": "Results 3.1 Case presentation (as 'his son 27-year-old'); Table 1 column V.4; Results 3.3 Sanger Sequencing validation; Discussion ('her brother (V.4)')",
+   "diagnoses": [
+    {
+     "label_verbatim": "familial hypercholesterolemia",
+     "gene": "LDLR",
+     "variant": "NM_000527.5:c.2171delC; p.Thr724Asnfs*6 (heterozygous frameshift deletion, exon 15)",
+     "zygosity_inheritance": "heterozygous; autosomal dominant",
+     "pathogenicity_as_stated": "'The chromatogram analysis demonstrated the heterozygous frameshift deletion in the LDLR gene (c.2171delC), in agreement with the variant observed in the other affected family members' (Results 3.3); classified 'likely pathogenic (ACMG Class 4 (Likely Pathogenic))' (Results 3.2)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "sitosterolemia",
+     "gene": "ABCG8",
+     "variant": "NM_022437.2:c.965-1G>C; rs957176669 (canonical splice acceptor variant, intron 9)",
+     "zygosity_inheritance": "heterozygous ('the sequencing chromatogram displays a dual G/C signal at the 3′end of intron 9, indicating a heterozygous state'); sitosterolemia is autosomal recessive",
+     "pathogenicity_as_stated": "'the ABCG8 canonical splice site mutation (c.965-1G>C), previously identified in other affected family members, was confirmed in the same individual by Sanger sequencing' (Results 3.3); 'classified as Pathogenic according to ACMG criteria PVS1, PM2, PM3, and PP5' (Results 3.5.1)",
+     "phenotype_relevant": "unclear: monoallelic variant for a recessive disorder; no plant sterol measurement"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results, 3.1 Case presentation, first paragraph",
+    "Table 1, column V.4"
+   ],
+   "eligibility_concerns": [
+    "Second diagnosis (sitosterolemia) is autosomal recessive but only a heterozygous ABCG8 variant is confirmed (Sanger); no plasma plant sterol measurement was performed",
+    "Identifier/sex inconsistency between case presentation (daughter/son of index) and Discussion ('her brother (V.4)')",
+    "Phenotype description is minimal (high LDL, lipid values, treatment response)"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "bdee83338ee75e9da835c6d71f279f31e2f5db77878ffbf29508f13c3139c7e3",
+    "char_length": 599,
+    "parts": [
+     "fulltext_block:1c1fe623dbaaa665",
+     "fulltext_block:a73fc79b4a861477",
+     "fulltext_block:a4c0439d9dba151c",
+     "fulltext_block:cee052005f809e25",
+     "fulltext_block:3775c7b868e28ab4",
+     "fulltext_block:368e0d992751333a",
+     "fulltext_block:5f593c7c769ff5a7",
+     "fulltext_block:ac9d51b4e5c8d646",
+     "fulltext_block:5304ed68c6cf83b4"
+    ],
+    "part_checks": [
+     "0660a8a8ed91368a",
+     "298111c7236a84c8",
+     "a7937b64b8caa58f",
+     "f0e68ac26df21840",
+     "de5afee0f476a37d",
+     "041b24f80f7bde11",
+     "a45dfcb38c85bd8b",
+     "81d9ada4d6c7a0a9",
+     "7d3ae73c8dff30ef"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      495,
+      3
+     ],
+     " ",
+     [
+      0,
+      1186,
+      8
+     ],
+     " ",
+     {
+      "w": "22"
+     },
+     "-",
+     [
+      0,
+      1273,
+      4
+     ],
+     "-",
+     [
+      0,
+      1277,
+      3
+     ],
+     " ",
+     [
+      0,
+      1280,
+      3
+     ],
+     " ",
+     [
+      0,
+      1283,
+      3
+     ],
+     " ",
+     [
+      0,
+      1286,
+      3
+     ],
+     " ",
+     {
+      "w": "27"
+     },
+     "-",
+     [
+      0,
+      1291,
+      4
+     ],
+     "-",
+     [
+      0,
+      1295,
+      3
+     ],
+     " ",
+     [
+      0,
+      1298,
+      3
+     ],
+     " ",
+     [
+      0,
+      1301,
+      4
+     ],
+     " ",
+     [
+      0,
+      1305,
+      4
+     ],
+     " ",
+     [
+      0,
+      1309,
+      5
+     ],
+     " ",
+     [
+      0,
+      1314,
+      4
+     ],
+     " ",
+     [
+      0,
+      1318,
+      3
+     ],
+     " ",
+     [
+      0,
+      1321,
+      3
+     ],
+     " ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      1326,
+      7
+     ],
+     " ",
+     [
+      0,
+      1333,
+      4
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      1339,
+      9
+     ],
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1352,
+      4
+     ],
+     " ",
+     [
+      0,
+      1356,
+      5
+     ],
+     " ",
+     [
+      0,
+      1361,
+      3
+     ],
+     " ",
+     [
+      0,
+      1364,
+      13
+     ],
+     " ",
+     [
+      0,
+      1377,
+      3
+     ],
+     " ",
+     [
+      0,
+      1380,
+      6
+     ],
+     " ",
+     [
+      0,
+      1386,
+      9
+     ],
+     " ",
+     [
+      0,
+      1395,
+      5
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      1401,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1409,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1418,
+      4
+     ],
+     " ",
+     [
+      0,
+      1422,
+      12
+     ],
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1438,
+      4
+     ],
+     " ",
+     [
+      0,
+      1442,
+      5
+     ],
+     " ",
+     [
+      0,
+      1447,
+      3
+     ],
+     " ",
+     [
+      0,
+      1450,
+      10
+     ],
+     " ",
+     {
+      "w": "140"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1465,
+      4
+     ],
+     " ",
+     [
+      0,
+      1469,
+      5
+     ],
+     " ",
+     [
+      0,
+      1474,
+      3
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      1478,
+      6
+     ],
+     ", ",
+     [
+      0,
+      1484,
+      5
+     ],
+     " ",
+     [
+      0,
+      1489,
+      5
+     ],
+     " ",
+     [
+      0,
+      1494,
+      3
+     ],
+     " ",
+     [
+      0,
+      1497,
+      3
+     ],
+     " ",
+     [
+      0,
+      1500,
+      10
+     ],
+     ". ",
+     [
+      0,
+      1510,
+      3
+     ],
+     " ",
+     [
+      0,
+      1513,
+      5
+     ],
+     " ",
+     [
+      0,
+      1518,
+      3
+     ],
+     " ",
+     [
+      0,
+      1521,
+      6
+     ],
+     " ",
+     [
+      0,
+      1527,
+      11
+     ],
+     " || ",
+     {
+      "w": "Table"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      0,
+      1160,
+      6
+     ],
+     " ",
+     {
+      "w": "V"
+     },
+     ".",
+     {
+      "w": "4"
+     },
+     ": ",
+     [
+      1,
+      0,
+      11
+     ],
+     " (",
+     [
+      1,
+      11,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "8"
+     },
+     ".",
+     {
+      "w": "59"
+     },
+     " (",
+     [
+      2,
+      81,
+      5
+     ],
+     " ",
+     [
+      3,
+      5,
+      5
+     ],
+     "), ",
+     {
+      "w": "7"
+     },
+     ".",
+     {
+      "w": "03"
+     },
+     " (",
+     [
+      4,
+      0,
+      6
+     ],
+     " ",
+     [
+      4,
+      6,
+      5
+     ],
+     " (",
+     [
+      4,
+      11,
+      5
+     ],
+     " ",
+     [
+      5,
+      18,
+      9
+     ],
+     ")), ",
+     {
+      "w": "4"
+     },
+     ".",
+     {
+      "w": "0"
+     },
+     " (",
+     [
+      5,
+      0,
+      5
+     ],
+     " ",
+     [
+      5,
+      5,
+      5
+     ],
+     " (",
+     [
+      6,
+      10,
+      8
+     ],
+     " (",
+     [
+      6,
+      18,
+      5
+     ],
+     " ",
+     [
+      6,
+      23,
+      12
+     ],
+     " ",
+     [
+      6,
+      35,
+      3
+     ],
+     " ",
+     [
+      6,
+      38,
+      10
+     ],
+     ")); ",
+     [
+      7,
+      0,
+      3
+     ],
+     " (",
+     [
+      7,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "7"
+     },
+     ".",
+     {
+      "w": "27"
+     },
+     ", ",
+     {
+      "w": "5"
+     },
+     ".",
+     {
+      "w": "24"
+     },
+     ", ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "4"
+     },
+     "; ",
+     [
+      8,
+      0,
+      3
+     ],
+     " (",
+     [
+      8,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "72"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "37"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "31"
+     },
+     "; ",
+     {
+      "w": "TG"
+     },
+     " (",
+     [
+      8,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "8"
+     },
+     ", ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "8"
+     },
+     ", ",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "63"
+     },
+     ""
+    ],
+    "n_words": 116,
+    "n_literal_words": 46
+   }
+  },
+  {
+   "patient_id_as_published": "IV.1",
+   "location": "Results 3.1 Case presentation (as 'his brother'); Table 1 column IV.1; Discussion ('paternal uncle (IV.1)')",
+   "diagnoses": [
+    {
+     "label_verbatim": "familial hypercholesterolemia",
+     "gene": "LDLR",
+     "variant": "NM_000527.5:c.2171delC; p. Thr724Asnfs*6",
+     "zygosity_inheritance": "heterozygous (per family pedigree, Figure 2: 'Genotype zygosity for each variant is noted beneath the individuals')",
+     "pathogenicity_as_stated": "'likely pathogenic (ACMG Class 4 (Likely Pathogenic))' (Results 3.2); Figure 2 caption: 'Dark-filled circles or squares represent subjects clinically diagnosed with familial hypercholesterolemia and sitosterolemia'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "sitosterolemia",
+     "gene": "ABCG8",
+     "variant": "NM_022437.2:c.965-1G>C; rs957176669",
+     "zygosity_inheritance": "heterozygous (per Figure 2 pedigree); sitosterolemia is autosomal recessive",
+     "pathogenicity_as_stated": "'classified as Pathogenic according to ACMG criteria PVS1, PM2, PM3, and PP5' (Results 3.5.1); dual clinical diagnosis asserted only via Figure 2 caption",
+     "phenotype_relevant": "unclear: monoallelic variant for a recessive disorder; no plant sterol measurement"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results, 3.1 Case presentation, first paragraph",
+    "Table 1, column IV.1"
+   ],
+   "eligibility_concerns": [
+    "Genotype for IV.1 is never stated in the running text; both variants are attributed only through the Figure 2 pedigree caption ('Genotype zygosity for each individual is noted beneath the individuals' / dark fill = 'clinically diagnosed with familial hypercholesterolemia and sitosterolemia'), whose per-individual values are not machine-readable from the XML",
+    "Second diagnosis (sitosterolemia) is autosomal recessive but the cohort carries only heterozygous ABCG8 variants; no plasma plant sterol measurement was performed",
+    "Phenotype description is minimal (lipid values and treatment response only)"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "d816e162e2a5fa3a8199b087d3297196fad6415f008facd77638ceff17e24cdc",
+    "char_length": 848,
+    "parts": [
+     "fulltext_block:1c1fe623dbaaa665",
+     "fulltext_block:a73fc79b4a861477",
+     "fulltext_block:a4c0439d9dba151c",
+     "fulltext_block:cee052005f809e25",
+     "fulltext_block:2e6daf70cfbbc063",
+     "fulltext_block:ac9d51b4e5c8d646",
+     "fulltext_block:5304ed68c6cf83b4"
+    ],
+    "part_checks": [
+     "8420474474a5e058",
+     "298111c7236a84c8",
+     "a7937b64b8caa58f",
+     "f0e68ac26df21840",
+     "a83afbac252a867f",
+     "81d9ada4d6c7a0a9",
+     "7d3ae73c8dff30ef"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      1655,
+      9
+     ],
+     " ",
+     [
+      0,
+      1664,
+      3
+     ],
+     " ",
+     [
+      0,
+      1667,
+      7
+     ],
+     ", ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      0,
+      1676,
+      3
+     ],
+     " ",
+     [
+      0,
+      1679,
+      5
+     ],
+     " ",
+     [
+      0,
+      1684,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1689,
+      3
+     ],
+     " ",
+     [
+      0,
+      1692,
+      7
+     ],
+     "’",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      0,
+      1700,
+      10
+     ],
+     " ",
+     [
+      0,
+      1710,
+      7
+     ],
+     " ",
+     [
+      0,
+      1717,
+      6
+     ],
+     " ",
+     [
+      0,
+      1723,
+      8
+     ],
+     " ",
+     [
+      0,
+      1731,
+      8
+     ],
+     " ",
+     [
+      0,
+      1739,
+      5
+     ],
+     " ",
+     [
+      0,
+      1744,
+      11
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "9"
+     },
+     ".",
+     {
+      "w": "96"
+     },
+     " ",
+     [
+      0,
+      1760,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     " ",
+     [
+      0,
+      1765,
+      3
+     ],
+     " ",
+     [
+      0,
+      1768,
+      3
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "7"
+     },
+     ".",
+     {
+      "w": "4"
+     },
+     " ",
+     [
+      0,
+      1775,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ", ",
+     [
+      0,
+      1780,
+      4
+     ],
+     " ",
+     [
+      0,
+      1784,
+      3
+     ],
+     " ",
+     [
+      0,
+      1787,
+      3
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "76"
+     },
+     " ",
+     [
+      0,
+      1795,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     " ",
+     [
+      0,
+      1800,
+      3
+     ],
+     " ",
+     [
+      0,
+      1803,
+      6
+     ],
+     " ",
+     [
+      0,
+      1809,
+      12
+     ],
+     " ",
+     [
+      0,
+      1821,
+      5
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "15"
+     },
+     " ",
+     [
+      0,
+      1831,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ". ",
+     [
+      0,
+      1836,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      1846,
+      9
+     ],
+     " ",
+     [
+      0,
+      1855,
+      7
+     ],
+     " ",
+     [
+      0,
+      1862,
+      4
+     ],
+     " ",
+     [
+      0,
+      1866,
+      8
+     ],
+     " ",
+     [
+      0,
+      1874,
+      9
+     ],
+     " ",
+     [
+      0,
+      1883,
+      12
+     ],
+     ", ",
+     [
+      0,
+      1895,
+      4
+     ],
+     "-",
+     [
+      0,
+      1899,
+      9
+     ],
+     " ",
+     [
+      0,
+      1908,
+      6
+     ],
+     " (",
+     [
+      0,
+      1914,
+      12
+     ],
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     "), ",
+     [
+      0,
+      1930,
+      3
+     ],
+     " ",
+     [
+      0,
+      1933,
+      5
+     ],
+     " ",
+     [
+      0,
+      1938,
+      9
+     ],
+     " (",
+     [
+      0,
+      1947,
+      10
+     ],
+     " ",
+     {
+      "w": "140"
+     },
+     " ",
+     {
+      "w": "mg"
+     },
+     " ",
+     [
+      0,
+      1962,
+      14
+     ],
+     " ",
+     [
+      0,
+      1976,
+      5
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      0,
+      1982,
+      5
+     ],
+     "), ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      1988,
+      7
+     ],
+     " ",
+     [
+      0,
+      1995,
+      11
+     ],
+     " ",
+     [
+      0,
+      2006,
+      3
+     ],
+     " ",
+     [
+      0,
+      2009,
+      8
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      0,
+      2019,
+      3
+     ],
+     " ",
+     [
+      0,
+      2022,
+      5
+     ],
+     " ",
+     [
+      0,
+      2027,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     ", ",
+     [
+      0,
+      2035,
+      5
+     ],
+     " ",
+     [
+      0,
+      2040,
+      11
+     ],
+     " ",
+     [
+      0,
+      2051,
+      3
+     ],
+     " ",
+     [
+      0,
+      2054,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "4"
+     },
+     ".",
+     {
+      "w": "78"
+     },
+     " ",
+     [
+      0,
+      2068,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ", ",
+     [
+      0,
+      2073,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "68"
+     },
+     " ",
+     [
+      0,
+      2081,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ", ",
+     [
+      0,
+      2086,
+      5
+     ],
+     " ",
+     [
+      0,
+      2091,
+      3
+     ],
+     " ",
+     [
+      0,
+      2094,
+      8
+     ],
+     " ",
+     [
+      0,
+      2102,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "53"
+     },
+     " ",
+     [
+      0,
+      2116,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ", ",
+     [
+      0,
+      2121,
+      3
+     ],
+     " ",
+     [
+      0,
+      2124,
+      13
+     ],
+     " ",
+     [
+      0,
+      2137,
+      6
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      2144,
+      7
+     ],
+     " ",
+     [
+      0,
+      2151,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "25"
+     },
+     " ",
+     [
+      0,
+      2164,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     " || ",
+     {
+      "w": "Table"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      0,
+      1160,
+      6
+     ],
+     " ",
+     {
+      "w": "IV"
+     },
+     ".",
+     {
+      "w": "1"
+     },
+     ": ",
+     [
+      1,
+      0,
+      11
+     ],
+     " (",
+     [
+      1,
+      11,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "9"
+     },
+     ".",
+     {
+      "w": "96"
+     },
+     " (",
+     [
+      2,
+      81,
+      5
+     ],
+     " ",
+     [
+      3,
+      5,
+      5
+     ],
+     "), ",
+     {
+      "w": "4"
+     },
+     ".",
+     {
+      "w": "78"
+     },
+     " (",
+     [
+      4,
+      0,
+      5
+     ],
+     " ",
+     [
+      4,
+      5,
+      5
+     ],
+     " (",
+     [
+      4,
+      10,
+      17
+     ],
+     ", ",
+     [
+      4,
+      27,
+      10
+     ],
+     " ",
+     [
+      4,
+      37,
+      3
+     ],
+     " ",
+     [
+      4,
+      40,
+      9
+     ],
+     ")); ",
+     [
+      5,
+      0,
+      3
+     ],
+     " (",
+     [
+      5,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "7"
+     },
+     ".",
+     {
+      "w": "4"
+     },
+     ", ",
+     {
+      "w": "2"
+     },
+     ".",
+     {
+      "w": "68"
+     },
+     "; ",
+     [
+      6,
+      0,
+      3
+     ],
+     " (",
+     [
+      6,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "76"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "53"
+     },
+     "; ",
+     {
+      "w": "TG"
+     },
+     " (",
+     [
+      6,
+      3,
+      4
+     ],
+     "/",
+     {
+      "w": "L"
+     },
+     ") ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "15"
+     },
+     ", ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "25"
+     },
+     ""
+    ],
+    "n_words": 156,
+    "n_literal_words": 69
+   }
+  }
+ ]
+}

@@ -1,0 +1,1475 @@
+{
+ "pmcid": "PMC6028413",
+ "title": "Diagnostic exome sequencing identifies GLI2 haploinsufficiency and chromosome 20 uniparental disomy in a patient with developmental anomalies",
+ "doi": "10.1002/ccr3.1575",
+ "license_as_stated": "© 2018 The Authors. Clinical Case Reports published by John Wiley & Sons Ltd. This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+ "verdict": "has_usable_patients",
+ "notes": "Single-patient case report (3-year-old boy) with an author-asserted 'dual molecular diagnosis of GLI2 haploinsufficiency and maternal chromosome 20 UPD, both identified by clinical DES'. Two distinct loci/mechanisms: (1) a paternally inherited heterozygous truncating GLI2 variant explicitly called pathogenic; (2) maternal uniparental disomy of chromosome 20 (primary UPiD - centromeric isodisomy with distal heterodisomy), a chromosome-level imprinting/UPD mechanism, distinct from the GLI2 locus. Each is explicitly assigned a separate set of the patient's clinical features by the authors. Usable, but with the important caveat that the UPD finding was reported as 'uncertain' on the clinical report and independent confirmation was recommended (see eligibility_concerns).",
+ "patients": [
+  {
+   "patient_id_as_published": "the patient (single unnamed patient; 'a 3-year-old boy')",
+   "location": "Section 3.1 'Clinical case report'; Section 3.2 'Analysis of intragenic variants'; Section 3.3 'Identification of chromosome 20 UPD'; Table 1; Figure 1B; Section 4 'DISCUSSION'; Key Clinical Message (abstract)",
+   "diagnoses": [
+    {
+     "label_verbatim": "GLI2 haploinsufficiency (heterozygous pathogenic alterations in GLI2 'are known to cause a highly variable condition with incomplete penetrance characterized by hypopituitarism, growth hormone deficiency, postaxial polydactyly, and also holoprosencephaly')",
+     "gene": "GLI family zinc finger 2 (GLI2); NM_005270.4 / NP_005261.2",
+     "variant": "NM_005270.4 c.1648dupC (NP_005261.2 p.R550Pfs*53)",
+     "zygosity_inheritance": "heterozygous; paternally inherited ('a previously unreported paternally inherited pathogenic nonsense variant in the GLI2 gene'); the father 'was considered partially affected for the purpose of analysis based on his clinical features'",
+     "pathogenicity_as_stated": "'Exome sequencing identified a previously unreported paternally inherited pathogenic nonsense variant in the GLI2 gene in the patient, NM_005270.4 c.1648dupC (NP_005261.2 p.R550Pfs*53) expected to result in haploinsufficiency. The variant was confirmed by Sanger sequencing (Figure S1)' (Results 3.2). No ACMG criteria codes are printed.",
+     "phenotype_relevant": "yes - 'was deemed to explain the patient's growth delay, microcephaly, developmental delay, and dysmorphic features including hypotelorism, midface hypoplasia, and small nose, as well as the father's similar facial features'"
+    },
+    {
+     "label_verbatim": "maternal chromosome 20 UPD / 'maternal primary UPiD (centromeric isodisomy and distal heterodisomy) of chromosome 20'; 'isolated maternal chromosome 20 UPD'",
+     "gene": "not a single gene - whole-chromosome uniparental disomy of chromosome 20 (imprinting/UPD mechanism)",
+     "variant": "maternal uniparental isodisomy spanning the centromeric region of chromosome 20 with distal heterodisomy; minimum size 17.69 megabases (hg19 chr20:19867406-37554898), maximum size 20.14 megabases (chr20:19560664-39701015); 'The distribution of these variants across the entire chromosome 20 in the patient indicated a meiosis II nondisjunction event during oogenesis resulting in an oocyte containing two identical sister chromatids followed by trisomic rescue'",
+     "zygosity_inheritance": "maternal in origin; 'the patient had inherited variants only from the mother but none from the father'; consistent with the prenatal finding of mosaic trisomy 20 on amniocentesis karyotype",
+     "pathogenicity_as_stated": "No ACMG-style classification (chromosomal/UPD finding). Asserted as a diagnosis: 'We present a patient with a dual diagnosis of GLI2 haploinsufficiency as well as UPD of chromosome 20, both identified through DES' (Key Clinical Message); 'The maternal chromosome 20 UPD was deemed to explain the patient's feeding difficulties, failure to thrive, hypotonia, kyphoscoliosis, and 2-3 toe syndactyly. These features have previously been reported in other cases of isolated maternal chromosome 20 UPD.' HOWEVER the report also states: 'Because DES is currently not a standard test for detecting UPD, this patient's result was indicated to be an “uncertain” finding on the clinical report and an independent confirmatory test, such as a trio-based SNP microarray test, was recommended to the patient.'",
+     "phenotype_relevant": "yes - assigned the feeding difficulties, failure to thrive, hypotonia, kyphoscoliosis and 2-3 toe syndactyly"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Section 3.1 'Clinical case report' (complete case narrative)",
+    "Section 3.2 'Analysis of intragenic variants' (features attributed to GLI2)",
+    "Section 3.3 'Identification of chromosome 20 UPD', final paragraph (features attributed to the UPD)"
+   ],
+   "eligibility_concerns": [
+    "The second diagnosis is a chromosome-level uniparental disomy (maternal UPD20), not a second gene variant - allowed under the protocol's 'gene + CNV/UPD/aneuploidy' clause.",
+    "IMPORTANT: the UPD finding was NOT reported as definitive on the clinical report - 'Because DES is currently not a standard test for detecting UPD, this patient's result was indicated to be an “uncertain” finding on the clinical report and an independent confirmatory test, such as a trio-based SNP microarray test, was recommended to the patient.' No confirmatory result is reported in this paper. The authors nonetheless describe it throughout as a dual diagnosis and assign specific phenotypic features to it.",
+    "No ACMG criteria codes are printed for the GLI2 variant; it is simply stated to be pathogenic and Sanger-confirmed. Note the text calls c.1648dupC a 'nonsense variant' while the HGVS (p.R550Pfs*53) describes a duplication/frameshift - an internal inconsistency in the source.",
+    "GLI2 haploinsufficiency is a condition 'with incomplete penetrance'; the variant was inherited from a father described as only 'partially affected'.",
+    "'There were additional variants in 51 other genes that survived our filtering but were considered irrelevant to the patient's phenotype (Table S1)' - not treated as diagnoses.",
+    "'There were no reportable secondary findings in anyone' (ACMG secondary findings analysis)."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "866e4fb4cec5fcbe5cd033c364c8f3afcdb277338eb9bec97c59e648997d70d9",
+    "char_length": 1712,
+    "parts": [
+     "fulltext_block:af3dbe849d56401c",
+     "fulltext_block:9a443527485e098d",
+     "fulltext_block:4daebc353ddedced"
+    ],
+    "part_checks": [
+     "1284e32e32461be6",
+     "75f4355f39f7bcdf",
+     "734e5f44a046770a"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      3
+     ],
+     " ",
+     [
+      0,
+      3,
+      7
+     ],
+     " ",
+     [
+      0,
+      10,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     "-",
+     [
+      0,
+      15,
+      4
+     ],
+     "-",
+     [
+      0,
+      19,
+      3
+     ],
+     " ",
+     [
+      0,
+      22,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      27,
+      10
+     ],
+     ", ",
+     [
+      0,
+      37,
+      7
+     ],
+     ", ",
+     [
+      0,
+      44,
+      3
+     ],
+     " ",
+     [
+      0,
+      47,
+      6
+     ],
+     " ",
+     [
+      0,
+      53,
+      8
+     ],
+     " ",
+     [
+      0,
+      61,
+      4
+     ],
+     " ",
+     [
+      0,
+      65,
+      7
+     ],
+     " ",
+     [
+      0,
+      72,
+      6
+     ],
+     " ",
+     [
+      0,
+      78,
+      5
+     ],
+     ", ",
+     [
+      0,
+      83,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      92,
+      6
+     ],
+     ", ",
+     [
+      0,
+      98,
+      6
+     ],
+     " ",
+     [
+      0,
+      104,
+      13
+     ],
+     " ",
+     [
+      0,
+      117,
+      6
+     ],
+     ", ",
+     [
+      0,
+      123,
+      7
+     ],
+     " ",
+     [
+      0,
+      130,
+      7
+     ],
+     " ",
+     [
+      0,
+      137,
+      6
+     ],
+     ", ",
+     [
+      0,
+      143,
+      6
+     ],
+     " ",
+     [
+      0,
+      149,
+      8
+     ],
+     "-",
+     [
+      0,
+      157,
+      4
+     ],
+     " ",
+     [
+      0,
+      161,
+      6
+     ],
+     " ",
+     [
+      0,
+      167,
+      6
+     ],
+     " ",
+     [
+      0,
+      173,
+      6
+     ],
+     ", ",
+     [
+      0,
+      179,
+      14
+     ],
+     ", ",
+     {
+      "w": "2"
+     },
+     "-",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      195,
+      3
+     ],
+     " ",
+     [
+      0,
+      198,
+      10
+     ],
+     ", ",
+     [
+      0,
+      208,
+      9
+     ],
+     " ",
+     [
+      0,
+      217,
+      14
+     ],
+     ", ",
+     [
+      0,
+      231,
+      8
+     ],
+     ", ",
+     [
+      0,
+      239,
+      9
+     ],
+     ", ",
+     [
+      0,
+      248,
+      10
+     ],
+     " ",
+     [
+      0,
+      258,
+      8
+     ],
+     ", ",
+     [
+      0,
+      266,
+      3
+     ],
+     " ",
+     [
+      0,
+      269,
+      7
+     ],
+     " ",
+     [
+      0,
+      276,
+      12
+     ],
+     ". ",
+     [
+      0,
+      288,
+      8
+     ],
+     " ",
+     [
+      0,
+      296,
+      6
+     ],
+     " ",
+     [
+      0,
+      302,
+      3
+     ],
+     " ",
+     [
+      0,
+      305,
+      11
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      0,
+      318,
+      12
+     ],
+     " ",
+     [
+      0,
+      330,
+      6
+     ],
+     " ",
+     [
+      0,
+      336,
+      11
+     ],
+     " (",
+     [
+      0,
+      347,
+      4
+     ],
+     ") ",
+     [
+      0,
+      351,
+      3
+     ],
+     " ",
+     [
+      0,
+      354,
+      5
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      361,
+      13
+     ],
+     " ",
+     [
+      0,
+      374,
+      3
+     ],
+     " ",
+     [
+      0,
+      377,
+      9
+     ],
+     " ",
+     [
+      0,
+      386,
+      3
+     ],
+     " ",
+     [
+      0,
+      389,
+      12
+     ],
+     " ",
+     [
+      0,
+      401,
+      6
+     ],
+     " ",
+     [
+      0,
+      407,
+      7
+     ],
+     " ",
+     {
+      "w": "20"
+     },
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      0,
+      418,
+      11
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      431,
+      3
+     ],
+     " ",
+     [
+      0,
+      434,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "34"
+     },
+     " ",
+     [
+      0,
+      442,
+      5
+     ],
+     " ",
+     [
+      0,
+      447,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      452,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      0,
+      461,
+      6
+     ],
+     " ",
+     {
+      "w": "4"
+     },
+     " ",
+     [
+      0,
+      468,
+      6
+     ],
+     " ",
+     [
+      0,
+      474,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      478,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     [
+      0,
+      488,
+      6
+     ],
+     ". ",
+     [
+      0,
+      494,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     " ",
+     [
+      0,
+      502,
+      9
+     ],
+     " ",
+     [
+      0,
+      511,
+      9
+     ],
+     " ",
+     [
+      0,
+      520,
+      3
+     ],
+     " ",
+     [
+      0,
+      523,
+      10
+     ],
+     " ",
+     [
+      0,
+      533,
+      10
+     ],
+     " ",
+     [
+      0,
+      543,
+      8
+     ],
+     " (",
+     [
+      0,
+      551,
+      3
+     ],
+     ") ",
+     [
+      0,
+      554,
+      4
+     ],
+     " ",
+     [
+      0,
+      558,
+      6
+     ],
+     ", ",
+     [
+      0,
+      564,
+      4
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      570,
+      4
+     ],
+     " ",
+     [
+      0,
+      574,
+      6
+     ],
+     " ",
+     [
+      0,
+      580,
+      13
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      0,
+      595,
+      5
+     ],
+     " ",
+     [
+      0,
+      600,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      609,
+      12
+     ],
+     " (",
+     [
+      0,
+      621,
+      3
+     ],
+     ") ",
+     [
+      0,
+      624,
+      10
+     ],
+     ". ",
+     [
+      0,
+      634,
+      10
+     ],
+     " ",
+     [
+      0,
+      644,
+      8
+     ],
+     " ",
+     [
+      0,
+      652,
+      8
+     ],
+     " ",
+     [
+      0,
+      660,
+      12
+     ],
+     ", ",
+     [
+      0,
+      672,
+      7
+     ],
+     " ",
+     [
+      0,
+      679,
+      10
+     ],
+     ", ",
+     [
+      0,
+      689,
+      8
+     ],
+     " ",
+     [
+      0,
+      697,
+      6
+     ],
+     ", ",
+     [
+      0,
+      703,
+      12
+     ],
+     ", ",
+     [
+      0,
+      715,
+      10
+     ],
+     " ",
+     [
+      0,
+      725,
+      5
+     ],
+     ", ",
+     [
+      0,
+      730,
+      3
+     ],
+     " ",
+     [
+      0,
+      733,
+      3
+     ],
+     " ",
+     [
+      0,
+      736,
+      4
+     ],
+     ", ",
+     [
+      0,
+      740,
+      5
+     ],
+     " ",
+     [
+      0,
+      745,
+      4
+     ],
+     ", ",
+     [
+      0,
+      749,
+      7
+     ],
+     " ",
+     [
+      0,
+      756,
+      4
+     ],
+     " (",
+     [
+      0,
+      760,
+      6
+     ],
+     " ",
+     [
+      0,
+      766,
+      8
+     ],
+     " ",
+     [
+      0,
+      774,
+      6
+     ],
+     "), ",
+     [
+      0,
+      780,
+      4
+     ],
+     " ",
+     [
+      0,
+      784,
+      4
+     ],
+     ", ",
+     [
+      0,
+      788,
+      5
+     ],
+     " ",
+     [
+      0,
+      793,
+      5
+     ],
+     ", ",
+     [
+      0,
+      798,
+      9
+     ],
+     " ",
+     [
+      0,
+      807,
+      6
+     ],
+     "-",
+     [
+      0,
+      813,
+      5
+     ],
+     " ",
+     [
+      0,
+      818,
+      7
+     ],
+     ", ",
+     [
+      0,
+      825,
+      3
+     ],
+     " ",
+     [
+      0,
+      828,
+      5
+     ],
+     " ",
+     [
+      0,
+      833,
+      5
+     ],
+     " ",
+     [
+      0,
+      838,
+      4
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      844,
+      3
+     ],
+     " ",
+     [
+      0,
+      847,
+      8
+     ],
+     " ",
+     [
+      0,
+      855,
+      8
+     ],
+     ", ",
+     [
+      0,
+      863,
+      4
+     ],
+     " ",
+     [
+      0,
+      867,
+      5
+     ],
+     " ",
+     [
+      0,
+      872,
+      10
+     ],
+     ", ",
+     [
+      0,
+      882,
+      7
+     ],
+     " ",
+     [
+      0,
+      889,
+      7
+     ],
+     ", ",
+     [
+      0,
+      896,
+      3
+     ],
+     " ",
+     [
+      0,
+      899,
+      4
+     ],
+     "-",
+     [
+      0,
+      903,
+      5
+     ],
+     ", ",
+     [
+      0,
+      908,
+      9
+     ],
+     " ",
+     [
+      0,
+      917,
+      4
+     ],
+     ". ",
+     [
+      0,
+      921,
+      3
+     ],
+     " ",
+     [
+      0,
+      924,
+      8
+     ],
+     " ",
+     [
+      0,
+      932,
+      4
+     ],
+     " ",
+     [
+      0,
+      936,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      945,
+      8
+     ],
+     " ",
+     [
+      0,
+      953,
+      3
+     ],
+     " ",
+     [
+      0,
+      956,
+      6
+     ],
+     " ",
+     [
+      0,
+      962,
+      3
+     ],
+     " ",
+     [
+      0,
+      965,
+      3
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     "′",
+     {
+      "w": "7"
+     },
+     "″ ",
+     [
+      0,
+      970,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      975,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      984,
+      14
+     ],
+     " ",
+     [
+      0,
+      998,
+      5
+     ],
+     " ",
+     [
+      0,
+      1003,
+      3
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     "-",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      1008,
+      3
+     ],
+     " ",
+     [
+      0,
+      1011,
+      10
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      0,
+      1023,
+      3
+     ],
+     " ",
+     [
+      0,
+      1026,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "16"
+     },
+     " ",
+     [
+      0,
+      1033,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1038,
+      3
+     ],
+     " ",
+     [
+      0,
+      1041,
+      6
+     ],
+     " ",
+     [
+      0,
+      1047,
+      3
+     ],
+     " ",
+     {
+      "w": "4"
+     },
+     "′",
+     {
+      "w": "8"
+     },
+     "″ ",
+     [
+      0,
+      1052,
+      3
+     ],
+     " ",
+     [
+      0,
+      1055,
+      4
+     ],
+     " ",
+     [
+      0,
+      1059,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      1063,
+      6
+     ],
+     " ",
+     [
+      0,
+      1069,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      1076,
+      4
+     ],
+     " ",
+     [
+      0,
+      1080,
+      6
+     ],
+     ". ",
+     [
+      0,
+      1086,
+      3
+     ],
+     " ",
+     [
+      0,
+      1089,
+      7
+     ],
+     " ",
+     [
+      0,
+      1096,
+      8
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      1106,
+      5
+     ],
+     " ",
+     [
+      0,
+      1111,
+      11
+     ],
+     ". ",
+     [
+      0,
+      1122,
+      8
+     ],
+     " ",
+     [
+      0,
+      1130,
+      6
+     ],
+     " ",
+     [
+      0,
+      1136,
+      7
+     ],
+     " ",
+     [
+      0,
+      1143,
+      3
+     ],
+     " ",
+     [
+      0,
+      1146,
+      15
+     ],
+     ". ",
+     [
+      0,
+      1161,
+      13
+     ],
+     " ",
+     [
+      0,
+      1174,
+      3
+     ],
+     " ",
+     [
+      0,
+      1177,
+      3
+     ],
+     " ",
+     [
+      0,
+      1180,
+      8
+     ],
+     ". || ",
+     [
+      1,
+      92,
+      3
+     ],
+     " ",
+     [
+      1,
+      108,
+      7
+     ],
+     "'",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      1,
+      266,
+      6
+     ],
+     " ",
+     [
+      1,
+      272,
+      5
+     ],
+     ", ",
+     [
+      1,
+      277,
+      12
+     ],
+     ", ",
+     [
+      1,
+      289,
+      13
+     ],
+     " ",
+     [
+      1,
+      302,
+      5
+     ],
+     ", ",
+     [
+      1,
+      307,
+      3
+     ],
+     " ",
+     [
+      1,
+      310,
+      10
+     ],
+     " ",
+     [
+      1,
+      320,
+      8
+     ],
+     " ",
+     [
+      1,
+      328,
+      9
+     ],
+     " ",
+     [
+      1,
+      337,
+      12
+     ],
+     ", ",
+     [
+      1,
+      349,
+      7
+     ],
+     " ",
+     [
+      1,
+      356,
+      10
+     ],
+     ", ",
+     [
+      1,
+      366,
+      3
+     ],
+     " ",
+     [
+      1,
+      369,
+      5
+     ],
+     " ",
+     [
+      1,
+      374,
+      4
+     ],
+     " || ",
+     [
+      2,
+      44,
+      3
+     ],
+     " ",
+     [
+      2,
+      47,
+      7
+     ],
+     "'",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      2,
+      55,
+      7
+     ],
+     " ",
+     [
+      2,
+      62,
+      12
+     ],
+     ", ",
+     [
+      2,
+      74,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      83,
+      6
+     ],
+     ", ",
+     [
+      2,
+      89,
+      9
+     ],
+     ", ",
+     [
+      2,
+      98,
+      14
+     ],
+     ", ",
+     [
+      2,
+      112,
+      3
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     "-",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      2,
+      117,
+      3
+     ],
+     " ",
+     [
+      2,
+      120,
+      10
+     ],
+     ""
+    ],
+    "n_words": 250,
+    "n_literal_words": 45
+   }
+  }
+ ]
+}

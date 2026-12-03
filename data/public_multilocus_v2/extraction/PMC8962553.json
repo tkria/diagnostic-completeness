@@ -1,0 +1,2557 @@
+{
+ "pmcid": "PMC8962553",
+ "title": "Delineation of dual molecular diagnosis in patients with skeletal deformity",
+ "doi": "10.1186/s13023-022-02293-x",
+ "license_as_stated": "Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+ "verdict": "has_usable_patients",
+ "notes": "DISCO study (Deciphering disorders Involving Scoliosis and COmorbidities), Chinese cohort. 8 dual-diagnosis cases; text asserts 'A total of 16 pathogenic variants in 12 genes were identified, 5 of which were de novo.' All dual diagnoses are AD+AD. Extracted by lead curator from Table 1 and per-case Results narrative.",
+ "patients": [
+  {
+   "patient_id_as_published": "Case 1 (SCO2003P1972)",
+   "location": "Table 1; Results 'Case 1'",
+   "diagnoses": [
+    {
+     "label_verbatim": "White–Sutton syndrome",
+     "gene": "POGZ",
+     "variant": "c.1180_1181del p.(Met394ValfsTer9)",
+     "zygosity_inheritance": "Het; de novo; AD",
+     "pathogenicity_as_stated": "pathogenic ('A total of 16 pathogenic variants'; Results: 'a de novo variant in POGZ')",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Marfan syndrome",
+     "gene": "FBN1",
+     "variant": "c.2649G > A p.(Trp883Ter)",
+     "zygosity_inheritance": "Het; maternal; AD",
+     "pathogenicity_as_stated": "'pathogenic heterozygous nonsense variant' (Results Case 1)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 1' paragraph",
+    "Results 'Case 1' paragraph"
+   ],
+   "eligibility_concerns": [],
+   "phenotype_text_encoding": {
+    "sha256": "1283163098434c53e85840591d5ffe5d83606d713ce978df070a86cb51e96294",
+    "char_length": 542,
+    "parts": [
+     "fulltext_block:8a8502e983a4fb1b",
+     "fulltext_block:931b1e2b07afa377"
+    ],
+    "part_checks": [
+     "6c73bd0732d6b2d3",
+     "03c29014e7fc2214"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      6
+     ],
+     " ",
+     [
+      0,
+      6,
+      13
+     ],
+     "; ",
+     [
+      0,
+      19,
+      12
+     ],
+     " ",
+     [
+      0,
+      31,
+      10
+     ],
+     "; ",
+     [
+      0,
+      41,
+      9
+     ],
+     "; ",
+     [
+      0,
+      50,
+      10
+     ],
+     " ",
+     [
+      0,
+      60,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      73,
+      3
+     ],
+     " ",
+     [
+      0,
+      76,
+      5
+     ],
+     " || ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "7"
+     },
+     "-",
+     [
+      1,
+      24,
+      4
+     ],
+     "-",
+     [
+      1,
+      28,
+      3
+     ],
+     " ",
+     [
+      1,
+      31,
+      3
+     ],
+     " ",
+     [
+      1,
+      34,
+      4
+     ],
+     " ",
+     [
+      1,
+      38,
+      5
+     ],
+     "-",
+     [
+      1,
+      43,
+      5
+     ],
+     " ",
+     [
+      1,
+      48,
+      9
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      1,
+      85,
+      5
+     ],
+     " ",
+     [
+      1,
+      90,
+      3
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      95,
+      3
+     ],
+     " ",
+     [
+      1,
+      98,
+      9
+     ],
+     " ",
+     [
+      1,
+      107,
+      4
+     ],
+     " ",
+     [
+      1,
+      111,
+      10
+     ],
+     " ",
+     [
+      1,
+      121,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      134,
+      3
+     ],
+     " ",
+     [
+      1,
+      137,
+      5
+     ],
+     " (",
+     [
+      1,
+      142,
+      5
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ") ",
+     [
+      1,
+      147,
+      3
+     ],
+     " ",
+     [
+      1,
+      150,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      160,
+      8
+     ],
+     " ",
+     [
+      1,
+      168,
+      9
+     ],
+     ". ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      1,
+      178,
+      4
+     ],
+     " ",
+     [
+      1,
+      182,
+      9
+     ],
+     " ",
+     [
+      1,
+      191,
+      3
+     ],
+     " ",
+     [
+      1,
+      194,
+      5
+     ],
+     " ",
+     [
+      1,
+      199,
+      6
+     ],
+     " ",
+     [
+      1,
+      205,
+      3
+     ],
+     " ",
+     [
+      1,
+      208,
+      15
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "7"
+     },
+     " ",
+     [
+      1,
+      226,
+      5
+     ],
+     " ",
+     [
+      1,
+      231,
+      3
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      236,
+      3
+     ],
+     " ",
+     [
+      1,
+      239,
+      10
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      251,
+      4
+     ],
+     " ",
+     [
+      1,
+      255,
+      10
+     ],
+     " ",
+     [
+      1,
+      265,
+      9
+     ],
+     " ",
+     [
+      1,
+      274,
+      4
+     ],
+     " ",
+     [
+      1,
+      278,
+      12
+     ],
+     " ",
+     [
+      1,
+      290,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      299,
+      3
+     ],
+     "-",
+     {
+      "w": "L1"
+     },
+     " || ",
+     [
+      1,
+      36,
+      3
+     ],
+     " ",
+     [
+      1,
+      526,
+      7
+     ],
+     " ",
+     [
+      1,
+      533,
+      9
+     ],
+     " ",
+     [
+      1,
+      542,
+      6
+     ],
+     " ",
+     [
+      1,
+      548,
+      8
+     ],
+     "-",
+     [
+      1,
+      556,
+      7
+     ],
+     " ",
+     [
+      1,
+      563,
+      10
+     ],
+     " ",
+     [
+      1,
+      573,
+      9
+     ],
+     " ",
+     [
+      1,
+      582,
+      6
+     ],
+     " ",
+     [
+      1,
+      588,
+      5
+     ],
+     " ",
+     [
+      1,
+      593,
+      8
+     ],
+     ", ",
+     [
+      1,
+      601,
+      4
+     ],
+     " ",
+     [
+      1,
+      605,
+      14
+     ],
+     " ",
+     [
+      1,
+      619,
+      3
+     ],
+     " ",
+     [
+      1,
+      622,
+      9
+     ],
+     ""
+    ],
+    "n_words": 79,
+    "n_literal_words": 16
+   }
+  },
+  {
+   "patient_id_as_published": "Case 2 (SCO1908P0067)",
+   "location": "Table 1; Results 'Case 2'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Osteogenesis imperfecta",
+     "gene": "COL1A1",
+     "variant": "c.1081C > T p.(Arg361Ter)",
+     "zygosity_inheritance": "Het; de novo; AD",
+     "pathogenicity_as_stated": "'ES identified two pathogenic variants' (Results Case 2)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Marfan syndrome",
+     "gene": "FBN1",
+     "variant": "c.1453C > T p.(Arg485Cys)",
+     "zygosity_inheritance": "Het; maternal; AD",
+     "pathogenicity_as_stated": "'ES identified two pathogenic variants'; 'has been reported and considered as a pathogenic variant'",
+     "phenotype_relevant": "yes (tall stature attributed to Marfan; no other Marfan features identified)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 2' paragraph",
+    "Results 'Case 2' paragraph"
+   ],
+   "eligibility_concerns": [
+    "Table lists age 18, narrative says referred at 15"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "a68d33bd4d5ba18b09df857f2d4c5e44be7254d2869761e0d5dd95528614d00d",
+    "char_length": 234,
+    "parts": [
+     "fulltext_block:de092a4dfd3d6033",
+     "fulltext_block:97f1b90ddde684c3"
+    ],
+    "part_checks": [
+     "5b8eda29128ed4ad",
+     "07cc5e252f3f7b75"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      4
+     ],
+     " ",
+     [
+      0,
+      4,
+      9
+     ],
+     "; ",
+     [
+      0,
+      13,
+      9
+     ],
+     "; ",
+     [
+      0,
+      22,
+      10
+     ],
+     " || ",
+     [
+      1,
+      32,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      42,
+      3
+     ],
+     " ",
+     [
+      1,
+      45,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      53,
+      3
+     ],
+     " ",
+     [
+      1,
+      56,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "15"
+     },
+     " ",
+     [
+      1,
+      63,
+      5
+     ],
+     " ",
+     [
+      1,
+      68,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      77,
+      9
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      1,
+      97,
+      4
+     ],
+     " ",
+     [
+      1,
+      101,
+      9
+     ],
+     " ",
+     [
+      1,
+      110,
+      6
+     ],
+     " ",
+     [
+      1,
+      116,
+      9
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      1,
+      132,
+      11
+     ],
+     " ",
+     [
+      1,
+      143,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      153,
+      3
+     ],
+     " ",
+     [
+      1,
+      156,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      1,
+      163,
+      3
+     ],
+     " ",
+     {
+      "w": "13"
+     },
+     ". || ",
+     [
+      1,
+      7,
+      3
+     ],
+     " ",
+     [
+      1,
+      422,
+      7
+     ],
+     " ",
+     [
+      1,
+      499,
+      3
+     ],
+     " ",
+     [
+      1,
+      502,
+      4
+     ],
+     " (",
+     [
+      1,
+      506,
+      6
+     ],
+     ": ",
+     {
+      "w": "185"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     ")"
+    ],
+    "n_words": 39,
+    "n_literal_words": 13
+   }
+  },
+  {
+   "patient_id_as_published": "Case 3 (PCT2007P0019)",
+   "location": "Table 1; Results 'Case 3'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis, type 1",
+     "gene": "NF1",
+     "variant": "c.2307del p.(Thr770LeufsTer21)",
+     "zygosity_inheritance": "Het; paternal; AD",
+     "pathogenicity_as_stated": "'a pathogenic variant in NF1' (Results Case 3)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Osteogenesis imperfecta",
+     "gene": "COL1A1",
+     "variant": "c.2028 + 4A > G (splicing)",
+     "zygosity_inheritance": "Het; paternal; AD",
+     "pathogenicity_as_stated": "'another pathogenic variant in COL1A1' (Results Case 3)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 3' paragraph"
+   ],
+   "eligibility_concerns": [],
+   "phenotype_text_encoding": {
+    "sha256": "8dba1ac91aaec390732e161aaa2fdf8ec124730f75141c2c9313a81a902177b2",
+    "char_length": 412,
+    "parts": [
+     "fulltext_block:2e989708974b165b",
+     "fulltext_block:682047fa45a23414"
+    ],
+    "part_checks": [
+     "122736edc7413f43",
+     "53ba779acd575376"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      4
+     ],
+     "´-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      0,
+      6,
+      4
+     ],
+     " ",
+     [
+      0,
+      10,
+      7
+     ],
+     "; ",
+     [
+      0,
+      17,
+      9
+     ],
+     "; ",
+     [
+      0,
+      26,
+      4
+     ],
+     " ",
+     [
+      0,
+      30,
+      9
+     ],
+     "; ",
+     [
+      0,
+      39,
+      4
+     ],
+     " ",
+     [
+      0,
+      43,
+      6
+     ],
+     " || ",
+     [
+      1,
+      36,
+      3
+     ],
+     " ",
+     [
+      1,
+      39,
+      7
+     ],
+     " ",
+     [
+      1,
+      46,
+      3
+     ],
+     " ",
+     [
+      1,
+      49,
+      5
+     ],
+     " ",
+     [
+      1,
+      54,
+      5
+     ],
+     " ",
+     [
+      1,
+      59,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      69,
+      3
+     ],
+     " ",
+     [
+      1,
+      72,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      1,
+      78,
+      5
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      1,
+      85,
+      6
+     ],
+     " ",
+     [
+      1,
+      91,
+      3
+     ],
+     " ",
+     [
+      1,
+      94,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      1,
+      100,
+      5
+     ],
+     ", ",
+     [
+      1,
+      105,
+      3
+     ],
+     " ",
+     [
+      1,
+      108,
+      7
+     ],
+     " ",
+     [
+      1,
+      115,
+      9
+     ],
+     " ",
+     [
+      1,
+      124,
+      9
+     ],
+     " ",
+     [
+      1,
+      133,
+      3
+     ],
+     " ",
+     [
+      1,
+      136,
+      9
+     ],
+     " ",
+     [
+      1,
+      145,
+      9
+     ],
+     ", ",
+     [
+      1,
+      154,
+      4
+     ],
+     " ",
+     [
+      1,
+      158,
+      3
+     ],
+     " ",
+     [
+      1,
+      161,
+      5
+     ],
+     " ",
+     [
+      1,
+      166,
+      8
+     ],
+     " ",
+     [
+      1,
+      174,
+      8
+     ],
+     " ",
+     [
+      1,
+      182,
+      5
+     ],
+     " ",
+     [
+      1,
+      187,
+      4
+     ],
+     " ",
+     [
+      1,
+      191,
+      4
+     ],
+     ". ",
+     [
+      1,
+      195,
+      3
+     ],
+     " ",
+     [
+      1,
+      198,
+      9
+     ],
+     " ",
+     [
+      1,
+      207,
+      10
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      219,
+      3
+     ],
+     " ",
+     [
+      1,
+      222,
+      4
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      1,
+      227,
+      5
+     ],
+     ". ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      1,
+      254,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      262,
+      7
+     ],
+     " ",
+     [
+      1,
+      269,
+      8
+     ],
+     " ",
+     [
+      1,
+      277,
+      10
+     ],
+     ", ",
+     [
+      1,
+      287,
+      4
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      1,
+      293,
+      4
+     ],
+     " ",
+     [
+      1,
+      297,
+      6
+     ],
+     ", ",
+     [
+      1,
+      303,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      1,
+      309,
+      4
+     ],
+     " ",
+     [
+      1,
+      313,
+      7
+     ],
+     " ",
+     [
+      1,
+      320,
+      4
+     ],
+     " ",
+     [
+      1,
+      324,
+      8
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      1,
+      334,
+      4
+     ],
+     ""
+    ],
+    "n_words": 69,
+    "n_literal_words": 14
+   }
+  },
+  {
+   "patient_id_as_published": "Case 4 (SSS2008P0037)",
+   "location": "Table 1; Results 'Case 4'",
+   "diagnoses": [
+    {
+     "label_verbatim": "KBG syndrome",
+     "gene": "ANKRD11",
+     "variant": "c.2508dup p.(Leu837ThrfsTer81)",
+     "zygosity_inheritance": "Het; de novo; AD",
+     "pathogenicity_as_stated": "'putatively pathogenic ANKRD11 ... variants' (Results Case 4); counted among the '16 pathogenic variants'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Marshall syndrome",
+     "gene": "COL11A1",
+     "variant": "c.1180_1181del p.(Met394ValfsTer9)",
+     "zygosity_inheritance": "Het; paternal; AD",
+     "pathogenicity_as_stated": "'putatively pathogenic ... COL11A1 variants' (Results Case 4); counted among the '16 pathogenic variants'",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 4' paragraph"
+   ],
+   "eligibility_concerns": [
+    "variants described as 'putatively pathogenic' in narrative; Table 1/Results summary counts them among 16 pathogenic variants",
+    "Table 1 lists COL11A1 variant as c.2508dup and ANKRD11 as c.1180_1181del in one rendering; narrative assigns ANKRD11 c.2508dup and COL11A1 c.1180_1181del — narrative order used here"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "dc22bbdc53c41061548587c32d728c43291b72b603b59e4e9d73333e85fe8ddc",
+    "char_length": 204,
+    "parts": [
+     "fulltext_block:4c6377d6bc5ff212",
+     "fulltext_block:96fe58f16402e1ad"
+    ],
+    "part_checks": [
+     "eb5b5722ca6e6fca",
+     "5594775c4b15e3cd"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      5
+     ],
+     " ",
+     [
+      0,
+      5,
+      7
+     ],
+     "; ",
+     [
+      0,
+      12,
+      9
+     ],
+     " ",
+     [
+      0,
+      21,
+      5
+     ],
+     " ",
+     [
+      0,
+      26,
+      6
+     ],
+     "; ",
+     [
+      0,
+      32,
+      4
+     ],
+     " ",
+     [
+      0,
+      36,
+      8
+     ],
+     "; ",
+     [
+      0,
+      44,
+      3
+     ],
+     "-",
+     [
+      0,
+      47,
+      3
+     ],
+     " ",
+     [
+      0,
+      50,
+      4
+     ],
+     "; ",
+     [
+      0,
+      54,
+      6
+     ],
+     " ",
+     [
+      0,
+      60,
+      9
+     ],
+     " || ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "6"
+     },
+     "-",
+     [
+      1,
+      30,
+      4
+     ],
+     "-",
+     [
+      1,
+      34,
+      3
+     ],
+     " ",
+     [
+      1,
+      37,
+      3
+     ],
+     " ",
+     [
+      1,
+      52,
+      4
+     ],
+     " ",
+     [
+      1,
+      56,
+      5
+     ],
+     " ",
+     [
+      1,
+      61,
+      7
+     ],
+     " ",
+     [
+      1,
+      68,
+      3
+     ],
+     " ",
+     [
+      1,
+      71,
+      12
+     ],
+     " ",
+     [
+      1,
+      83,
+      11
+     ],
+     ", ",
+     [
+      1,
+      94,
+      9
+     ],
+     " ",
+     [
+      1,
+      103,
+      9
+     ],
+     " ",
+     [
+      1,
+      112,
+      5
+     ],
+     " ",
+     [
+      1,
+      117,
+      6
+     ],
+     " ",
+     [
+      1,
+      123,
+      3
+     ],
+     " ",
+     [
+      1,
+      126,
+      4
+     ],
+     " ",
+     [
+      1,
+      130,
+      8
+     ],
+     ""
+    ],
+    "n_words": 30,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "Case 5 (SSS1910P0094)",
+   "location": "Table 1; Results 'Case 5'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis, Type 1",
+     "gene": "NF1",
+     "variant": "c.6705-1 G > A (splicing)",
+     "zygosity_inheritance": "Het; inheritance NA; AD",
+     "pathogenicity_as_stated": "'Two pathogenic variants (Table 1), including a splicing variant in the NF1 gene'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Culler–Jones syndrome",
+     "gene": "GLI2",
+     "variant": "c.1189del p.(Val397CysfsTer124)",
+     "zygosity_inheritance": "Het; inheritance NA; AD",
+     "pathogenicity_as_stated": "'Two pathogenic variants ... and a frameshift variant in the GLI2 gene'",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 5' paragraph",
+    "Results 'Case 5' paragraph"
+   ],
+   "eligibility_concerns": [],
+   "phenotype_text_encoding": {
+    "sha256": "9327dbef923a4680a273737f4760e2106bfccc64a7df7f0c1bf345fca750243b",
+    "char_length": 408,
+    "parts": [
+     "fulltext_block:0b6c7c85d7b26690",
+     "fulltext_block:1c3c93fa97560244"
+    ],
+    "part_checks": [
+     "a501104531f7ed07",
+     "4999c5a9ed8e0d44"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      9
+     ],
+     "; ",
+     [
+      0,
+      9,
+      5
+     ],
+     " ",
+     [
+      0,
+      14,
+      7
+     ],
+     "; ",
+     [
+      0,
+      21,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      34,
+      3
+     ],
+     " ",
+     [
+      0,
+      37,
+      8
+     ],
+     " ",
+     [
+      0,
+      45,
+      5
+     ],
+     " ",
+     [
+      0,
+      50,
+      6
+     ],
+     "; ",
+     [
+      0,
+      56,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      0,
+      62,
+      4
+     ],
+     " ",
+     [
+      0,
+      66,
+      7
+     ],
+     " || ",
+     {
+      "w": "an"
+     },
+     " ",
+     {
+      "w": "8"
+     },
+     "-",
+     [
+      1,
+      29,
+      4
+     ],
+     "-",
+     [
+      1,
+      33,
+      3
+     ],
+     " ",
+     [
+      1,
+      36,
+      4
+     ],
+     " ",
+     [
+      1,
+      40,
+      4
+     ],
+     " ",
+     [
+      1,
+      44,
+      10
+     ],
+     " ",
+     [
+      1,
+      54,
+      5
+     ],
+     " ",
+     [
+      1,
+      59,
+      7
+     ],
+     " ",
+     [
+      1,
+      66,
+      3
+     ],
+     " ",
+     [
+      1,
+      69,
+      6
+     ],
+     " ",
+     [
+      1,
+      75,
+      13
+     ],
+     " ",
+     [
+      1,
+      88,
+      5
+     ],
+     ". ",
+     [
+      1,
+      93,
+      3
+     ],
+     " ",
+     [
+      1,
+      96,
+      4
+     ],
+     " ",
+     [
+      1,
+      100,
+      9
+     ],
+     " ",
+     [
+      1,
+      109,
+      10
+     ],
+     " ",
+     [
+      1,
+      119,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      1,
+      125,
+      4
+     ],
+     " ",
+     [
+      1,
+      129,
+      7
+     ],
+     " ",
+     [
+      1,
+      136,
+      3
+     ],
+     " ",
+     [
+      1,
+      139,
+      4
+     ],
+     " ",
+     [
+      1,
+      143,
+      6
+     ],
+     " ",
+     [
+      1,
+      149,
+      9
+     ],
+     ". || ",
+     [
+      1,
+      222,
+      5
+     ],
+     " ",
+     [
+      1,
+      227,
+      8
+     ],
+     " ",
+     [
+      1,
+      235,
+      9
+     ],
+     " (",
+     {
+      "w": "MR"
+     },
+     ") ",
+     [
+      1,
+      246,
+      6
+     ],
+     " ",
+     [
+      1,
+      252,
+      8
+     ],
+     " ",
+     [
+      1,
+      260,
+      7
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      269,
+      9
+     ],
+     " ",
+     [
+      1,
+      278,
+      6
+     ],
+     " ",
+     [
+      1,
+      284,
+      8
+     ],
+     ", ",
+     [
+      1,
+      292,
+      8
+     ],
+     ", ",
+     [
+      1,
+      300,
+      11
+     ],
+     " ",
+     [
+      1,
+      311,
+      3
+     ],
+     " ",
+     [
+      1,
+      314,
+      7
+     ],
+     " ",
+     [
+      1,
+      321,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      330,
+      10
+     ],
+     " ",
+     [
+      1,
+      340,
+      4
+     ],
+     " ",
+     [
+      1,
+      344,
+      8
+     ],
+     "."
+    ],
+    "n_words": 58,
+    "n_literal_words": 8
+   }
+  },
+  {
+   "patient_id_as_published": "Case 6 (SSS2010P0110)",
+   "location": "Table 1; Results 'Case 6'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Rapp-Hodgkin syndrome",
+     "gene": "TP63",
+     "variant": "c.109C > T p.(Arg37Ter)",
+     "zygosity_inheritance": "Het; inheritance NA; AD",
+     "pathogenicity_as_stated": "'a pathogenic nonsense variant in TP63'",
+     "phenotype_relevant": "unclear: text notes 'no major documented manifestation of Rapp-Hodgkin syndrome, suggesting a reduced expressivity of the TP63 variant'"
+    },
+    {
+     "label_verbatim": "Noonan syndrome",
+     "gene": "PTPN11",
+     "variant": "c.1510A > G p.(Met504Val)",
+     "zygosity_inheritance": "Het; inheritance NA; AD",
+     "pathogenicity_as_stated": "'another pathogenic missense variant in PTPN11'",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 6' paragraph"
+   ],
+   "eligibility_concerns": [
+    "TP63 diagnosis asserted pathogenic but authors note reduced expressivity / minimal Rapp-Hodgkin manifestations in this patient"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "d9b71d8e749e6a6a296ba3308b529dde3f54f725c0205c0ab0e9a3db83f8af3e",
+    "char_length": 220,
+    "parts": [
+     "fulltext_block:db9a5d2a9746c437",
+     "fulltext_block:a040e75f205f7cfb"
+    ],
+    "part_checks": [
+     "0380eeabc28ba91e",
+     "020e9eccde694a08"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      5
+     ],
+     " ",
+     [
+      0,
+      5,
+      7
+     ],
+     "; ",
+     [
+      0,
+      12,
+      3
+     ],
+     " ",
+     [
+      0,
+      15,
+      3
+     ],
+     " ",
+     [
+      0,
+      18,
+      3
+     ],
+     "; ",
+     [
+      0,
+      21,
+      3
+     ],
+     " ",
+     [
+      0,
+      24,
+      9
+     ],
+     " ",
+     [
+      0,
+      33,
+      8
+     ],
+     "; ",
+     [
+      0,
+      41,
+      9
+     ],
+     "; ",
+     [
+      0,
+      50,
+      17
+     ],
+     "; ",
+     [
+      0,
+      67,
+      6
+     ],
+     " ",
+     [
+      0,
+      73,
+      4
+     ],
+     " || ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "12"
+     },
+     "-",
+     [
+      1,
+      23,
+      4
+     ],
+     "-",
+     [
+      1,
+      27,
+      3
+     ],
+     " ",
+     [
+      1,
+      30,
+      4
+     ],
+     ". ",
+     [
+      1,
+      34,
+      3
+     ],
+     " ",
+     [
+      1,
+      37,
+      9
+     ],
+     " ",
+     [
+      1,
+      46,
+      4
+     ],
+     " ",
+     [
+      1,
+      50,
+      9
+     ],
+     ", ",
+     [
+      1,
+      59,
+      5
+     ],
+     " ",
+     [
+      1,
+      64,
+      7
+     ],
+     ", ",
+     [
+      1,
+      71,
+      3
+     ],
+     " ",
+     [
+      1,
+      74,
+      9
+     ],
+     " ",
+     [
+      1,
+      83,
+      8
+     ],
+     ", ",
+     [
+      1,
+      91,
+      5
+     ],
+     " ",
+     [
+      1,
+      96,
+      12
+     ],
+     " ",
+     [
+      1,
+      108,
+      3
+     ],
+     " ",
+     [
+      1,
+      111,
+      6
+     ],
+     " ",
+     [
+      1,
+      117,
+      4
+     ],
+     ""
+    ],
+    "n_words": 31,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "Case 7 (RDD2001P0005)",
+   "location": "Table 1; Results 'Case 7'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Beals syndrome (Congenital contractual arachnodactyly)",
+     "gene": "FBN2",
+     "variant": "c.3437A > G p.(Tyr1146Cys)",
+     "zygosity_inheritance": "Het; paternal; AD",
+     "pathogenicity_as_stated": "counted among the '16 pathogenic variants'; 'The FBN2 variant causes Beals syndrome'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "KBG syndrome",
+     "gene": "ANKRD11",
+     "variant": "c.3024_3025del p.(Lys1009GlyfsTer8)",
+     "zygosity_inheritance": "Het; de novo; AD",
+     "pathogenicity_as_stated": "counted among the '16 pathogenic variants'; 'The ANKRD11 mutation causes KBG syndrome'",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 7' paragraph"
+   ],
+   "eligibility_concerns": [],
+   "phenotype_text_encoding": {
+    "sha256": "dc0b3407d72074acd245c35f3e903dc51f6e6a7b8059bd81677d409c1b27eb8d",
+    "char_length": 203,
+    "parts": [
+     "fulltext_block:510d35782a2d7800",
+     "fulltext_block:d3142a1f3b39d4e5"
+    ],
+    "part_checks": [
+     "9b649e02e82d0633",
+     "04c231fb250fac84"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      5
+     ],
+     " ",
+     [
+      0,
+      5,
+      12
+     ],
+     "; ",
+     [
+      0,
+      17,
+      6
+     ],
+     " ",
+     [
+      0,
+      23,
+      6
+     ],
+     " ",
+     [
+      0,
+      29,
+      6
+     ],
+     "; ",
+     [
+      0,
+      35,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      49,
+      7
+     ],
+     " || ",
+     {
+      "w": "A"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     "-",
+     [
+      1,
+      2,
+      4
+     ],
+     "-",
+     [
+      1,
+      6,
+      3
+     ],
+     " ",
+     [
+      1,
+      9,
+      7
+     ],
+     " ",
+     [
+      1,
+      28,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      39,
+      5
+     ],
+     " ",
+     [
+      1,
+      44,
+      4
+     ],
+     " ",
+     [
+      1,
+      48,
+      10
+     ],
+     " ",
+     [
+      1,
+      58,
+      15
+     ],
+     " ",
+     [
+      1,
+      73,
+      5
+     ],
+     " ",
+     [
+      1,
+      78,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      92,
+      3
+     ],
+     " ",
+     [
+      1,
+      95,
+      5
+     ],
+     " ",
+     [
+      1,
+      104,
+      3
+     ],
+     " ",
+     [
+      1,
+      107,
+      6
+     ],
+     " ",
+     [
+      1,
+      113,
+      6
+     ],
+     " ",
+     [
+      1,
+      119,
+      6
+     ],
+     " (",
+     [
+      1,
+      125,
+      3
+     ],
+     ")"
+    ],
+    "n_words": 29,
+    "n_literal_words": 5
+   }
+  },
+  {
+   "patient_id_as_published": "Case 8 (P19009402)",
+   "location": "Table 1; Results 'Case 8'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Apert syndrome",
+     "gene": "FGFR2",
+     "variant": "c.755C > G p.(Ser252Trp)",
+     "zygosity_inheritance": "Het; de novo; AD",
+     "pathogenicity_as_stated": "counted among the '16 pathogenic variants'; 'The FGFR2 variant occurred in a known Apert syndrome hotspot'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Malignant hyperthermia susceptibility 1",
+     "gene": "RYR1",
+     "variant": "c.12788_12793dup p.(Glu4263_Gly4264dup)",
+     "zygosity_inheritance": "Het; paternal; AD",
+     "pathogenicity_as_stated": "counted among the '16 pathogenic variants'; 'Pathogenic RYR1 variants are associated with malignant hyperthermia susceptibility 1'",
+     "phenotype_relevant": "yes (patient had malignant hyperthermia during general anesthesia)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient phenotype' column",
+    "Results 'Case 8' paragraph"
+   ],
+   "eligibility_concerns": [
+    "second diagnosis is a susceptibility condition (MHS1), but the susceptibility phenotype (malignant hyperthermia episode) was expressed in this patient",
+    "Table 1 labels the RYR1 variant type 'Frameshift' while the protein notation indicates an in-frame duplication; copied as printed"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "3bc5274a21373fa991b153887e1d7fb45a0de3c87b45240856197db5d8ff611b",
+    "char_length": 381,
+    "parts": [
+     "fulltext_block:52985b6647f95e17",
+     "fulltext_block:68fa8282c5e7bb9b"
+    ],
+    "part_checks": [
+     "1033f8fd55cb4dd7",
+     "97c05418718aa1e3"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      10
+     ],
+     " ",
+     [
+      0,
+      10,
+      5
+     ],
+     "; ",
+     [
+      0,
+      15,
+      7
+     ],
+     " ",
+     [
+      0,
+      22,
+      13
+     ],
+     "; ",
+     [
+      0,
+      35,
+      9
+     ],
+     "; ",
+     [
+      0,
+      44,
+      9
+     ],
+     " ",
+     [
+      0,
+      53,
+      10
+     ],
+     "; ",
+     [
+      0,
+      63,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      75,
+      3
+     ],
+     " ",
+     [
+      0,
+      78,
+      5
+     ],
+     " ",
+     [
+      0,
+      83,
+      3
+     ],
+     " ",
+     [
+      0,
+      86,
+      4
+     ],
+     "; ",
+     [
+      0,
+      90,
+      9
+     ],
+     " ",
+     [
+      0,
+      99,
+      12
+     ],
+     " || ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      1,
+      12,
+      4
+     ],
+     "-",
+     [
+      1,
+      16,
+      3
+     ],
+     " ",
+     [
+      1,
+      19,
+      4
+     ],
+     " ",
+     [
+      1,
+      32,
+      4
+     ],
+     " ",
+     [
+      1,
+      36,
+      7
+     ],
+     " ",
+     [
+      1,
+      43,
+      10
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      1,
+      55,
+      9
+     ],
+     " ",
+     [
+      1,
+      64,
+      10
+     ],
+     " ",
+     [
+      1,
+      74,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      86,
+      4
+     ],
+     " ",
+     [
+      1,
+      90,
+      3
+     ],
+     " ",
+     [
+      1,
+      93,
+      4
+     ],
+     ", ",
+     [
+      1,
+      118,
+      10
+     ],
+     " ",
+     [
+      1,
+      128,
+      5
+     ],
+     ", ",
+     [
+      1,
+      133,
+      7
+     ],
+     " ",
+     [
+      1,
+      140,
+      13
+     ],
+     ", ",
+     [
+      1,
+      153,
+      9
+     ],
+     " ",
+     [
+      1,
+      162,
+      3
+     ],
+     " ",
+     [
+      1,
+      165,
+      9
+     ],
+     " ",
+     [
+      1,
+      174,
+      10
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      1,
+      191,
+      4
+     ],
+     " ",
+     [
+      1,
+      195,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      199,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      208,
+      9
+     ],
+     " ",
+     [
+      1,
+      217,
+      12
+     ],
+     " ",
+     [
+      1,
+      229,
+      6
+     ],
+     " ",
+     [
+      1,
+      235,
+      7
+     ],
+     " ",
+     [
+      1,
+      242,
+      10
+     ],
+     "."
+    ],
+    "n_words": 50,
+    "n_literal_words": 8
+   }
+  }
+ ]
+}

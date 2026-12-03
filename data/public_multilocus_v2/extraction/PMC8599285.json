@@ -1,0 +1,2145 @@
+{
+ "pmcid": "PMC8599285",
+ "title": "Revealing Chronic Granulomatous Disease in a Patient With Williams-Beuren Syndrome Using Whole Exome Sequencing",
+ "doi": "10.3389/fimmu.2021.778133",
+ "license_as_stated": "Copyright © 2021 Ripen, Chiow, Rama Rao and Mohamad. https://creativecommons.org/licenses/by/4.0/ This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY).",
+ "verdict": "has_usable_patients",
+ "notes": "Single case report: seven-year-old Murut girl with 'dual molecular diagnosis of WBS and chronic granulomatous disease (CGD)' - a 1.53Mb heterozygous 7q11.23 deletion (Williams-Beuren syndrome, CNV mechanism) plus a GT-deletion in the second NCF1 allele giving biallelic NCF1 loss (autosomal recessive CGD), functionally confirmed by DHR assay. Mechanistically the two diagnoses are linked (one NCF1 allele is lost within the WBS deletion itself), but they are asserted by the authors as two distinct genetic conditions (CNV syndrome + AR single-gene disease). A heterozygous CFTR p.G622D classified 'Pathogenic' in Table 2 is carrier-state only and was excluded by the authors as inconsistent with the phenotype - not a diagnosis.",
+ "patients": [
+  {
+   "patient_id_as_published": "proband",
+   "location": "Materials and Methods 'Study Subject'; Results 'Case Presentation'; Table 1; Figures 2-4 (paper has a single unnamed patient referred to as 'the patient')",
+   "diagnoses": [
+    {
+     "label_verbatim": "Williams-Beuren syndrome (WBS) (OMIM ID: 194050)",
+     "gene": "contiguous gene deletion, 7q11.23 (genes NSUN5 to GTF2IRD2, 27 genes, including ELN and NCF1)",
+     "variant": "1.53Mb heterozygous deletion on chromosome 7q11.23 ranging from 73,303,201 to 74,836,526 (GRCh38)",
+     "zygosity_inheritance": "heterozygous; 'we hypothesized that the patient inherited the de novo 7q11.23 deletion including NCF1 from her father'",
+     "pathogenicity_as_stated": "'Analysis of copy number variations (CNVs) from the exome data revealed a 1.53Mb heterozygous deletion on chromosome 7q11.23, corresponding to the known WBS' (Abstract); WBS diagnosis first made by cytogenetic analysis ('Cytogenetic analysis was prompted before enrolment considering the characteristic facial features, revealing the diagnosis of WBS', Results Case Presentation)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "autosomal recessive chronic granulomatous disease (CGD) / NCF1-deficient CGD",
+     "gene": "NCF1",
+     "variant": "biallelic loss of NCF1: one allele included in the Williams-Beuren syndrome 7q11.23 deletion; second allele GT-deletion (ΔGT) at the start of exon 2 in NCF1 (NM_000265.7: c.75_76delGT: p.Tyr26Hisfs*26)",
+     "zygosity_inheritance": "biallelic loss (compound: deletion allele hypothesized de novo paternal; ΔGT allele maternally inherited - 'the mother had a ratio of 1:5, implicating the carrier of ΔGT-containing NCF1'); autosomal recessive",
+     "pathogenicity_as_stated": "'We also identified a biallelic loss of NCF1, which indicated autosomal recessive chronic granulomatous disease (CGD)' (Abstract); 'Biallelic pathogenic mutations in NCF1 will lead to autosomal recessive CGD' (Discussion); functionally confirmed - 'Dihydrorhodamine (DHR) flow cytometric assay demonstrated abnormally low neutrophil oxidative burst activity' (Abstract)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Abstract, sentence 2",
+    "Introduction, paragraph 2",
+    "Materials and Methods, 'Study Subject'",
+    "Results, 'Case Presentation' (full clinical narrative)",
+    "Results, 'Case Presentation', final sentence (laboratory screening; details in Table 1 'Blood test results of the patient')",
+    "Results, 'Impaired Neutrophil Oxidative Burst Activity'",
+    "Figure 2 caption"
+   ],
+   "eligibility_concerns": [
+    "The two diagnoses are not fully independent loci: one NCF1 allele is lost within the same 7q11.23 WBS deletion (deletion unmasking a recessive ΔGT allele on the other chromosome); the authors nonetheless assert a dual molecular diagnosis of two distinct disorders (WBS and AR CGD)",
+    "No formal ACMG classification is stated for the NCF1 ΔGT variant itself; causality is asserted via the biallelic-loss mechanism, literature (refs 20, 28-32) and functional DHR confirmation"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "e2a93f04d04c6560a9ff5ebf18e88149c870743ad905a3128fb6f32b6d504cd5",
+    "char_length": 2493,
+    "parts": [
+     "fulltext_block:f841c37aef9b0026",
+     "fulltext_block:178e9278f40f90dd",
+     "fulltext_block:d4efe6114881dbe1",
+     "fulltext_block:543b5534931f4273",
+     "fulltext_block:a46081a587c14d7a",
+     "fulltext_block:b02aa06706e1edd2",
+     "fulltext_block:a91d59a9f10077f2"
+    ],
+    "part_checks": [
+     "9acc04bfa2ec8568",
+     "47b60cd62f2eee81",
+     "c6cc17f65dc821cd",
+     "b857fdeb89cb5e18",
+     "6d4add7e5621bb8e",
+     "889393fb69a5b305",
+     "3f1aa9ef5d5ed9da"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      233,
+      6
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      240,
+      5
+     ],
+     "-",
+     [
+      0,
+      245,
+      4
+     ],
+     "-",
+     [
+      0,
+      249,
+      3
+     ],
+     " ",
+     [
+      0,
+      252,
+      5
+     ],
+     " ",
+     [
+      0,
+      257,
+      4
+     ],
+     " ",
+     [
+      0,
+      261,
+      4
+     ],
+     " ",
+     [
+      0,
+      265,
+      7
+     ],
+     " ",
+     [
+      0,
+      272,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      282,
+      8
+     ],
+     "-",
+     [
+      0,
+      290,
+      6
+     ],
+     " ",
+     [
+      0,
+      296,
+      8
+     ],
+     " (",
+     [
+      0,
+      304,
+      3
+     ],
+     "), ",
+     [
+      0,
+      307,
+      9
+     ],
+     " ",
+     [
+      0,
+      316,
+      9
+     ],
+     " ",
+     [
+      0,
+      325,
+      10
+     ],
+     " ",
+     [
+      0,
+      335,
+      3
+     ],
+     " ",
+     [
+      0,
+      338,
+      4
+     ],
+     " ",
+     [
+      0,
+      342,
+      9
+     ],
+     ". || ",
+     [
+      1,
+      57,
+      3
+     ],
+     " ",
+     [
+      1,
+      60,
+      7
+     ],
+     " ",
+     [
+      1,
+      67,
+      10
+     ],
+     " ",
+     [
+      1,
+      77,
+      7
+     ],
+     " ",
+     [
+      1,
+      84,
+      3
+     ],
+     " ",
+     [
+      1,
+      87,
+      8
+     ],
+     " ",
+     [
+      1,
+      95,
+      4
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      1,
+      101,
+      6
+     ],
+     " ",
+     [
+      1,
+      107,
+      8
+     ],
+     ", ",
+     [
+      1,
+      115,
+      8
+     ],
+     " ",
+     [
+      1,
+      123,
+      6
+     ],
+     ", ",
+     [
+      1,
+      129,
+      11
+     ],
+     " ",
+     [
+      1,
+      140,
+      14
+     ],
+     " ",
+     [
+      1,
+      154,
+      3
+     ],
+     " ",
+     [
+      1,
+      157,
+      8
+     ],
+     " ",
+     [
+      1,
+      165,
+      10
+     ],
+     " ",
+     [
+      1,
+      175,
+      4
+     ],
+     " ",
+     [
+      1,
+      179,
+      13
+     ],
+     " ",
+     [
+      1,
+      192,
+      5
+     ],
+     ". ",
+     [
+      1,
+      197,
+      12
+     ],
+     ", ",
+     [
+      1,
+      209,
+      3
+     ],
+     " ",
+     [
+      1,
+      212,
+      4
+     ],
+     " ",
+     [
+      1,
+      216,
+      3
+     ],
+     " ",
+     [
+      1,
+      219,
+      9
+     ],
+     " ",
+     [
+      1,
+      228,
+      10
+     ],
+     ", ",
+     [
+      1,
+      238,
+      8
+     ],
+     " ",
+     [
+      1,
+      246,
+      3
+     ],
+     " ",
+     [
+      1,
+      249,
+      4
+     ],
+     " ",
+     [
+      1,
+      253,
+      9
+     ],
+     " ",
+     [
+      1,
+      262,
+      5
+     ],
+     " ",
+     [
+      1,
+      267,
+      3
+     ],
+     " ",
+     [
+      1,
+      270,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      275,
+      3
+     ],
+     " ",
+     [
+      1,
+      278,
+      4
+     ],
+     ". || ",
+     [
+      2,
+      129,
+      3
+     ],
+     " ",
+     [
+      2,
+      132,
+      7
+     ],
+     " ",
+     [
+      2,
+      139,
+      3
+     ],
+     " ",
+     [
+      2,
+      142,
+      9
+     ],
+     " ",
+     [
+      2,
+      151,
+      4
+     ],
+     " ",
+     [
+      2,
+      155,
+      10
+     ],
+     " ",
+     [
+      2,
+      165,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      177,
+      3
+     ],
+     ", ",
+     {
+      "w": "i"
+     },
+     ".",
+     {
+      "w": "e"
+     },
+     "., ",
+     [
+      2,
+      182,
+      8
+     ],
+     " ",
+     [
+      2,
+      190,
+      6
+     ],
+     " ",
+     [
+      2,
+      196,
+      10
+     ],
+     " ",
+     [
+      2,
+      206,
+      3
+     ],
+     " ",
+     [
+      2,
+      209,
+      7
+     ],
+     " ",
+     [
+      2,
+      216,
+      9
+     ],
+     ", ",
+     [
+      2,
+      225,
+      7
+     ],
+     " ",
+     [
+      2,
+      232,
+      8
+     ],
+     " ",
+     [
+      2,
+      240,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      252,
+      11
+     ],
+     " ",
+     [
+      2,
+      263,
+      7
+     ],
+     " ",
+     [
+      2,
+      270,
+      8
+     ],
+     ". || ",
+     [
+      3,
+      0,
+      3
+     ],
+     " ",
+     [
+      3,
+      3,
+      7
+     ],
+     " ",
+     [
+      3,
+      10,
+      3
+     ],
+     " ",
+     [
+      3,
+      13,
+      3
+     ],
+     " ",
+     [
+      3,
+      16,
+      5
+     ],
+     " ",
+     [
+      3,
+      21,
+      5
+     ],
+     " ",
+     [
+      3,
+      26,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      3,
+      32,
+      17
+     ],
+     " ",
+     [
+      3,
+      49,
+      7
+     ],
+     ". ",
+     [
+      3,
+      56,
+      4
+     ],
+     " ",
+     [
+      3,
+      60,
+      7
+     ],
+     " ",
+     [
+      3,
+      67,
+      3
+     ],
+     " ",
+     [
+      3,
+      70,
+      3
+     ],
+     " ",
+     [
+      3,
+      73,
+      4
+     ],
+     " ",
+     [
+      3,
+      77,
+      5
+     ],
+     " ",
+     [
+      3,
+      82,
+      8
+     ],
+     " ",
+     [
+      3,
+      90,
+      4
+     ],
+     " ",
+     [
+      3,
+      94,
+      4
+     ],
+     " ",
+     [
+      3,
+      98,
+      4
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      3,
+      104,
+      5
+     ],
+     " ",
+     [
+      3,
+      109,
+      7
+     ],
+     " ",
+     [
+      3,
+      116,
+      9
+     ],
+     ". ",
+     [
+      3,
+      125,
+      11
+     ],
+     " ",
+     [
+      3,
+      136,
+      8
+     ],
+     " ",
+     [
+      3,
+      144,
+      3
+     ],
+     " ",
+     [
+      3,
+      147,
+      8
+     ],
+     " ",
+     [
+      3,
+      155,
+      6
+     ],
+     " ",
+     [
+      3,
+      161,
+      9
+     ],
+     " ",
+     [
+      3,
+      170,
+      11
+     ],
+     " ",
+     [
+      3,
+      181,
+      3
+     ],
+     " ",
+     [
+      3,
+      184,
+      14
+     ],
+     " ",
+     [
+      3,
+      198,
+      6
+     ],
+     " ",
+     [
+      3,
+      204,
+      8
+     ],
+     ", ",
+     [
+      3,
+      212,
+      9
+     ],
+     " ",
+     [
+      3,
+      221,
+      3
+     ],
+     " ",
+     [
+      3,
+      224,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      235,
+      3
+     ],
+     ". ",
+     [
+      3,
+      238,
+      7
+     ],
+     ", ",
+     [
+      3,
+      245,
+      4
+     ],
+     " ",
+     [
+      3,
+      249,
+      9
+     ],
+     " ",
+     [
+      3,
+      258,
+      3
+     ],
+     " ",
+     [
+      3,
+      261,
+      3
+     ],
+     " ",
+     [
+      3,
+      264,
+      7
+     ],
+     " ",
+     [
+      3,
+      271,
+      3
+     ],
+     " ",
+     [
+      3,
+      274,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      286,
+      10
+     ],
+     " ",
+     [
+      3,
+      296,
+      3
+     ],
+     " ",
+     [
+      3,
+      299,
+      9
+     ],
+     " ",
+     [
+      3,
+      308,
+      11
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      3,
+      321,
+      3
+     ],
+     " ",
+     [
+      3,
+      324,
+      7
+     ],
+     " ",
+     [
+      3,
+      331,
+      5
+     ],
+     " ",
+     [
+      3,
+      336,
+      5
+     ],
+     " ",
+     [
+      3,
+      341,
+      9
+     ],
+     ". ",
+     [
+      3,
+      350,
+      5
+     ],
+     ", ",
+     [
+      3,
+      355,
+      3
+     ],
+     " ",
+     [
+      3,
+      358,
+      3
+     ],
+     " ",
+     [
+      3,
+      361,
+      9
+     ],
+     " ",
+     [
+      3,
+      370,
+      3
+     ],
+     " ",
+     [
+      3,
+      373,
+      7
+     ],
+     " ",
+     [
+      3,
+      380,
+      7
+     ],
+     " ",
+     [
+      3,
+      387,
+      8
+     ],
+     ". ",
+     [
+      3,
+      395,
+      3
+     ],
+     " ",
+     [
+      3,
+      398,
+      9
+     ],
+     " ",
+     [
+      3,
+      407,
+      9
+     ],
+     " ",
+     [
+      3,
+      416,
+      4
+     ],
+     " ",
+     [
+      3,
+      420,
+      5
+     ],
+     ", ",
+     [
+      3,
+      425,
+      9
+     ],
+     " ",
+     [
+      3,
+      434,
+      10
+     ],
+     ", ",
+     [
+      3,
+      444,
+      8
+     ],
+     " ",
+     [
+      3,
+      452,
+      3
+     ],
+     " ",
+     [
+      3,
+      455,
+      4
+     ],
+     " ",
+     [
+      3,
+      459,
+      10
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      3,
+      471,
+      3
+     ],
+     " ",
+     [
+      3,
+      474,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      479,
+      3
+     ],
+     " ",
+     [
+      3,
+      482,
+      4
+     ],
+     ". ",
+     [
+      3,
+      486,
+      5
+     ],
+     " ",
+     [
+      3,
+      491,
+      7
+     ],
+     " ",
+     [
+      3,
+      498,
+      3
+     ],
+     " ",
+     [
+      3,
+      501,
+      11
+     ],
+     " ",
+     [
+      3,
+      512,
+      4
+     ],
+     " ",
+     [
+      3,
+      516,
+      8
+     ],
+     " ",
+     [
+      3,
+      524,
+      11
+     ],
+     " ",
+     [
+      3,
+      535,
+      4
+     ],
+     ", ",
+     [
+      3,
+      539,
+      5
+     ],
+     " ",
+     [
+      3,
+      544,
+      13
+     ],
+     " ",
+     [
+      3,
+      557,
+      5
+     ],
+     " ",
+     [
+      3,
+      562,
+      6
+     ],
+     " ",
+     [
+      3,
+      568,
+      7
+     ],
+     " ",
+     [
+      3,
+      575,
+      4
+     ],
+     " ",
+     [
+      3,
+      579,
+      3
+     ],
+     "-",
+     [
+      3,
+      582,
+      12
+     ],
+     " ",
+     [
+      3,
+      594,
+      5
+     ],
+     ". ",
+     [
+      3,
+      599,
+      3
+     ],
+     " ",
+     [
+      3,
+      602,
+      3
+     ],
+     " ",
+     [
+      3,
+      605,
+      7
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      3,
+      614,
+      11
+     ],
+     " ",
+     [
+      3,
+      625,
+      4
+     ],
+     " ",
+     [
+      3,
+      629,
+      6
+     ],
+     " ",
+     [
+      3,
+      635,
+      3
+     ],
+     " ",
+     [
+      3,
+      638,
+      10
+     ],
+     " ",
+     [
+      3,
+      648,
+      4
+     ],
+     " ",
+     [
+      3,
+      652,
+      10
+     ],
+     ", ",
+     [
+      3,
+      662,
+      13
+     ],
+     ", ",
+     [
+      3,
+      675,
+      8
+     ],
+     ", ",
+     [
+      3,
+      683,
+      10
+     ],
+     ", ",
+     [
+      3,
+      693,
+      9
+     ],
+     " ",
+     [
+      3,
+      702,
+      3
+     ],
+     " ",
+     [
+      3,
+      705,
+      12
+     ],
+     " ",
+     {
+      "w": "B"
+     },
+     ". ",
+     [
+      3,
+      718,
+      3
+     ],
+     " ",
+     [
+      3,
+      721,
+      3
+     ],
+     " ",
+     [
+      3,
+      724,
+      4
+     ],
+     " ",
+     [
+      3,
+      728,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      3,
+      735,
+      4
+     ],
+     " ",
+     [
+      3,
+      739,
+      9
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      3,
+      750,
+      3
+     ],
+     " ",
+     [
+      3,
+      753,
+      4
+     ],
+     " ",
+     [
+      3,
+      757,
+      6
+     ],
+     " ",
+     [
+      3,
+      763,
+      7
+     ],
+     " ",
+     [
+      3,
+      770,
+      3
+     ],
+     " ",
+     [
+      3,
+      773,
+      5
+     ],
+     " ",
+     [
+      3,
+      778,
+      9
+     ],
+     " ",
+     [
+      3,
+      787,
+      4
+     ],
+     " ",
+     [
+      3,
+      791,
+      5
+     ],
+     " ",
+     [
+      3,
+      796,
+      4
+     ],
+     " ",
+     [
+      3,
+      800,
+      7
+     ],
+     " ",
+     [
+      3,
+      807,
+      4
+     ],
+     " ",
+     [
+      3,
+      811,
+      11
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      3,
+      824,
+      3
+     ],
+     " ",
+     [
+      3,
+      827,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      832,
+      5
+     ],
+     " ",
+     [
+      3,
+      837,
+      5
+     ],
+     ", ",
+     [
+      3,
+      842,
+      3
+     ],
+     " ",
+     [
+      3,
+      845,
+      3
+     ],
+     " ",
+     [
+      3,
+      848,
+      9
+     ],
+     " ",
+     [
+      3,
+      857,
+      5
+     ],
+     " ",
+     [
+      3,
+      862,
+      4
+     ],
+     " ",
+     [
+      3,
+      866,
+      8
+     ],
+     " ",
+     [
+      3,
+      874,
+      3
+     ],
+     " ",
+     [
+      3,
+      877,
+      8
+     ],
+     " ",
+     [
+      3,
+      885,
+      6
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      3,
+      893,
+      10
+     ],
+     " ",
+     [
+      3,
+      903,
+      5
+     ],
+     ", ",
+     [
+      3,
+      908,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      3,
+      918,
+      3
+     ],
+     "-",
+     [
+      3,
+      921,
+      4
+     ],
+     " ",
+     [
+      3,
+      925,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      933,
+      10
+     ],
+     ". ",
+     [
+      3,
+      943,
+      5
+     ],
+     " ",
+     [
+      3,
+      948,
+      3
+     ],
+     " ",
+     [
+      3,
+      951,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      956,
+      4
+     ],
+     " ",
+     [
+      3,
+      960,
+      5
+     ],
+     ", ",
+     [
+      3,
+      965,
+      3
+     ],
+     " ",
+     [
+      3,
+      968,
+      3
+     ],
+     " ",
+     [
+      3,
+      971,
+      8
+     ],
+     " ",
+     [
+      3,
+      979,
+      3
+     ],
+     " ",
+     [
+      3,
+      982,
+      10
+     ],
+     " ",
+     [
+      3,
+      992,
+      8
+     ],
+     " ",
+     [
+      3,
+      1000,
+      3
+     ],
+     " ",
+     [
+      3,
+      1003,
+      7
+     ],
+     " ",
+     [
+      3,
+      1010,
+      4
+     ],
+     " ",
+     [
+      3,
+      1014,
+      9
+     ],
+     ". ",
+     [
+      3,
+      1023,
+      3
+     ],
+     " ",
+     [
+      3,
+      1026,
+      5
+     ],
+     " ",
+     [
+      3,
+      1031,
+      5
+     ],
+     ", ",
+     [
+      3,
+      1036,
+      3
+     ],
+     " ",
+     [
+      3,
+      1039,
+      9
+     ],
+     " ",
+     [
+      3,
+      1048,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      3,
+      1053,
+      4
+     ],
+     " ",
+     [
+      3,
+      1057,
+      4
+     ],
+     " ",
+     [
+      3,
+      1061,
+      7
+     ],
+     " ",
+     [
+      3,
+      1068,
+      3
+     ],
+     " ",
+     [
+      3,
+      1071,
+      5
+     ],
+     " ",
+     [
+      3,
+      1076,
+      7
+     ],
+     " ",
+     [
+      3,
+      1083,
+      10
+     ],
+     ". ",
+     [
+      3,
+      1093,
+      5
+     ],
+     " ",
+     [
+      3,
+      1098,
+      7
+     ],
+     " ",
+     [
+      3,
+      1105,
+      4
+     ],
+     " ",
+     [
+      3,
+      1109,
+      13
+     ],
+     " ",
+     {
+      "w": "sp"
+     },
+     ". ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      3,
+      1126,
+      7
+     ],
+     " ",
+     [
+      3,
+      1133,
+      3
+     ],
+     " ",
+     [
+      3,
+      1136,
+      10
+     ],
+     ", ",
+     [
+      3,
+      1146,
+      3
+     ],
+     " ",
+     [
+      3,
+      1149,
+      4
+     ],
+     " ",
+     [
+      3,
+      1153,
+      3
+     ],
+     " ",
+     [
+      3,
+      1156,
+      8
+     ],
+     " ",
+     [
+      3,
+      1164,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      1174,
+      16
+     ],
+     ", ",
+     [
+      3,
+      1190,
+      9
+     ],
+     " ",
+     [
+      3,
+      1199,
+      6
+     ],
+     " ",
+     [
+      3,
+      1205,
+      7
+     ],
+     " ",
+     [
+      3,
+      1212,
+      3
+     ],
+     " ",
+     [
+      3,
+      1215,
+      11
+     ],
+     " ",
+     [
+      3,
+      1226,
+      11
+     ],
+     ". || ",
+     [
+      3,
+      0,
+      3
+     ],
+     " ",
+     [
+      3,
+      512,
+      4
+     ],
+     " ",
+     [
+      3,
+      1394,
+      7
+     ],
+     " ",
+     [
+      3,
+      1401,
+      6
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      3,
+      1409,
+      13
+     ],
+     " ",
+     [
+      3,
+      1422,
+      6
+     ],
+     " ",
+     [
+      3,
+      1428,
+      8
+     ],
+     " ",
+     [
+      3,
+      1436,
+      3
+     ],
+     ". || ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      4,
+      2,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      4,
+      12,
+      3
+     ],
+     ", ",
+     [
+      4,
+      15,
+      3
+     ],
+     " ",
+     [
+      4,
+      18,
+      7
+     ],
+     " ",
+     [
+      4,
+      25,
+      6
+     ],
+     " ",
+     [
+      4,
+      31,
+      10
+     ],
+     " ",
+     [
+      4,
+      41,
+      3
+     ],
+     " ",
+     [
+      4,
+      44,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      55,
+      9
+     ],
+     " ",
+     {
+      "w": "123"
+     },
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      4,
+      69,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      4,
+      80,
+      8
+     ],
+     " ",
+     [
+      4,
+      88,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      95,
+      3
+     ],
+     " ",
+     [
+      4,
+      98,
+      7
+     ],
+     " ( ",
+     [
+      5,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "2B"
+     },
+     " ). ",
+     [
+      4,
+      105,
+      9
+     ],
+     " ",
+     [
+      4,
+      114,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      125,
+      3
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      130,
+      3
+     ],
+     " ",
+     [
+      4,
+      133,
+      7
+     ],
+     " ",
+     [
+      4,
+      140,
+      9
+     ],
+     " ",
+     [
+      4,
+      149,
+      9
+     ],
+     " ",
+     [
+      4,
+      158,
+      9
+     ],
+     " ",
+     [
+      4,
+      167,
+      5
+     ],
+     " ",
+     [
+      4,
+      172,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      182,
+      5
+     ],
+     " ",
+     [
+      4,
+      187,
+      7
+     ],
+     ". || ",
+     [
+      6,
+      384,
+      6
+     ],
+     " ",
+     [
+      6,
+      390,
+      8
+     ],
+     " ",
+     [
+      6,
+      398,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      6,
+      408,
+      3
+     ],
+     " ",
+     [
+      6,
+      411,
+      7
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      6,
+      420,
+      10
+     ],
+     " ",
+     [
+      6,
+      430,
+      4
+     ],
+     " ",
+     [
+      6,
+      434,
+      3
+     ],
+     " ",
+     [
+      6,
+      437,
+      18
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      6,
+      457,
+      3
+     ],
+     "."
+    ],
+    "n_words": 361,
+    "n_literal_words": 47
+   }
+  }
+ ]
+}

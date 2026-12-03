@@ -1,0 +1,1584 @@
+{
+ "pmcid": "PMC6486584",
+ "title": "Discordant phenotype caused by CASK mutation in siblings with NF1",
+ "doi": "10.1038/s41439-019-0051-0",
+ "license_as_stated": "© The Author(s) 2019. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.",
+ "verdict": "has_usable_patients",
+ "notes": "IMPORTANT (checked as requested): the two diagnoses are NOT split across the two siblings - they co-occur in the SAME individual. Both siblings carry the maternally inherited NF1 frameshift mutation, but ONLY patient 2 (the younger sister, III-3) additionally carries the de novo CASK nonsense mutation ('Patient 1 did not have this mutation (Fig. 2b)'). Patient 2 also has mosaic trisomy 8 at 6%. Patient 1 (the proband, III-2, a boy) therefore has a SINGLE diagnosis (NF1) and is not extracted. So exactly one same-individual multilocus patient: patient 2, with NF1 + CASK (+ mosaic trisomy 8 as a third, largely discounted finding). Authors: 'this is the first case report of blended phenotypes caused by combinatory variants: frameshift mutation of NF1 and nonsense mutation of CASK'; abstract: 'This is the first report of a blended phenotype caused by NF1, CASK disorder, and trisomy 8 mosaicism.'",
+ "patients": [
+  {
+   "patient_id_as_published": "patient 2 (also 'The younger sibling (patient 2)', 'the younger sister', 'the sister'; III-3 in Fig. 1a)",
+   "location": "Body paragraph 3 (clinical description of patient 2); body paragraph 6 (molecular results); body paragraph 7 (Discussion / genotype-phenotype correlation); Fig. 1 legend; Fig. 2 legend",
+   "diagnoses": [
+    {
+     "label_verbatim": "NF1 / neurofibromatosis type 1 (NF1)",
+     "gene": "NF1",
+     "variant": "NM_000267:c.6060dupA:p.Asn2021Lysfs*3 ('a novel frameshift mutation in NF1')",
+     "zygosity_inheritance": "heterozygous, maternally inherited - 'Sanger sequencing confirmed that patient 2 had the same mutation and that this mutation was inherited from their mother (Fig. 2a)'",
+     "pathogenicity_as_stated": "No ACMG class stated. Asserted causally: 'We identified a novel frameshift mutation in NF1 (NM_000267:c.6060dupA:p.Asn2021Lysfs*3)'; 'we concluded that the NF1 mutation underlay common phenotypes of the siblings, including café-au-lait spots and autistic behavior'",
+     "phenotype_relevant": "yes - multiple café-au-lait spots, autistic behavior"
+    },
+    {
+     "label_verbatim": "CASK disorder / An X-linked dominant disorder of CASK",
+     "gene": "CASK",
+     "variant": "NM_003688:c.2041 C > T:p.Arg681* ('a recurrent nonsense mutation in CASK')",
+     "zygosity_inheritance": "heterozygous (X-linked dominant), de novo - 'Sanger sequencing confirmed that it was a de novo mutation. Patient 1 did not have this mutation (Fig. 2b)'; 'we concluded that the CASK mutation of the sister was de novo because her mother did not possess any phenotypes caused by CASK mutations'",
+     "pathogenicity_as_stated": "No ACMG class stated. Described as 'a recurrent nonsense mutation in CASK' and asserted causally: 'the CASK mutation contributed to the sister's distinct phenotypes, including severe developmental delay, microcephaly, ataxic gait, hypotonia, and brain abnormalities (Fig. 2c)'",
+     "phenotype_relevant": "yes - severe developmental delay, microcephaly, ataxic gait, hypotonia, hypoplasia of the cerebellum and brainstem"
+    },
+    {
+     "label_verbatim": "mosaic trisomy 8 / trisomy 8 mosaicism",
+     "gene": "chromosome 8 (whole-chromosome aneuploidy)",
+     "variant": "mos 47,XX,+8[3]/46,XX[47] (6% mosaic rate)",
+     "zygosity_inheritance": "somatic mosaic trisomy, 3/50 metaphases from peripheral blood",
+     "pathogenicity_as_stated": "Asserted as a contributing finding in the abstract ('the younger sister had trisomy 8 mosaicism with a low ratio... This is the first report of a blended phenotype caused by NF1, CASK disorder, and trisomy 8 mosaicism') but largely discounted in the Discussion: 'Patient 2 had another possible pathogenic background, mosaic trisomy 8. However, she did not have typical phenotypes of mosaic trisomy 8, including scaphocephaly, frontal bossing, thin and long body trunk, and aberrant creases on the sole6. Although we concluded that mosaic trisomy 8 only slightly affected her phenotype considering the very low mosaic rate (6%)...'",
+     "phenotype_relevant": "questionable - authors state she 'did not have typical phenotypes of mosaic trisomy 8' and that it 'only slightly affected her phenotype'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Body, paragraph beginning 'The younger sibling (patient 2) was a 5-year-old girl (III-3 in Fig. 1a).'",
+    "Body, Discussion paragraph beginning 'In this study, we demonstrated the discordant phenotypes among the siblings...'",
+    "Fig. 1 legend"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "No ACMG/AMP pathogenicity classification is stated for either the NF1 or the CASK variant; causality is asserted narratively only ('the NF1 mutation underlay common phenotypes of the siblings... but the CASK mutation contributed to the sister's distinct phenotypes')",
+    "A third finding, 6% mosaic trisomy 8, is claimed in the abstract as part of the blended phenotype but discounted in the Discussion (no typical mosaic trisomy 8 features; 'only slightly affected her phenotype'); it is recorded here with that concern noted",
+    "The phenotype of patient 2 is reported at age 3-5 years and is comparatively brief; her age at the reported examination (3 years) differs from the age given at the head of the paragraph (5-year-old girl)",
+    "Patient 1 (the proband, III-2) carries only the NF1 variant and is therefore NOT a multilocus patient; the CASK diagnosis is confined to patient 2"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "6cb256563c798241e7c140f47f24321556a270580862259f69597e5a033ef602",
+    "char_length": 1546,
+    "parts": [
+     "fulltext_block:f1a22daa48d025db",
+     "fulltext_block:f21a978bd40ca36d",
+     "fulltext_block:87464570c7b6ebb5"
+    ],
+    "part_checks": [
+     "76fd4b2a53d158d8",
+     "6c90e817eb4ea0c4",
+     "ddebec7c8780563f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      3
+     ],
+     " ",
+     [
+      0,
+      3,
+      7
+     ],
+     " ",
+     [
+      0,
+      10,
+      7
+     ],
+     " (",
+     [
+      0,
+      17,
+      7
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     ") ",
+     [
+      0,
+      25,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      0,
+      30,
+      4
+     ],
+     "-",
+     [
+      0,
+      34,
+      3
+     ],
+     " ",
+     [
+      0,
+      37,
+      4
+     ],
+     " (",
+     [
+      0,
+      41,
+      3
+     ],
+     "-",
+     {
+      "w": "3"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      47,
+      3
+     ],
+     ". ",
+     {
+      "w": "1a"
+     },
+     "). ",
+     [
+      0,
+      50,
+      3
+     ],
+     " ",
+     [
+      0,
+      53,
+      3
+     ],
+     " ",
+     [
+      0,
+      56,
+      3
+     ],
+     " ",
+     [
+      0,
+      59,
+      6
+     ],
+     " ",
+     [
+      0,
+      65,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      72,
+      5
+     ],
+     " ",
+     [
+      0,
+      77,
+      7
+     ],
+     " ",
+     [
+      0,
+      84,
+      3
+     ],
+     " ",
+     [
+      0,
+      87,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     [
+      0,
+      100,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      107,
+      9
+     ],
+     " ",
+     [
+      0,
+      116,
+      5
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      123,
+      10
+     ],
+     " ",
+     [
+      0,
+      133,
+      9
+     ],
+     ". ",
+     [
+      0,
+      142,
+      3
+     ],
+     " ",
+     [
+      0,
+      145,
+      5
+     ],
+     " ",
+     [
+      0,
+      150,
+      6
+     ],
+     " ",
+     [
+      0,
+      156,
+      3
+     ],
+     " ",
+     {
+      "w": "3068"
+     },
+     " ",
+     {
+      "w": "g"
+     },
+     " (−",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "1"
+     },
+     " ",
+     {
+      "w": "SD"
+     },
+     "). ",
+     [
+      0,
+      168,
+      3
+     ],
+     " ",
+     [
+      0,
+      171,
+      4
+     ],
+     " ",
+     [
+      0,
+      175,
+      3
+     ],
+     " ",
+     [
+      0,
+      178,
+      8
+     ],
+     " ",
+     [
+      0,
+      186,
+      4
+     ],
+     "-",
+     {
+      "w": "au"
+     },
+     "-",
+     [
+      0,
+      192,
+      4
+     ],
+     " ",
+     [
+      0,
+      196,
+      5
+     ],
+     " ",
+     [
+      0,
+      201,
+      5
+     ],
+     " ",
+     [
+      0,
+      206,
+      5
+     ],
+     " ",
+     [
+      0,
+      211,
+      4
+     ],
+     " ",
+     [
+      0,
+      215,
+      5
+     ],
+     " ",
+     [
+      0,
+      220,
+      7
+     ],
+     " ",
+     [
+      0,
+      227,
+      4
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     {
+      "w": "mm"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      236,
+      8
+     ],
+     ". ",
+     [
+      0,
+      244,
+      3
+     ],
+     " ",
+     [
+      0,
+      247,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      254,
+      7
+     ],
+     " ",
+     [
+      0,
+      261,
+      3
+     ],
+     " ",
+     [
+      0,
+      264,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      271,
+      6
+     ],
+     ", ",
+     [
+      0,
+      277,
+      3
+     ],
+     " ",
+     [
+      0,
+      280,
+      7
+     ],
+     " ",
+     [
+      0,
+      287,
+      7
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "7"
+     },
+     " ",
+     [
+      0,
+      297,
+      6
+     ],
+     ", ",
+     [
+      0,
+      303,
+      3
+     ],
+     " ",
+     [
+      0,
+      306,
+      4
+     ],
+     " ",
+     [
+      0,
+      310,
+      5
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "16"
+     },
+     " ",
+     [
+      0,
+      319,
+      6
+     ],
+     ". ",
+     [
+      0,
+      325,
+      3
+     ],
+     " ",
+     [
+      0,
+      328,
+      3
+     ],
+     " ",
+     [
+      0,
+      331,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      341,
+      3
+     ],
+     " ",
+     [
+      0,
+      344,
+      8
+     ],
+     " ",
+     [
+      0,
+      352,
+      5
+     ],
+     " ",
+     [
+      0,
+      357,
+      4
+     ],
+     " ",
+     [
+      0,
+      361,
+      7
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      371,
+      3
+     ],
+     " ",
+     [
+      0,
+      374,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     [
+      0,
+      380,
+      5
+     ],
+     " ",
+     [
+      0,
+      385,
+      3
+     ],
+     " ",
+     [
+      0,
+      388,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      400,
+      13
+     ],
+     " ",
+     [
+      0,
+      413,
+      5
+     ],
+     ". ",
+     [
+      0,
+      418,
+      4
+     ],
+     " ",
+     [
+      0,
+      422,
+      11
+     ],
+     ", ",
+     [
+      0,
+      433,
+      3
+     ],
+     " ",
+     [
+      0,
+      436,
+      5
+     ],
+     " ",
+     [
+      0,
+      441,
+      3
+     ],
+     " ",
+     [
+      0,
+      444,
+      5
+     ],
+     " ",
+     [
+      0,
+      449,
+      3
+     ],
+     " ",
+     [
+      0,
+      452,
+      5
+     ],
+     " ",
+     [
+      0,
+      457,
+      4
+     ],
+     " ",
+     [
+      0,
+      461,
+      7
+     ],
+     ". ",
+     [
+      0,
+      468,
+      3
+     ],
+     " ",
+     [
+      0,
+      471,
+      6
+     ],
+     " ",
+     [
+      0,
+      477,
+      3
+     ],
+     " ",
+     {
+      "w": "13"
+     },
+     ".",
+     {
+      "w": "0"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     " (−",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "9"
+     },
+     " ",
+     {
+      "w": "SD"
+     },
+     "), ",
+     [
+      0,
+      489,
+      6
+     ],
+     " ",
+     {
+      "w": "94"
+     },
+     ".",
+     {
+      "w": "3"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     " (−",
+     {
+      "w": "0"
+     },
+     ".",
+     {
+      "w": "8"
+     },
+     " ",
+     {
+      "w": "SD"
+     },
+     "), ",
+     [
+      0,
+      504,
+      3
+     ],
+     " ",
+     [
+      0,
+      507,
+      3
+     ],
+     " ",
+     {
+      "w": "46"
+     },
+     ".",
+     {
+      "w": "0"
+     },
+     " ",
+     {
+      "w": "cm"
+     },
+     " (−",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "7"
+     },
+     " ",
+     {
+      "w": "SD"
+     },
+     "). ",
+     [
+      0,
+      519,
+      3
+     ],
+     " ",
+     [
+      0,
+      522,
+      3
+     ],
+     " ",
+     [
+      0,
+      525,
+      9
+     ],
+     ". ",
+     [
+      0,
+      534,
+      3
+     ],
+     " ",
+     [
+      0,
+      537,
+      4
+     ],
+     " ",
+     [
+      0,
+      541,
+      3
+     ],
+     " ",
+     [
+      0,
+      544,
+      6
+     ],
+     " ",
+     [
+      0,
+      550,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      555,
+      7
+     ],
+     " ",
+     [
+      0,
+      562,
+      4
+     ],
+     " ",
+     [
+      0,
+      566,
+      3
+     ],
+     " ",
+     [
+      0,
+      569,
+      7
+     ],
+     " ",
+     [
+      0,
+      576,
+      11
+     ],
+     ". ",
+     [
+      0,
+      587,
+      3
+     ],
+     " ",
+     [
+      0,
+      590,
+      8
+     ],
+     " ",
+     [
+      0,
+      598,
+      3
+     ],
+     " ",
+     [
+      0,
+      601,
+      8
+     ],
+     " ",
+     [
+      0,
+      609,
+      4
+     ],
+     " ",
+     [
+      0,
+      613,
+      12
+     ],
+     ", ",
+     [
+      0,
+      625,
+      3
+     ],
+     " ",
+     [
+      0,
+      628,
+      3
+     ],
+     " ",
+     [
+      0,
+      631,
+      3
+     ],
+     " ",
+     [
+      0,
+      634,
+      10
+     ],
+     " ",
+     [
+      0,
+      644,
+      6
+     ],
+     " ",
+     [
+      0,
+      650,
+      3
+     ],
+     " ",
+     [
+      0,
+      653,
+      7
+     ],
+     ". ",
+     [
+      0,
+      660,
+      3
+     ],
+     " ",
+     [
+      0,
+      663,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      667,
+      5
+     ],
+     " ",
+     [
+      0,
+      672,
+      4
+     ],
+     ", ",
+     [
+      0,
+      676,
+      6
+     ],
+     " ",
+     [
+      0,
+      682,
+      5
+     ],
+     " ",
+     [
+      0,
+      687,
+      4
+     ],
+     ", ",
+     [
+      0,
+      691,
+      5
+     ],
+     " ",
+     [
+      0,
+      696,
+      4
+     ],
+     ", ",
+     [
+      0,
+      700,
+      3
+     ],
+     " ",
+     [
+      0,
+      703,
+      10
+     ],
+     " ",
+     [
+      0,
+      713,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      722,
+      3
+     ],
+     " ",
+     [
+      0,
+      725,
+      5
+     ],
+     " (",
+     [
+      0,
+      730,
+      3
+     ],
+     ". ",
+     {
+      "w": "1c"
+     },
+     "). ",
+     [
+      0,
+      733,
+      3
+     ],
+     " ",
+     [
+      0,
+      736,
+      9
+     ],
+     " ",
+     [
+      0,
+      745,
+      3
+     ],
+     " ",
+     [
+      0,
+      748,
+      3
+     ],
+     " ",
+     {
+      "w": "47"
+     },
+     ",",
+     {
+      "w": "XX"
+     },
+     ",+",
+     {
+      "w": "8"
+     },
+     "[",
+     {
+      "w": "3"
+     },
+     "]/",
+     {
+      "w": "46"
+     },
+     ",",
+     {
+      "w": "XX"
+     },
+     "[",
+     {
+      "w": "47"
+     },
+     "]. ",
+     [
+      0,
+      763,
+      5
+     ],
+     " ",
+     [
+      0,
+      768,
+      3
+     ],
+     " ",
+     [
+      0,
+      771,
+      8
+     ],
+     " ",
+     [
+      0,
+      779,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      791,
+      3
+     ],
+     " ",
+     [
+      0,
+      794,
+      10
+     ],
+     " ",
+     [
+      0,
+      804,
+      3
+     ],
+     " ",
+     [
+      0,
+      807,
+      9
+     ],
+     " (",
+     [
+      0,
+      816,
+      3
+     ],
+     ". ",
+     {
+      "w": "1d"
+     },
+     ", ",
+     {
+      "w": "e"
+     },
+     "). || ",
+     [
+      1,
+      104,
+      3
+     ],
+     " ",
+     [
+      1,
+      107,
+      7
+     ],
+     " ",
+     [
+      1,
+      114,
+      6
+     ],
+     " ",
+     [
+      1,
+      120,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      124,
+      4
+     ],
+     " ",
+     [
+      1,
+      128,
+      6
+     ],
+     " ",
+     [
+      1,
+      134,
+      13
+     ],
+     " ",
+     [
+      1,
+      147,
+      5
+     ],
+     " ",
+     [
+      1,
+      152,
+      3
+     ],
+     " ",
+     [
+      1,
+      155,
+      10
+     ],
+     " ",
+     [
+      1,
+      165,
+      10
+     ],
+     ", ",
+     [
+      1,
+      175,
+      9
+     ],
+     " ",
+     [
+      1,
+      184,
+      6
+     ],
+     " ",
+     [
+      1,
+      190,
+      4
+     ],
+     ", ",
+     [
+      1,
+      194,
+      9
+     ],
+     ", ",
+     [
+      1,
+      203,
+      12
+     ],
+     ", ",
+     [
+      1,
+      215,
+      3
+     ],
+     " ",
+     [
+      1,
+      218,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      230,
+      3
+     ],
+     " ",
+     [
+      1,
+      233,
+      10
+     ],
+     " ",
+     [
+      1,
+      243,
+      3
+     ],
+     " ",
+     [
+      1,
+      246,
+      9
+     ],
+     ". || ",
+     {
+      "w": "b"
+     },
+     ", ",
+     {
+      "w": "c"
+     },
+     " ",
+     [
+      2,
+      74,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      86,
+      8
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      2,
+      95,
+      3
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     ". ",
+     [
+      2,
+      99,
+      12
+     ],
+     " ",
+     [
+      2,
+      111,
+      3
+     ],
+     " ",
+     [
+      2,
+      114,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      121,
+      7
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      2,
+      129,
+      3
+     ],
+     " ",
+     [
+      2,
+      132,
+      12
+     ],
+     " ",
+     [
+      2,
+      144,
+      3
+     ],
+     " ",
+     [
+      2,
+      147,
+      7
+     ],
+     " ",
+     [
+      2,
+      154,
+      4
+     ],
+     " ",
+     [
+      2,
+      158,
+      4
+     ],
+     " ",
+     [
+      2,
+      162,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      169,
+      7
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     ". ",
+     {
+      "w": "d"
+     },
+     ", ",
+     {
+      "w": "e"
+     },
+     " ",
+     [
+      2,
+      179,
+      5
+     ],
+     " ",
+     [
+      2,
+      184,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      189,
+      7
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     " (",
+     {
+      "w": "d"
+     },
+     " ",
+     [
+      2,
+      198,
+      5
+     ],
+     " ",
+     [
+      2,
+      203,
+      5
+     ],
+     " ",
+     [
+      2,
+      208,
+      5
+     ],
+     " ",
+     [
+      2,
+      213,
+      4
+     ],
+     ", ",
+     {
+      "w": "e"
+     },
+     " ",
+     [
+      2,
+      218,
+      8
+     ],
+     " ",
+     {
+      "w": "T1"
+     },
+     "-",
+     [
+      2,
+      228,
+      8
+     ],
+     " ",
+     [
+      2,
+      236,
+      4
+     ],
+     "). ",
+     [
+      2,
+      240,
+      3
+     ],
+     " ",
+     [
+      2,
+      243,
+      7
+     ],
+     " ",
+     [
+      2,
+      250,
+      4
+     ],
+     " ",
+     [
+      2,
+      254,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      266,
+      3
+     ],
+     " ",
+     [
+      2,
+      269,
+      10
+     ],
+     " ",
+     [
+      2,
+      279,
+      3
+     ],
+     " ",
+     [
+      2,
+      282,
+      9
+     ],
+     "."
+    ],
+    "n_words": 280,
+    "n_literal_words": 84
+   }
+  }
+ ]
+}

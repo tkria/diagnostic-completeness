@@ -1,0 +1,1691 @@
+{
+ "pmcid": "PMC12110948",
+ "title": "A Series of Patients with Genodermatoses in a Reference Service for Rare Diseases: Results from the Brazilian Rare Genomes Project",
+ "doi": "10.3390/genes16050522",
+ "license_as_stated": "© 2025 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).",
+ "verdict": "has_usable_patients",
+ "notes": "Retrospective WGS case series of 33 genodermatosis probands (CGS/Unicamp, Brazilian Rare Genomes Project 2021-2023). Per-patient clinical synopses, sex, age at first evaluation, consanguinity, diagnosis + MIM, gene/transcript/variant/zygosity/ACMG class are all published in Tables 1-6, so patient-level phenotype IS available. Abstract/Results: '7/30 (23%) presented initially with a double molecular diagnosis, three confirming composed phenotypes'. The seven are patients 3, 4, 5, 6, 13, 14 and 19. The authors then triage them (Discussion): 'In two patients (4 and 6), the second molecular finding was set aside after reversal phenotyping, and in patient 19 it could not be excluded, since both conditions can explain the dental abnormalities that she presents. As previously discussed, patient 14 exhibited homozygosity for a variant in the OCA2 gene resulting from uniparental isodisomy. For the remaining three cases (patients 3, 5, and 13), an addictive effect of both conditions explained their clinical presentation.' Applying the protocol requirement that BOTH diagnoses be classified pathogenic/likely pathogenic (not VUS), only TWO of the seven qualify and are extracted: patient 5 (EVC2 c.50del homozygous PATHOGENIC = Ellis-van Creveld + 22q11.21 microduplication heterozygous PATHOGENIC) and patient 14 (OCA2 homozygous deletion PATHOGENIC = oculocutaneous albinism type II + chr15 loss of heterozygosity/paternal isodisomy PATHOGENIC = Angelman syndrome). Excluded and why: PATIENT 3 (Rapp-Hodgkin syndrome + DEGCAGS syndrome, one of the authors' three 'additive effect' cases, rich phenotype 'Short stature, microcephaly, facial dysmorphisms, decreased tear drainage, alopecia, fragile nails, generalized anhidrosis, cryptorchidism, multiple renal cysts, tracheomalacia, hearing impairment, severe NDD.') - the TP63 c.1991A>G p.(Asp664Gly) heterozygous allele is classified 'VUS', only the ZNF699 c.1327C>T p.(Arg443Ter) homozygous allele is 'Likely Pathogenic', so one locus is not asserted pathogenic; PATIENT 13 (OCA type II + neurodevelopmental disorder with seizures and nonepileptic hyperkinetic movements, the third 'additive effect' case) - ALL FOUR variants (OCA2 c.1441G>A, OCA2 15q13.1 duplication, CACNA1B c.2860C>T, CACNA1B c.3275C>T) are classified 'VUS'; PATIENT 4 (PRKD1 c.2134G>A VUS + SIN3A c.2722C>T VUS) - both VUS and the second finding was explicitly 'set aside after reversal phenotyping'; PATIENT 6 (WDR19 c.1250-1G>A LP + c.812C>T VUS = cranioectodermal dysplasia type 4, plus a COL12A1-containing 6q13 deletion classified 'Pathogenic') - the second finding was also 'set aside after reversal phenotyping' and no second disease label is given; PATIENT 19 (IKBKG exon 4-10 deletion PATHOGENIC = incontinentia pigmenti, plus WNT10B c.1091G>T VUS labelled 'Selective tooth agenesis 8, MIM 617073 (?)' - the question mark is the authors' own) - second locus is a VUS and the authors say the dental phenotype could be explained by either condition. ALSO CHECKED AND EXCLUDED as same-gene/same-mechanism (protocol: two variants in the SAME gene = not eligible): patient 29 (Cockayne syndrome type B) whose ERCC6 c.3778+947T>A is 'Hemizygous, VUS' precisely because the accompanying 'Pathogenic' 10q11.22q11.23 deletion (chr10:45,796,862-50,151,726) removes the other ERCC6 allele - that is one compound diagnosis, not two; and patient 12 (two TYR alleles). No explicit HPO IDs anywhere. No supplementary files were fetched for this PMCID (none present in data/public_multilocus_v2/supplements/); all extracted content is from the article body and Tables 1-6.",
+ "patients": [
+  {
+   "patient_id_as_published": "5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1)",
+   "location": "Table 1 ('Individuals with ectodermal dysplasias diagnosed in the center...'), row 5; Discussion paragraph on ectodermal dysplasias; Discussion paragraph on consanguinity/runs of homozygosity; Discussion paragraph on double molecular diagnoses",
+   "diagnoses": [
+    {
+     "label_verbatim": "Chondroectodermal dysplasia (Ellis–van Creveld syndrome), MIM 225500",
+     "gene": "EVC2 (NM_147127.5)",
+     "variant": "c.50del p.(Gly17ValfsTer44)",
+     "zygosity_inheritance": "Homozygous; reference column: 'novel'. Parents denied consanguinity, but runs of homozygosity 'confirmed consanguinity for patient 5 (NROH = 38; SROH = 597 Mb; FROH = 20.8%)'.",
+     "pathogenicity_as_stated": "Table 1, 'Gene (Transcript) Variant Zygosity, Classification' column: 'Homozygous, Pathogenic'.",
+     "phenotype_relevant": "yes - 'Patient 5 presented with typical features of Ellis–van Creveld syndrome, including delayed neurologic milestones and learning disabilities'"
+    },
+    {
+     "label_verbatim": "chromosome 22q11.2 microduplication syndrome, MIM 608363",
+     "gene": "22q11.21 copy-number gain (no single gene named)",
+     "variant": "seq[GRCh38] dup(22)(q11.21q11.21) NC_000022.11:g. (18948676_21110520)dup/3×",
+     "zygosity_inheritance": "Heterozygous; reference column cites [13,14]",
+     "pathogenicity_as_stated": "Table 1, same column: 'Heterozygous, Pathogenic'.",
+     "phenotype_relevant": "yes - the authors describe 'overlapping features with the second molecular diagnosis of chromosome 22q11.2 microduplication syndrome, a condition with highly variable phenotype, ranging from asymptomatic to severely affected individuals', and list this patient among the three cases where 'an addictive effect of both conditions explained their clinical presentation'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, row 5: '#/Sex/Age' cell ('5', 'M', '6 1/12 y'), 'C' (consanguinity) cell ('-'), and the 'Clinical Synopsis / Diagnosis, MIM' cell (clinical synopsis sentence)",
+    "Discussion, ectodermal dysplasias paragraph, sentence beginning 'Patient 5 presented with typical features of Ellis–van Creveld syndrome...'",
+    "Discussion, consanguinity paragraph, sentences on denied consanguinity and the ROH result for patient 5 (NDD = neurodevelopmental disorder per the Table 1 key)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "The clinical synopsis in Table 1 uses the abbreviation 'NDD' (neurodevelopmental disorder, defined in the table key) rather than granular terms; the Discussion expands it to 'delayed neurologic milestones and learning disabilities'.",
+    "Consanguinity is printed as absent ('-') in Table 1 but the Discussion reports FROH = 20.8%, i.e. 'confirmed consanguinity for patient 5' - the two statements in the paper conflict.",
+    "22q11.2 microduplication syndrome has highly variable and sometimes absent expressivity, as the authors themselves note; the attribution of specific features to the duplication is not made."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "8965cfccaff5ae95ba7a50d0f19952126834141c91c610cb3886525c283ae9b0",
+    "char_length": 831,
+    "parts": [
+     "fulltext_block:475b0955fa6bad37",
+     "fulltext_block:2de63f1b5b034986",
+     "fulltext_block:617c3d4f1bd3c0a6"
+    ],
+    "part_checks": [
+     "6ce34bc89341a299",
+     "87752e65058e8f57",
+     "d567d6a17b922d84"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "5"
+     },
+     " || ",
+     {
+      "w": "M"
+     },
+     " || ",
+     {
+      "w": "6"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     "/",
+     {
+      "w": "12"
+     },
+     " ",
+     {
+      "w": "y"
+     },
+     " || ",
+     {
+      "w": "C"
+     },
+     ": - || ",
+     [
+      0,
+      0,
+      5
+     ],
+     " ",
+     [
+      0,
+      5,
+      7
+     ],
+     ", ",
+     [
+      0,
+      12,
+      10
+     ],
+     ", ",
+     [
+      0,
+      22,
+      4
+     ],
+     " ",
+     [
+      0,
+      26,
+      6
+     ],
+     ", ",
+     [
+      0,
+      32,
+      6
+     ],
+     " ",
+     [
+      0,
+      38,
+      5
+     ],
+     ", ",
+     [
+      0,
+      43,
+      9
+     ],
+     " ",
+     [
+      0,
+      52,
+      11
+     ],
+     ", ",
+     [
+      0,
+      63,
+      4
+     ],
+     " ",
+     [
+      0,
+      67,
+      9
+     ],
+     ", ",
+     [
+      0,
+      76,
+      8
+     ],
+     " ",
+     [
+      0,
+      84,
+      7
+     ],
+     ", ",
+     [
+      0,
+      91,
+      11
+     ],
+     ", ",
+     [
+      0,
+      102,
+      3
+     ],
+     ". || ",
+     [
+      1,
+      0,
+      7
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      1,
+      8,
+      9
+     ],
+     " ",
+     [
+      1,
+      17,
+      4
+     ],
+     " ",
+     [
+      1,
+      21,
+      7
+     ],
+     " ",
+     [
+      1,
+      28,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      38,
+      5
+     ],
+     "–",
+     [
+      1,
+      43,
+      3
+     ],
+     " ",
+     [
+      1,
+      46,
+      7
+     ],
+     " ",
+     [
+      1,
+      53,
+      8
+     ],
+     ", ",
+     [
+      1,
+      61,
+      9
+     ],
+     " ",
+     [
+      1,
+      70,
+      7
+     ],
+     " ",
+     [
+      1,
+      77,
+      10
+     ],
+     " ",
+     [
+      1,
+      87,
+      10
+     ],
+     " ",
+     [
+      1,
+      97,
+      3
+     ],
+     " ",
+     [
+      1,
+      100,
+      8
+     ],
+     " ",
+     [
+      1,
+      108,
+      12
+     ],
+     ", ",
+     [
+      1,
+      120,
+      11
+     ],
+     " ",
+     [
+      1,
+      131,
+      8
+     ],
+     " ",
+     [
+      1,
+      139,
+      4
+     ],
+     " ",
+     [
+      1,
+      143,
+      3
+     ],
+     " ",
+     [
+      1,
+      146,
+      6
+     ],
+     " ",
+     [
+      1,
+      152,
+      9
+     ],
+     " ",
+     [
+      1,
+      161,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      172,
+      10
+     ],
+     " ",
+     [
+      1,
+      182,
+      5
+     ],
+     ".",
+     {
+      "w": "2"
+     },
+     " ",
+     [
+      1,
+      188,
+      16
+     ],
+     " ",
+     [
+      1,
+      204,
+      8
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      213,
+      9
+     ],
+     " ",
+     [
+      1,
+      222,
+      4
+     ],
+     " ",
+     [
+      1,
+      226,
+      6
+     ],
+     " ",
+     [
+      1,
+      232,
+      8
+     ],
+     " ",
+     [
+      1,
+      240,
+      9
+     ],
+     ", ",
+     [
+      1,
+      249,
+      7
+     ],
+     " ",
+     [
+      1,
+      256,
+      4
+     ],
+     " ",
+     [
+      1,
+      260,
+      12
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      274,
+      8
+     ],
+     " ",
+     [
+      1,
+      282,
+      8
+     ],
+     " ",
+     [
+      1,
+      290,
+      11
+     ],
+     ". || ",
+     [
+      2,
+      0,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      10,
+      12
+     ],
+     ", ",
+     [
+      2,
+      22,
+      4
+     ],
+     " ",
+     [
+      2,
+      26,
+      8
+     ],
+     " (",
+     {
+      "w": "3"
+     },
+     ", ",
+     {
+      "w": "5"
+     },
+     ", ",
+     {
+      "w": "14"
+     },
+     ", ",
+     [
+      2,
+      38,
+      3
+     ],
+     " ",
+     {
+      "w": "24"
+     },
+     ") ",
+     [
+      2,
+      43,
+      4
+     ],
+     " ",
+     [
+      2,
+      47,
+      4
+     ],
+     " ",
+     [
+      2,
+      51,
+      10
+     ],
+     " ",
+     [
+      2,
+      61,
+      8
+     ],
+     ", ",
+     [
+      2,
+      69,
+      3
+     ],
+     " ",
+     [
+      2,
+      72,
+      5
+     ],
+     " (",
+     [
+      2,
+      77,
+      8
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      2,
+      86,
+      3
+     ],
+     " ",
+     {
+      "w": "24"
+     },
+     "), ",
+     [
+      2,
+      91,
+      4
+     ],
+     " ",
+     [
+      2,
+      95,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      2,
+      101,
+      7
+     ],
+     " ",
+     [
+      2,
+      108,
+      3
+     ],
+     " ",
+     [
+      2,
+      111,
+      6
+     ],
+     " ",
+     [
+      2,
+      117,
+      13
+     ],
+     " ",
+     [
+      2,
+      130,
+      3
+     ],
+     " ",
+     [
+      2,
+      133,
+      4
+     ],
+     " ",
+     [
+      2,
+      137,
+      3
+     ],
+     " ",
+     [
+      2,
+      140,
+      4
+     ],
+     " ",
+     [
+      2,
+      144,
+      3
+     ],
+     " ",
+     [
+      2,
+      147,
+      4
+     ],
+     " ",
+     [
+      2,
+      151,
+      7
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      2,
+      160,
+      11
+     ],
+     " ",
+     [
+      2,
+      171,
+      10
+     ],
+     ". ... ",
+     [
+      2,
+      560,
+      3
+     ],
+     " ",
+     [
+      2,
+      563,
+      9
+     ],
+     " ",
+     [
+      2,
+      572,
+      13
+     ],
+     " ",
+     [
+      2,
+      585,
+      3
+     ],
+     " ",
+     [
+      2,
+      588,
+      7
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     " (",
+     [
+      2,
+      596,
+      4
+     ],
+     " = ",
+     {
+      "w": "38"
+     },
+     "; ",
+     [
+      2,
+      602,
+      4
+     ],
+     " = ",
+     {
+      "w": "597"
+     },
+     " ",
+     {
+      "w": "Mb"
+     },
+     "; ",
+     [
+      2,
+      611,
+      4
+     ],
+     " = ",
+     {
+      "w": "20"
+     },
+     ".",
+     {
+      "w": "8"
+     },
+     "%)."
+    ],
+    "n_words": 117,
+    "n_literal_words": 28
+   }
+  },
+  {
+   "patient_id_as_published": "14 (referred to in the text as 'patient 14'; row '#14' of Table 3)",
+   "location": "Table 3 ('Individuals with albinism diagnosed in the center...'), row 14; Discussion paragraph on albinism; Discussion paragraph on consanguinity/uniparental isodisomy; Discussion paragraph on double molecular diagnoses",
+   "diagnoses": [
+    {
+     "label_verbatim": "Oculocutaneous albinism type II, MIM: 203200",
+     "gene": "OCA2 (NM_000275.3)",
+     "variant": "seq[GRCh38] del(15)(q13.1q13.1) NC_000015.10:g. (28017719_28020677)del/1×",
+     "zygosity_inheritance": "Homozygous (the homozygous state arising through uniparental isodisomy: 'the variant in patient 14 was also associated with uniparental isodisomy, which thoroughly explains his homozygous status'; 'patient 14 exhibited homozygosity for a variant in the OCA2 gene resulting from uniparental isodisomy'); reference column cites [22]",
+     "pathogenicity_as_stated": "Table 3, 'Gene (Transcript) Variant Zygosity, Classification' column: 'Homozygous, Pathogenic'.",
+     "phenotype_relevant": "yes - generalized skin and hair hypopigmentation, pink irides, nystagmus"
+    },
+    {
+     "label_verbatim": "Angelman syndrome, MIM: 105830",
+     "gene": "chromosome 15 uniparental (paternal) isodisomy - no single gene named",
+     "variant": "Loss of Heterozygosity chr15: 1-101.991.189 [hg38]",
+     "zygosity_inheritance": "paternal isodisomy of chromosome 15 ('patient 14 with Angelman syndrome due to a paternal isodisomy of chromosome 15'); reference column cites [23]",
+     "pathogenicity_as_stated": "Table 3, same column: 'Pathogenic' (no zygosity term printed for this row, only 'Pathogenic').",
+     "phenotype_relevant": "yes - severe NDD, abnormal gait, behavioral abnormalities, ASD"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 3, row 14: '#/Sex/Age' cell ('14', 'M', '2 8/12 y'), 'C' (consanguinity) cell ('-'), and the 'Clinical Synopsis / Diagnosis, MIM' cell (clinical synopsis sentence). Key: ASD = autism spectrum disorder; NDD = neurodevelopmental disorder",
+    "Discussion, albinism paragraph (the sentences covering patients 11-14; the patient 11/12/13 clauses are retained only because they are inseparable from the sentence naming patient 14)",
+    "Discussion, consanguinity paragraph, sentence on uniparental isodisomy in patient 14"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "SINGLE UNDERLYING EVENT: both diagnoses arise from one paternal uniparental isodisomy of chromosome 15 - it unmasks the homozygous OCA2 deletion at 15q13.1 AND removes the maternal contribution to the imprinted 15q11.2 Angelman region. Two distinct disease entities and two distinct loci/mechanisms, but not two independent genomic events; this is a UPD-type dual diagnosis rather than two unrelated hits.",
+    "INTERNAL INCONSISTENCY IN THE PAPER: the Discussion says patient 14 carries 'a heterozygous 142.2 kb duplication comprising exons 3 to 19 of the OCA2 gene', but Table 3 assigns the 142.2 kb duplication (g.27898042_28040209dup/3x) to PATIENT 13 and assigns patient 14 a homozygous ~3 kb DELETION (g.28017719_28020677del/1x). The Table 3 entry is used here.",
+    "The 'Loss of Heterozygosity chr15: 1-101.991.189 [hg38]' row prints no zygosity, only 'Pathogenic'; the coordinate uses European decimal-point thousands separators.",
+    "The clinical synopsis uses the abbreviations NDD and ASD rather than granular phenotype terms; no age of onset or per-feature attribution is given."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "3f08f3f2a7fe3f789761871941827842ba5ed99d34490480a45473d054704446",
+    "char_length": 1124,
+    "parts": [
+     "fulltext_block:143ae8891c472ed6",
+     "fulltext_block:c5f937026e9cce79",
+     "fulltext_block:617c3d4f1bd3c0a6"
+    ],
+    "part_checks": [
+     "1c501fdbd9cea950",
+     "1985145466d144ee",
+     "17fb251b92c8f7b9"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "14"
+     },
+     " || ",
+     {
+      "w": "M"
+     },
+     " || ",
+     {
+      "w": "2"
+     },
+     " ",
+     {
+      "w": "8"
+     },
+     "/",
+     {
+      "w": "12"
+     },
+     " ",
+     {
+      "w": "y"
+     },
+     " || ",
+     {
+      "w": "C"
+     },
+     ": - || ",
+     [
+      0,
+      0,
+      11
+     ],
+     " ",
+     [
+      0,
+      11,
+      4
+     ],
+     " ",
+     [
+      0,
+      15,
+      3
+     ],
+     " ",
+     [
+      0,
+      18,
+      4
+     ],
+     " ",
+     [
+      0,
+      22,
+      16
+     ],
+     ", ",
+     [
+      0,
+      38,
+      4
+     ],
+     " ",
+     [
+      0,
+      42,
+      6
+     ],
+     ", ",
+     [
+      0,
+      48,
+      9
+     ],
+     ", ",
+     [
+      0,
+      57,
+      6
+     ],
+     " ",
+     [
+      0,
+      63,
+      3
+     ],
+     ", ",
+     [
+      0,
+      66,
+      8
+     ],
+     " ",
+     [
+      0,
+      74,
+      4
+     ],
+     ", ",
+     [
+      0,
+      78,
+      10
+     ],
+     " ",
+     [
+      0,
+      88,
+      13
+     ],
+     ", ",
+     [
+      0,
+      101,
+      3
+     ],
+     ". || ",
+     [
+      1,
+      0,
+      8
+     ],
+     " ",
+     {
+      "w": "11"
+     },
+     " ",
+     [
+      1,
+      10,
+      3
+     ],
+     " ",
+     {
+      "w": "12"
+     },
+     " ",
+     [
+      1,
+      15,
+      3
+     ],
+     " ",
+     [
+      1,
+      18,
+      8
+     ],
+     " ",
+     [
+      1,
+      26,
+      9
+     ],
+     " ",
+     [
+      1,
+      35,
+      8
+     ],
+     " ",
+     [
+      1,
+      43,
+      9
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      54,
+      8
+     ],
+     " ",
+     [
+      1,
+      62,
+      10
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      74,
+      3
+     ],
+     " ",
+     [
+      1,
+      77,
+      3
+     ],
+     " ",
+     [
+      1,
+      80,
+      4
+     ],
+     ". ",
+     {
+      "w": "On"
+     },
+     " ",
+     [
+      1,
+      86,
+      3
+     ],
+     " ",
+     [
+      1,
+      89,
+      5
+     ],
+     " ",
+     [
+      1,
+      94,
+      4
+     ],
+     ", ",
+     [
+      1,
+      98,
+      8
+     ],
+     " ",
+     {
+      "w": "13"
+     },
+     " ",
+     [
+      1,
+      108,
+      3
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     [
+      1,
+      113,
+      9
+     ],
+     " ",
+     [
+      1,
+      122,
+      4
+     ],
+     " ",
+     [
+      1,
+      126,
+      8
+     ],
+     " ",
+     [
+      1,
+      134,
+      3
+     ],
+     " ",
+     [
+      1,
+      137,
+      3
+     ],
+     ", ",
+     [
+      1,
+      140,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      145,
+      7
+     ],
+     " ",
+     [
+      1,
+      152,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      163,
+      13
+     ],
+     " ",
+     [
+      1,
+      176,
+      16
+     ],
+     " ",
+     [
+      1,
+      192,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      202,
+      5
+     ],
+     " [",
+     {
+      "w": "32"
+     },
+     "] ",
+     [
+      1,
+      207,
+      3
+     ],
+     " ",
+     [
+      1,
+      210,
+      10
+     ],
+     " ",
+     [
+      1,
+      220,
+      3
+     ],
+     " ",
+     [
+      1,
+      223,
+      4
+     ],
+     ". ",
+     [
+      1,
+      227,
+      9
+     ],
+     " ",
+     [
+      1,
+      236,
+      7
+     ],
+     " ",
+     [
+      1,
+      243,
+      9
+     ],
+     " ",
+     [
+      1,
+      252,
+      4
+     ],
+     " ",
+     [
+      1,
+      256,
+      4
+     ],
+     " ",
+     [
+      1,
+      260,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      264,
+      6
+     ],
+     " ",
+     [
+      1,
+      270,
+      9
+     ],
+     " ",
+     [
+      1,
+      279,
+      9
+     ],
+     " ",
+     [
+      1,
+      288,
+      3
+     ],
+     " ",
+     [
+      1,
+      291,
+      4
+     ],
+     " ",
+     [
+      1,
+      295,
+      4
+     ],
+     ", ",
+     [
+      1,
+      299,
+      7
+     ],
+     " ",
+     {
+      "w": "13"
+     },
+     " ",
+     [
+      1,
+      308,
+      4
+     ],
+     " ",
+     [
+      1,
+      312,
+      3
+     ],
+     " ",
+     [
+      1,
+      315,
+      10
+     ],
+     " ",
+     [
+      1,
+      325,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      335,
+      3
+     ],
+     " ",
+     [
+      1,
+      338,
+      7
+     ],
+     " ",
+     [
+      1,
+      345,
+      4
+     ],
+     " ",
+     [
+      1,
+      349,
+      11
+     ],
+     " ",
+     [
+      1,
+      360,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      365,
+      3
+     ],
+     " ",
+     [
+      1,
+      368,
+      4
+     ],
+     " ",
+     [
+      1,
+      372,
+      8
+     ],
+     " ",
+     [
+      1,
+      380,
+      3
+     ],
+     " ",
+     [
+      1,
+      383,
+      12
+     ],
+     " ",
+     [
+      1,
+      395,
+      12
+     ],
+     " ",
+     [
+      1,
+      407,
+      9
+     ],
+     ", ",
+     [
+      1,
+      416,
+      3
+     ],
+     " ",
+     [
+      1,
+      419,
+      7
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     [
+      1,
+      428,
+      4
+     ],
+     " ",
+     [
+      1,
+      432,
+      8
+     ],
+     " ",
+     [
+      1,
+      440,
+      8
+     ],
+     " ",
+     [
+      1,
+      448,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      454,
+      8
+     ],
+     " ",
+     [
+      1,
+      462,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      473,
+      10
+     ],
+     " ",
+     {
+      "w": "15"
+     },
+     " ",
+     [
+      1,
+      485,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      494,
+      12
+     ],
+     " ",
+     {
+      "w": "142"
+     },
+     ".",
+     {
+      "w": "2"
+     },
+     " ",
+     {
+      "w": "kb"
+     },
+     " ",
+     [
+      1,
+      512,
+      11
+     ],
+     " ",
+     [
+      1,
+      523,
+      10
+     ],
+     " ",
+     [
+      1,
+      533,
+      5
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "19"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      545,
+      3
+     ],
+     " ",
+     [
+      1,
+      548,
+      4
+     ],
+     " ",
+     [
+      1,
+      552,
+      4
+     ],
+     ". ",
+     [
+      1,
+      556,
+      4
+     ],
+     " ",
+     [
+      1,
+      560,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      573,
+      8
+     ],
+     " ",
+     [
+      1,
+      581,
+      3
+     ],
+     " ",
+     [
+      1,
+      584,
+      8
+     ],
+     " ",
+     [
+      1,
+      592,
+      8
+     ],
+     " ",
+     [
+      1,
+      600,
+      3
+     ],
+     " ",
+     [
+      1,
+      603,
+      10
+     ],
+     " ",
+     [
+      1,
+      613,
+      8
+     ],
+     " [",
+     {
+      "w": "23"
+     },
+     "], ",
+     [
+      1,
+      621,
+      9
+     ],
+     " ",
+     [
+      1,
+      630,
+      7
+     ],
+     " ",
+     [
+      1,
+      637,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      643,
+      3
+     ],
+     " ",
+     [
+      1,
+      646,
+      9
+     ],
+     " ",
+     [
+      1,
+      655,
+      10
+     ],
+     " [",
+     {
+      "w": "33"
+     },
+     "]. || ",
+     {
+      "w": "In"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      184,
+      10
+     ],
+     " ",
+     [
+      2,
+      194,
+      9
+     ],
+     ", ",
+     [
+      2,
+      203,
+      3
+     ],
+     " ",
+     [
+      2,
+      206,
+      7
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      215,
+      7
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     [
+      2,
+      224,
+      3
+     ],
+     " ",
+     [
+      2,
+      227,
+      4
+     ],
+     " ",
+     [
+      2,
+      231,
+      10
+     ],
+     " ",
+     [
+      2,
+      241,
+      4
+     ],
+     " ",
+     [
+      2,
+      245,
+      11
+     ],
+     " ",
+     [
+      2,
+      256,
+      9
+     ],
+     ", ",
+     [
+      2,
+      265,
+      5
+     ],
+     " ",
+     [
+      2,
+      270,
+      10
+     ],
+     " ",
+     [
+      2,
+      280,
+      8
+     ],
+     " ",
+     [
+      2,
+      288,
+      3
+     ],
+     " ",
+     [
+      2,
+      291,
+      10
+     ],
+     " ",
+     [
+      2,
+      301,
+      6
+     ],
+     "."
+    ],
+    "n_words": 169,
+    "n_literal_words": 43
+   }
+  }
+ ]
+}

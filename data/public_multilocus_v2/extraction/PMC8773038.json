@@ -1,0 +1,5809 @@
+{
+ "pmcid": "PMC8773038",
+ "title": "There Is More Than Meets the Eye: Identification of Dual Molecular Diagnosis in Patients Affected by Hearing Loss",
+ "doi": "10.3390/biomedicines10010012",
+ "license_as_stated": "© 2021 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).",
+ "verdict": "has_usable_patients",
+ "notes": "Biomedicines 2022;10(1):12. Italian HL cohort (IRCCS Burlo Garofolo, Trieste + Policlinico S.Orsola-Malpighi, Bologna); 82 HL probands screened by a multi-step approach (GJB2/GJB6/MT-RNR1 -> MLPA for STRC/CATSPER2/OTOA -> trio WES). Results: 'Among the 82 cases analyzed, a total of seven patients presented with a dual molecular diagnosis (8.5%).' Authors split them into (1) distinct phenotypes = Families 1,2,3,4,5 and (2) overlapping phenotypes (both loci cause HL) = Families 6,7. All 7 probands extracted below. IMPORTANT SOURCE-LEVEL CAVEAT: the paper contains NO formal ACMG/ACMG-code classification for any individual variant. Grep of the full XML finds only prose terms ('pathogenic' x14, 'likely pathogenic' x4, 'ACMG' x1 - the latter only in Methods describing the eVai software). Pathogenicity is asserted only in narrative wording ('likely pathogenic', 'already described as causative of', 'known ... pathogenic mutation', or in several cases no classifying word at all). Supplement biomedicines-10-00012-s001.zip was extracted (data/public_multilocus_v2/supplements_x/PMC8773038/) and contains exactly TWO files: Suppl_Table_1.xlsx = 'Audiometric features of all the patients and relatives enrolled in the study' (pure-tone thresholds in dB at 250-8000 Hz per ear, per family member; NO variant or pathogenicity data) and Figure_S1.pdf = Sanger chromatograms + cross-species protein alignments (custom-encoded font, no extractable classification text; figure legend in body says 'Genetic findings of the families carrying a dual molecular diagnosis and protein sequence alignment across species'). So NO ACMG classification exists in body OR supplement for any of the 14 loci. Families 5 and 7 were previously published by the same group (ref [5]) and are summarized only briefly here. Table 1 layout note: continuation rows carrying a second cDNA change are un-labelled; for Families 2, 3, 4 and 6 they belong to Gene 1 (confirmed by narrative), and for Family 7 the continuation row (c.11864G > A) belongs to Gene 2 (USH2A), since the narrative gives EYA4 a single variant and USH2A two.",
+ "patients": [
+  {
+   "patient_id_as_published": "Fam 1 proband (Suppl. Table S1 pedigree ID III:1)",
+   "location": "Table 1 row 'Family ID 1'; Results 3.1 'Family 1. Hearing Loss and Myopathy'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "Hearing loss (Table 1 'Clinical Phenotype': 'Hearing loss and myopathy'); the paper does not name the STRC-related disease entity",
+     "gene": "STRC (NM_153700.2)",
+     "variant": "gene deletion",
+     "zygosity_inheritance": "Hom; maternal + paternal (both parents heterozygous)",
+     "pathogenicity_as_stated": "NO explicit pathogenicity/ACMG classification stated anywhere. Results 3.1: 'The analysis of CNVs in STRC, CATSPER2, and OTOA genes through MLPA revealed the presence of a homozygous STRC (NM_153700.2) deletion in the proband (Supplementary Figure S1A, Table 1), inherited from the parents (both heterozygous).' Causality is implied only by inclusion in Table 1 'List of dual molecular diagnoses identified by WES and MLPA'.",
+     "phenotype_relevant": "yes (mild-moderate HL across all frequencies in the proband; normal hearing in both parents)"
+    },
+    {
+     "label_verbatim": "epiphyseal dysplasia, type 3, with or without myopathy (MIM#: 600969, ORPHA: 166002)",
+     "gene": "COL9A3 (NM_001853.4)",
+     "variant": "c.1378G > A, p.(Gly460Ser) (exon 27)",
+     "zygosity_inheritance": "Het; maternal; autosomal dominant",
+     "pathogenicity_as_stated": "'a likely pathogenic missense variant in COL9A3 (NM_001853.4)' (Results 3.1). Supporting evidence given: 'affects a highly conserved residue. It is predicted as damaging by the in silico tools used during data analysis and was found at the heterozygous state both in the mother and the proband, likely explaining the clinically diagnosed myopathy.' No ACMG code or class given.",
+     "phenotype_relevant": "questionable in the PROBAND: the biopsy-confirmed myopathy is in the MOTHER; the only myopathy-related feature attributed to the proband is 'the mother outlined the presence of muscle and joint pain also in the proband'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 1 (verbatim)",
+    "Results 3.1, first sentence",
+    "Results 3.1, second paragraph (note: myopathy description belongs to the MOTHER and maternal aunt; only 'muscle and joint pain' is attributed to the proband)",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 1 / III:1 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG: second diagnosis (COL9A3) is classified only as 'likely pathogenic' - no ACMG codes, no ClinVar/HGMD precedent cited; evidence given is conservation + in silico prediction only.",
+    "FLAG: the myopathy phenotype in the PROBAND is limited to 'muscle and joint pain' reported by the mother; the biopsy-confirmed myopathy is the mother's. Authors hedge: 'likely explaining the clinically diagnosed myopathy'.",
+    "FLAG: the first diagnosis (homozygous STRC deletion) is given NO pathogenicity classification and NO disease label anywhere in the paper; causality is implicit only.",
+    "STRC deletions are commonly contiguous with CATSPER2 (deafness-infertility syndrome); the paper does not state whether CATSPER2 is included in this deletion."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "2ffe6d1a305f44c4e719f2abf511a1f37d8229317ef09999f1836aa512173d0c",
+    "char_length": 915,
+    "parts": [
+     "fulltext_block:efbac5e6ef71d81d",
+     "fulltext_block:e008c06e18c36f17",
+     "fulltext_block:1b1add401c1cc128",
+     "fulltext_block:d917eea7094b1eb7",
+     "fulltext_block:279bf8938ace64a5",
+     "fulltext_block:84c6901cbbed6721",
+     "fulltext_block:1d86ebaf50ef63b9",
+     "fulltext_block:3ececf09ca009e84",
+     "fulltext_block:eb9de5cf2ebea2ba",
+     "fulltext_block:637bc464e5847108",
+     "fulltext_block:2eb53f31ee56bf38",
+     "fulltext_block:8514a83e1eab6c1a",
+     "tables_txt",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "cf1a8e2ff02dcd9e",
+     "b64e20f48c1e6813",
+     "0140555bf9b6a8e9",
+     "889393fb69a5b305",
+     "af44b28c1a65028b",
+     "b5a968bc77684ada",
+     "691b59f029ea5e7b",
+     "bf490ce9cc2a40d8",
+     "4cb4ea25583c2564",
+     "33c9af7555d2460d",
+     "f6c48b6b20435f3d",
+     "0d4fc4a78d3706ed",
+     "d34a569ab7aaa54d",
+     "95034aa5d6c4ee50"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      9,
+      7
+     ],
+     " ",
+     [
+      1,
+      7,
+      4
+     ],
+     " ",
+     [
+      1,
+      11,
+      3
+     ],
+     " ",
+     [
+      1,
+      14,
+      8
+     ],
+     " || ",
+     [
+      2,
+      0,
+      3
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " (",
+     [
+      3,
+      0,
+      6
+     ],
+     " ",
+     {
+      "w": "2A"
+     },
+     "), ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      4,
+      7,
+      7
+     ],
+     " ",
+     [
+      4,
+      14,
+      3
+     ],
+     "-",
+     [
+      4,
+      17,
+      14
+     ],
+     " ",
+     [
+      4,
+      31,
+      6
+     ],
+     ", ",
+     [
+      4,
+      37,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      4,
+      46,
+      7
+     ],
+     " ",
+     [
+      5,
+      18,
+      10
+     ],
+     " ",
+     [
+      5,
+      28,
+      3
+     ],
+     " ",
+     [
+      5,
+      78,
+      3
+     ],
+     " ",
+     [
+      5,
+      269,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      6,
+      257,
+      8
+     ],
+     " ",
+     [
+      6,
+      265,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      6,
+      11,
+      3
+     ],
+     " ",
+     [
+      7,
+      253,
+      7
+     ],
+     ", ",
+     {
+      "w": "an"
+     },
+     " ",
+     {
+      "w": "11"
+     },
+     "-",
+     [
+      8,
+      82,
+      4
+     ],
+     "-",
+     [
+      2,
+      110,
+      3
+     ],
+     " ",
+     [
+      2,
+      113,
+      3
+     ],
+     ". || ",
+     [
+      9,
+      0,
+      3
+     ],
+     " ",
+     [
+      9,
+      3,
+      11
+     ],
+     " ",
+     [
+      9,
+      14,
+      10
+     ],
+     " ",
+     [
+      9,
+      24,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      9,
+      33,
+      4
+     ],
+     "-",
+     [
+      9,
+      37,
+      8
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     " ",
+     [
+      9,
+      47,
+      6
+     ],
+     " ",
+     [
+      9,
+      53,
+      3
+     ],
+     " ",
+     [
+      9,
+      56,
+      11
+     ],
+     " ",
+     [
+      9,
+      67,
+      3
+     ],
+     " ",
+     [
+      9,
+      70,
+      6
+     ],
+     " ",
+     [
+      9,
+      76,
+      7
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      9,
+      85,
+      4
+     ],
+     " ",
+     [
+      9,
+      89,
+      7
+     ],
+     " (",
+     [
+      10,
+      0,
+      13
+     ],
+     " ",
+     [
+      11,
+      189,
+      5
+     ],
+     " ",
+     {
+      "w": "S1"
+     },
+     "). ",
+     [
+      12,
+      289,
+      6
+     ],
+     " ",
+     [
+      7,
+      83,
+      7
+     ],
+     " ",
+     [
+      9,
+      109,
+      11
+     ],
+     " ",
+     [
+      9,
+      120,
+      3
+     ],
+     " ",
+     [
+      9,
+      123,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      133,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      143,
+      7
+     ],
+     " ",
+     [
+      9,
+      150,
+      6
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      9,
+      158,
+      3
+     ],
+     " ",
+     [
+      9,
+      161,
+      6
+     ],
+     " (",
+     [
+      9,
+      167,
+      9
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      9,
+      178,
+      6
+     ],
+     " ",
+     [
+      9,
+      184,
+      6
+     ],
+     "), ",
+     [
+      9,
+      190,
+      10
+     ],
+     " ",
+     [
+      9,
+      200,
+      4
+     ],
+     " ",
+     [
+      9,
+      204,
+      8
+     ],
+     " ",
+     [
+      9,
+      212,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      222,
+      3
+     ],
+     " ",
+     [
+      9,
+      225,
+      4
+     ],
+     " ",
+     [
+      9,
+      229,
+      3
+     ],
+     ", ",
+     [
+      9,
+      232,
+      8
+     ],
+     " ",
+     [
+      9,
+      240,
+      6
+     ],
+     ", ",
+     [
+      9,
+      246,
+      3
+     ],
+     " ",
+     [
+      9,
+      249,
+      11
+     ],
+     " ",
+     [
+      9,
+      260,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      273,
+      3
+     ],
+     " ",
+     [
+      9,
+      276,
+      8
+     ],
+     " ",
+     [
+      9,
+      284,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      290,
+      3
+     ],
+     " ",
+     [
+      9,
+      293,
+      4
+     ],
+     ". ",
+     [
+      9,
+      297,
+      3
+     ],
+     " ",
+     [
+      9,
+      300,
+      8
+     ],
+     " ",
+     [
+      9,
+      308,
+      4
+     ],
+     " ",
+     [
+      9,
+      312,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      9,
+      321,
+      7
+     ],
+     " ",
+     [
+      9,
+      328,
+      9
+     ],
+     ", ",
+     [
+      9,
+      337,
+      3
+     ],
+     " ",
+     [
+      9,
+      340,
+      3
+     ],
+     " ",
+     [
+      9,
+      343,
+      6
+     ],
+     " ",
+     [
+      9,
+      349,
+      8
+     ],
+     " ",
+     [
+      9,
+      357,
+      3
+     ],
+     " ",
+     [
+      9,
+      360,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      9,
+      370,
+      6
+     ],
+     " ",
+     [
+      9,
+      376,
+      3
+     ],
+     " ",
+     [
+      9,
+      379,
+      5
+     ],
+     " ",
+     [
+      9,
+      384,
+      4
+     ],
+     " ",
+     [
+      9,
+      388,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      9,
+      394,
+      3
+     ],
+     " ",
+     [
+      9,
+      397,
+      7
+     ],
+     ". || ",
+     [
+      13,
+      448,
+      3
+     ],
+     ":",
+     {
+      "w": "1"
+     },
+     " (",
+     [
+      13,
+      452,
+      7
+     ],
+     ") ",
+     [
+      13,
+      131,
+      4
+     ],
+     " ",
+     [
+      13,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "35"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "; ",
+     [
+      13,
+      144,
+      5
+     ],
+     " ",
+     [
+      13,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "35"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ""
+    ],
+    "n_words": 166,
+    "n_literal_words": 72
+   }
+  },
+  {
+   "patient_id_as_published": "Fam 2 proband (Suppl. Table S1 pedigree ID II:1)",
+   "location": "Table 1 row 'Family ID 2'; Results 3.2 'Family 2. Hearing Loss, Distal Renal Tubular Acidosis (dRTA), and Marfan Syndrome'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "dRTA and HL (MIM#: 267300, ORPHA: 18)  [i.e. distal renal tubular acidosis with sensorineural deafness]",
+     "gene": "ATP6V1B1 (NM_001692.4)",
+     "variant": "c.242T > C, p.(Leu81Pro) and c.687 + 1G > A (protein change NA)",
+     "zygosity_inheritance": "compound heterozygous (Het maternal c.242T > C; Het paternal c.687 + 1G > A); autosomal recessive",
+     "pathogenicity_as_stated": "'two compound heterozygous mutations already described as causative of dRTA and HL (MIM#: 267300, ORPHA: 18) [16,17], the c.242T > C, p.(Leu81Pro) and the c.687 + 1G > A, in the ATP6V1B1 gene (NM_001692.4) in the proband' (Results 3.2). No ACMG class given; causality asserted by literature precedent.",
+     "phenotype_relevant": "yes (congenital progressive asymmetric HL + biochemically documented dRTA in the proband)"
+    },
+    {
+     "label_verbatim": "Marfan syndrome (MIM#: 154700, ORPHA: 558)",
+     "gene": "FBN1 (NM_000138.5)",
+     "variant": "c.4930C > T, p.(Arg1644*)",
+     "zygosity_inheritance": "Het; maternal (present in proband and mother); autosomal dominant",
+     "pathogenicity_as_stated": "'a nonsense mutation already described as causative of Marfan syndrome (MIM#: 154700, ORPHA: 558) [15] in FBN1 (NM_000138.5) (c.4930C > T, p.(Arg1644*)), at the heterozygous state both in the proband and the mother' (Results 3.2). No ACMG class given; causality asserted by literature precedent.",
+     "phenotype_relevant": "yes (proband and mother both show Marfan-attributable features)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 2 (verbatim)",
+    "Results 3.2, first sentence",
+    "Results 3.2, second paragraph",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 2 / II:1 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "Cleanest case in the paper: both loci asserted causal by published precedent, both phenotypes documented in the proband. No ACMG codes given (source-wide limitation).",
+    "Marfan-syndrome features are described jointly for the proband AND the mother ('both the proband ... and the mother showed a series of clinical features attributable to Marfan syndrome'); the list is not itemised separately for the proband."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "d478a4a76337e12604e5745ad3c121b00147e5a9b76263bb13e0f11d38137933",
+    "char_length": 1102,
+    "parts": [
+     "fulltext_block:d9212e074f13353c",
+     "fulltext_block:279bf8938ace64a5",
+     "fulltext_block:8514a83e1eab6c1a",
+     "fulltext_block:1b1add401c1cc128",
+     "fulltext_block:229906195b87ca89",
+     "fulltext_block:2eb53f31ee56bf38",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "2f6a758212954349",
+     "1c078fecb3ba5bba",
+     "98224b6c7d12fbec",
+     "2af23b1a2cd1f030",
+     "fff892123a88398a",
+     "f6c48b6b20435f3d",
+     "103a44ab8abf07c3"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      7
+     ],
+     " ",
+     [
+      0,
+      7,
+      4
+     ],
+     ", ",
+     [
+      0,
+      11,
+      6
+     ],
+     " ",
+     [
+      0,
+      17,
+      5
+     ],
+     " ",
+     [
+      0,
+      22,
+      7
+     ],
+     " ",
+     [
+      0,
+      29,
+      8
+     ],
+     " (",
+     [
+      0,
+      37,
+      4
+     ],
+     ") ",
+     [
+      0,
+      41,
+      3
+     ],
+     " ",
+     [
+      0,
+      44,
+      6
+     ],
+     " ",
+     [
+      0,
+      50,
+      8
+     ],
+     " || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     " (",
+     [
+      2,
+      82,
+      6
+     ],
+     " ",
+     {
+      "w": "2B"
+     },
+     "), ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      3,
+      7,
+      7
+     ],
+     " ",
+     [
+      3,
+      14,
+      3
+     ],
+     "-",
+     [
+      3,
+      17,
+      14
+     ],
+     " ",
+     [
+      3,
+      31,
+      6
+     ],
+     ", ",
+     [
+      3,
+      37,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      3,
+      63,
+      3
+     ],
+     " ",
+     [
+      1,
+      46,
+      10
+     ],
+     "’",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      1,
+      57,
+      9
+     ],
+     " ",
+     [
+      1,
+      66,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      70,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      79,
+      8
+     ],
+     " ",
+     [
+      1,
+      87,
+      6
+     ],
+     " ",
+     [
+      1,
+      93,
+      8
+     ],
+     ". || ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      4,
+      2,
+      10
+     ],
+     ", ",
+     [
+      4,
+      12,
+      4
+     ],
+     " ",
+     [
+      4,
+      16,
+      3
+     ],
+     " ",
+     [
+      4,
+      19,
+      7
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     "-",
+     [
+      4,
+      29,
+      4
+     ],
+     "-",
+     [
+      4,
+      33,
+      3
+     ],
+     " ",
+     [
+      4,
+      36,
+      4
+     ],
+     ", ",
+     [
+      4,
+      40,
+      3
+     ],
+     " ",
+     [
+      4,
+      43,
+      3
+     ],
+     " ",
+     [
+      4,
+      46,
+      6
+     ],
+     " ",
+     [
+      4,
+      52,
+      6
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      4,
+      59,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      67,
+      8
+     ],
+     " ",
+     [
+      4,
+      75,
+      8
+     ],
+     " ",
+     [
+      4,
+      83,
+      12
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      4,
+      97,
+      6
+     ],
+     " ",
+     [
+      4,
+      103,
+      8
+     ],
+     " (",
+     {
+      "w": "e"
+     },
+     ".",
+     {
+      "w": "g"
+     },
+     "., ",
+     [
+      4,
+      113,
+      4
+     ],
+     ", ",
+     [
+      4,
+      117,
+      6
+     ],
+     " ",
+     [
+      4,
+      123,
+      4
+     ],
+     ", ",
+     [
+      4,
+      127,
+      12
+     ],
+     ", ",
+     [
+      4,
+      139,
+      16
+     ],
+     " ",
+     [
+      4,
+      155,
+      4
+     ],
+     " ",
+     [
+      4,
+      159,
+      7
+     ],
+     ", ",
+     [
+      4,
+      166,
+      14
+     ],
+     ", ",
+     [
+      4,
+      180,
+      3
+     ],
+     ".). ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      4,
+      185,
+      8
+     ],
+     ", ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      4,
+      195,
+      8
+     ],
+     " ",
+     [
+      4,
+      203,
+      8
+     ],
+     " ",
+     [
+      4,
+      211,
+      10
+     ],
+     " ",
+     [
+      4,
+      221,
+      4
+     ],
+     " ",
+     [
+      4,
+      225,
+      8
+     ],
+     " ",
+     [
+      4,
+      233,
+      13
+     ],
+     " ",
+     [
+      4,
+      246,
+      3
+     ],
+     " ",
+     [
+      4,
+      249,
+      11
+     ],
+     " ",
+     [
+      4,
+      260,
+      5
+     ],
+     " ",
+     [
+      4,
+      265,
+      8
+     ],
+     " ",
+     [
+      4,
+      273,
+      3
+     ],
+     " ",
+     [
+      4,
+      276,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      286,
+      9
+     ],
+     " ",
+     [
+      4,
+      295,
+      8
+     ],
+     " (",
+     {
+      "w": "pH"
+     },
+     " ",
+     {
+      "w": "7"
+     },
+     ".",
+     {
+      "w": "25"
+     },
+     "), ",
+     [
+      4,
+      308,
+      14
+     ],
+     ", ",
+     [
+      4,
+      322,
+      3
+     ],
+     " ",
+     [
+      4,
+      325,
+      11
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      338,
+      3
+     ],
+     " ",
+     [
+      4,
+      341,
+      7
+     ],
+     ", ",
+     [
+      4,
+      348,
+      10
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      4,
+      359,
+      8
+     ],
+     " ",
+     [
+      4,
+      367,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      378,
+      6
+     ],
+     " ",
+     [
+      4,
+      384,
+      5
+     ],
+     " ",
+     [
+      4,
+      389,
+      7
+     ],
+     " ",
+     [
+      4,
+      396,
+      8
+     ],
+     " (",
+     [
+      4,
+      404,
+      4
+     ],
+     "). ",
+     [
+      4,
+      408,
+      11
+     ],
+     ", ",
+     [
+      4,
+      419,
+      3
+     ],
+     " ",
+     [
+      4,
+      422,
+      7
+     ],
+     " ",
+     [
+      4,
+      429,
+      9
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      4,
+      439,
+      10
+     ],
+     " ",
+     [
+      4,
+      449,
+      11
+     ],
+     " ",
+     [
+      4,
+      460,
+      10
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     " (",
+     [
+      4,
+      472,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      4,
+      482,
+      6
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      490,
+      3
+     ],
+     " ",
+     [
+      4,
+      493,
+      5
+     ],
+     " ",
+     [
+      4,
+      498,
+      3
+     ],
+     " ",
+     [
+      4,
+      501,
+      3
+     ],
+     " ",
+     [
+      4,
+      504,
+      6
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      4,
+      512,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      522,
+      3
+     ],
+     " ",
+     [
+      4,
+      525,
+      4
+     ],
+     " ",
+     [
+      4,
+      529,
+      3
+     ],
+     ") (",
+     [
+      5,
+      0,
+      13
+     ],
+     " ",
+     [
+      2,
+      189,
+      5
+     ],
+     " ",
+     {
+      "w": "S1"
+     },
+     "). || ",
+     {
+      "w": "II"
+     },
+     ":",
+     {
+      "w": "1"
+     },
+     " (",
+     [
+      6,
+      452,
+      7
+     ],
+     ") ",
+     [
+      6,
+      131,
+      4
+     ],
+     " ",
+     [
+      6,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "55"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "55"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "70"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "75"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "; ",
+     [
+      6,
+      144,
+      5
+     ],
+     " ",
+     [
+      6,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "70"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "75"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "75"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "80"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "90"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "90"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ""
+    ],
+    "n_words": 185,
+    "n_literal_words": 81
+   }
+  },
+  {
+   "patient_id_as_published": "Fam 3 proband (Suppl. Table S1 pedigree ID III:1)",
+   "location": "Table 1 row 'Family ID 3'; Results 3.3 'Family 3. Hearing Loss and Retinitis Pigmentosa'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "sensorineural non-syndromic autosomal recessive deafness (DNF3B, MIM#: 600613)",
+     "gene": "MYO15A (NM_016239.3)",
+     "variant": "c.3742C > T, p.(Arg1248Trp) [maternal]; c.6370C > T, p.(Arg2124Trp) and c.5473G > A, p.(Val1825Met) [both paternal, in cis with each other]",
+     "zygosity_inheritance": "Het maternal (c.3742C > T) + Het paternal in cis pair (c.6370C > T with c.5473G > A); autosomal recessive",
+     "pathogenicity_as_stated": "MIXED. Maternal allele: 'The first one is the c.3742C > T, p.(Arg1248Trp) mutation, inherited from the mother and already reported as pathogenic of autosomal recessive NSHL [18].' Paternal alleles: 'The other two variants, namely c.6370C > T, p.(Arg2124Trp) and c.5473G > A p.(Val1825Met), are both inherited from the father. None of them is already described as clearly pathogenic; however, they affect highly conserved residues, are rare (MAF: 0.004% and 0.012%, respectively), and are predicted as damaging by all the in silico tools used during data analysis. Furthermore, a distinct mutation affecting one of these residues (p.(Arg2124Gln)) was identified as the cause of NSHL in a family described in the literature [19].' (Results 3.3)",
+     "phenotype_relevant": "yes (severe congenital deafness / anacusis right ear)"
+    },
+    {
+     "label_verbatim": "late-onset autosomal dominant RP [retinitis pigmentosa] (MIM#: 612943)",
+     "gene": "KLHL7 (NM_001031710.2)",
+     "variant": "c.458C > T, p.(Ala153Val)",
+     "zygosity_inheritance": "Het; paternal (present in proband and father); autosomal dominant",
+     "pathogenicity_as_stated": "'WES led to the identification in the proband and in her father of a known heterozygous pathogenic mutation in KLHL7 (NM_001031710.2) (c.458C > T p.(Ala153Val)) (Supplementary Figure S1F, Table 1) already described in a family with late-onset autosomal dominant RP [20] (MIM#: 612943).' (Results 3.3) No ACMG class given.",
+     "phenotype_relevant": "yes (RP with onset at age 25 in proband; RP also in father and paternal grandmother, onset ~20 years)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 3 (verbatim)",
+    "Results 3.3, first paragraph",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 3 / III:1 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG: the FIRST diagnosis (MYO15A recessive deafness) rests on a paternal allele the authors explicitly call NOT clearly pathogenic: 'None of them is already described as clearly pathogenic' - i.e. VUS-grade evidence (conservation + rarity + in silico + a different substitution at one residue reported elsewhere). Only the maternal allele is asserted pathogenic. Under the protocol's rule this diagnosis is not fully 'explicitly asserted causal'.",
+    "Three MYO15A missense variants are reported; two are in cis on the paternal allele, so the recessive genotype is 1 maternal + 1 paternal haplotype.",
+    "Second diagnosis (KLHL7) is asserted as a 'known heterozygous pathogenic mutation' - acceptable, but no ACMG code given (source-wide limitation)."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "51691651f88a9d7e07d319f947535ab284e7589a0910d1e248f01f057f3062ce",
+    "char_length": 711,
+    "parts": [
+     "fulltext_block:21155a943ed60a67",
+     "fulltext_block:84c6901cbbed6721",
+     "fulltext_block:8514a83e1eab6c1a",
+     "fulltext_block:1b1add401c1cc128",
+     "fulltext_block:2eb53f31ee56bf38",
+     "fulltext_block:e7da2d88179c6cd3",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "12d22ed3b4a4f093",
+     "2b0c3e6e708550dd",
+     "7c2279bbd6c81f79",
+     "bb11da9561b8a518",
+     "f6c48b6b20435f3d",
+     "6b953cce5a11daf1",
+     "06dc8d34ad231f4f"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      7
+     ],
+     " ",
+     [
+      0,
+      7,
+      4
+     ],
+     " ",
+     [
+      0,
+      11,
+      3
+     ],
+     " ",
+     [
+      0,
+      14,
+      9
+     ],
+     " ",
+     [
+      0,
+      23,
+      10
+     ],
+     " || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     " (",
+     [
+      2,
+      82,
+      6
+     ],
+     " ",
+     {
+      "w": "2C"
+     },
+     ") ",
+     [
+      3,
+      37,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      3,
+      43,
+      7
+     ],
+     " ",
+     [
+      3,
+      50,
+      10
+     ],
+     " ",
+     [
+      3,
+      60,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      32,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      41,
+      7
+     ],
+     " ",
+     [
+      1,
+      48,
+      4
+     ],
+     " ",
+     [
+      1,
+      52,
+      3
+     ],
+     " ",
+     [
+      1,
+      55,
+      9
+     ],
+     " ",
+     [
+      1,
+      64,
+      10
+     ],
+     " (",
+     {
+      "w": "RP"
+     },
+     ") ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      78,
+      3
+     ],
+     " ",
+     [
+      1,
+      81,
+      7
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     "-",
+     [
+      1,
+      91,
+      4
+     ],
+     "-",
+     [
+      1,
+      95,
+      3
+     ],
+     " ",
+     [
+      1,
+      98,
+      7
+     ],
+     " ",
+     [
+      1,
+      105,
+      5
+     ],
+     " ",
+     [
+      1,
+      110,
+      4
+     ],
+     " ",
+     [
+      1,
+      114,
+      6
+     ],
+     " ",
+     [
+      1,
+      120,
+      10
+     ],
+     " ",
+     [
+      1,
+      130,
+      8
+     ],
+     " (",
+     [
+      4,
+      0,
+      13
+     ],
+     " ",
+     [
+      2,
+      189,
+      5
+     ],
+     " ",
+     {
+      "w": "S1"
+     },
+     ") ",
+     [
+      2,
+      231,
+      3
+     ],
+     " ",
+     [
+      2,
+      253,
+      3
+     ],
+     " ",
+     [
+      5,
+      522,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      5,
+      4,
+      3
+     ],
+     " ",
+     [
+      5,
+      487,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "25"
+     },
+     " ",
+     [
+      1,
+      165,
+      5
+     ],
+     ". ",
+     [
+      1,
+      170,
+      3
+     ],
+     " ",
+     [
+      1,
+      173,
+      5
+     ],
+     " ",
+     [
+      1,
+      178,
+      10
+     ],
+     " ",
+     [
+      1,
+      188,
+      10
+     ],
+     " ",
+     [
+      1,
+      198,
+      3
+     ],
+     " ",
+     [
+      1,
+      201,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      207,
+      5
+     ],
+     " ",
+     [
+      1,
+      212,
+      8
+     ],
+     "; ",
+     [
+      1,
+      220,
+      7
+     ],
+     ", ",
+     [
+      1,
+      227,
+      3
+     ],
+     " ",
+     [
+      1,
+      230,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      242,
+      3
+     ],
+     " ",
+     [
+      1,
+      245,
+      6
+     ],
+     " ",
+     [
+      1,
+      251,
+      7
+     ],
+     " ",
+     [
+      1,
+      258,
+      8
+     ],
+     " ",
+     [
+      1,
+      266,
+      3
+     ],
+     " ",
+     [
+      1,
+      269,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "RP"
+     },
+     " ",
+     [
+      1,
+      281,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      287,
+      3
+     ],
+     " ",
+     [
+      1,
+      290,
+      6
+     ],
+     " ",
+     [
+      1,
+      296,
+      3
+     ],
+     " ",
+     [
+      1,
+      299,
+      8
+     ],
+     " ",
+     [
+      1,
+      307,
+      11
+     ],
+     " (",
+     [
+      1,
+      318,
+      5
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      325,
+      13
+     ],
+     " ",
+     {
+      "w": "20"
+     },
+     " ",
+     [
+      1,
+      340,
+      5
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      347,
+      4
+     ],
+     "), ",
+     [
+      1,
+      351,
+      10
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      1,
+      363,
+      9
+     ],
+     " ",
+     [
+      1,
+      372,
+      8
+     ],
+     " ",
+     [
+      1,
+      380,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      393,
+      4
+     ],
+     " ",
+     [
+      1,
+      397,
+      5
+     ],
+     ". || ",
+     [
+      6,
+      448,
+      3
+     ],
+     ":",
+     {
+      "w": "1"
+     },
+     " (",
+     [
+      6,
+      452,
+      7
+     ],
+     ") ",
+     [
+      6,
+      131,
+      4
+     ],
+     " ",
+     [
+      6,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "85"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "100"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "105"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "105"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "; ",
+     [
+      6,
+      144,
+      5
+     ],
+     " ",
+     [
+      6,
+      149,
+      3
+     ],
+     " ",
+     [
+      6,
+      1024,
+      8
+     ],
+     ""
+    ],
+    "n_words": 125,
+    "n_literal_words": 50
+   }
+  },
+  {
+   "patient_id_as_published": "Fam 4 proband (Suppl. Table S1 pedigree ID II:1)",
+   "location": "Table 1 row 'Family ID 4'; Results 3.4 'Family 4 Hearing Loss and Epilepsy'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "dominant epileptic encephalopathy (MIM#: 614959)",
+     "gene": "KCNT1 (NM_020822.3)",
+     "variant": "c.2800G > A, p.(Ala934Thr)",
+     "zygosity_inheritance": "Het; de novo (confirmed by Sanger segregation, absent in both parents); autosomal dominant",
+     "pathogenicity_as_stated": "'a de novo heterozygous mutation in KCNT1 (NM_020822.3) (c.2800G > A, p.(Ala934Thr)) [21] ... KCNT1 mutations are a known cause of dominant epileptic encephalopathy (MIM#: 614959), and the same mutation was previously described as pathogenic [22]. Segregation analysis by Sanger sequencing confirmed that the mutation occurred as de novo in the proband, being absent in the patient’s parents.' (Results 3.4) No ACMG class given.",
+     "phenotype_relevant": "yes (sleep-related hypermotor epilepsy diagnosed at age 9; cognitive delay)"
+    },
+    {
+     "label_verbatim": "autosomal recessive deafness (MIM#: 601072, ORPHA: 90636)",
+     "gene": "TMPRSS3 (NM_024022.2)",
+     "variant": "c.208delC, p.(His70Thrfs*19) [paternal] and c.1211C > T, p.(Pro404Leu) [maternal]",
+     "zygosity_inheritance": "compound heterozygous (Het paternal frameshift + Het maternal missense); autosomal recessive",
+     "pathogenicity_as_stated": "INTERNALLY INCONSISTENT WORDING: introduced as 'two likely pathogenic variants in TMPRSS3 (NM_024022.2), a gene known for being causative of autosomal recessive deafness (MIM#: 601072, ORPHA: 90636)', then described as 'a pathogenic frameshift deletion (c.208delC, p.(His70Thrfs*19)) inherited from her father and a pathogenic missense mutation (c.1211C > T, p.(Pro404Leu)) on the maternal allele (Supplementary Figure S1H, Table 1); both the mutations were previously described as causative of childhood NSHL [23,24].' (Results 3.4)",
+     "phenotype_relevant": "yes (congenital profound sensorineural hearing loss diagnosed at 18 months)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 4 (verbatim)",
+    "Results 3.4, first paragraph",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 4 / II:1 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "Minor: TMPRSS3 variants are called 'two likely pathogenic variants' in one sentence and 'a pathogenic frameshift deletion'/'a pathogenic missense mutation' in the next; both are stated to have been 'previously described as causative of childhood NSHL'. Net effect: causality asserted.",
+    "No ACMG codes anywhere (source-wide limitation).",
+    "Both diagnoses are clearly phenotype-relevant and independently segregating (KCNT1 de novo AD; TMPRSS3 biallelic AR)."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "a18fa0ccdea4c3548b8efafe0aebea7d389cf00adbcbbd3990f07e9520706193",
+    "char_length": 1364,
+    "parts": [
+     "fulltext_block:eebc11db836c9c63",
+     "fulltext_block:a11eee84038d0555",
+     "fulltext_block:8514a83e1eab6c1a",
+     "fulltext_block:4dffdebd4b6db9bb",
+     "fulltext_block:1b1add401c1cc128",
+     "fulltext_block:84c6901cbbed6721",
+     "fulltext_block:2eb53f31ee56bf38",
+     "fulltext_block:ecaf04d80d7c87d5",
+     "fulltext_block:e0afea8eee6dedc1",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "21af18435f6945a2",
+     "be526073f2d4b2a3",
+     "98224b6c7d12fbec",
+     "4cb4ea25583c2564",
+     "964a82f2533983bb",
+     "cf2e5bff1ef03dcd",
+     "f6c48b6b20435f3d",
+     "8dc08f4dea09e6f9",
+     "855563f8d7960958",
+     "103a44ab8abf07c3"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      7
+     ],
+     " ",
+     [
+      0,
+      7,
+      4
+     ],
+     " ",
+     [
+      0,
+      11,
+      3
+     ],
+     " ",
+     [
+      0,
+      14,
+      8
+     ],
+     " || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " ",
+     [
+      1,
+      3,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      12,
+      3
+     ],
+     " ",
+     {
+      "w": "4"
+     },
+     " (",
+     [
+      2,
+      82,
+      6
+     ],
+     " ",
+     {
+      "w": "2D"
+     },
+     ") ",
+     {
+      "w": "is"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     {
+      "w": "27"
+     },
+     "-",
+     [
+      3,
+      359,
+      4
+     ],
+     "-",
+     [
+      4,
+      110,
+      3
+     ],
+     " ",
+     [
+      4,
+      7,
+      7
+     ],
+     " ",
+     [
+      5,
+      105,
+      5
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      42,
+      6
+     ],
+     " ",
+     [
+      1,
+      48,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      55,
+      3
+     ],
+     "-",
+     [
+      1,
+      58,
+      14
+     ],
+     " ",
+     [
+      1,
+      72,
+      7
+     ],
+     " ",
+     [
+      1,
+      79,
+      7
+     ],
+     ", ",
+     [
+      1,
+      86,
+      4
+     ],
+     " ",
+     [
+      1,
+      90,
+      12
+     ],
+     " ",
+     [
+      1,
+      102,
+      6
+     ],
+     " ",
+     [
+      1,
+      108,
+      7
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "18"
+     },
+     " ",
+     [
+      1,
+      119,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      127,
+      3
+     ],
+     ", ",
+     [
+      1,
+      130,
+      3
+     ],
+     " ",
+     [
+      1,
+      133,
+      3
+     ],
+     " ",
+     [
+      1,
+      136,
+      9
+     ],
+     " ",
+     [
+      1,
+      145,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      150,
+      10
+     ],
+     " ",
+     [
+      1,
+      160,
+      8
+     ],
+     " ",
+     [
+      1,
+      168,
+      13
+     ],
+     " ",
+     [
+      1,
+      181,
+      7
+     ],
+     " ",
+     [
+      1,
+      188,
+      4
+     ],
+     " (",
+     [
+      6,
+      0,
+      13
+     ],
+     " ",
+     [
+      2,
+      189,
+      5
+     ],
+     " ",
+     {
+      "w": "S1"
+     },
+     "). ",
+     [
+      7,
+      12,
+      10
+     ],
+     " ",
+     [
+      8,
+      39,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      8,
+      219,
+      3
+     ],
+     " ",
+     [
+      8,
+      342,
+      4
+     ],
+     " ",
+     [
+      1,
+      219,
+      4
+     ],
+     " (",
+     [
+      1,
+      223,
+      6
+     ],
+     " ",
+     [
+      1,
+      229,
+      3
+     ],
+     " ",
+     [
+      1,
+      232,
+      8
+     ],
+     "-",
+     {
+      "w": "26"
+     },
+     ") ",
+     [
+      1,
+      242,
+      3
+     ],
+     " ",
+     [
+      1,
+      245,
+      8
+     ],
+     " ",
+     [
+      1,
+      253,
+      3
+     ],
+     " ",
+     [
+      1,
+      256,
+      3
+     ],
+     " ",
+     [
+      1,
+      259,
+      8
+     ],
+     " ",
+     [
+      1,
+      267,
+      9
+     ],
+     " ",
+     [
+      1,
+      276,
+      7
+     ],
+     "-",
+     [
+      1,
+      283,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      294,
+      4
+     ],
+     ", ",
+     [
+      1,
+      298,
+      6
+     ],
+     " ",
+     [
+      1,
+      304,
+      3
+     ],
+     " ",
+     [
+      1,
+      307,
+      8
+     ],
+     " ",
+     {
+      "w": "30"
+     },
+     ", ",
+     [
+      1,
+      317,
+      4
+     ],
+     " ",
+     [
+      1,
+      321,
+      8
+     ],
+     ". ",
+     [
+      1,
+      329,
+      7
+     ],
+     " ",
+     [
+      1,
+      336,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      350,
+      3
+     ],
+     " ",
+     [
+      1,
+      353,
+      9
+     ],
+     " ",
+     [
+      1,
+      362,
+      8
+     ],
+     " ",
+     [
+      1,
+      370,
+      10
+     ],
+     ", ",
+     [
+      1,
+      380,
+      3
+     ],
+     " ",
+     [
+      1,
+      383,
+      13
+     ],
+     " ",
+     [
+      1,
+      396,
+      10
+     ],
+     " ",
+     [
+      1,
+      406,
+      4
+     ],
+     " ",
+     [
+      1,
+      410,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      426,
+      9
+     ],
+     " ",
+     [
+      1,
+      435,
+      5
+     ],
+     " ",
+     [
+      1,
+      440,
+      4
+     ],
+     " ",
+     [
+      1,
+      444,
+      11
+     ],
+     " ",
+     [
+      1,
+      455,
+      8
+     ],
+     " ",
+     [
+      1,
+      463,
+      10
+     ],
+     ". ",
+     [
+      1,
+      473,
+      4
+     ],
+     " ",
+     [
+      1,
+      477,
+      3
+     ],
+     " ",
+     [
+      1,
+      480,
+      3
+     ],
+     " ",
+     [
+      1,
+      483,
+      4
+     ],
+     " ",
+     [
+      1,
+      487,
+      5
+     ],
+     " ",
+     [
+      1,
+      492,
+      3
+     ],
+     ", ",
+     [
+      1,
+      495,
+      3
+     ],
+     " ",
+     [
+      1,
+      498,
+      9
+     ],
+     " ",
+     [
+      1,
+      507,
+      4
+     ],
+     " ",
+     [
+      1,
+      511,
+      8
+     ],
+     " ",
+     [
+      1,
+      519,
+      4
+     ],
+     " ",
+     [
+      1,
+      523,
+      6
+     ],
+     " ",
+     [
+      1,
+      529,
+      7
+     ],
+     ", ",
+     [
+      1,
+      536,
+      3
+     ],
+     " ",
+     [
+      1,
+      539,
+      7
+     ],
+     ", ",
+     [
+      1,
+      546,
+      7
+     ],
+     " ",
+     [
+      1,
+      553,
+      8
+     ],
+     ", ",
+     [
+      1,
+      561,
+      3
+     ],
+     " ",
+     [
+      1,
+      564,
+      5
+     ],
+     " ",
+     [
+      1,
+      569,
+      5
+     ],
+     " ",
+     [
+      1,
+      574,
+      7
+     ],
+     " ",
+     [
+      1,
+      581,
+      4
+     ],
+     " ",
+     [
+      1,
+      585,
+      5
+     ],
+     ". ",
+     [
+      1,
+      590,
+      5
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      1,
+      597,
+      3
+     ],
+     " ",
+     [
+      1,
+      600,
+      7
+     ],
+     " ",
+     [
+      1,
+      607,
+      3
+     ],
+     " ",
+     [
+      1,
+      610,
+      5
+     ],
+     "-",
+     [
+      1,
+      615,
+      15
+     ],
+     " (",
+     [
+      1,
+      630,
+      5
+     ],
+     " ",
+     [
+      1,
+      635,
+      10
+     ],
+     " ",
+     {
+      "w": "up"
+     },
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     [
+      1,
+      651,
+      5
+     ],
+     " ",
+     [
+      1,
+      656,
+      6
+     ],
+     "/",
+     [
+      1,
+      662,
+      5
+     ],
+     " ",
+     [
+      1,
+      667,
+      6
+     ],
+     " ",
+     [
+      1,
+      673,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      688,
+      10
+     ],
+     " ",
+     [
+      1,
+      698,
+      5
+     ],
+     " ",
+     [
+      1,
+      703,
+      9
+     ],
+     "), ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      713,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      724,
+      5
+     ],
+     "-",
+     [
+      1,
+      729,
+      7
+     ],
+     " ",
+     [
+      1,
+      736,
+      10
+     ],
+     " ",
+     [
+      1,
+      746,
+      8
+     ],
+     " ",
+     [
+      1,
+      754,
+      3
+     ],
+     " ",
+     [
+      1,
+      757,
+      4
+     ],
+     ". ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      1,
+      763,
+      3
+     ],
+     " ",
+     [
+      1,
+      766,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      779,
+      8
+     ],
+     " ",
+     [
+      1,
+      787,
+      11
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     " ",
+     [
+      1,
+      800,
+      3
+     ],
+     " ",
+     [
+      1,
+      803,
+      9
+     ],
+     " ",
+     [
+      1,
+      812,
+      14
+     ],
+     ", ",
+     [
+      1,
+      826,
+      8
+     ],
+     " ",
+     [
+      1,
+      834,
+      8
+     ],
+     " ",
+     [
+      1,
+      842,
+      3
+     ],
+     " ",
+     [
+      1,
+      845,
+      9
+     ],
+     " ",
+     [
+      1,
+      854,
+      7
+     ],
+     " ",
+     [
+      1,
+      861,
+      11
+     ],
+     " ",
+     [
+      1,
+      872,
+      3
+     ],
+     " ",
+     [
+      1,
+      875,
+      4
+     ],
+     " ",
+     [
+      1,
+      879,
+      6
+     ],
+     " ",
+     [
+      1,
+      885,
+      9
+     ],
+     ". || ",
+     {
+      "w": "II"
+     },
+     ":",
+     {
+      "w": "1"
+     },
+     " (",
+     [
+      9,
+      452,
+      7
+     ],
+     ") ",
+     [
+      9,
+      131,
+      4
+     ],
+     " ",
+     [
+      9,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "100"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "110"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "100"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "; ",
+     [
+      9,
+      144,
+      5
+     ],
+     " ",
+     [
+      9,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "100"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "100"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "120"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ""
+    ],
+    "n_words": 223,
+    "n_literal_words": 81
+   }
+  },
+  {
+   "patient_id_as_published": "Fam 5 proband (Suppl. Table S1 pedigree ID II:1)",
+   "location": "Table 1 row 'Family ID 5'; Results, paragraph beginning 'Furthermore, two additional families, Family 5 ... and Family 7 ... have already been described in our previous work [5].'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "the HL phenotype (Table 1 'Clinical Phenotype': 'Hearing loss and periventricula nodular heterotopia'); the paper does not name the STRC-related disease entity",
+     "gene": "STRC (NM_153700.2)",
+     "variant": "gene deletion",
+     "zygosity_inheritance": "Hom; maternal + paternal",
+     "pathogenicity_as_stated": "NO explicit pathogenicity/ACMG classification. 'Our multi-step approach led to the identification of a homozygous deletion in the STRC gene in the proband, explaining the HL phenotype' (Results, Family 5 summary). Causality asserted only by the phrase 'explaining the HL phenotype'.",
+     "phenotype_relevant": "yes (mild-moderate HL)"
+    },
+    {
+     "label_verbatim": "periventricular nodular heterotopia in an X-linked dominant fashion (MIM#: 300049, ORPHA: 98892)",
+     "gene": "FLNA (NM_001456.3)",
+     "variant": "c.1159C > T, p.(Gln387*)",
+     "zygosity_inheritance": "Het; maternal; X-linked dominant",
+     "pathogenicity_as_stated": "NO explicit pathogenicity/ACMG classification word. 'WES pointed out a nonsense variant, i.e., c.1159C > T, p.(Gln387*), in FLNA gene (NM_001456.3) (Table 1), a gene causative of periventricular nodular heterotopia in an X-linked dominant fashion (MIM#: 300049, ORPHA: 98892) [26].' (Results, Family 5 summary)",
+     "phenotype_relevant": "yes (periventricular nodular heterotopia present in proband and mother)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 5 (verbatim, including the printed typo 'periventricula')",
+    "Results, summary paragraph for Family 5 (this is the ONLY narrative clinical text for this family in this paper)",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 5 / II:1 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG: NEITHER diagnosis receives an explicit pathogenicity classification in this paper. STRC deletion is only said to be 'explaining the HL phenotype'; the FLNA change is only called 'a nonsense variant' in 'a gene causative of' PNH. No 'pathogenic'/'likely pathogenic' label for either.",
+    "FLAG: this family is not a primary case report here - 'Family 5 (Figure 2E ...) ... have already been described in our previous work [5]'. Narrative is one sentence; the full clinical description lives in the prior publication.",
+    "Age and sex of the Fam 5 proband are NOT stated in this paper.",
+    "First diagnosis (STRC) again has no named disease entity."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "2e9fc4f6505adf36482be8870a73ca820d366d3b9efbb6b73ecb9f9af9e0eeaf",
+    "char_length": 439,
+    "parts": [
+     "fulltext_block:96eebf8bc105fd2e",
+     "fulltext_block:61c35ed78a989ce8",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "c9b6409d3022362b",
+     "efb276546c3dc804",
+     "103a44ab8abf07c3"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      7
+     ],
+     " ",
+     [
+      0,
+      7,
+      4
+     ],
+     " ",
+     [
+      0,
+      11,
+      3
+     ],
+     " ",
+     [
+      0,
+      14,
+      14
+     ],
+     " ",
+     [
+      0,
+      28,
+      7
+     ],
+     " ",
+     [
+      0,
+      35,
+      11
+     ],
+     " || ",
+     [
+      1,
+      0,
+      7
+     ],
+     ", ",
+     [
+      1,
+      7,
+      6
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      1,
+      14,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      1,
+      20,
+      7
+     ],
+     " ",
+     [
+      1,
+      27,
+      10
+     ],
+     " ",
+     [
+      1,
+      37,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      1,
+      41,
+      4
+     ],
+     "-",
+     [
+      1,
+      45,
+      8
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     " ",
+     [
+      1,
+      55,
+      3
+     ],
+     " ",
+     [
+      1,
+      58,
+      15
+     ],
+     " ",
+     [
+      1,
+      73,
+      7
+     ],
+     " ",
+     [
+      1,
+      80,
+      11
+     ],
+     ", ",
+     [
+      1,
+      91,
+      3
+     ],
+     " ",
+     [
+      1,
+      94,
+      6
+     ],
+     " ",
+     [
+      1,
+      100,
+      5
+     ],
+     " ",
+     [
+      1,
+      105,
+      7
+     ],
+     " ",
+     [
+      1,
+      112,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      118,
+      3
+     ],
+     " ",
+     [
+      1,
+      121,
+      7
+     ],
+     " ",
+     [
+      1,
+      128,
+      3
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      133,
+      3
+     ],
+     " ",
+     [
+      1,
+      136,
+      6
+     ],
+     ". || ",
+     {
+      "w": "II"
+     },
+     ":",
+     {
+      "w": "1"
+     },
+     " (",
+     [
+      2,
+      452,
+      7
+     ],
+     ") ",
+     [
+      2,
+      131,
+      4
+     ],
+     " ",
+     [
+      2,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "35"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "60"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "; ",
+     [
+      2,
+      144,
+      5
+     ],
+     " ",
+     [
+      2,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "60"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ""
+    ],
+    "n_words": 89,
+    "n_literal_words": 56
+   }
+  },
+  {
+   "patient_id_as_published": "Fam 6 proband (Suppl. Table S1 pedigree ID III:3)",
+   "location": "Table 1 row 'Family ID 6'; Results 3.5 'Family 6. Familiar Hearing Loss'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "autosomal recessive deafness (MIM#: 601072, ORPHA: 90636)",
+     "gene": "TMPRSS3 (NM_024022.2)",
+     "variant": "c.413C > A, p.(Ala138Glu) (exon 5) [paternal] and c.977C > T, p.(Pro326Leu) (exon 10) [maternal]",
+     "zygosity_inheritance": "compound heterozygous (Het paternal + Het maternal); autosomal recessive",
+     "pathogenicity_as_stated": "'two likely pathogenic variants in the TMPRSS3 gene, known for being causative of autosomal recessive deafness (MIM#: 601072, ORPHA: 90636)'. Per-variant: 'The first mutation, inherited from the father, is already described as causative of childhood NSHL by both the HGMD Professional database [25] and Deafness Variation Database. The second variant, inherited from the mother, is not reported in any public database; it affects a highly conserved residue and is predicted as damaging by all the in silico tools used during the tertiary analysis.' (Results 3.5) No ACMG class given.",
+     "phenotype_relevant": "yes (bilateral HL)"
+    },
+    {
+     "label_verbatim": "autosomal dominant HL (MIM#: 600652, ORPHA: 90635)",
+     "gene": "MYH14 (NM_024729.3)",
+     "variant": "c.160C > A, p.(Arg54Ser) (exon 2)",
+     "zygosity_inheritance": "Het; maternal (heterozygous in both proband and affected mother; also confirmed in the affected brother); autosomal dominant",
+     "pathogenicity_as_stated": "'a likely pathogenic variant in MYH14, a gene described for causing autosomal dominant HL (MIM#: 600652, ORPHA: 90635)'. Supporting evidence: 'The variant affects a highly conserved residue, is predicted as damaging, and is not described in any public database.' (Results 3.5) No ACMG class given.",
+     "phenotype_relevant": "yes, but same organ system - authors place Family 6 in the 'overlapping phenotypes' group (both loci contribute to HL)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 6 (verbatim)",
+    "Results 3.5, first two sentences",
+    "Results 3.5, third paragraph (proband-specific sentence only; the following sentences describe the brother, the mother and the maternal grandfather and are deliberately excluded)",
+    "Results 3.5",
+    "Results 3.5",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 6 / III:3 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG: this is NOT a two-disease dual diagnosis. Table 1 'Clinical Phenotype' is simply 'Hearing loss' and 'Further clinical assessments did not reveal any other relevant features.' Authors classify Family 6 under 'patients with overlapping phenotypes, i.e., HL due to the contribution of two distinct loci'. Two distinct genes/mechanisms, but ONE clinical phenotype.",
+    "FLAG: the MYH14 second diagnosis rests on a variant that 'is not described in any public database', supported only by conservation + in silico prediction - VUS-grade evidence labelled 'likely pathogenic' by the authors, with no ACMG codes.",
+    "FLAG: one of the two TMPRSS3 alleles (c.977C > T maternal) is likewise 'not reported in any public database' and supported only by conservation + in silico prediction.",
+    "The MYH14 AD variant is inherited from the mother, who has a milder HL, and is present in the affected brother - consistent segregation, but no functional data."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "f8f168a497de680cbae72abe8d60d06af22bd9ac0ed2875dd8072c7b8cbe3a17",
+    "char_length": 914,
+    "parts": [
+     "fulltext_block:3b7d2de6459abaf4",
+     "fulltext_block:4dffdebd4b6db9bb",
+     "fulltext_block:a11eee84038d0555",
+     "fulltext_block:8514a83e1eab6c1a",
+     "fulltext_block:1b1add401c1cc128",
+     "fulltext_block:e991c0f81b1de3f0",
+     "fulltext_block:c90ea9594c0ff43a",
+     "fulltext_block:652c8633ab3e327a",
+     "fulltext_block:f87f5ea3401eea5b",
+     "fulltext_block:d8ed03b81b7519ea",
+     "fulltext_block:f0529a9bb5888ab1",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "cf1a8e2ff02dcd9e",
+     "2ea71c18131a7f03",
+     "4b91c9b70301f31b",
+     "889393fb69a5b305",
+     "d792f6377b1cb5ca",
+     "442b7af49162a932",
+     "e24a69a2e3eab0f4",
+     "8006d28e303ebf3e",
+     "344c60ab59fd8409",
+     "445379762ebaa3c7",
+     "293764db53e5b1b2",
+     "95034aa5d6c4ee50"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      84,
+      7
+     ],
+     " ",
+     [
+      1,
+      7,
+      4
+     ],
+     " || ",
+     [
+      2,
+      12,
+      3
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " (",
+     [
+      3,
+      82,
+      6
+     ],
+     " ",
+     {
+      "w": "2F"
+     },
+     ") ",
+     {
+      "w": "is"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      4,
+      7,
+      7
+     ],
+     " ",
+     [
+      4,
+      14,
+      3
+     ],
+     "-",
+     [
+      4,
+      17,
+      14
+     ],
+     " ",
+     [
+      4,
+      31,
+      6
+     ],
+     " ",
+     [
+      2,
+      410,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      5,
+      15,
+      6
+     ],
+     " ",
+     [
+      6,
+      61,
+      8
+     ],
+     " ",
+     [
+      6,
+      69,
+      4
+     ],
+     ". ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      7,
+      1,
+      7
+     ],
+     " ",
+     [
+      7,
+      8,
+      9
+     ],
+     " ",
+     [
+      7,
+      17,
+      8
+     ],
+     " ",
+     [
+      7,
+      25,
+      3
+     ],
+     " ",
+     [
+      7,
+      28,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      7,
+      38,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      7,
+      44,
+      3
+     ],
+     " ",
+     [
+      7,
+      47,
+      7
+     ],
+     ", ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      7,
+      56,
+      3
+     ],
+     " ",
+     [
+      7,
+      59,
+      5
+     ],
+     " ",
+     [
+      7,
+      64,
+      7
+     ],
+     ", ",
+     [
+      7,
+      71,
+      3
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      7,
+      76,
+      3
+     ],
+     " ",
+     [
+      7,
+      79,
+      6
+     ],
+     ". || ",
+     {
+      "w": "In"
+     },
+     " ",
+     [
+      8,
+      2,
+      10
+     ],
+     ", ",
+     [
+      8,
+      12,
+      3
+     ],
+     " ",
+     [
+      8,
+      15,
+      7
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      8,
+      23,
+      4
+     ],
+     " ",
+     [
+      8,
+      27,
+      5
+     ],
+     " ",
+     [
+      8,
+      32,
+      3
+     ],
+     " ",
+     [
+      8,
+      35,
+      3
+     ],
+     ", ",
+     [
+      8,
+      38,
+      9
+     ],
+     " ",
+     [
+      8,
+      47,
+      8
+     ],
+     " ",
+     [
+      8,
+      55,
+      9
+     ],
+     " ",
+     [
+      8,
+      64,
+      9
+     ],
+     " ",
+     {
+      "w": "HL"
+     },
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      8,
+      77,
+      3
+     ],
+     " ",
+     [
+      8,
+      80,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      8,
+      85,
+      5
+     ],
+     " ",
+     [
+      8,
+      90,
+      4
+     ],
+     " ",
+     [
+      8,
+      94,
+      8
+     ],
+     " ",
+     [
+      8,
+      102,
+      6
+     ],
+     " ",
+     [
+      8,
+      108,
+      3
+     ],
+     " ",
+     [
+      8,
+      111,
+      5
+     ],
+     ", ",
+     [
+      8,
+      116,
+      8
+     ],
+     " ",
+     [
+      8,
+      124,
+      6
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      8,
+      132,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      8,
+      142,
+      3
+     ],
+     " ",
+     [
+      8,
+      145,
+      6
+     ],
+     " ",
+     [
+      8,
+      151,
+      3
+     ],
+     " ",
+     [
+      8,
+      154,
+      4
+     ],
+     " ",
+     [
+      8,
+      158,
+      11
+     ],
+     ". || ",
+     [
+      9,
+      0,
+      7
+     ],
+     " ",
+     [
+      9,
+      7,
+      8
+     ],
+     " ",
+     [
+      9,
+      15,
+      11
+     ],
+     " ",
+     [
+      9,
+      26,
+      3
+     ],
+     " ",
+     [
+      9,
+      29,
+      3
+     ],
+     " ",
+     [
+      9,
+      32,
+      6
+     ],
+     " ",
+     [
+      9,
+      38,
+      3
+     ],
+     " ",
+     [
+      9,
+      41,
+      5
+     ],
+     " ",
+     [
+      9,
+      46,
+      8
+     ],
+     " ",
+     [
+      9,
+      54,
+      8
+     ],
+     ". || ",
+     [
+      10,
+      0,
+      3
+     ],
+     " ",
+     [
+      10,
+      3,
+      7
+     ],
+     " ",
+     [
+      10,
+      10,
+      3
+     ],
+     " ",
+     [
+      10,
+      13,
+      5
+     ],
+     " ",
+     [
+      10,
+      18,
+      8
+     ],
+     " ",
+     [
+      10,
+      26,
+      3
+     ],
+     " ",
+     [
+      10,
+      29,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      10,
+      40,
+      8
+     ],
+     " ",
+     [
+      10,
+      48,
+      5
+     ],
+     ", ",
+     [
+      10,
+      53,
+      3
+     ],
+     " ",
+     [
+      10,
+      56,
+      3
+     ],
+     " ",
+     [
+      10,
+      59,
+      13
+     ],
+     " ",
+     [
+      10,
+      72,
+      8
+     ],
+     " ",
+     [
+      10,
+      80,
+      6
+     ],
+     ", ",
+     [
+      10,
+      86,
+      3
+     ],
+     " ",
+     [
+      10,
+      89,
+      3
+     ],
+     " ",
+     [
+      10,
+      92,
+      3
+     ],
+     " ",
+     [
+      10,
+      95,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      10,
+      105,
+      3
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      10,
+      110,
+      4
+     ],
+     ", ",
+     [
+      10,
+      114,
+      8
+     ],
+     ", ",
+     [
+      10,
+      122,
+      3
+     ],
+     " ",
+     [
+      10,
+      125,
+      4
+     ],
+     " ",
+     [
+      10,
+      129,
+      5
+     ],
+     ", ",
+     [
+      10,
+      134,
+      4
+     ],
+     " ",
+     [
+      10,
+      138,
+      8
+     ],
+     " ",
+     [
+      10,
+      146,
+      7
+     ],
+     ". || ",
+     [
+      11,
+      448,
+      3
+     ],
+     ":",
+     {
+      "w": "3"
+     },
+     " (",
+     [
+      11,
+      452,
+      7
+     ],
+     ") ",
+     [
+      11,
+      131,
+      4
+     ],
+     " ",
+     [
+      11,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "15"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "25"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "60"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "95"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "90"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "85"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     "; ",
+     [
+      11,
+      144,
+      5
+     ],
+     " ",
+     [
+      11,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "15"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "20"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "75"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "95"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "100"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "90"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ""
+    ],
+    "n_words": 166,
+    "n_literal_words": 70
+   }
+  },
+  {
+   "patient_id_as_published": "Fam 7 proband (Suppl. Table S1 pedigree ID III:3)",
+   "location": "Table 1 row 'Family ID 7'; Results, paragraph beginning 'The second family, Family 7, was characterized by a likely dominant NSHL'; Supplementary Table S1",
+   "diagnoses": [
+    {
+     "label_verbatim": "autosomal dominant NSHL (MIM#: 601316, OPRHA: 90635)",
+     "gene": "EYA4 (NM_004100.5)",
+     "variant": "c.714C > A, p.(Tyr238*)",
+     "zygosity_inheritance": "Het; maternal; autosomal dominant; 'segregating in all the affected family members'",
+     "pathogenicity_as_stated": "NO explicit pathogenicity/ACMG classification word. 'a nonsense variant segregating in all the affected family members in EYA4 (NM_004100.5) (c.714C > A, p.(Tyr238*)), a gene known for being causative of autosomal dominant NSHL (MIM#: 601316, OPRHA: 90635)' (Results, Family 7 summary; note the printed typo 'OPRHA').",
+     "phenotype_relevant": "yes (dominant NSHL segregating in proband, mother, maternal uncle, maternal grandfather)"
+    },
+    {
+     "label_verbatim": "Usher syndrome type 2A (MIM#: 276901, ORPHA:886)",
+     "gene": "USH2A (NM_206933.2)",
+     "variant": "c.11864G > A, p.(Trp3955*) [maternal] and c.2276G > T, p.(Cys759Phe) [paternal]",
+     "zygosity_inheritance": "compound heterozygous; autosomal recessive",
+     "pathogenicity_as_stated": "'two pathogenic mutations in USH2A gene (NM_206933.2) at the compound heterozygous state (i.e., c.11864G > A, p.(Trp3955*) and c.2276G > T, p.(Cys759Phe)), which is known for being causative of Usher syndrome type 2A (MIM#: 276901, ORPHA:886) in the proband, a girl of three years old' (Results, Family 7 summary). No ACMG class given.",
+     "phenotype_relevant": "partly - only the HL component. NO retinal/visual phenotype is reported for this 3-year-old proband anywhere in the paper; Usher type 2A retinitis pigmentosa is typically later-onset."
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical Phenotype' cell for Family ID 7 (verbatim)",
+    "Results, summary paragraph for Family 7 (this is the ONLY narrative clinical text for this family in this paper)",
+    "Results, same paragraph - age/sex fragment embedded in the USH2A sentence",
+    "Supplementary Table S1 (supplements_x/PMC8773038/Suppl_Table_1.xlsx), row 'Fam 7 / III:3 (proband)' - values transcribed, not a running sentence"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG: the FIRST diagnosis (EYA4) receives NO pathogenicity classification word - only 'a nonsense variant segregating in all the affected family members'.",
+    "FLAG: Usher syndrome type 2A is asserted molecularly ('two pathogenic mutations') but the SYNDROMIC component (retinitis pigmentosa / visual impairment) is not documented in this 3-year-old proband; the only phenotype recorded is HL. Table 1 'Clinical Phenotype' is simply 'Hearing loss'.",
+    "FLAG: like Family 6, this is an 'overlapping phenotypes' case - two loci both acting on HL, not two clinically distinct diseases.",
+    "FLAG: family previously published ('Family 7 ... have already been described in our previous work [5]'); narrative here is a two-sentence summary only.",
+    "Table 1 layout ambiguity: the continuation row 'c.11864G > A | Het | p.(Trp3955*) | maternal' is un-labelled; it is assigned to USH2A (Gene 2) here because the narrative gives EYA4 one variant and USH2A two."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "6486a7309eacd5061154fd3c6e541385c994d75abf77b39b7e7f45386fef424a",
+    "char_length": 443,
+    "parts": [
+     "fulltext_block:3b7d2de6459abaf4",
+     "fulltext_block:4dffdebd4b6db9bb",
+     "fulltext_block:242b1fcf18a47c53",
+     "fulltext_block:41889751ba301e53",
+     "suppl_zip:biomedicines-10-00012-s001.zip!Suppl_Table_1.xlsx"
+    ],
+    "part_checks": [
+     "cf1a8e2ff02dcd9e",
+     "2ea71c18131a7f03",
+     "f138ce5f372935a9",
+     "3127f0539e77f5f2",
+     "95034aa5d6c4ee50"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      84,
+      7
+     ],
+     " ",
+     [
+      1,
+      7,
+      4
+     ],
+     " || ",
+     [
+      2,
+      0,
+      3
+     ],
+     " ",
+     [
+      2,
+      3,
+      6
+     ],
+     " ",
+     [
+      2,
+      9,
+      6
+     ],
+     ", ",
+     [
+      2,
+      15,
+      6
+     ],
+     " ",
+     {
+      "w": "7"
+     },
+     ", ",
+     [
+      2,
+      22,
+      3
+     ],
+     " ",
+     [
+      2,
+      25,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      41,
+      6
+     ],
+     " ",
+     [
+      2,
+      47,
+      8
+     ],
+     " ",
+     [
+      2,
+      55,
+      4
+     ],
+     ", ",
+     [
+      2,
+      59,
+      4
+     ],
+     " ",
+     [
+      2,
+      63,
+      3
+     ],
+     " ",
+     [
+      2,
+      66,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "HL"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      80,
+      3
+     ],
+     " ",
+     [
+      2,
+      83,
+      7
+     ],
+     ", ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      92,
+      3
+     ],
+     " ",
+     [
+      2,
+      95,
+      6
+     ],
+     ", ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      103,
+      3
+     ],
+     " ",
+     [
+      2,
+      106,
+      8
+     ],
+     " ",
+     [
+      2,
+      114,
+      5
+     ],
+     ", ",
+     [
+      2,
+      119,
+      3
+     ],
+     " ",
+     [
+      2,
+      122,
+      8
+     ],
+     " ",
+     [
+      2,
+      130,
+      11
+     ],
+     ". || ... ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      3,
+      23,
+      3
+     ],
+     " ",
+     [
+      3,
+      376,
+      7
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      3,
+      384,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      3,
+      390,
+      5
+     ],
+     " ",
+     [
+      3,
+      395,
+      5
+     ],
+     " ",
+     [
+      3,
+      400,
+      3
+     ],
+     " || ",
+     [
+      4,
+      448,
+      3
+     ],
+     ":",
+     {
+      "w": "3"
+     },
+     " (",
+     [
+      4,
+      452,
+      7
+     ],
+     ") ",
+     [
+      4,
+      131,
+      4
+     ],
+     " ",
+     [
+      4,
+      135,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "NA"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "NA"
+     },
+     "; ",
+     [
+      4,
+      144,
+      5
+     ],
+     " ",
+     [
+      4,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "250"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "NA"
+     },
+     ", ",
+     {
+      "w": "500"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "45"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "1000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "55"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "2000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "4000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "50"
+     },
+     " ",
+     {
+      "w": "dB"
+     },
+     ", ",
+     {
+      "w": "8000"
+     },
+     " ",
+     {
+      "w": "Hz"
+     },
+     " ",
+     {
+      "w": "NA"
+     },
+     ""
+    ],
+    "n_words": 92,
+    "n_literal_words": 56
+   }
+  }
+ ]
+}

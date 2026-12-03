@@ -1,0 +1,70 @@
+{
+  "experiment": "rbl370_dual185",
+  "frozen_utc": "2026-09-05T03:03:11.015332+00:00",
+  "source": {
+    "reused_from": "data/rarebench_lirical_dual100/{source_cases,candidate_pairs}.csv",
+    "reused_sha256": {
+      "source_cases.csv": "7dfa192a76b916fa231007b22e013cfdfe1418df4b5a19e9ead3b1bf0c0a8164",
+      "candidate_pairs.csv": "e19ff34aabd4d058ff759d55d155e90de5eb553a87339f6d676c569b3996e30a"
+    },
+    "note": "No new similarity computation. All 370 sources and all 67,692 cross-disease candidate pairs (with Resnik-SBMA scores and tier assignment) are read verbatim from the frozen dual100 cohort."
+  },
+  "build_command": "python scripts/build_rbl370_dual185.py",
+  "construction": {
+    "method": "deterministic CP-SAT perfect matching (ortools)",
+    "solver_meta": {
+      "solver_version": "ortools==9.15.6755",
+      "stage1_status": "OPTIMAL",
+      "stage1_objective_spread": 0,
+      "stage1_wall_seconds": 90.77797000000001,
+      "stage2_status": "OPTIMAL",
+      "stage2_objective_rank_sum": 5238834.0,
+      "stage2_wall_seconds": 130.970965,
+      "num_search_workers": 1,
+      "random_seed": 20260905,
+      "lcm_scale": 3782,
+      "per_tier_scale": {
+        "low_overlap": 61,
+        "moderate_overlap": 61,
+        "high_overlap": 62
+      }
+    },
+    "tier_quotas": {
+      "low_overlap": 62,
+      "moderate_overlap": 62,
+      "high_overlap": 61
+    },
+    "tier_pool_sizes_at_source": {
+      "high_overlap": 22564,
+      "moderate_overlap": 22564,
+      "low_overlap": 22564
+    },
+    "quota_assignment_rule": "61 assigned to the tier with the smallest raw candidate-pair pool; ties (expected, since tiers are exact terciles of one pool) broken by ascending tier-name string",
+    "objective_stage1": "minimize spread (max-min) of per-tier mean union-HPO-count, quotas fixed so mean reduces to a linear function of the per-tier weighted sum",
+    "objective_stage2": "fix stage-1 optimal spread; minimize sum of candidate-pair-ID numeric rank among selected pairs (deterministic tie-break)",
+    "per_tier_mean_union_hpo_count": {
+      "low_overlap": 28,
+      "moderate_overlap": 28,
+      "high_overlap": 28
+    },
+    "outcome_data_used": false,
+    "same_disease_pairs_allowed": false
+  },
+  "mixed_cardinality_view": "data/rbl370_dual185/mixed_cardinality (built separately by scripts/build_rbl370_dual185_mixed.py)",
+  "cross_version_bridge": "the frozen dual100 100-dual benchmark remains the sole v1<->v2 numeric anchor (plan section 4); dual185 introduces no retroactive changes to dual100.",
+  "quality_control_summary": {
+    "perfect_matching_holds": true,
+    "duplicate_pair_id_count": 0,
+    "same_disease_pair_count": 0,
+    "union_error_count": 0,
+    "tier_counts_match_quota": true,
+    "degenerate_pair_count": 13
+  },
+  "outputs": {
+    "source_cases": "source_cases.csv",
+    "matched_pairs": "matched_pairs.csv",
+    "singles": "frozen_singles.jsonl",
+    "pairs": "frozen_pairs.jsonl",
+    "quality_control": "quality_control.json"
+  }
+}

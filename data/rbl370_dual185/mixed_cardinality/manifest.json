@@ -1,0 +1,12 @@
+{
+  "experiment": "rbl370_dual185_mixed_cardinality",
+  "frozen_utc": "2026-09-05T03:03:49.698165+00:00",
+  "seed": 20260905,
+  "cases": 555,
+  "single_cases": 370,
+  "dual_cases": 185,
+  "public_representation": "case_id plus HPO terms only; no cardinality, disease IDs, source IDs, tier, or split label",
+  "truth_representation": "separate private truth with cardinality and diagnosis_set",
+  "evaluation_contract": "explicit cardinality and diagnosis_set are required; ranked Top-5 outputs must not be reinterpreted as cardinality predictions",
+  "harness_guarantee": "case IDs (MIX_RareBench-LIRICAL-*, MIX_RBL185_*) are never included in any prompt sent to any model -- only case_id + hpo_terms reach the harness internally, and only hpo_terms/derived phenotype labels reach the model"
+}

@@ -1,0 +1,1305 @@
+{
+ "pmcid": "PMC10803213",
+ "title": "Single variant, yet “double trouble”: TSC and KBG syndrome because of a large de novo inversion",
+ "doi": "10.26508/lsa.202302115",
+ "license_as_stated": "© 2024 Rodrigues Alves Barbosa et al. This article is available under a Creative Commons License (Attribution 4.0 International, as described at https://creativecommons.org/licenses/by/4.0/).",
+ "verdict": "has_usable_patients",
+ "notes": "Single-proband report (female, clinical diagnosis of Tuberous sclerosis with atypical additional features, TSC1/TSC2 clinical testing negative). Short-read WGS uncovered a de novo heterozygous pericentric 87-Mb inversion on chromosome 16 (NC_000016.9:g.2115464_89518641inv) with one breakpoint in TSC2 intron 15 and the other in ANKRD11 intron 1, producing a dual diagnosis of Tuberous sclerosis (TSC2) and KBG syndrome (ANKRD11). CRITICAL STRUCTURAL POINT for this benchmark: the two diagnoses arise from ONE single structural variant (one genomic event), not two independent variants - the paper's own title is 'Single variant, yet double trouble'. The two disease loci/genes/mechanisms are nonetheless distinct (TSC2 and ANKRD11, two separate autosomal dominant disorders), and both diagnoses are asserted as causal by the authors and validated by PCR + Sanger sequencing at base-pair resolution with de novo status confirmed against both unaffected parents. Recorded as usable with the single-variant origin flagged in eligibility_concerns.",
+ "patients": [
+  {
+   "patient_id_as_published": "the proband (also 'our proband', 'our patient', 'a female patient'); single unnamed patient",
+   "location": "Results and Discussion > 'Case description' (s3); 'SrWGS and identification of the structural variants (SVs)' (s4); 'Analysis of the breakpoints and experimental confirmation of the inversion' (s5); 'Single event and dual diagnosis' (s6); Abstract and précis; Figures 1-3",
+   "diagnoses": [
+    {
+     "label_verbatim": "Tuberous sclerosis (TSC2; #613254; OMIM) / 'TSC'",
+     "gene": "TSC2 (NM_000548)",
+     "variant": "heterozygous pericentric inversion, breakpoint at Chr16:2,115,464 (GRCh37), in the middle of TSC2 in intron 15; full variant NC_000016.9:g. 2115464_ 89518641inv - an 87-Mb (87,403,177 bp; GRCh37) heterozygous pericentric inversion. Submitted to the 'Global Variome shared LOVD' (DB_ID: TSC2_004723)",
+     "zygosity_inheritance": "heterozygous; de novo - 'our PCR-based assay showed that the inversion is de novo; only present in the affected proband but not in the unaffected parents, which agrees with the unremarkable family history'; TSC 'is an autosomal dominant disorder'",
+     "pathogenicity_as_stated": "No ACMG classification string is printed. Causality asserted: 'The variant is a heterozygous inversion with one of the breakpoints at the genomic location Chr16:2,115,464 (GRCh37), in the middle of TSC2 in intron 15 (NM_000548), expected to completely disrupt the function of this gene'; 'The breakpoint in TSC2 ... disrupts all isoforms of TSC2'; 'The inversion disrupts TSC2 and ANKRD11, resulting in dual diagnosis of TSC/KBG syndromes' (précis); 'which explains the TSC clinical diagnosis' (Abstract). Confirmed experimentally by PCR with internal/external primers and Sanger sequencing of the breakpoint junctions.",
+     "phenotype_relevant": "yes - the patient carried 'a clear clinical diagnosis of TSC' meeting clinical criteria before sequencing"
+    },
+    {
+     "label_verbatim": "KBG syndrome (#148050; OMIM)",
+     "gene": "ANKRD11 (NM_013275)",
+     "variant": "same single heterozygous pericentric inversion; second breakpoint localized at Chr16:89,518,641 in the first intron of ANKRD11 (NM_013275); NC_000016.9:g. 2115464_ 89518641inv",
+     "zygosity_inheritance": "heterozygous; de novo (same event as above); 'The ANKRD11 has been associated with a dominant condition known as KBG syndrome'; 'the autosomal dominant KBG syndrome'",
+     "pathogenicity_as_stated": "No ACMG classification string is printed. Causality asserted: 'The second breakpoint overlaps a SINE repetitive element (AluSx; see Fig S2) and disrupts all isoforms of ANKRD11'; 'confirms a second underlying monogenic disorder, KBG syndrome' (Abstract); 'These additional findings (including short stature, dysmorphic features, large central incisors, brachydactyly, and history of hypotonia) are in keeping with KBG syndrome supporting the likely functional impact of the inversion on the ANKRD11 gene, and dual diagnosis of TSC/KBG syndrome'",
+     "phenotype_relevant": "yes - explains the features 'not typical for TSC' (short stature, dysmorphic features, large central incisors, brachydactyly, history of hypotonia)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results and Discussion > 'Case description', sentences 1-2 (full presenting phenotype and atypical features)",
+    "Results and Discussion > 'Case description' (prior negative clinical genetic testing)",
+    "Results and Discussion > 'Single event and dual diagnosis', paragraph beginning 'Our analysis of the whole genome...' (the KBG-attributable features: large central incisors and brachydactyly appear only here)",
+    "Abstract, sentence 3"
+   ],
+   "eligibility_concerns": [
+    "SINGLE-VARIANT DUAL DIAGNOSIS: both diagnoses arise from ONE structural variant - a single de novo heterozygous pericentric 87-Mb inversion on chromosome 16 whose two breakpoints simultaneously disrupt TSC2 (intron 15) and ANKRD11 (intron 1). This is not two independent variants/events; the paper's title is explicitly 'Single variant, yet “double trouble”'. The two disease loci, genes, disorders and mechanisms are nonetheless distinct (TSC2-related Tuberous sclerosis and ANKRD11-related KBG syndrome, two separate autosomal dominant conditions), so this is not a same-gene/same-mechanism exclusion.",
+    "No formal ACMG/ClinVar pathogenicity classification string is stated for the inversion for either gene. Causality is asserted on the basis of complete gene disruption of all isoforms of both genes, de novo status, phenotypic fit, and exclusion of all other candidate variants by unbiased genome-wide singleton-WGS analysis ('our singleton–WGS analyses confirmed that there are no other variants of significance in the genome of this proband').",
+    "Both genes lie on the same chromosome (16p13.3 and 16q24.3) and are affected by a single balanced (copy-neutral) rearrangement; no copy-number change was observed.",
+    "Functional disruption of ANKRD11 was inferred from breakpoint location plus phenotype ('supporting the likely functional impact of the inversion on the ANKRD11 gene'); no RNA/protein-level assay of ANKRD11 was performed.",
+    "Note a likely typographical error in the source: 'bilateral renal angiomyolipmas' (for angiomyolipomas). Reproduced verbatim above."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "d670d9dbf25b3c38a86a22fe446af9226449fc61d9319d6f4b91ba5297243c88",
+    "char_length": 1527,
+    "parts": [
+     "fulltext_block:beb4b8118af73cb4",
+     "fulltext_block:eb36942bdf29e2e0",
+     "fulltext_block:99a3ededfd0b1bea"
+    ],
+    "part_checks": [
+     "8b893f1d9dd2b3aa",
+     "cb2f700324d76fab",
+     "6a7f7ed6574f55ad"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      0,
+      197,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      206,
+      6
+     ],
+     " ",
+     [
+      0,
+      212,
+      7
+     ],
+     " ",
+     [
+      0,
+      219,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      224,
+      5
+     ],
+     " ",
+     [
+      0,
+      229,
+      8
+     ],
+     " ",
+     [
+      0,
+      237,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      248,
+      3
+     ],
+     " ",
+     [
+      0,
+      251,
+      10
+     ],
+     " ",
+     [
+      0,
+      261,
+      4
+     ],
+     " ",
+     [
+      0,
+      265,
+      12
+     ],
+     " ",
+     [
+      0,
+      277,
+      7
+     ],
+     " ",
+     [
+      0,
+      284,
+      3
+     ],
+     " ",
+     [
+      0,
+      287,
+      8
+     ],
+     " ",
+     [
+      0,
+      295,
+      6
+     ],
+     ", ",
+     [
+      0,
+      301,
+      10
+     ],
+     " ",
+     [
+      0,
+      311,
+      8
+     ],
+     " ",
+     [
+      0,
+      319,
+      3
+     ],
+     " ",
+     [
+      0,
+      322,
+      9
+     ],
+     " ",
+     [
+      0,
+      331,
+      6
+     ],
+     ", ",
+     [
+      0,
+      337,
+      9
+     ],
+     " ",
+     [
+      0,
+      346,
+      10
+     ],
+     " ",
+     [
+      0,
+      356,
+      7
+     ],
+     " ",
+     [
+      0,
+      363,
+      10
+     ],
+     ", ",
+     [
+      0,
+      373,
+      8
+     ],
+     " ",
+     [
+      0,
+      381,
+      7
+     ],
+     " ",
+     [
+      0,
+      388,
+      12
+     ],
+     ", ",
+     [
+      0,
+      400,
+      9
+     ],
+     " ",
+     [
+      0,
+      409,
+      5
+     ],
+     " ",
+     [
+      0,
+      414,
+      14
+     ],
+     ", ",
+     [
+      0,
+      428,
+      13
+     ],
+     " ",
+     [
+      0,
+      441,
+      7
+     ],
+     ", ",
+     [
+      0,
+      448,
+      13
+     ],
+     ", ",
+     [
+      0,
+      461,
+      3
+     ],
+     " ",
+     [
+      0,
+      464,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      474,
+      6
+     ],
+     " ",
+     [
+      0,
+      480,
+      12
+     ],
+     " ",
+     [
+      0,
+      492,
+      10
+     ],
+     " (",
+     [
+      0,
+      502,
+      3
+     ],
+     "-",
+     [
+      0,
+      505,
+      6
+     ],
+     "). ",
+     [
+      0,
+      511,
+      3
+     ],
+     " ",
+     [
+      0,
+      514,
+      3
+     ],
+     " ",
+     [
+      0,
+      517,
+      10
+     ],
+     " ",
+     [
+      0,
+      527,
+      8
+     ],
+     " ",
+     [
+      0,
+      535,
+      8
+     ],
+     " ",
+     [
+      0,
+      543,
+      3
+     ],
+     " ",
+     [
+      0,
+      546,
+      7
+     ],
+     " ",
+     [
+      0,
+      553,
+      3
+     ],
+     " ",
+     [
+      0,
+      556,
+      3
+     ],
+     "; ",
+     [
+      0,
+      559,
+      12
+     ],
+     ", ",
+     [
+      0,
+      571,
+      9
+     ],
+     ", ",
+     [
+      0,
+      580,
+      5
+     ],
+     " ",
+     [
+      0,
+      585,
+      7
+     ],
+     " (",
+     [
+      0,
+      592,
+      5
+     ],
+     " ",
+     [
+      0,
+      597,
+      7
+     ],
+     "), ",
+     [
+      0,
+      604,
+      3
+     ],
+     " ",
+     [
+      0,
+      607,
+      10
+     ],
+     " ",
+     [
+      0,
+      617,
+      8
+     ],
+     ". || ",
+     [
+      0,
+      1144,
+      5
+     ],
+     " ",
+     [
+      0,
+      1149,
+      8
+     ],
+     " ",
+     [
+      0,
+      1157,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      1164,
+      6
+     ],
+     " ",
+     [
+      0,
+      1170,
+      4
+     ],
+     " ",
+     [
+      0,
+      1174,
+      3
+     ],
+     " ",
+     [
+      0,
+      1177,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      1183,
+      6
+     ],
+     " ",
+     [
+      0,
+      1189,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1197,
+      4
+     ],
+     " ",
+     [
+      0,
+      1201,
+      3
+     ],
+     " ",
+     [
+      0,
+      1204,
+      4
+     ],
+     " ",
+     [
+      0,
+      1208,
+      4
+     ],
+     " ",
+     [
+      0,
+      1212,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      1223,
+      3
+     ],
+     " ",
+     [
+      0,
+      1226,
+      7
+     ],
+     ", ",
+     [
+      0,
+      1233,
+      3
+     ],
+     " ",
+     [
+      0,
+      1236,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1242,
+      4
+     ],
+     " ",
+     [
+      0,
+      1246,
+      3
+     ],
+     " ",
+     [
+      0,
+      1249,
+      10
+     ],
+     " ",
+     [
+      0,
+      1259,
+      3
+     ],
+     " ",
+     [
+      0,
+      1262,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      1272,
+      12
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      1286,
+      6
+     ],
+     " ",
+     [
+      0,
+      1292,
+      4
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      0,
+      1298,
+      4
+     ],
+     ". ",
+     [
+      0,
+      1302,
+      3
+     ],
+     " ",
+     [
+      0,
+      1305,
+      5
+     ],
+     " ",
+     [
+      0,
+      1310,
+      8
+     ],
+     " ",
+     [
+      0,
+      1318,
+      3
+     ],
+     " ",
+     [
+      0,
+      1321,
+      9
+     ],
+     ": (",
+     {
+      "w": "1"
+     },
+     ") ",
+     [
+      0,
+      1331,
+      4
+     ],
+     " ",
+     [
+      0,
+      1335,
+      3
+     ],
+     " ",
+     [
+      0,
+      1338,
+      4
+     ],
+     " ",
+     [
+      0,
+      1342,
+      5
+     ],
+     " ",
+     [
+      0,
+      1347,
+      10
+     ],
+     "; (",
+     {
+      "w": "2"
+     },
+     ") ",
+     [
+      0,
+      1358,
+      6
+     ],
+     " ",
+     [
+      0,
+      1364,
+      8
+     ],
+     "; (",
+     {
+      "w": "3"
+     },
+     ") ",
+     [
+      0,
+      1373,
+      10
+     ],
+     " ",
+     [
+      0,
+      1383,
+      8
+     ],
+     "; ",
+     [
+      0,
+      1391,
+      3
+     ],
+     " (",
+     {
+      "w": "4"
+     },
+     ") ",
+     [
+      0,
+      1395,
+      13
+     ],
+     " ",
+     [
+      0,
+      1408,
+      8
+     ],
+     " ",
+     [
+      0,
+      1416,
+      5
+     ],
+     " (",
+     {
+      "w": "379"
+     },
+     " ",
+     [
+      0,
+      1424,
+      7
+     ],
+     " + ",
+     {
+      "w": "37"
+     },
+     " ",
+     [
+      0,
+      1433,
+      13
+     ],
+     " ",
+     [
+      0,
+      1446,
+      5
+     ],
+     "). || ",
+     [
+      1,
+      198,
+      4
+     ],
+     " ",
+     [
+      1,
+      202,
+      10
+     ],
+     " ",
+     [
+      1,
+      212,
+      7
+     ],
+     " ",
+     [
+      1,
+      219,
+      5
+     ],
+     " ",
+     [
+      1,
+      224,
+      7
+     ],
+     " ",
+     [
+      1,
+      231,
+      3
+     ],
+     " ",
+     [
+      1,
+      234,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      244,
+      10
+     ],
+     " ",
+     [
+      1,
+      254,
+      8
+     ],
+     " ",
+     [
+      1,
+      262,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      272,
+      3
+     ],
+     " ",
+     [
+      1,
+      275,
+      7
+     ],
+     " ",
+     [
+      1,
+      282,
+      5
+     ],
+     " ",
+     [
+      1,
+      287,
+      4
+     ],
+     " ",
+     [
+      1,
+      291,
+      3
+     ],
+     " ",
+     [
+      1,
+      294,
+      4
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     {
+      "w": "be"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      304,
+      7
+     ],
+     " ",
+     [
+      1,
+      311,
+      4
+     ],
+     " ",
+     [
+      1,
+      315,
+      3
+     ],
+     " ",
+     [
+      1,
+      318,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      329,
+      3
+     ],
+     ". ",
+     [
+      1,
+      332,
+      5
+     ],
+     " ",
+     [
+      1,
+      337,
+      10
+     ],
+     " ",
+     [
+      1,
+      347,
+      8
+     ],
+     " (",
+     [
+      1,
+      355,
+      9
+     ],
+     " ",
+     [
+      1,
+      364,
+      5
+     ],
+     " ",
+     [
+      1,
+      369,
+      7
+     ],
+     ", ",
+     [
+      1,
+      376,
+      10
+     ],
+     " ",
+     [
+      1,
+      386,
+      8
+     ],
+     ", ",
+     [
+      1,
+      394,
+      5
+     ],
+     " ",
+     [
+      1,
+      399,
+      7
+     ],
+     " ",
+     [
+      1,
+      406,
+      8
+     ],
+     ", ",
+     [
+      1,
+      414,
+      13
+     ],
+     ", ",
+     [
+      1,
+      427,
+      3
+     ],
+     " ",
+     [
+      1,
+      430,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      439,
+      9
+     ],
+     ") ",
+     [
+      1,
+      448,
+      3
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      453,
+      7
+     ],
+     " ",
+     [
+      1,
+      460,
+      4
+     ],
+     " ",
+     [
+      1,
+      464,
+      3
+     ],
+     " ",
+     [
+      1,
+      467,
+      8
+     ],
+     " ",
+     [
+      1,
+      475,
+      10
+     ],
+     " ",
+     [
+      1,
+      485,
+      3
+     ],
+     " ",
+     [
+      1,
+      488,
+      6
+     ],
+     " ",
+     [
+      1,
+      494,
+      10
+     ],
+     " ",
+     [
+      1,
+      504,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      512,
+      3
+     ],
+     " ",
+     [
+      1,
+      515,
+      9
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      1,
+      526,
+      3
+     ],
+     " ",
+     [
+      1,
+      529,
+      7
+     ],
+     " ",
+     [
+      1,
+      536,
+      4
+     ],
+     ", ",
+     [
+      1,
+      540,
+      3
+     ],
+     " ",
+     [
+      1,
+      543,
+      4
+     ],
+     " ",
+     [
+      1,
+      547,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      1,
+      558,
+      3
+     ],
+     "/",
+     [
+      1,
+      561,
+      3
+     ],
+     " ",
+     [
+      1,
+      564,
+      8
+     ],
+     ". || ",
+     [
+      2,
+      299,
+      4
+     ],
+     ", ",
+     {
+      "w": "we"
+     },
+     " ",
+     [
+      2,
+      305,
+      6
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      312,
+      7
+     ],
+     " ",
+     [
+      2,
+      319,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      324,
+      8
+     ],
+     " ",
+     [
+      2,
+      332,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      343,
+      8
+     ],
+     " ",
+     [
+      2,
+      351,
+      9
+     ],
+     ", ",
+     [
+      2,
+      360,
+      8
+     ],
+     " ",
+     [
+      2,
+      368,
+      4
+     ],
+     " ",
+     [
+      2,
+      372,
+      7
+     ],
+     " ",
+     [
+      2,
+      379,
+      9
+     ],
+     " ",
+     [
+      2,
+      388,
+      8
+     ],
+     ", ",
+     [
+      2,
+      396,
+      3
+     ],
+     " ",
+     [
+      2,
+      399,
+      8
+     ],
+     " ",
+     [
+      2,
+      407,
+      8
+     ],
+     " ",
+     [
+      2,
+      415,
+      5
+     ],
+     " ",
+     [
+      2,
+      420,
+      9
+     ],
+     " ",
+     [
+      2,
+      429,
+      4
+     ],
+     " ",
+     [
+      2,
+      433,
+      3
+     ],
+     " ",
+     [
+      2,
+      436,
+      4
+     ],
+     "."
+    ],
+    "n_words": 218,
+    "n_literal_words": 34
+   }
+  }
+ ]
+}

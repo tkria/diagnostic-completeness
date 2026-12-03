@@ -1,0 +1,9 @@
+{
+ "pmcid": "PMC10666861",
+ "title": "Double Trouble Myotonic Dystrophy Type-1 and Parkinson Syndrome Associated with Variants in SYNJI, VPS13C, and DNAJC6",
+ "doi": "10.4103/aian.aian_501_23",
+ "license_as_stated": "Copyright: © 2023 Annals of Indian Academy of Neurology. This is an open access journal, and articles are distributed under the terms of the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License, which allows others to remix, tweak, and build upon the work non-commercially, as long as appropriate credit is given and the new creations are licensed under the identical terms.",
+ "verdict": "not_relevant",
+ "notes": "This article-type is 'letter' (correspondence to the editor by a single author, Josef Finsterer) commenting on a previously published case report (Misra AK et al., Ann Indian Acad Neurol 2023;26:201-3, PMC10171001). It contains NO primary patient of its own: there is no case presentation section, no phenotype description beyond fragments quoted from the commented article, and no HGVS variant descriptions. The patient referred to ('a 45-year-old female') belongs to the Misra et al. paper, not to this one. Additionally the letter's central argument is that the second locus is NOT confirmed: 'the three variants reported could be variants of uncertain significance (VUS) being potentially damaging on various in-silica prediction models such as Polyphen-2, SIFT, and Mutation Taster without guaranteed pathogenicity' - i.e. the author disputes, rather than asserts, a second molecular diagnosis (although his closing sentence inconsistently calls them 'pathogenic variants in genes associated with hereditary Parkinson syndrome'). Also note the second 'diagnosis' as discussed involves three genes (SYNJ1/'SYNJI', VPS13C, DNAJC6) with no single asserted causal variant. Excluded: no extractable patient in this source.",
+ "patients": []
+}

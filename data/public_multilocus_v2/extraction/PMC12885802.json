@@ -1,0 +1,1559 @@
+{
+ "pmcid": "PMC12885802",
+ "title": "Multilocus pathogenic variants in MCM4, RYR1, and G6PD identified by trio-based whole-exome sequencing in a neonate with multisystem symptoms: a case report",
+ "doi": "10.21037/acr-2025-131",
+ "license_as_stated": "© AME Publishing Company. Open Access Statement: This is an Open Access article distributed in accordance with the Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International License (CC BY-NC-ND 4.0), which permits the non-commercial replication and distribution of the article with the strict proviso that no changes or edits are made and the original work is properly cited (including links to both the formal publication through the relevant DOI and the license). See: https://creativecommons.org/licenses/by-nc-nd/4.0.",
+ "verdict": "has_usable_patients",
+ "notes": "Single male neonate with trio-WES showing three loci: compound heterozygous MCM4 missense variants, compound heterozygous RYR1 variants (canonical splice + deep intronic), and a hemizygous G6PD variant. PATHOGENICITY ASSERTION IS UNEVEN, and the paper gives NO per-variant ACMG classification for any locus. Only G6PD is called pathogenic at the variant level in both the Abstract and the Case presentation ('a hemizygous pathogenic variant in G6PD (c.482G>T, p.Gly161Val)'), and only G6PD has independent biochemical confirmation ('a positive G6PD enzyme screening'). MCM4 and RYR1 are described in the Abstract and Case presentation with NO pathogenicity adjective at all ('compound heterozygous missense variants in MCM4'; 'compound heterozygous variants in RYR1'); they are called pathogenic only collectively, in the title, the Highlight box, and one Discussion sentence: 'the coexistence of pathogenic variants in MCM4, RYR1, and G6PD provided a comprehensive explanation for the neonate's blended phenotype'. The authors further hedge each: MCM4 'likely reflect MCM4-related replication dysfunction, although no overt immunodeficiency has yet appeared'; RYR1 'may jointly disrupt calcium channel function and contribute to subclinical congenital myopathy'; and they explicitly state the case 'underscores the need for functional validation—such as RNA or protein-level assays—to confirm the pathogenicity of novel variants.' Counted as usable on the strength of the explicit collective 'pathogenic variants in MCM4, RYR1, and G6PD' causal assertion plus phenotype attribution for each of the three loci, but see eligibility_concerns: MCM4 and especially RYR1 fall short of an explicit per-locus pathogenic/likely-pathogenic classification, and RYR1's attributed phenotype is called 'subclinical'.",
+ "patients": [
+  {
+   "patient_id_as_published": "proband",
+   "location": "Section 'Case presentation' (paragraphs 1-4); Abstract 'Case Description'; Figure 1-3 captions (pedigrees); Discussion",
+   "diagnoses": [
+    {
+     "label_verbatim": "immunodeficiency-54 and growth failure (as the disorder linked to biallelic MCM4 mutations); no formal disease-name diagnosis is assigned to the patient",
+     "gene": "MCM4",
+     "variant": "c.1829G>A and c.2179G>C (compound heterozygous missense variants; c.1829G>A from the mother and c.2179G>C from the father, per Figure 1 caption). No transcript ID and no protein-level HGVS printed.",
+     "zygosity_inheritance": "'compound heterozygous missense variants in MCM4 (c.1829G>A and c.2179G>C)'; Figure 1: 'The proband inherited compound heterozygous missense variants in MCM4 (c.1829G>A from the mother and c.2179G>C from the father). These variants are consistent with autosomal recessive inheritance. Both parents are asymptomatic heterozygous carriers.'",
+     "pathogenicity_as_stated": "NO per-variant classification given. Abstract and Case presentation say only 'compound heterozygous missense variants in MCM4 (c.1829G>A and c.2179G>C)' with no pathogenicity adjective. Pathogenicity is asserted only collectively: title 'Multilocus pathogenic variants in MCM4, RYR1, and G6PD'; Highlight box 'This report describes the first case with concurrent variants in MCM4, RYR1, and G6PD, explaining hypotonia, anemia, growth restriction, and recurrent infections'; Discussion 'the coexistence of pathogenic variants in MCM4, RYR1, and G6PD provided a comprehensive explanation for the neonate's blended phenotype, encompassing hypotonia, anemia, and growth restriction—findings that could not be attributed to any single variant alone.' Hedged in Discussion: 'In our patient, intrauterine growth restriction and postnatal weakness likely reflect MCM4-related replication dysfunction, although no overt immunodeficiency has yet appeared—consistent with reports describing delayed or incomplete immune phenotypes'. Location: title; Highlight box 'What is known and what is new?'; Discussion paragraphs 1-2.",
+     "phenotype_relevant": "yes (per authors): 'intrauterine growth restriction and postnatal weakness likely reflect MCM4-related replication dysfunction'; 'the patient's recurrent respiratory infections (occurring 14 times over 18 months of follow-up) may suggest subtle immunologic abnormalities'"
+    },
+    {
+     "label_verbatim": "subclinical congenital myopathy",
+     "gene": "RYR1",
+     "variant": "c.11608+1G>A (canonical splice site mutation) and c.13660-29G>A (deep intronic variant); compound heterozygous. c.11608+1G>A inherited from the mother and c.13660-29G>A from the father (Figure 2 caption). No transcript ID printed.",
+     "zygosity_inheritance": "'compound heterozygous variants in RYR1 consisting of a canonical splice site mutation (c.11608+1G>A) and a deep intronic variant (c.13660-29G>A)'; Figure 2: 'These variants are consistent with autosomal recessive inheritance and may be associated with congenital myopathy.'",
+     "pathogenicity_as_stated": "NO per-variant classification given, and the strongest per-locus wording is explicitly speculative. Abstract/Case presentation: 'compound heterozygous variants in RYR1' (no pathogenicity adjective). Figure 2 caption: 'may be associated with congenital myopathy'. Discussion: 'The RYR1 variants, including a canonical splice-site mutation and a deep intronic variant (c.13660-29G>A), may jointly disrupt calcium channel function and contribute to subclinical congenital myopathy.' Only the collective title/Discussion phrase 'the coexistence of pathogenic variants in MCM4, RYR1, and G6PD' calls it pathogenic. The authors add: 'This case highlights the clinical value of comprehensive genomic testing in unexplained neonatal disorders and underscores the need for functional validation—such as RNA or protein-level assays—to confirm the pathogenicity of novel variants.' Location: Abstract 'Case Description'; Case presentation paragraph 3; Figure 2 caption; Discussion paragraphs 1, 2 and 4.",
+     "phenotype_relevant": "partially / hedged: authors attribute hypotonia and muscular vulnerability to RYR1 jointly with MCM4 ('MCM4 and RYR1 defects jointly impairing energy homeostasis and tissue resilience'), but the RYR1 myopathy itself is described as 'subclinical'"
+    },
+    {
+     "label_verbatim": "G6PD deficiency",
+     "gene": "G6PD",
+     "variant": "c.482G>T, p.Gly161Val (hemizygous). No transcript ID printed.",
+     "zygosity_inheritance": "'a hemizygous pathogenic variant in G6PD (c.482G>T, p.Gly161Val)'; Figure 3: 'The proband carried a hemizygous pathogenic variant in G6PD (c.482G>T), inherited from his heterozygous mother. This is consistent with X-linked recessive inheritance. The mother is an asymptomatic carrier.'",
+     "pathogenicity_as_stated": "Explicitly asserted at the variant level (the only locus for which this is done): Abstract 'and a hemizygous pathogenic variant in G6PD (c.482G>T, p.Gly161Val), each inherited from one parent'; Case presentation paragraph 3, same wording; Figure 3 caption 'a hemizygous pathogenic variant in G6PD (c.482G>T)'. No ACMG class or criteria codes given. Causality asserted in Discussion: 'Meanwhile, the G6PD variant (c.482G>T, p.Gly161Val) accounts for the neonatal anemia and hyperbilirubinemia observed and has lifelong implications for oxidative stress management.'",
+     "phenotype_relevant": "yes: 'Laboratory investigations revealed anemia, hyperbilirubinemia, and a positive G6PD enzyme screening'; clinical diagnoses included 'G6PD deficiency, anemia, hyperbilirubinemia'; independent enzymatic confirmation"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Case presentation, paragraph 1",
+    "Case presentation, paragraph 2",
+    "Case presentation, paragraph 4",
+    "Abstract, 'Case Description' (final sentence; duplicate of follow-up description, retained verbatim as printed)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "No ACMG classification, no ClinVar entry and no criteria codes are given for ANY of the three variants; the paper never applies the words 'pathogenic' or 'likely pathogenic' to the MCM4 or RYR1 variants individually.",
+    "MCM4: the Abstract and Case presentation describe it only as 'compound heterozygous missense variants in MCM4 (c.1829G>A and c.2179G>C)' with no pathogenicity adjective. Pathogenicity for MCM4 rests entirely on the collective phrase in the title and the single Discussion sentence 'the coexistence of pathogenic variants in MCM4, RYR1, and G6PD'.",
+    "MCM4: the expected disease (immunodeficiency-54 and growth failure) is not fully manifest — 'no overt immunodeficiency has yet appeared'; recurrent infections only 'may suggest subtle immunologic abnormalities'. No adrenal insufficiency or NK-cell studies reported.",
+    "RYR1: the weakest locus. Author wording is explicitly speculative — 'may be associated with congenital myopathy' (Figure 2) and 'may jointly disrupt calcium channel function and contribute to subclinical congenital myopathy' (Discussion). The attributed condition is described as 'subclinical', i.e. no distinct clinical myopathy phenotype is asserted in this patient. The deep intronic variant c.13660-29G>A has no reported splicing assay.",
+    "The authors themselves state the case 'underscores the need for functional validation—such as RNA or protein-level assays—to confirm the pathogenicity of novel variants', i.e. pathogenicity of the novel variants is not yet established.",
+    "Only G6PD (c.482G>T, p.Gly161Val) is explicitly called pathogenic per-variant AND independently confirmed biochemically ('a positive G6PD enzyme screening'). If a strict per-locus explicit-classification rule is applied, this paper reduces to ONE confirmed diagnosis (G6PD) plus two unclassified candidate loci, and the verdict would become 'second_dx_not_confirmed'.",
+    "No transcript/reference sequence accession is printed for any variant; MCM4 and RYR1 variants are given at cDNA level only (no protein consequence for MCM4).",
+    "Maternal gestational diabetes is invoked as a non-genetic phenotype modifier ('maternal gestational diabetes may have modified the clinical phenotype, worsening intrauterine growth restriction and postnatal adaptation'), which confounds attribution of growth restriction to MCM4."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "5c4c7e11390ce1e0bdce1bbacd928af6bf758b59f5ced80a9ebd933c8974a6d6",
+    "char_length": 1849,
+    "parts": [
+     "fulltext_block:aa9eef31eecf94e2",
+     "fulltext_block:0c0d0ad4b722e848",
+     "fulltext_block:56e5868cae1a4cc9",
+     "fulltext_block:4d7edf0bd86675d7"
+    ],
+    "part_checks": [
+     "877642c18f5a02a8",
+     "0bd60afda34d0ccd",
+     "98e3340c94474f4c",
+     "90e3c031a007a5c2"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      4
+     ],
+     " ",
+     [
+      0,
+      9,
+      4
+     ],
+     " ",
+     [
+      0,
+      13,
+      7
+     ],
+     " ",
+     [
+      0,
+      20,
+      3
+     ],
+     " ",
+     [
+      0,
+      23,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "38"
+     },
+     "+",
+     {
+      "w": "5"
+     },
+     " ",
+     [
+      0,
+      37,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      44,
+      9
+     ],
+     " ",
+     [
+      0,
+      53,
+      3
+     ],
+     " ",
+     [
+      0,
+      56,
+      8
+     ],
+     " ",
+     [
+      0,
+      64,
+      7
+     ],
+     " ",
+     [
+      0,
+      71,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      76,
+      5
+     ],
+     " ",
+     [
+      0,
+      81,
+      8
+     ],
+     ". ",
+     [
+      0,
+      89,
+      3
+     ],
+     " ",
+     [
+      0,
+      92,
+      5
+     ],
+     " ",
+     [
+      0,
+      97,
+      6
+     ],
+     " ",
+     [
+      0,
+      103,
+      3
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "73"
+     },
+     " ",
+     {
+      "w": "kg"
+     },
+     ", ",
+     [
+      0,
+      111,
+      10
+     ],
+     " ",
+     [
+      0,
+      121,
+      4
+     ],
+     " ",
+     [
+      0,
+      125,
+      5
+     ],
+     "-",
+     [
+      0,
+      130,
+      3
+     ],
+     "-",
+     [
+      0,
+      133,
+      11
+     ],
+     "-",
+     [
+      0,
+      144,
+      3
+     ],
+     " ",
+     [
+      0,
+      147,
+      6
+     ],
+     ". ",
+     [
+      0,
+      153,
+      3
+     ],
+     " ",
+     [
+      0,
+      156,
+      6
+     ],
+     " ",
+     [
+      0,
+      162,
+      3
+     ],
+     " ",
+     [
+      0,
+      165,
+      11
+     ],
+     " ",
+     [
+      0,
+      176,
+      8
+     ],
+     " ",
+     [
+      0,
+      184,
+      3
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      189,
+      5
+     ],
+     " ",
+     [
+      0,
+      194,
+      9
+     ],
+     " ",
+     [
+      0,
+      203,
+      13
+     ],
+     ". ",
+     [
+      0,
+      216,
+      3
+     ],
+     " ",
+     [
+      0,
+      219,
+      6
+     ],
+     " ",
+     [
+      0,
+      225,
+      11
+     ],
+     " ",
+     [
+      0,
+      236,
+      9
+     ],
+     " ",
+     [
+      0,
+      245,
+      8
+     ],
+     " ",
+     [
+      0,
+      253,
+      3
+     ],
+     " ",
+     [
+      0,
+      256,
+      8
+     ],
+     " ",
+     {
+      "w": "37"
+     },
+     " ",
+     [
+      0,
+      266,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      275,
+      13
+     ],
+     " ",
+     [
+      0,
+      288,
+      6
+     ],
+     " ",
+     [
+      0,
+      294,
+      13
+     ],
+     " ",
+     [
+      0,
+      307,
+      3
+     ],
+     " ",
+     [
+      0,
+      310,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      321,
+      3
+     ],
+     " ",
+     [
+      0,
+      324,
+      8
+     ],
+     " ",
+     [
+      0,
+      332,
+      9
+     ],
+     " ",
+     [
+      0,
+      341,
+      4
+     ],
+     " ",
+     [
+      0,
+      345,
+      4
+     ],
+     " (",
+     [
+      0,
+      349,
+      4
+     ],
+     "). ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      0,
+      355,
+      9
+     ],
+     ", ",
+     [
+      0,
+      364,
+      3
+     ],
+     " ",
+     [
+      0,
+      367,
+      5
+     ],
+     " ",
+     [
+      0,
+      372,
+      5
+     ],
+     " ",
+     [
+      0,
+      377,
+      4
+     ],
+     " ",
+     [
+      0,
+      381,
+      11
+     ],
+     " ",
+     {
+      "w": "35"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     " ",
+     {
+      "w": "℃"
+     },
+     ", ",
+     [
+      0,
+      396,
+      5
+     ],
+     " ",
+     [
+      0,
+      401,
+      4
+     ],
+     " ",
+     {
+      "w": "130"
+     },
+     " ",
+     [
+      0,
+      408,
+      3
+     ],
+     ", ",
+     [
+      0,
+      411,
+      11
+     ],
+     " ",
+     [
+      0,
+      422,
+      4
+     ],
+     " ",
+     {
+      "w": "56"
+     },
+     " ",
+     [
+      0,
+      428,
+      7
+     ],
+     "/",
+     [
+      0,
+      435,
+      3
+     ],
+     ", ",
+     [
+      0,
+      438,
+      3
+     ],
+     " ",
+     [
+      0,
+      441,
+      5
+     ],
+     " ",
+     [
+      0,
+      446,
+      8
+     ],
+     " ",
+     {
+      "w": "63"
+     },
+     "/",
+     {
+      "w": "38"
+     },
+     " ",
+     [
+      0,
+      458,
+      4
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      0,
+      464,
+      9
+     ],
+     " ",
+     [
+      0,
+      473,
+      11
+     ],
+     " ",
+     [
+      0,
+      484,
+      9
+     ],
+     ", ",
+     [
+      0,
+      493,
+      4
+     ],
+     " ",
+     [
+      0,
+      497,
+      11
+     ],
+     " ",
+     [
+      0,
+      508,
+      9
+     ],
+     ", ",
+     [
+      0,
+      517,
+      4
+     ],
+     " ",
+     [
+      0,
+      521,
+      7
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      529,
+      4
+     ],
+     " ",
+     [
+      0,
+      533,
+      3
+     ],
+     ", ",
+     [
+      0,
+      536,
+      10
+     ],
+     " ",
+     [
+      0,
+      546,
+      8
+     ],
+     ", ",
+     [
+      0,
+      554,
+      3
+     ],
+     " ",
+     [
+      0,
+      557,
+      4
+     ],
+     " ",
+     [
+      0,
+      561,
+      5
+     ],
+     " ",
+     [
+      0,
+      566,
+      11
+     ],
+     ". ",
+     [
+      0,
+      577,
+      9
+     ],
+     " ",
+     [
+      0,
+      586,
+      6
+     ],
+     " ",
+     [
+      0,
+      592,
+      4
+     ],
+     " ",
+     [
+      0,
+      596,
+      3
+     ],
+     "-",
+     [
+      0,
+      599,
+      8
+     ],
+     ". ",
+     [
+      0,
+      607,
+      10
+     ],
+     " ",
+     [
+      0,
+      617,
+      14
+     ],
+     " ",
+     [
+      0,
+      631,
+      8
+     ],
+     " ",
+     [
+      0,
+      639,
+      6
+     ],
+     ", ",
+     [
+      0,
+      645,
+      18
+     ],
+     ", ",
+     [
+      0,
+      663,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      667,
+      8
+     ],
+     " ",
+     [
+      0,
+      675,
+      4
+     ],
+     " ",
+     [
+      0,
+      679,
+      6
+     ],
+     " ",
+     [
+      0,
+      685,
+      9
+     ],
+     ". ",
+     [
+      0,
+      694,
+      3
+     ],
+     " ",
+     [
+      0,
+      697,
+      8
+     ],
+     " ",
+     [
+      0,
+      705,
+      9
+     ],
+     " ",
+     [
+      0,
+      714,
+      8
+     ],
+     " ",
+     [
+      0,
+      722,
+      8
+     ],
+     " ",
+     [
+      0,
+      730,
+      9
+     ],
+     ", ",
+     [
+      0,
+      739,
+      9
+     ],
+     " ",
+     [
+      0,
+      748,
+      9
+     ],
+     ", ",
+     [
+      0,
+      757,
+      4
+     ],
+     " ",
+     [
+      0,
+      761,
+      8
+     ],
+     ", ",
+     [
+      0,
+      769,
+      4
+     ],
+     " ",
+     [
+      0,
+      773,
+      10
+     ],
+     ", ",
+     [
+      0,
+      783,
+      6
+     ],
+     ", ",
+     [
+      0,
+      789,
+      18
+     ],
+     ", ",
+     [
+      0,
+      807,
+      3
+     ],
+     " ",
+     [
+      0,
+      810,
+      14
+     ],
+     " ",
+     {
+      "w": "as"
+     },
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      828,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      837,
+      8
+     ],
+     " ",
+     [
+      0,
+      845,
+      6
+     ],
+     ". ",
+     [
+      0,
+      851,
+      4
+     ],
+     " ",
+     [
+      0,
+      855,
+      7
+     ],
+     " ",
+     [
+      0,
+      862,
+      4
+     ],
+     " ",
+     [
+      0,
+      866,
+      3
+     ],
+     "-",
+     [
+      0,
+      869,
+      14
+     ],
+     ", ",
+     [
+      0,
+      883,
+      4
+     ],
+     " ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      889,
+      6
+     ],
+     " ",
+     [
+      0,
+      895,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      904,
+      9
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      0,
+      915,
+      9
+     ],
+     " ",
+     [
+      0,
+      924,
+      9
+     ],
+     ". || ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      1,
+      2,
+      8
+     ],
+     " ",
+     [
+      1,
+      10,
+      10
+     ],
+     " ",
+     [
+      1,
+      20,
+      9
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      31,
+      3
+     ],
+     " ",
+     [
+      1,
+      34,
+      4
+     ],
+     ", ",
+     [
+      1,
+      38,
+      9
+     ],
+     " ",
+     [
+      1,
+      47,
+      6
+     ],
+     " ",
+     [
+      1,
+      53,
+      7
+     ],
+     ", ",
+     [
+      1,
+      60,
+      12
+     ],
+     " ",
+     [
+      1,
+      72,
+      3
+     ],
+     " ",
+     [
+      1,
+      75,
+      18
+     ],
+     ", ",
+     [
+      1,
+      93,
+      7
+     ],
+     " ",
+     [
+      1,
+      100,
+      10
+     ],
+     " ",
+     [
+      1,
+      110,
+      7
+     ],
+     ", ",
+     [
+      1,
+      117,
+      3
+     ],
+     " ",
+     [
+      1,
+      120,
+      11
+     ],
+     " ",
+     [
+      1,
+      131,
+      7
+     ],
+     ". ",
+     [
+      1,
+      138,
+      5
+     ],
+     " ",
+     [
+      1,
+      143,
+      8
+     ],
+     " ",
+     [
+      1,
+      151,
+      11
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      1,
+      164,
+      3
+     ],
+     " ",
+     [
+      1,
+      167,
+      10
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      179,
+      6
+     ],
+     " ",
+     [
+      1,
+      185,
+      9
+     ],
+     " ",
+     [
+      1,
+      194,
+      4
+     ],
+     " ",
+     [
+      1,
+      198,
+      9
+     ],
+     " ",
+     [
+      1,
+      207,
+      17
+     ],
+     " ",
+     [
+      1,
+      224,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     ". || ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "18"
+     },
+     " ",
+     [
+      2,
+      4,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      12,
+      3
+     ],
+     ", ",
+     [
+      2,
+      15,
+      3
+     ],
+     " ",
+     [
+      2,
+      18,
+      6
+     ],
+     " ",
+     [
+      2,
+      24,
+      6
+     ],
+     " ",
+     [
+      2,
+      30,
+      6
+     ],
+     " ",
+     [
+      2,
+      36,
+      13
+     ],
+     " ",
+     [
+      2,
+      49,
+      5
+     ],
+     ", ",
+     [
+      2,
+      54,
+      4
+     ],
+     " ",
+     [
+      2,
+      58,
+      6
+     ],
+     " ",
+     [
+      2,
+      64,
+      8
+     ],
+     ", ",
+     [
+      2,
+      72,
+      3
+     ],
+     " ",
+     [
+      2,
+      75,
+      8
+     ],
+     " ",
+     [
+      2,
+      83,
+      4
+     ],
+     ". ",
+     {
+      "w": "He"
+     },
+     " ",
+     [
+      2,
+      89,
+      5
+     ],
+     " ",
+     [
+      2,
+      94,
+      4
+     ],
+     " ",
+     [
+      2,
+      98,
+      4
+     ],
+     " ",
+     [
+      2,
+      102,
+      10
+     ],
+     " ",
+     [
+      2,
+      112,
+      3
+     ],
+     " ",
+     [
+      2,
+      115,
+      3
+     ],
+     " ",
+     [
+      2,
+      118,
+      7
+     ],
+     " ",
+     [
+      2,
+      125,
+      10
+     ],
+     " ",
+     [
+      2,
+      135,
+      8
+     ],
+     ". ",
+     [
+      2,
+      143,
+      6
+     ],
+     " ",
+     [
+      2,
+      149,
+      3
+     ],
+     " ",
+     {
+      "w": "18"
+     },
+     "-",
+     [
+      2,
+      154,
+      5
+     ],
+     " ",
+     [
+      2,
+      159,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     " ",
+     [
+      2,
+      167,
+      6
+     ],
+     ", ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      2,
+      175,
+      3
+     ],
+     " ",
+     [
+      2,
+      178,
+      12
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     [
+      2,
+      192,
+      5
+     ],
+     " ",
+     [
+      2,
+      197,
+      3
+     ],
+     " ",
+     [
+      2,
+      200,
+      11
+     ],
+     " ",
+     [
+      2,
+      211,
+      5
+     ],
+     " ",
+     [
+      2,
+      216,
+      10
+     ],
+     ". || ",
+     {
+      "w": "At"
+     },
+     " ",
+     {
+      "w": "18"
+     },
+     "-",
+     [
+      3,
+      751,
+      5
+     ],
+     " ",
+     [
+      3,
+      756,
+      6
+     ],
+     "-",
+     {
+      "w": "up"
+     },
+     ", ",
+     [
+      3,
+      764,
+      3
+     ],
+     " ",
+     [
+      3,
+      767,
+      6
+     ],
+     " ",
+     [
+      3,
+      773,
+      9
+     ],
+     " ",
+     [
+      3,
+      782,
+      7
+     ],
+     " ",
+     [
+      3,
+      789,
+      5
+     ],
+     " ",
+     [
+      3,
+      794,
+      3
+     ],
+     " ",
+     [
+      3,
+      797,
+      8
+     ],
+     " ",
+     [
+      3,
+      805,
+      11
+     ],
+     ", ",
+     [
+      3,
+      816,
+      8
+     ],
+     " ",
+     [
+      3,
+      824,
+      4
+     ],
+     ", ",
+     [
+      3,
+      828,
+      3
+     ],
+     " ",
+     [
+      3,
+      831,
+      3
+     ],
+     " ",
+     {
+      "w": "14"
+     },
+     " ",
+     [
+      3,
+      836,
+      8
+     ],
+     " ",
+     [
+      3,
+      844,
+      6
+     ],
+     " ",
+     [
+      3,
+      850,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      3,
+      855,
+      9
+     ],
+     " ",
+     [
+      3,
+      864,
+      11
+     ],
+     " ",
+     [
+      3,
+      875,
+      10
+     ],
+     "."
+    ],
+    "n_words": 263,
+    "n_literal_words": 49
+   }
+  }
+ ]
+}

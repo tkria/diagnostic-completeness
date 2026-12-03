@@ -1,0 +1,666 @@
+{
+ "pmcid": "PMC6774997",
+ "title": "A retrospective review of multiple findings in diagnostic exome sequencing: half are distinct and half are overlapping diagnoses",
+ "doi": "10.1038/s41436-019-0477-2",
+ "license_as_stated": "© The Author(s) 2019 Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, and provide a link to the Creative Commons license. You do not have permission under this license to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article's Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder.",
+ "verdict": "no_patient_level_phenotype",
+ "notes": "Smith ED et al., Genet Med 2019 (Ambry Genetics). Retrospective review of the first 7698 consecutive diagnostic exome sequencing (DES) patients. VERDICT: the multiple-gene-diagnosis (MGD) patients are reported ONLY as de-identified gene pairs plus ACMG-style pathogenicity codes plus an organ-system CHECKBOX category list ('Indication for testing'). There is NO per-patient clinical/phenotype narrative for 32 of the 33 MGD patients, in the body OR in any of the three supplement files. Exactly ONE exception exists and is extracted below (see 'patients'): the 'Case example' in the Results, a deceased 3-month-old girl with LRP5 + MT-ND5 findings, which uniquely matches Table 1 patient 16 (LRP5+MT-ND5 is the only such pair in Table 1). EXACTLY WHAT IS PUBLIC, BY SOURCE:\n\n(1) MAIN-TEXT TABLE 1 ('Phenotypic overlap in patients with MGD') - the 33 MGD patients, numbered 1-33 (a suffix 'a' marks 'Families who reported consanguinity closer than second cousins': 7a, 12a, 22a, 25a, 30a, 33a). Columns: [unlabelled patient number] | Gene | Zygosity | Alteration(s) pathogenicity | Genetic diagnosis | Indication for testing. Pathogenicity values are Ambry codes only: 'P' (pathogenic variant), 'VLP' (variant likely pathogenic), with modifiers '(dn)' de novo, '(homoz)' homozygous, and 'P/P' for biallelic. NO cDNA/protein HGVS variant descriptions are given for ANY of the 33 patients (the sole exception is the Case-example patient). 'Genetic diagnosis' gives a disease name + MIM number. 'Indication for testing' gives only broad organ-system checkbox categories (Allergy/Immune/Infections, Audiologic, Cardio, Craniofacial, Dental, Derm, Endocrine, GI, GU, Hematologic, Metabolic, MusSkel, Neuro, Oncologic, Ophthalmologic, Pulmonary, Renal), split into 'Childhood onset:' / 'Adult onset:' where relevant. Table 1 groups the 33 into 'Completely overlapping' (n=1: patient 1), 'Partially overlapping' (n=14: patients 4, 5, 6, 7a, 8, 13, 14, 15, 17, 21, 24, 26, 27, 32) and 'Completely separate' (n=18: patients 2, 3, 9, 10, 11, 12a, 16, 18, 19, 20, 22a, 23, 25a, 28, 29, 30a, 31, 33a). Two of the 33 have THREE findings (patient 8: CYP21A2 + PTEN + SCN8A; patient 15: PDE6A + SH3TC2 + SLC26A2). Caption adds only: 'Genetic diagnoses that affect only one organ system in that patient at the time of diagnosis are in bold' (the bolding is not recoverable from the PMC text rendering) and 'All indications for testing are childhood onset unless otherwise noted.'\n\n(2) SUPPLEMENT 41436_2019_477_MOESM1_ESM.docx = 'Supplemental Table 1. The number of cases within each result category discussed in the manuscript after all reclassifications and re-analyses.' A 7-row COUNT table only (SNV / With CNV / Overall DES report category). Values: Multiple findings (MPRF) - '2 Pos (MGD)' 33 (55 with CNV); '1 Pos, 1 Uncertain' 120 (140 with CNV); Single Pos finding (SGD) 1639 (1617); Positive overall 1792; Uncertain 1160 (1140); Negative 4746; Total cases 7698. NO patient-level data at all.\n\n(3) SUPPLEMENT 41436_2019_477_MOESM2_ESM.docx = Supplemental Table 2, 'Results for the group of patients with Multiple Potentially Relevant Findings.' One table, 122 <w:tr> rows = 1 header + 1 blank + 120 DATA ROWS (one row per patient), i.e. the 120 MPRF patients who are NOT in the 33-patient MGD group (33 + 120 = 153 MPRF). Columns are IDENTICAL in kind to main Table 1 but WITHOUT any patient number: Gene | Zygosity | Alteration(s) Pathogenicity | Genetic Diagnosis | Indication for testing. Measured composition: 113 rows list two genes, 7 rows list three genes; 106 rows include at least one 'VUS' classification and 14 rows carry only P/VLP codes (consistent with the paper's step-1 criteria, under which a P/VLP second finding can still fall outside MGD if the gene has 'an uncertain phenotypic match' or is a 'heterozygous P or VLP identified in a gene with highly specific clinical correlation and generally autosomal recessive inheritance'). Text search of the whole document finds ZERO occurrences of 'year-old', 'month-old', 'proband', 'Patient', 'female', 'male' - i.e. NO narrative phenotype, NO age, NO sex, NO HGVS variant strings. Diagnoses are named with 'MIM_' numbers; 'Indication for testing' is again organ-system checkbox categories only.\n\n(4) SUPPLEMENT 41436_2019_477_MOESM3_ESM.xlsx = one sheet ('Sheet2'), 36 data rows keyed by organ-system/onset category (e.g. 'Neurologic child onset (13A)') with four numeric columns: 'Diagnostic rate single diagnosis', 'Diagnostic rate MGD', 'Diagnostic rate MPRF', 'Negative rate by organ system'. Pure aggregate rates; NO patient-level data.\n\nOTHER RELEVANT PUBLIC FACTS: 153 patients (2.0% of 7698; 8.5% of the 1792 with a positive report) had MPRF; MPRF in two genes for 142 patients and three genes for 11 patients (note: my parse of Table 1 + Supp Table 2 finds 2 + 7 = 9 three-gene patients, a minor discrepancy against the stated 11); 33 patients had MGD ('P/VLP findings in at least two genes with significant clinical correlation'), about 1.8% of patients with positive results. 44 additional patients had a P/LP CNV (karyotype/microarray) plus a DES Pos/LPos finding, giving 195 patients (2.5%) with MPRF including CNVs. Variants were classified with 'Ambry's clinical variant classification scheme, which incorporates the American College of Medical Genetics and Genomics (ACMG) variant classification recommendations'. Diagnostic alterations 'are/will be available in the ClinVar repository' - so per-variant HGVS may be recoverable from ClinVar, but NOT linkable back to individual patients or their phenotypes. Data are explicitly de-identified ('153 de-identified patients with MPRF'; 'Retrospective data analysis of anonymized data exempted the study from the requirement of receiving consent from patients'), which is the structural reason no per-patient phenotype exists. LICENSE IS CC BY-NC-ND 4.0: 'You do not have permission under this license to share adapted material derived from this article or parts of it' - a hard constraint on reusing this content in a derived benchmark.",
+ "patients": [
+  {
+   "patient_id_as_published": "the 'Case example' proband ('a deceased 3-month-old girl'); uniquely matches Table 1 patient 16 (LRP5 + MT-ND5 is the only such gene pair in Table 1). The paper assigns her no name or ID in the narrative.",
+   "location": "Results, section 'Case example'; Table 1 row '16' (group 'Completely separate'); Discussion (LRP5 listed among diagnoses presenting in only one organ system)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Exudative vitreoretinopathy, MIM 601813 (Table 1); narrative: 'LRP5 is associated with familial exudative vitreoretinopathy (FEVR) and with various forms of osteopetrosis.'",
+     "gene": "LRP5 (gene MIM 603506)",
+     "variant": "compound heterozygous alterations: 'a paternally inherited pathogenic variant c.2718_2721DELTATG (p.M907TFS*52), and a maternally inherited likely pathogenic variant c.1709G>A (p.R570Q)'",
+     "zygosity_inheritance": "compound heterozygous; autosomal recessive (Table 1 zygosity 'AR'); paternal + maternal; also present in the partially affected sister",
+     "pathogenicity_as_stated": "Narrative: one 'pathogenic variant' (paternal) + one 'likely pathogenic variant' (maternal). Table 1 'Alteration(s) pathogenicity' cell reads 'P/P'. NOTE the discrepancy between the table code ('P/P') and the narrative (P + likely pathogenic). Classified under 'Ambry's clinical variant classification scheme ... which incorporates the ACMG variant classification recommendations'.",
+     "phenotype_relevant": "yes, but narrowly: 'These alterations could explain the retinal detachment, but would leave unexplained the patient's skeletal dysplasia, hypotonia, cardiomyopathy, renal abnormalities, elevated BUN/creatinine ratio, and dysmorphic features.' Discussion lists LRP5 among diagnoses presenting 'in only one organ system in the proband ... LRP5 (ophthalmologic)'."
+    },
+    {
+     "label_verbatim": "Leigh syndrome, MIM 256000 (Table 1); narrative: 'This second diagnosis of Leigh disease'",
+     "gene": "MT-ND5 (mitochondrial gene ND5, MIM 516005)",
+     "variant": "m.13513G>A p.D393N",
+     "zygosity_inheritance": "mitochondrial (Table 1 zygosity 'Mito'); heteroplasmic, 'with a heteroplasmy level of about 72% in blood'; 'This variant is of maternal origin and the mother apparently has a low variant load (~6% in blood and saliva).'",
+     "pathogenicity_as_stated": "'Mitochondrial sequencing revealed a pathogenic alteration m.13513G>A p.D393N in mitochondrial gene ND5' (narrative). Table 1 'Alteration(s) pathogenicity' cell: 'P'.",
+     "phenotype_relevant": "yes: 'This second diagnosis of Leigh disease can explain most of the proband's growth retardation and neurodevelopmental features, but skeletal dysplasia is still unexplained by this diagnosis.'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results, 'Case example', sentences 2-4",
+    "Results, 'Case example' (adds renal abnormalities and elevated BUN/creatinine ratio, which are not in the opening description)",
+    "Table 1, 'Indication for testing' cell for patient 16 (verbatim; organ-system checkbox categories, NOT free text)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "This is the ONLY patient in the entire paper (33 MGD patients, 153 MPRF patients) with a per-patient clinical narrative. All other patients are reducible to a gene pair + pathogenicity codes + organ-system categories.",
+    "PATIENT IS DECEASED at 3 months; cardiomyopathy 'was considered the cause of death'.",
+    "Pathogenicity discrepancy: Table 1 codes LRP5 as 'P/P' while the narrative states one pathogenic + one LIKELY pathogenic variant.",
+    "Table 1's 'Indication for testing' for patient 16 is 'Cardio; GI; Metabolic; MusSkel; Neuro; Renal' and does NOT include Ophthalmologic, despite the bilateral complete retinal detachment being the finding the LRP5 diagnosis explains - internal inconsistency between the table and the narrative.",
+    "Neither diagnosis explains the whole phenotype: skeletal dysplasia remains unexplained by BOTH diagnoses per the authors ('skeletal dysplasia is still unexplained by this diagnosis').",
+    "Cross-patient contamination risk: the same paragraph describes the sister (compound heterozygous LRP5, no ND5 alteration, exudative vitreoretinopathy, Chiari malformation, 'described as clumsy') and a brother (23% heteroplasmy on buccal swab, 27% on blood); these are deliberately EXCLUDED from phenotype_text_verbatim above.",
+    "The narrative patient is matched to Table 1 patient 16 by gene pair only - the paper never states the correspondence explicitly.",
+    "LICENSE: CC BY-NC-ND 4.0 explicitly forbids sharing adapted material derived from the article or parts of it."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "f89595db72c86f6146a6139e833a54f3e7a65ccba0e6998b6f5e36d27a00c740",
+    "char_length": 789,
+    "parts": [
+     "fulltext_block:d0412203065084ac",
+     "fulltext_block:edfa8c8f372c0794"
+    ],
+    "part_checks": [
+     "1ac392cf68e33ca2",
+     "f1b36759d89bd1ed"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      131,
+      3
+     ],
+     " ",
+     [
+      0,
+      134,
+      7
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      142,
+      8
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     "-",
+     [
+      0,
+      151,
+      5
+     ],
+     "-",
+     [
+      0,
+      156,
+      3
+     ],
+     " ",
+     [
+      0,
+      159,
+      4
+     ],
+     " ",
+     [
+      0,
+      163,
+      3
+     ],
+     " ",
+     [
+      0,
+      166,
+      8
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      176,
+      4
+     ],
+     " ",
+     [
+      0,
+      180,
+      6
+     ],
+     " ",
+     [
+      0,
+      186,
+      13
+     ],
+     " ",
+     [
+      0,
+      199,
+      5
+     ],
+     ", ",
+     [
+      0,
+      204,
+      10
+     ],
+     " ",
+     [
+      0,
+      214,
+      8
+     ],
+     ", ",
+     [
+      0,
+      222,
+      9
+     ],
+     " ",
+     [
+      0,
+      231,
+      4
+     ],
+     " ",
+     [
+      0,
+      235,
+      6
+     ],
+     " ",
+     [
+      0,
+      241,
+      7
+     ],
+     " ",
+     [
+      0,
+      248,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      262,
+      3
+     ],
+     " ",
+     [
+      0,
+      265,
+      6
+     ],
+     ", ",
+     [
+      0,
+      271,
+      9
+     ],
+     " ",
+     [
+      0,
+      280,
+      8
+     ],
+     " ",
+     [
+      0,
+      288,
+      7
+     ],
+     " ",
+     [
+      0,
+      295,
+      10
+     ],
+     " ",
+     [
+      0,
+      305,
+      10
+     ],
+     " ",
+     [
+      0,
+      315,
+      4
+     ],
+     " ",
+     [
+      0,
+      319,
+      10
+     ],
+     " ",
+     [
+      0,
+      329,
+      5
+     ],
+     " ",
+     [
+      0,
+      334,
+      11
+     ],
+     ", ",
+     [
+      0,
+      345,
+      8
+     ],
+     " ",
+     [
+      0,
+      353,
+      6
+     ],
+     " ",
+     [
+      0,
+      359,
+      7
+     ],
+     ", ",
+     [
+      0,
+      366,
+      3
+     ],
+     " ",
+     [
+      0,
+      369,
+      14
+     ],
+     ", ",
+     [
+      0,
+      383,
+      5
+     ],
+     " ",
+     [
+      0,
+      388,
+      3
+     ],
+     " ",
+     [
+      0,
+      391,
+      10
+     ],
+     " ",
+     [
+      0,
+      401,
+      3
+     ],
+     " ",
+     [
+      0,
+      404,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      411,
+      5
+     ],
+     ". ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      0,
+      417,
+      4
+     ],
+     " ",
+     [
+      0,
+      421,
+      10
+     ],
+     " ",
+     [
+      0,
+      431,
+      8
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      440,
+      10
+     ],
+     " ",
+     [
+      0,
+      450,
+      6
+     ],
+     " ",
+     [
+      0,
+      456,
+      8
+     ],
+     " ",
+     [
+      0,
+      464,
+      3
+     ],
+     " ",
+     [
+      0,
+      467,
+      12
+     ],
+     ". ",
+     [
+      0,
+      479,
+      3
+     ],
+     " ",
+     [
+      0,
+      482,
+      3
+     ],
+     " ",
+     {
+      "w": "11"
+     },
+     " ",
+     [
+      0,
+      487,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      494,
+      4
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      499,
+      9
+     ],
+     " ",
+     [
+      0,
+      508,
+      6
+     ],
+     " ",
+     [
+      0,
+      514,
+      8
+     ],
+     ", ",
+     [
+      0,
+      522,
+      9
+     ],
+     ", ",
+     [
+      0,
+      531,
+      6
+     ],
+     " ",
+     [
+      0,
+      537,
+      11
+     ],
+     ", ",
+     [
+      0,
+      548,
+      3
+     ],
+     " ",
+     [
+      0,
+      551,
+      12
+     ],
+     ". || ",
+     [
+      0,
+      930,
+      5
+     ],
+     " ",
+     [
+      0,
+      935,
+      11
+     ],
+     " ",
+     [
+      0,
+      946,
+      5
+     ],
+     " ",
+     [
+      0,
+      951,
+      7
+     ],
+     " ",
+     [
+      0,
+      958,
+      3
+     ],
+     " ",
+     [
+      0,
+      961,
+      7
+     ],
+     " ",
+     [
+      0,
+      968,
+      10
+     ],
+     ", ",
+     [
+      0,
+      978,
+      3
+     ],
+     " ",
+     [
+      0,
+      981,
+      5
+     ],
+     " ",
+     [
+      0,
+      986,
+      5
+     ],
+     " ",
+     [
+      0,
+      991,
+      11
+     ],
+     " ",
+     [
+      0,
+      1002,
+      3
+     ],
+     " ",
+     [
+      0,
+      1005,
+      7
+     ],
+     "’",
+     {
+      "w": "s"
+     },
+     " ",
+     [
+      0,
+      1013,
+      8
+     ],
+     " ",
+     [
+      0,
+      1021,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1030,
+      9
+     ],
+     ", ",
+     [
+      0,
+      1039,
+      14
+     ],
+     ", ",
+     [
+      0,
+      1053,
+      5
+     ],
+     " ",
+     [
+      0,
+      1058,
+      13
+     ],
+     ", ",
+     [
+      0,
+      1071,
+      8
+     ],
+     " ",
+     [
+      0,
+      1079,
+      3
+     ],
+     "/",
+     [
+      0,
+      1082,
+      10
+     ],
+     " ",
+     [
+      0,
+      1092,
+      5
+     ],
+     ", ",
+     [
+      0,
+      1097,
+      3
+     ],
+     " ",
+     [
+      0,
+      1100,
+      10
+     ],
+     " ",
+     [
+      0,
+      1110,
+      8
+     ],
+     ". || ",
+     [
+      1,
+      0,
+      6
+     ],
+     "; ",
+     {
+      "w": "GI"
+     },
+     "; ",
+     [
+      1,
+      8,
+      9
+     ],
+     "; ",
+     [
+      1,
+      17,
+      7
+     ],
+     "; ",
+     [
+      1,
+      24,
+      5
+     ],
+     "; ",
+     [
+      1,
+      29,
+      5
+     ],
+     ""
+    ],
+    "n_words": 104,
+    "n_literal_words": 12
+   }
+  }
+ ]
+}

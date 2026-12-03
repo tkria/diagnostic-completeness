@@ -1,0 +1,110 @@
+upstream_case_id,frozen_case_id,source_pmcid,source_patient_id,phenotype_quality_tier,n_positive_hpo,n_established_diagnoses,n_diagnoses_with_stated_variant_class,meets_tier_A_or_B,meets_min_5_positive_hpo,meets_two_established_diagnoses,all_diagnoses_stated_variant_class,in_primary81,in_strict_core46,in_report_molecular_stratum62,exclusion_reason
+PMC10448386__proband__0b079d,NAT81_001,PMC10448386,proband,B,10,2,0,True,True,True,False,True,False,False,
+PMC10778870__proband-referred-to-thro__42ead1,NAT81_002,PMC10778870,proband (referred to throughout as 'our patient' / 'the patient'; III-5 in the Figure 1a pedigree),B,11,3,3,True,True,True,True,True,True,True,
+PMC10803213__the-proband-also-our-pro__4db6ed,NAT81_003,PMC10803213,"the proband (also 'our proband', 'our patient', 'a female patient'); single unnamed patient",B,9,2,0,True,True,True,False,True,False,False,
+PMC10900262__v-15__093eea,NAT81_004,PMC10900262,V:15,B,6,2,2,True,True,True,True,True,True,True,
+PMC10978702__p81__e81a67,NAT81_005,PMC10978702,P81,B,12,2,1,True,True,True,False,True,False,False,
+PMC11015677__case-1-patient-1__0972d5,,PMC11015677,Case 1 (Patient 1),C,2,2,2,False,False,True,True,False,False,True,phenotype tier C; 2 positive HPO terms (< 5)
+PMC11015677__case-2-patient-2__9b290e,NAT81_006,PMC11015677,Case 2 (Patient 2),B,6,2,2,True,True,True,True,True,True,True,
+PMC11015677__case-3-patient-3__579bb0,,PMC11015677,Case 3 (Patient 3),B,4,2,2,True,False,True,True,False,False,True,4 positive HPO terms (< 5)
+PMC11015677__case-4-patient-4__ccb26f,,PMC11015677,Case 4 (Patient 4),C,2,2,2,False,False,True,True,False,False,True,phenotype tier C; 2 positive HPO terms (< 5)
+PMC11015677__case-5-patient-5__61838a,NAT81_007,PMC11015677,Case 5 (Patient 5),B,5,2,2,True,True,True,True,True,True,True,
+PMC11296045__proband__0b079d,NAT81_008,PMC11296045,proband,B,12,2,2,True,True,True,True,True,True,True,
+PMC11378366__proband__0b079d,NAT81_009,PMC11378366,proband,B,19,2,1,True,True,True,False,True,False,False,
+PMC11384340__proband__0b079d,NAT81_010,PMC11384340,proband,B,9,2,0,True,True,True,False,True,False,False,
+PMC11390182__10-case-10__74d3bf,NAT81_011,PMC11390182,10 (Case 10),B,12,2,2,True,True,True,True,True,True,True,
+PMC11484756__the-proband__eb7f53,NAT81_012,PMC11484756,the proband,B,10,2,0,True,True,True,False,True,False,False,
+PMC11847699__the-proband__eb7f53,NAT81_013,PMC11847699,the proband,B,12,2,0,True,True,True,False,True,False,False,
+PMC11889135__f71-index-patient-of-fam__94c98c,,PMC11889135,F71 (index patient of family F71; the supplement identifies patients only by family code),C,1,2,2,False,False,True,True,False,False,True,phenotype tier C; 1 positive HPO terms (< 5)
+PMC11919036__pkig00063__8cac25,NAT81_014,PMC11919036,PKIG00063,B,23,3,3,True,True,True,True,True,True,True,
+PMC11919036__pkig00099__bd0cc4,NAT81_015,PMC11919036,PKIG00099,B,10,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig00155__caf464,NAT81_016,PMC11919036,PKIG00155,B,6,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig00282__2df420,NAT81_017,PMC11919036,PKIG00282,B,12,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig00374__ec8cdb,NAT81_018,PMC11919036,PKIG00374,B,18,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig00405__72ef4f,NAT81_019,PMC11919036,PKIG00405,B,23,3,3,True,True,True,True,True,True,True,
+PMC11919036__pkig00596__f05711,NAT81_020,PMC11919036,PKIG00596,B,9,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig01041__214c4f,,PMC11919036,PKIG01041,C,3,2,2,False,False,True,True,False,False,True,phenotype tier C; 3 positive HPO terms (< 5)
+PMC11919036__pkig01276__427bc7,NAT81_021,PMC11919036,PKIG01276,B,6,3,3,True,True,True,True,True,True,True,
+PMC11919036__pkig01425__74f413,,PMC11919036,PKIG01425,B,4,2,2,True,False,True,True,False,False,True,4 positive HPO terms (< 5)
+PMC11919036__pkig01849__48dbfb,NAT81_022,PMC11919036,PKIG01849,B,9,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig02092__4da5e1,NAT81_023,PMC11919036,PKIG02092,B,12,2,2,True,True,True,True,True,True,True,
+PMC11919036__pkig02101__9c75cf,NAT81_024,PMC11919036,PKIG02101,B,12,2,1,True,True,True,False,True,False,False,
+PMC12001422__proband-referred-to-only__c50036,NAT81_025,PMC12001422,proband (referred to only as 'the fetus' / 'our fetus'; no numeric or alphanumeric ID assigned),B,15,2,2,True,True,True,True,True,True,True,
+PMC12110948__14-referred-to-in-the-te__effe5f,NAT81_026,PMC12110948,14 (referred to in the text as 'patient 14'; row '#14' of Table 3),B,8,2,2,True,True,True,True,True,True,True,
+PMC12110948__5-referred-to-in-the-tex__06f7a2,NAT81_027,PMC12110948,5 (referred to in the text as 'Patient 5' / 'patient 5'; row '#5' of Table 1),B,8,2,2,True,True,True,True,True,True,True,
+PMC12609313__the-patient-the-proband__a8ccd5,NAT81_028,PMC12609313,the patient / the proband (IV-1),B,17,2,2,True,True,True,True,True,True,True,
+PMC12716291__case-2-section-heading-c__727bee,NAT81_029,PMC12716291,"Case #2 (section heading 'Case description #2'; also 'Case 2', 'case # 2')",B,15,2,1,True,True,True,False,True,False,False,
+PMC12813934__the-index-patient__fc4a88,NAT81_030,PMC12813934,the index patient,B,14,2,1,True,True,True,False,True,False,False,
+PMC12840337__proband__0b079d,,PMC12840337,proband,C,1,2,2,False,False,True,True,False,False,True,phenotype tier C; 1 positive HPO terms (< 5)
+PMC12951314__the-proband__741f28,NAT81_031,PMC12951314,The proband,B,7,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf0254084222__dd9d3c,NAT81_032,PMC12954329,KF0254084222,A,28,3,3,True,True,True,True,True,True,True,
+PMC12954329__kf3295159045__7ae776,NAT81_033,PMC12954329,KF3295159045,A,14,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf3343970482__b915c3,NAT81_034,PMC12954329,KF3343970482,A,27,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf3823460130__3f2e4d,NAT81_035,PMC12954329,KF3823460130,A,7,3,2,True,True,True,False,True,False,False,
+PMC12954329__kf3930540119__9e201e,NAT81_036,PMC12954329,KF3930540119,A,44,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf4689489340__b26986,NAT81_037,PMC12954329,KF4689489340,A,14,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf4922217935__903cd9,NAT81_038,PMC12954329,KF4922217935,A,11,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf5912583469__6b898b,NAT81_039,PMC12954329,KF5912583469,A,16,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf7390725473-marked-trio__2d37c4,NAT81_040,PMC12954329,KF7390725473 (marked † = trio),A,33,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf7811793953__075a30,NAT81_041,PMC12954329,KF7811793953,A,17,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf8706348514__a99de2,NAT81_042,PMC12954329,KF8706348514,A,8,2,2,True,True,True,True,True,True,True,
+PMC12954329__kf8817911954__e4e418,NAT81_043,PMC12954329,KF8817911954,A,8,2,2,True,True,True,True,True,True,True,
+PMC12995185__the-proband__eb7f53,NAT81_044,PMC12995185,the proband,B,9,3,1,True,True,True,False,True,False,False,
+PMC13020123__proband__0b079d,NAT81_045,PMC13020123,proband,B,6,2,2,True,True,True,True,True,True,True,
+PMC13023965__patient-13__5aab56,NAT81_046,PMC13023965,Patient 13,B,7,2,2,True,True,True,True,True,True,True,
+PMC13023965__patient-20__f0d853,NAT81_047,PMC13023965,Patient 20,B,7,2,2,True,True,True,True,True,True,True,
+PMC13070642__the-proband-in-family-1__934beb,NAT81_048,PMC13070642,"the proband in family 1 (Figure 1A, III:1); also 'Family 1 proband (III:1)' in Table 1",B,11,2,0,True,True,True,False,True,False,False,
+PMC13070642__the-proband-in-family-2__c0a52f,NAT81_049,PMC13070642,"the proband in family 2 (Figure 1B, IV:4); also 'Family 2 proband (IV:4)' in Table 1",B,10,2,0,True,True,True,False,True,False,False,
+PMC13402516__proband__0b079d,NAT81_050,PMC13402516,proband,B,8,2,2,True,True,True,True,True,True,True,
+PMC5295561__patient-1__a66979,NAT81_051,PMC5295561,Patient 1,B,10,2,1,True,True,True,False,True,False,False,
+PMC5295561__patient-3__9ef7f9,NAT81_052,PMC5295561,Patient 3,B,8,2,2,True,True,True,True,True,True,True,
+PMC5502059__16-2491__83fe86,,PMC5502059,16-2491,C,2,2,2,False,False,True,True,False,False,True,phenotype tier C; 2 positive HPO terms (< 5)
+PMC5502059__16-2752__b1f978,,PMC5502059,16-2752,C,3,2,2,False,False,True,True,False,False,True,phenotype tier C; 3 positive HPO terms (< 5)
+PMC5502059__16w-0261__5aa2d6,NAT81_053,PMC5502059,16W-0261,B,8,2,2,True,True,True,True,True,True,True,
+PMC5502059__16w-0328__c7ff9e,,PMC5502059,16W-0328,C,3,2,2,False,False,True,True,False,False,True,phenotype tier C; 3 positive HPO terms (< 5)
+PMC5956920__the-proband-fig-1a-ii-4__a5cd8e,NAT81_054,PMC5956920,"The proband (Fig. 1a, II.4)",B,13,2,1,True,True,True,False,True,False,False,
+PMC6028413__the-patient-single-unnam__ca4d61,NAT81_055,PMC6028413,the patient (single unnamed patient; 'a 3-year-old boy'),B,21,2,0,True,True,True,False,True,False,False,
+PMC6289717__patient-1__a66979,NAT81_056,PMC6289717,Patient 1,B,9,3,2,True,True,True,False,True,False,False,
+PMC6289717__patient-2__686b7c,NAT81_057,PMC6289717,Patient 2,B,5,2,0,True,True,True,False,True,False,False,
+PMC6289717__patient-3__9ef7f9,NAT81_058,PMC6289717,Patient 3,B,6,2,1,True,True,True,False,True,False,False,
+PMC6289717__patient-4__55c80e,NAT81_059,PMC6289717,Patient 4,B,23,2,0,True,True,True,False,True,False,False,
+PMC6289717__patient-5__8463db,NAT81_060,PMC6289717,Patient 5,B,14,2,1,True,True,True,False,True,False,False,
+PMC6450542__bab3405-hou1341__646984,NAT81_061,PMC6450542,BAB3405 (HOU1341),B,6,2,0,True,True,True,False,True,False,False,
+PMC6450542__bab3640-hou2293__3ab60f,,PMC6450542,BAB3640 (HOU2293),C,3,3,0,False,False,True,False,False,False,False,phenotype tier C; 3 positive HPO terms (< 5)
+PMC6450542__bab4474-hou1838__4c9e52,NAT81_062,PMC6450542,BAB4474 (HOU1838),B,6,2,0,True,True,True,False,True,False,False,
+PMC6450542__bab4635-bab4636-hou1857__c9b2d3,,PMC6450542,BAB4635 / BAB4636 (HOU1857),B,4,2,0,True,False,True,False,False,False,False,4 positive HPO terms (< 5)
+PMC6450542__bab4918-bab4919-hou1965__031f2a,,PMC6450542,BAB4918 / BAB4919 (HOU1965),B,4,2,0,True,False,True,False,False,False,False,4 positive HPO terms (< 5)
+PMC6450542__bab5481-hou2124__50ac2f,NAT81_063,PMC6450542,BAB5481 (HOU2124),B,5,2,0,True,True,True,False,True,False,False,
+PMC6450542__bab5804-bab5805-hou2215__b6561b,,PMC6450542,BAB5804 / BAB5805 (HOU2215),C,3,2,0,False,False,True,False,False,False,False,phenotype tier C; 3 positive HPO terms (< 5)
+PMC6450542__bab6228-hou2337__a00436,NAT81_064,PMC6450542,BAB6228 (HOU2337),B,5,3,0,True,True,True,False,True,False,False,
+PMC6450542__bab6530-hou2442__391217,,PMC6450542,BAB6530 (HOU2442),C,3,2,0,False,False,True,False,False,False,False,phenotype tier C; 3 positive HPO terms (< 5)
+PMC6857777__patient-13-1-printed-pat__b6902a,,PMC6857777,"patient 13-1 (printed 'Patient 13–1'; Table 1: Family 13, Patient # (Gender) '1 (F)')",C,2,2,0,False,False,True,False,False,False,False,phenotype tier C; 2 positive HPO terms (< 5)
+PMC6857777__patient-14-1-printed-pat__22106f,,PMC6857777,"patient 14-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",C,1,2,0,False,False,True,False,False,False,False,phenotype tier C; 1 positive HPO terms (< 5)
+PMC6857777__patient-15-1-printed-pat__b53fd4,,PMC6857777,"patient 15-1 (printed 'Patients 14–1 and 15–1'; Table 1 row 'Family 14 and 15', Patient # (Gender) '1 and 1' - no gender letters printed)",C,1,2,0,False,False,True,False,False,False,False,phenotype tier C; 1 positive HPO terms (< 5)
+PMC6857777__patient-2-1-printed-pati__17cef4,,PMC6857777,"patient 2-1 (printed 'patient 2–1'; Table 1: Family 2, Patient # (Gender) '1 (F)')",B,4,2,0,True,False,True,False,False,False,False,4 positive HPO terms (< 5)
+PMC6857777__patient-3-1-printed-pati__717db6,,PMC6857777,"patient 3-1 (printed 'patient 3–1'; Table 1: Family 3, Patient # (Gender) '1 (F)')",B,4,2,0,True,False,True,False,False,False,False,4 positive HPO terms (< 5)
+PMC6857777__patient-4-1-printed-pati__e17a48,,PMC6857777,"patient 4-1 (printed 'patient 4–1'; Table 1: Family 4, Patient # (Gender) '1 (M)')",C,3,3,0,False,False,True,False,False,False,False,phenotype tier C; 3 positive HPO terms (< 5)
+PMC7398275__the-proband__eb7f53,NAT81_065,PMC7398275,the proband,B,19,2,2,True,True,True,True,True,True,True,
+PMC7862086__the-proband__741f28,NAT81_066,PMC7862086,The proband,B,21,2,0,True,True,True,False,True,False,False,
+PMC8123746__the-proband__eb7f53,NAT81_067,PMC8123746,the proband,B,10,2,2,True,True,True,True,True,True,True,
+PMC8123746__the-younger-sister__86fe86,,PMC8123746,the younger sister,C,2,2,2,False,False,True,True,False,False,True,phenotype tier C; 2 positive HPO terms (< 5)
+PMC8303239__the-proband-also-our-pro__e8ac26,NAT81_068,PMC8303239,"The proband (also 'our proband', 'our patient', 'Present Case' in Table 1); single unnamed patient",B,19,2,1,True,True,True,False,True,False,False,
+PMC8599285__proband__0b079d,NAT81_069,PMC8599285,proband,B,12,2,1,True,True,True,False,True,False,False,
+PMC8751416__the-proband__eb7f53,NAT81_070,PMC8751416,the proband,B,39,2,2,True,True,True,True,True,True,True,
+PMC8751417__the-proband-also-the-ind__16899a,NAT81_071,PMC8751417,"the proband (also 'the individual', 'the child'; pedigree designation IV-2 in Figure 1D)",B,21,3,3,True,True,True,True,True,True,True,
+PMC8773038__fam-2-proband-suppl-tabl__4d625b,NAT81_072,PMC8773038,Fam 2 proband (Suppl. Table S1 pedigree ID II:1),B,9,2,0,True,True,True,False,True,False,False,
+PMC8773038__fam-4-proband-suppl-tabl__384069,NAT81_073,PMC8773038,Fam 4 proband (Suppl. Table S1 pedigree ID II:1),B,6,2,1,True,True,True,False,True,False,False,
+PMC8773038__fam-5-proband-suppl-tabl__18861c,,PMC8773038,Fam 5 proband (Suppl. Table S1 pedigree ID II:1),C,2,2,2,False,False,True,True,False,False,True,phenotype tier C; 2 positive HPO terms (< 5)
+PMC8773038__fam-7-proband-suppl-tabl__f336f5,,PMC8773038,Fam 7 proband (Suppl. Table S1 pedigree ID III:3),C,1,2,1,False,False,True,False,False,False,False,phenotype tier C; 1 positive HPO terms (< 5)
+PMC8962553__case-1-sco2003p1972__a99faf,NAT81_074,PMC8962553,Case 1 (SCO2003P1972),B,6,2,2,True,True,True,True,True,True,True,
+PMC8962553__case-2-sco1908p0067__8fa1fe,,PMC8962553,Case 2 (SCO1908P0067),B,4,2,2,True,False,True,True,False,False,True,4 positive HPO terms (< 5)
+PMC8962553__case-3-pct2007p0019__be8d5d,,PMC8962553,Case 3 (PCT2007P0019),B,4,2,2,True,False,True,True,False,False,True,4 positive HPO terms (< 5)
+PMC8962553__case-4-sss2008p0037__b6b648,NAT81_075,PMC8962553,Case 4 (SSS2008P0037),B,5,2,2,True,True,True,True,True,True,True,
+PMC8962553__case-5-sss1910p0094__1d2044,NAT81_076,PMC8962553,Case 5 (SSS1910P0094),B,6,2,2,True,True,True,True,True,True,True,
+PMC8962553__case-6-sss2010p0110__0b2ddc,,PMC8962553,Case 6 (SSS2010P0110),B,4,2,2,True,False,True,True,False,False,True,4 positive HPO terms (< 5)
+PMC8962553__case-7-rdd2001p0005__520165,,PMC8962553,Case 7 (RDD2001P0005),B,4,2,2,True,False,True,True,False,False,True,4 positive HPO terms (< 5)
+PMC8962553__case-8-p19009402__d62a7a,NAT81_077,PMC8962553,Case 8 (P19009402),B,5,2,1,True,True,True,False,True,False,False,
+PMC9141324__the-proband-also-our-pat__f87b24,NAT81_078,PMC9141324,"The proband (also 'our patient', 'our proband', 'the present patient'); single unnamed patient",B,34,2,1,True,True,True,False,True,False,False,
+PMC9747140__proband-referred-to-thro__4865c2,NAT81_079,PMC9747140,proband (referred to throughout as 'the patient'; single unnamed patient),B,22,2,1,True,True,True,False,True,False,False,
+PMC9778442__proband-single-unnamed-p__2a03d7,NAT81_080,PMC9778442,proband (single unnamed patient; 'The proband is a girl'),A,53,2,2,True,True,True,True,True,True,True,
+PMC9957527__case-2__b51fc0,NAT81_081,PMC9957527,Case 2,B,6,2,1,True,True,True,False,True,False,False,

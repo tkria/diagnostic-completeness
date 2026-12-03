@@ -1,0 +1,977 @@
+{
+ "pmcid": "PMC7536406",
+ "title": "Genomic testing in 1019 individuals from 349 Pakistani families results in high diagnostic yield and clinical utility",
+ "doi": "10.1038/s41525-020-00150-z",
+ "license_as_stated": "© The Author(s) 2020. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/. (https://creativecommons.org/licenses/by/4.0/)",
+ "verdict": "has_usable_patients",
+ "notes": "CENTOGENE/Lahore collaborative diagnostic programme; 1586 genetic tests in 1019 individuals (349 index cases, 670 relatives); 214/349 index cases diagnosed. Main text (Results, 'Diagnostic yield' subsection): 'Furthermore, dual genetic diagnoses were made in 2.1% of the index patients (6/285 index cases with ES/GS). Clinical and genetic details of these patients are summarized in Supplementary Table 3. In four of these cases, one of the diagnosis relates to genetic disorders that are relatively frequent in the studied population (chronic pancreatitis and G6PD deficiency).' Supplementary Table 3 ('Dual diagnoses: patients' clinical presentations and pathogenic/likely pathogenic variants identified.', pages 13-14 of data/public_multilocus_v2/supplements_x/PMC7536406/41525_2020_150_MOESM1_ESM.pdf) DOES give per-patient data for all six: a numeric patient ID, a comma-separated HPO-style clinical presentation list, and for each of two diseases the zygosity, gene, RefSeq:nt change, protein change, disease name and mode of inheritance. All six are therefore extracted. Phenotype text is a term list only (no narrative, no age, no sex); the terms are HPO-style LABELS with NO HP: IDs printed anywhere in the paper, so explicit_hpo_ids is empty for every patient. Pathogenicity is asserted at the TABLE level ('pathogenic/likely pathogenic variants identified') and at the study level ('In 61.3% of the patients (n = 214) a genetic diagnosis was established based on pathogenic and likely pathogenic variants'); no per-variant ACMG class is printed, which is recorded as a concern. Note that the family in Fig. 2 ('An interesting family with the diagnosis of two distinct genetic diseases') is NOT a multilocus patient: two siblings each have ONE diagnosis (male index homozygous L2HGDH exon 9 deletion = L-2-hydroxyglutaric aciduria; female sibling homozygous DYM NM_017653.4:c.156_157del p.(Leu53Glyfs*13) = Dyggve-Melchior-Clausen disease), i.e. two diseases in one FAMILY, not two loci in one PATIENT - excluded. Supplementary Table 1 (179 unique P/LP variants) and Supplementary Table 2 (diseases + clinical impact) are not patient-linked; the xlsx supplement (41525_2020_150_MOESM3_ESM.xlsx) is just RefSeq/HGVS/ClinVar SCV accession triples with no patient IDs.",
+ "patients": [
+  {
+   "patient_id_as_published": "1307875",
+   "location": "Supplementary Table 3 ('Dual diagnoses: patients' clinical presentations and pathogenic/likely pathogenic variants identified.'), row 1, in 41525_2020_150_MOESM1_ESM.pdf",
+   "diagnoses": [
+    {
+     "label_verbatim": "Chronic pancreatitis, AD/AR",
+     "gene": "SPINK1",
+     "variant": "NM_003122.3:c.101A>G, p.(Asn34Ser)",
+     "zygosity_inheritance": "Het (heterozygous); MOI as printed 'AD/AR'",
+     "pathogenicity_as_stated": "No per-variant class printed. Asserted by the table title 'Dual diagnoses: patients' clinical presentations and pathogenic/likely pathogenic variants identified.' (Supplementary Table 3) and by the Results statement 'In 61.3% of the patients (n = 214) a genetic diagnosis was established based on pathogenic and likely pathogenic variants.'",
+     "phenotype_relevant": "yes - the patient's clinical presentation is chronic pancreatitis with pancreatic pseudocyst"
+    },
+    {
+     "label_verbatim": "Homocystinuria, AR",
+     "gene": "CBS",
+     "variant": "NM_000071.2:c.434C>T, p.(Pro145Leu)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; covered by the Supplementary Table 3 title 'pathogenic/likely pathogenic variants identified' and the Results statement on P/LP-based diagnosis.",
+     "phenotype_relevant": "unclear - no homocystinuria-specific feature is listed in this patient's printed clinical presentation"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3, 'Clinical presentation' column, row for patient 1307875 (41525_2020_150_MOESM1_ESM.pdf)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "SPINK1 p.(Asn34Ser) in the heterozygous state is a well-known chronic-pancreatitis susceptibility/modifier allele rather than a fully penetrant Mendelian allele; the authors themselves flag that in four of the six dual cases one diagnosis is a locally frequent disorder ('chronic pancreatitis and G6PD deficiency').",
+    "No ACMG classification is printed for either variant individually - only the blanket 'pathogenic/likely pathogenic' table title.",
+    "The homocystinuria (CBS) diagnosis has no matching feature in the printed phenotype list, so it may be an unexpressed/pre-symptomatic finding in this patient.",
+    "No age, no sex, no narrative case description; phenotype is a term list only."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "4ffee26316356050f681bc1dfbb43b3ee7dfd56cbdf328d4c87654f6ee9c46aa",
+    "char_length": 43,
+    "parts": [
+     "suppl_zip:41525_2020_150_MOESM1_ESM.pdf"
+    ],
+    "part_checks": [
+     "5fed2ae3889b5c83"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      39885,
+      7
+     ],
+     " ",
+     [
+      0,
+      39892,
+      12
+     ],
+     ", ",
+     [
+      0,
+      39904,
+      10
+     ],
+     " ",
+     [
+      0,
+      39914,
+      10
+     ],
+     ""
+    ],
+    "n_words": 4,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "1333978",
+   "location": "Supplementary Table 3, row 2, in 41525_2020_150_MOESM1_ESM.pdf",
+   "diagnoses": [
+    {
+     "label_verbatim": "Tay-Sachs disease, AR",
+     "gene": "HEXA",
+     "variant": "NM_001318825.1:c.109T>A, p.(Tyr37Asn)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; asserted by the Supplementary Table 3 title 'pathogenic/likely pathogenic variants identified' and by the Results statement 'In 61.3% of the patients (n = 214) a genetic diagnosis was established based on pathogenic and likely pathogenic variants.'",
+     "phenotype_relevant": "yes - neurodegenerative symptoms, dysarthria, seizures, ID"
+    },
+    {
+     "label_verbatim": "Ehlers-Danlos syndrome periodontal type 1, AD",
+     "gene": "C1R",
+     "variant": "NM_001354346.1:c.1469_1470dup, p.(Trp491Profs*55)",
+     "zygosity_inheritance": "Het (heterozygous); MOI as printed 'AD'",
+     "pathogenicity_as_stated": "No per-variant class printed; covered by the table title 'pathogenic/likely pathogenic variants identified'.",
+     "phenotype_relevant": "no matching feature listed - the printed phenotype contains no periodontal, skin or connective-tissue term"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3, 'Clinical presentation' column, row for patient 1333978 (41525_2020_150_MOESM1_ESM.pdf)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "The second diagnosis (C1R / periodontal Ehlers-Danlos syndrome type 1) has NO corresponding feature in this patient's printed phenotype, so it may be an unexpressed or age-dependent finding rather than a contributor to the presenting blended phenotype. The authors nevertheless count this patient among the six 'dual genetic diagnoses'.",
+    "No ACMG classification is printed for either variant individually.",
+    "No age, no sex, no narrative case description; phenotype is a term list only.",
+    "Note the HEXA transcript printed is NM_001318825.1 (not the more usual NM_000520)."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "68a2dca421ce26b6f2e4526b1c33099abbcd3421f6c82026814113a8243f170f",
+    "char_length": 52,
+    "parts": [
+     "suppl_zip:41525_2020_150_MOESM1_ESM.pdf"
+    ],
+    "part_checks": [
+     "35ffa6063aab58d4"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      40074,
+      17
+     ],
+     " ",
+     [
+      0,
+      40091,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40099,
+      10
+     ],
+     ", ",
+     [
+      0,
+      40109,
+      8
+     ],
+     ", ",
+     {
+      "w": "ID"
+     },
+     ""
+    ],
+    "n_words": 5,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "1361835",
+   "location": "Supplementary Table 3, row 3, in 41525_2020_150_MOESM1_ESM.pdf",
+   "diagnoses": [
+    {
+     "label_verbatim": "Ethylmalonic encephalopathy, AR",
+     "gene": "ETHE1",
+     "variant": "NM_014297.3(ETHE1):c.487C>T, p.(Arg163Trp)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; asserted by the Supplementary Table 3 title 'pathogenic/likely pathogenic variants identified' and by the Results statement on P/LP-based diagnosis.",
+     "phenotype_relevant": "yes - neurodevelopmental delay, inability to walk, lactic acidosis, methylmalonic acidemia/aciduria, ketosis"
+    },
+    {
+     "label_verbatim": "G6PD deficiency, XL",
+     "gene": "G6PD",
+     "variant": "NM_000402.3:c.961G>A, p.(Val321Met)",
+     "zygosity_inheritance": "Hem (hemizygous); MOI as printed 'XL'",
+     "pathogenicity_as_stated": "No per-variant class printed; covered by the table title 'pathogenic/likely pathogenic variants identified'.",
+     "phenotype_relevant": "unclear - no haemolysis/anaemia term is listed in this patient's printed phenotype"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3, 'Clinical presentation' column, row for patient 1361835 (41525_2020_150_MOESM1_ESM.pdf)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "G6PD deficiency is one of the 'genetic disorders that are relatively frequent in the studied population' explicitly flagged by the authors; no G6PD-related feature (haemolysis, anaemia, jaundice) appears in this patient's printed phenotype, so it may be a population-frequent incidental finding rather than a contributor to the presentation.",
+    "No ACMG classification is printed for either variant individually.",
+    "No age, no sex, no narrative case description; phenotype is a term list only."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "5282b6b123516f2af326592a5d2a09d772364ceacfc3cd4f0d0eaa80890f38d4",
+    "char_length": 155,
+    "parts": [
+     "suppl_zip:41525_2020_150_MOESM1_ESM.pdf"
+    ],
+    "part_checks": [
+     "55b36a3d2fc1cce1"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      40303,
+      9
+     ],
+     " ",
+     [
+      0,
+      40312,
+      10
+     ],
+     ", ",
+     [
+      0,
+      40322,
+      7
+     ],
+     " ",
+     [
+      0,
+      40329,
+      6
+     ],
+     ", ",
+     [
+      0,
+      40335,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40343,
+      12
+     ],
+     ", ",
+     [
+      0,
+      40355,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      40366,
+      4
+     ],
+     ", ",
+     [
+      0,
+      40370,
+      7
+     ],
+     ", ",
+     [
+      0,
+      40377,
+      6
+     ],
+     " ",
+     [
+      0,
+      40383,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40391,
+      13
+     ],
+     " ",
+     [
+      0,
+      40404,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40412,
+      18
+     ],
+     " ",
+     [
+      0,
+      40430,
+      5
+     ],
+     ""
+    ],
+    "n_words": 16,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "1362079",
+   "location": "Supplementary Table 3, row 4, in 41525_2020_150_MOESM1_ESM.pdf",
+   "diagnoses": [
+    {
+     "label_verbatim": "Infantile hypophosphatasia, AR",
+     "gene": "ALPL",
+     "variant": "NM_000478.5:c.571G>A, p.(Glu191Lys)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; asserted by the Supplementary Table 3 title 'pathogenic/likely pathogenic variants identified' and by the Results statement on P/LP-based diagnosis.",
+     "phenotype_relevant": "yes - skeletal features including beaking of vertebral bodies, failure to thrive"
+    },
+    {
+     "label_verbatim": "Fucosidosis, AR",
+     "gene": "FUCA1",
+     "variant": "NM_000147.4:c.691G>A, p.(Gly231Arg)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; covered by the table title 'pathogenic/likely pathogenic variants identified'.",
+     "phenotype_relevant": "yes - coarse facial features, dysostosis multiplex, progressive neurologic deterioration, ID, hepatomegaly, splenomegaly, recurrent lower respiratory tract infections"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3, 'Clinical presentation' column, row for patient 1362079 (41525_2020_150_MOESM1_ESM.pdf)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "No ACMG classification is printed for either variant individually.",
+    "No age, no sex, no narrative case description; phenotype is a term list only.",
+    "This is the cleanest blended phenotype of the six (two AR metabolic/skeletal disorders with complementary contributions), but the attribution of individual features to each locus is not made by the authors."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "4f4a73d8b6e709754c2f0ea0c712854aba02fc1abad8091366c3935e5a210550",
+    "char_length": 391,
+    "parts": [
+     "suppl_zip:41525_2020_150_MOESM1_ESM.pdf"
+    ],
+    "part_checks": [
+     "24c21771d2002da1"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      40595,
+      10
+     ],
+     " ",
+     [
+      0,
+      40605,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40613,
+      6
+     ],
+     ", ",
+     [
+      0,
+      40619,
+      12
+     ],
+     ", ",
+     [
+      0,
+      40631,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      40640,
+      9
+     ],
+     " ",
+     [
+      0,
+      40649,
+      6
+     ],
+     ", ",
+     [
+      0,
+      40655,
+      10
+     ],
+     " ",
+     [
+      0,
+      40665,
+      11
+     ],
+     ", ",
+     [
+      0,
+      40676,
+      6
+     ],
+     " ",
+     [
+      0,
+      40682,
+      6
+     ],
+     " ",
+     [
+      0,
+      40688,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40696,
+      8
+     ],
+     ", ",
+     [
+      0,
+      40704,
+      10
+     ],
+     " ",
+     [
+      0,
+      40714,
+      9
+     ],
+     ", ",
+     [
+      0,
+      40723,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      40732,
+      6
+     ],
+     ", ",
+     [
+      0,
+      40738,
+      12
+     ],
+     ", ",
+     [
+      0,
+      40750,
+      13
+     ],
+     ", ",
+     [
+      0,
+      40763,
+      20
+     ],
+     ", ",
+     [
+      0,
+      40783,
+      20
+     ],
+     ", ",
+     [
+      0,
+      40803,
+      11
+     ],
+     " ",
+     [
+      0,
+      40814,
+      10
+     ],
+     " ",
+     [
+      0,
+      40824,
+      6
+     ],
+     ", ",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      0,
+      40832,
+      14
+     ],
+     ", ",
+     [
+      0,
+      40846,
+      11
+     ],
+     " ",
+     [
+      0,
+      40857,
+      10
+     ],
+     " ",
+     [
+      0,
+      40867,
+      13
+     ],
+     ", ",
+     [
+      0,
+      40880,
+      9
+     ],
+     " ",
+     [
+      0,
+      40889,
+      5
+     ],
+     " ",
+     [
+      0,
+      40894,
+      11
+     ],
+     " ",
+     [
+      0,
+      40905,
+      5
+     ],
+     " ",
+     [
+      0,
+      40910,
+      10
+     ],
+     ", ",
+     [
+      0,
+      40920,
+      12
+     ],
+     ""
+    ],
+    "n_words": 37,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "1390518",
+   "location": "Supplementary Table 3, row 5, in 41525_2020_150_MOESM1_ESM.pdf",
+   "diagnoses": [
+    {
+     "label_verbatim": "Familial intrahepatic cholestasis type 3, AR",
+     "gene": "ABCB4",
+     "variant": "NM_018849.2:c.874A>T, p.(Lys292*)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; asserted by the Supplementary Table 3 title 'pathogenic/likely pathogenic variants identified' and by the Results statement on P/LP-based diagnosis.",
+     "phenotype_relevant": "yes - jaundice, pruritus, hepatomegaly, elevated hepatic transaminase, elevated alkaline phosphatase, hyperbilirubinemia, splenomegaly, neonatal onset"
+    },
+    {
+     "label_verbatim": "G6PD deficiency, XL",
+     "gene": "G6PD",
+     "variant": "NM_000402.3:c.653C>T, p.Ser218Phe",
+     "zygosity_inheritance": "Hem (hemizygous); MOI as printed 'XL'",
+     "pathogenicity_as_stated": "No per-variant class printed; covered by the table title 'pathogenic/likely pathogenic variants identified'.",
+     "phenotype_relevant": "yes - the phenotype list opens with 'Abnormal glucose-6-phosphate dehydrogenase level' and includes unconjugated hyperbilirubinemia"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3, 'Clinical presentation' column, row for patient 1390518 (41525_2020_150_MOESM1_ESM.pdf)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "G6PD deficiency is one of the locally frequent disorders the authors flag; here, however, an abnormal G6PD level IS listed in the phenotype, so the second diagnosis is phenotype-supported.",
+    "The p.Ser218Phe protein change is printed without parentheses ('p.Ser218Phe'), unlike the other rows - transcribed as printed.",
+    "No ACMG classification is printed for either variant individually.",
+    "No age, no sex, no narrative case description; phenotype is a term list only."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "10d9e4b4c28146ae75d480a945b5841cc65f64eb1677068749183e786877bcf0",
+    "char_length": 316,
+    "parts": [
+     "suppl_zip:41525_2020_150_MOESM1_ESM.pdf"
+    ],
+    "part_checks": [
+     "5d506417cd633fcf"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      41088,
+      8
+     ],
+     " ",
+     [
+      0,
+      41096,
+      7
+     ],
+     "-",
+     {
+      "w": "6"
+     },
+     "-",
+     [
+      0,
+      41104,
+      9
+     ],
+     " ",
+     [
+      0,
+      41113,
+      13
+     ],
+     " ",
+     [
+      0,
+      41126,
+      5
+     ],
+     ", ",
+     [
+      0,
+      41131,
+      8
+     ],
+     " ",
+     [
+      0,
+      41139,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      41147,
+      5
+     ],
+     "-",
+     [
+      0,
+      41152,
+      11
+     ],
+     ", ",
+     [
+      0,
+      41163,
+      8
+     ],
+     " ",
+     [
+      0,
+      41171,
+      8
+     ],
+     " ",
+     [
+      0,
+      41179,
+      11
+     ],
+     ", ",
+     [
+      0,
+      41190,
+      8
+     ],
+     " ",
+     [
+      0,
+      41198,
+      7
+     ],
+     " ",
+     [
+      0,
+      41205,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41217,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41229,
+      18
+     ],
+     ", ",
+     [
+      0,
+      41247,
+      20
+     ],
+     ", ",
+     [
+      0,
+      41267,
+      15
+     ],
+     ", ",
+     [
+      0,
+      41282,
+      8
+     ],
+     ", ",
+     [
+      0,
+      41290,
+      8
+     ],
+     " ",
+     [
+      0,
+      41298,
+      5
+     ],
+     ", ",
+     [
+      0,
+      41303,
+      10
+     ],
+     ", ",
+     [
+      0,
+      41313,
+      8
+     ],
+     ", ",
+     [
+      0,
+      41321,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41333,
+      12
+     ],
+     " ",
+     [
+      0,
+      41345,
+      18
+     ],
+     ""
+    ],
+    "n_words": 29,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "1390539",
+   "location": "Supplementary Table 3, row 6 (continues onto the following page), in 41525_2020_150_MOESM1_ESM.pdf",
+   "diagnoses": [
+    {
+     "label_verbatim": "Glycogen storage disease IIIa/IIIb, AR",
+     "gene": "AGL",
+     "variant": "NM_000028.2:c.753_756del, p.(Asp251Glufs*23)",
+     "zygosity_inheritance": "Hom (homozygous); MOI as printed 'AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; asserted by the Supplementary Table 3 title 'pathogenic/likely pathogenic variants identified' and by the Results statement on P/LP-based diagnosis.",
+     "phenotype_relevant": "yes - hepatomegaly, elevated hepatic transaminase, short stature, hypoglycaemia-related presentation"
+    },
+    {
+     "label_verbatim": "Chronic pancreatitis, AD/AR",
+     "gene": "CTRC",
+     "variant": "NM_007272.2:c.703G>A, p.(Val235Ile)",
+     "zygosity_inheritance": "Het (heterozygous); MOI as printed 'AD/AR'",
+     "pathogenicity_as_stated": "No per-variant class printed; covered by the table title 'pathogenic/likely pathogenic variants identified'.",
+     "phenotype_relevant": "yes - chronic pancreatitis, recurrent pancreatitis, pancreatic pseudocyst, abdominal pain"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table 3, 'Clinical presentation' column, row for patient 1390539 (41525_2020_150_MOESM1_ESM.pdf)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "CTRC p.(Val235Ile) in the heterozygous state is a recognised chronic-pancreatitis risk/modifier allele rather than a fully penetrant Mendelian allele; the authors flag chronic pancreatitis as a locally frequent disorder among these dual diagnoses.",
+    "No ACMG classification is printed for either variant individually.",
+    "No age, no sex, no narrative case description; phenotype is a term list only."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "ce77272bbb337318765a5ea00e12bc05024d167a4d473edbbcbfef9ad1be8f67",
+    "char_length": 252,
+    "parts": [
+     "suppl_zip:41525_2020_150_MOESM1_ESM.pdf"
+    ],
+    "part_checks": [
+     "bafc9a9dccc6f725"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      40303,
+      9
+     ],
+     " ",
+     [
+      0,
+      40312,
+      10
+     ],
+     ", ",
+     [
+      0,
+      41549,
+      9
+     ],
+     " ",
+     [
+      0,
+      41558,
+      4
+     ],
+     ", ",
+     [
+      0,
+      41562,
+      8
+     ],
+     " ",
+     [
+      0,
+      41570,
+      7
+     ],
+     " ",
+     [
+      0,
+      41577,
+      5
+     ],
+     " ",
+     [
+      0,
+      41582,
+      10
+     ],
+     ", ",
+     [
+      0,
+      41592,
+      7
+     ],
+     ", ",
+     [
+      0,
+      41599,
+      7
+     ],
+     " ",
+     [
+      0,
+      41606,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41618,
+      8
+     ],
+     ", ",
+     [
+      0,
+      41626,
+      8
+     ],
+     " ",
+     [
+      0,
+      41634,
+      7
+     ],
+     " ",
+     [
+      0,
+      41641,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41653,
+      8
+     ],
+     " ",
+     [
+      0,
+      41661,
+      8
+     ],
+     ", ",
+     [
+      0,
+      41669,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41681,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41693,
+      10
+     ],
+     " ",
+     [
+      0,
+      41703,
+      10
+     ],
+     ", ",
+     [
+      0,
+      41713,
+      9
+     ],
+     " ",
+     [
+      0,
+      41722,
+      12
+     ],
+     ", ",
+     [
+      0,
+      41734,
+      5
+     ],
+     " ",
+     [
+      0,
+      41739,
+      7
+     ],
+     ""
+    ],
+    "n_words": 25,
+    "n_literal_words": 0
+   }
+  }
+ ]
+}

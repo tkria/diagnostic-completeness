@@ -1,0 +1,943 @@
+{
+ "pmcid": "PMC5361813",
+ "title": "Lessons learned from additional research analyses of unsolved clinical exome cases",
+ "doi": "10.1186/s13073-017-0412-6",
+ "license_as_stated": "© The Author(s). 2017 | Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated.",
+ "verdict": "has_usable_patients",
+ "notes": "Cohort re-analysis of 74 unsolved clinical exomes (Baylor Genetics -> BHCMG research). The paper has an explicit 'Dual molecular diagnoses in known genes' Results subsection and a 'Dual molecular diagnosis' row in Table 1: exactly TWO probands (2 families) are asserted to have a dual molecular diagnosis - PMPCA + KCND3 and POLR1C + SCN1B. Both are extractable at patient level with named research IDs. NOTE ON IDs: the request mentioned 'BAB IDs' - this paper does NOT use BAB identifiers anywhere (grep for 'BAB' in the full text returns 0 hits). It uses BH#### family IDs (e.g. BH6435_1, BH4975_1) in Additional file 1: Table S1 and Additional file 3: Table S2. BAB IDs are the convention of other Lupski-lab papers, not this one. PER-PATIENT PHENOTYPE IS PUBLIC for all 74 cases: Additional file 1 (13073_2017_412_MOESM1_ESM.xlsx, Table S1) gives one row per BH ID with 'Phenotypic Features' free text + 'Phenotype Classification' + gene; Additional file 3 (MOESM3, Table S2) repeats a phenotype string per variant row; and Additional file 4 (MOESM4, supplemental text) gives narrative case vignettes for both dual-diagnosis families. Phenotype granularity is nevertheless COARSE (5-10 comma-separated abbreviations per patient; no ages except 'neonatal'/'day 6 of life', sex only stated for one proband, no HPO IDs anywhere in article or supplements). Two further probands have de novo variants in TWO genes each (CDK20 + HIVEP1; MICALL2 + SLC30A7) but the authors explicitly call these CANDIDATE genes ('either of which could be pathogenic'), not dual molecular diagnoses - excluded per protocol. Variants deposited in ClinVar SCV000494150-SCV000494199.",
+ "patients": [
+  {
+   "patient_id_as_published": "BH6435_1 (referred to in the main text as 'an individual' / 'The first individual'; 'proband')",
+   "location": "Results > 'Dual molecular diagnoses in known genes'; Table 1 row 'Dual molecular diagnosis'; Additional file 1: Table S1 row 'BH6435_1'; Additional file 3: Table S2 row 'Dual molecular diagnoses in known genes' / 'BH6435_1'; Additional file 4: Supplemental text, section 'Dual Molecular Diagnosis in Known Genes', paragraph 1",
+   "diagnoses": [
+    {
+     "label_verbatim": "recessive non-progressive cerebellar ataxia ('Recessive variants in PMPCA have been recently demonstrated to cause recessive non-progressive cerebellar ataxia'); PMPCA (MIM *613036) / MIM 613036",
+     "gene": "PMPCA (peptidase (mitochondrial processing) alpha; RefSeq: NM_015160)",
+     "variant": "compound heterozygous: c.64C>T (p.Arg22Trp) [Table S2: 'c.64C>T | p.R22W'] and c.554G>A (p.Arg185Gln) [Table S2: 'c.554G>A | p.R185Q']",
+     "zygosity_inheritance": "compound heterozygous ('compound heterozygous variants in PMPCA'); autosomal recessive; identified by trio WES",
+     "pathogenicity_as_stated": "No ACMG P/LP string is printed for the individual variants. Causality asserted: 'A dual molecular diagnosis [8] was established in two probands. The analysis of trio WES data revealed both compound heterozygous variants in PMPCA and a de novo variant in KCND3 in an individual with DD, ataxia, epilepsy, Hirschsprung disease, and abnormal mitochondrial function (Complex I and III deficiency).' (Results > Dual molecular diagnoses in known genes); 'Our research analysis prioritized both the PMPCA (MIM 613036) and POLR1C (MIM 610060) genes along with KCND3 and SCN1B as potential contributory variants prompted by recent publications, which uncovered their roles in human disease'; supplemental text: 'We propose that both the de novo missense KCND3 mutation as well as the compound heterozygous variants in PMPCA may jointly contribute to this patient's blended phenotype.' In-silico support in Table S2: Mutation Taster 'D', SIFT/PolyPhen-2 'D/D', CADD 27 and 28.7. Sanger confirmation of all identified variants was performed by the CAP/CLIA diagnostic laboratory ('confirmation rate of 100%') and a formal updated clinical report was issued.",
+     "phenotype_relevant": "yes - ataxia and abnormal mitochondrial function (Complex I & III defects) map to PMPCA-related mitochondrial protein processing defect"
+    },
+    {
+     "label_verbatim": "spinocerebellar ataxia type 19 ('KCND3 causes an autosomal dominant form of spinocerebellar ataxia type 19 (MIM #607346)'); KCND3 (MIM 607346)",
+     "gene": "KCND3 (potassium channel, voltage gated Shal related subfamily D, member 3; RefSeq: NM_004980)",
+     "variant": "c.T1153C (p.Ser385Pro) [supplemental text]; printed in Additional file 3: Table S2 as 'c.1153T>C | p.S385P'",
+     "zygosity_inheritance": "heterozygous de novo ('a de novo variant c.T1153C (p.Ser385Pro)'); autosomal dominant; trio WES",
+     "pathogenicity_as_stated": "No ACMG P/LP string printed. Asserted as one half of an established dual molecular diagnosis (see above) and as a variant the clinical exome laboratory had already reported as a 'potential contributory variant': 'the clinical exome laboratory did report both KCND3 (MIM 607346) [74] and SCN1B (MIM 612838) as potential contributory variants for the patients' manifested phenotypes. Albeit, the clinical features of the patients' phenotypes could not be completely explained by the changes in the KCND3 and SCN1B genes'. Table S2: Mutation Taster 'D', SIFT/PolyPhen-2 'D/D', CADD 25.8.",
+     "phenotype_relevant": "yes - ataxia/epilepsy component of the blended phenotype"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results > 'Dual molecular diagnoses in known genes', sentence 2 (fragment 1)",
+    "Additional file 4: Supplemental text > 'Dual Molecular Diagnosis in Known Genes', paragraph 1, sentence 1 (fragment 2 - the fullest description)",
+    "Additional file 1: Table S1 (13073_2017_412_MOESM1_ESM.xlsx, Sheet1), row 'BH6435_1', columns 'Phenotypic Features' and 'Phenotype Classification' (fragment 3)",
+    "Additional file 3: Table S2 (13073_2017_412_MOESM3_ESM.xlsx, Sheet1), row 'BH6435_1', column 'Phenotype' (fragment 4)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "No age at presentation and no sex are printed anywhere for this patient (article or supplements).",
+    "No explicit ACMG pathogenicity class (pathogenic / likely pathogenic) is printed for any of the three variants; the causal assertion rests on the authors' statement that 'A dual molecular diagnosis was established', on Table 1's 'Dual molecular diagnosis: PMPCA + KCND3' row, and on in-silico evidence. The supplemental-text wording is hedged ('may jointly contribute to this patient's blended phenotype').",
+    "The phenotype text is coarse - a comma-separated abbreviation list, not a narrative case presentation. Four independent fragments were joined to obtain the fullest picture; they are mutually consistent but each is incomplete (e.g. 'hypotonia, sensory processing disorder, normal brain MRI, joint laxity' appear only in the supplemental text; 'Hirschsprung disease' is absent from Table S2).",
+    "No HPO IDs are given anywhere in this article or its six additional files."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "e794a4106d7f034737cbd1a297ea0426fbc4f6f0d26ce202255b5b8577ef434a",
+    "char_length": 518,
+    "parts": [
+     "fulltext_block:9e412bd62a5f0bc2",
+     "suppl_zip:13073_2017_412_MOESM4_ESM.docx",
+     "suppl_zip:13073_2017_412_MOESM1_ESM.xlsx",
+     "suppl_zip:13073_2017_412_MOESM3_ESM.xlsx"
+    ],
+    "part_checks": [
+     "132af13517e6df02",
+     "dd88b03903d208ba",
+     "9a615732261a96ac",
+     "966178b8dfaa4ab7"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      149,
+      10
+     ],
+     " ",
+     [
+      0,
+      159,
+      4
+     ],
+     " ",
+     {
+      "w": "DD"
+     },
+     ", ",
+     [
+      0,
+      165,
+      6
+     ],
+     ", ",
+     [
+      0,
+      171,
+      8
+     ],
+     ", ",
+     [
+      0,
+      179,
+      12
+     ],
+     " ",
+     [
+      0,
+      191,
+      7
+     ],
+     ", ",
+     [
+      0,
+      198,
+      3
+     ],
+     " ",
+     [
+      0,
+      201,
+      8
+     ],
+     " ",
+     [
+      0,
+      209,
+      13
+     ],
+     " ",
+     [
+      0,
+      222,
+      8
+     ],
+     " (",
+     [
+      0,
+      230,
+      7
+     ],
+     " ",
+     {
+      "w": "I"
+     },
+     " ",
+     [
+      0,
+      238,
+      3
+     ],
+     " ",
+     [
+      0,
+      241,
+      3
+     ],
+     " ",
+     [
+      0,
+      244,
+      10
+     ],
+     ") || ",
+     [
+      1,
+      14934,
+      3
+     ],
+     " ",
+     [
+      1,
+      43756,
+      5
+     ],
+     " ",
+     [
+      1,
+      43960,
+      10
+     ],
+     " ",
+     [
+      1,
+      45346,
+      9
+     ],
+     " ",
+     [
+      1,
+      45355,
+      4
+     ],
+     " ",
+     [
+      1,
+      73388,
+      8
+     ],
+     ", ",
+     [
+      1,
+      73396,
+      9
+     ],
+     ", ",
+     [
+      1,
+      73405,
+      6
+     ],
+     ", ",
+     {
+      "w": "DD"
+     },
+     ", ",
+     [
+      1,
+      73413,
+      7
+     ],
+     " ",
+     [
+      1,
+      73420,
+      10
+     ],
+     " ",
+     [
+      1,
+      73430,
+      8
+     ],
+     ", ",
+     [
+      1,
+      73438,
+      6
+     ],
+     " ",
+     [
+      1,
+      73444,
+      5
+     ],
+     " ",
+     [
+      1,
+      73449,
+      3
+     ],
+     ", ",
+     [
+      1,
+      73452,
+      12
+     ],
+     " ",
+     [
+      1,
+      73464,
+      7
+     ],
+     " ",
+     [
+      1,
+      73471,
+      3
+     ],
+     " ",
+     [
+      1,
+      73474,
+      5
+     ],
+     " ",
+     [
+      1,
+      73479,
+      6
+     ],
+     " ",
+     [
+      1,
+      73485,
+      4
+     ],
+     " ",
+     [
+      1,
+      73489,
+      8
+     ],
+     " ",
+     [
+      1,
+      73497,
+      13
+     ],
+     " ",
+     [
+      1,
+      73510,
+      8
+     ],
+     " ",
+     [
+      1,
+      73518,
+      7
+     ],
+     " (",
+     [
+      1,
+      73525,
+      7
+     ],
+     " ",
+     {
+      "w": "I"
+     },
+     " & ",
+     [
+      1,
+      73532,
+      3
+     ],
+     " ",
+     [
+      1,
+      73536,
+      7
+     ],
+     "). || ",
+     [
+      2,
+      4469150,
+      13
+     ],
+     " ",
+     [
+      2,
+      4469163,
+      7
+     ],
+     ", ",
+     [
+      2,
+      4470862,
+      6
+     ],
+     ", ",
+     [
+      2,
+      4470868,
+      8
+     ],
+     ", ",
+     [
+      2,
+      4470876,
+      12
+     ],
+     " ",
+     [
+      2,
+      4470888,
+      7
+     ],
+     " [",
+     [
+      2,
+      4469006,
+      9
+     ],
+     " ",
+     [
+      2,
+      4469015,
+      14
+     ],
+     ": ",
+     [
+      2,
+      4469070,
+      9
+     ],
+     "-",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     "] || ",
+     {
+      "w": "DD"
+     },
+     ", ",
+     [
+      3,
+      27575,
+      8
+     ],
+     ", ",
+     [
+      3,
+      27583,
+      6
+     ],
+     ", ",
+     [
+      3,
+      27589,
+      13
+     ],
+     " ",
+     [
+      3,
+      27602,
+      11
+     ],
+     ""
+    ],
+    "n_words": 62,
+    "n_literal_words": 8
+   }
+  },
+  {
+   "patient_id_as_published": "BH4975_1 ('a male proband'; the family is listed in Table S2 as 'BH4975_1, BH4975_4' and analysed as a quartet)",
+   "location": "Results > 'Dual molecular diagnoses in known genes'; Table 1 row 'Dual molecular diagnosis'; Additional file 1: Table S1 row 'BH4975_1'; Additional file 3: Table S2 row 'BH4975_1, BH4975_4'; Additional file 4: Supplemental text, section 'Dual Molecular Diagnosis in Known Genes', paragraph 2",
+   "diagnoses": [
+    {
+     "label_verbatim": "leukodystrophy, hypomyelinating syndrome (MIM #616494) ('Thirteen homozygous and compound heterozygous mutations in POLR1C gene have been recently reported to be causal for leukodystrophy, hypomyelinating syndrome (MIM #616494)'); in the main text 'POLR1C (MIM 610060)' and 'hypomyelinating leukodystrophy 11 (MIM 616494)'",
+     "gene": "POLR1C (polymerase (RNA) I polypeptide C, MIM *610060; RefSeq: NM_203290)",
+     "variant": "compound heterozygous: paternally inherited c.88C>T (p.Pro30Ser) [Table S2: 'c.88C>T | p.P30S'] and maternally inherited frameshift deletion c.614delG (p.Gly205Alafs*49) [Table S2: 'c.614delG | p.G205Afs*49']",
+     "zygosity_inheritance": "compound heterozygous, biparental (paternal missense in trans with maternal frameshift deletion); autosomal recessive; 'observed in both of the affected siblings'; quad WES",
+     "pathogenicity_as_stated": "No ACMG P/LP string printed. Causality asserted: 'A dual molecular diagnosis [8] was established in two probands ... quad WES analysis identified a paternally inherited heterozygous missense variant of unknown significance in SCN1B ... and compound heterozygous changes in POLR1C, segregating in two affected siblings.' and 'compound heterozygous changes in POLR1C may lead to the neurological phenotype manifested in these two affected siblings' (Additional file 4). Table S2 in-silico: Mutation Taster 'D', SIFT/PolyPhen-2 'D/D', CADD 25.3 (missense); frameshift 'D'/NA.",
+     "phenotype_relevant": "yes - asserted to explain the neurological phenotype (DD, polymicrogyria, nystagmus). NOTE the authors flag a phenotype mismatch caveat: 'POLR1C was described in 2011 to cause recessive Treacher Collins syndrome (MIM 248390), however the patient's clinical features were not matching those of Treacher Collins syndrome, potentially complicated by the blended phenotype due to the dual molecular diagnosis'"
+    },
+    {
+     "label_verbatim": "Brugada syndrome 5 (MIM #612838) ('SCN1B ... which is known to cause Brugada syndrome 5 (MIM #612838)'); main text: 'SCN1B, the gene for Brugada syndrome 5 (MIM 612838)'",
+     "gene": "SCN1B (sodium channel, voltage gated, type I beta subunit; RefSeq: NM_199037)",
+     "variant": "c.308A>T (p.Asp103Val) [Table S2: 'c.308A>T | p.D103V']",
+     "zygosity_inheritance": "heterozygous, paternally inherited ('a paternally inherited heterozygous conserved and predicted to be damaging missense variant'), 'segregating in the two affected siblings'; father is unaffected with normal ECG testing",
+     "pathogenicity_as_stated": "EXPLICITLY A VUS in the main text: 'quad WES analysis identified a paternally inherited heterozygous missense variant of unknown significance in SCN1B, the gene for Brugada syndrome 5 (MIM 612838)' (Results > Dual molecular diagnoses in known genes). Elsewhere it is called a 'potential contributory variant' reported by the clinical exome laboratory, and the causal claim is hedged: 'we hypothesize that the presented cardiac phenotype could be explained in part by changes in SCN1B gene (although it is inherited from the unaffected father)' (Additional file 4). Table S2 in-silico: Mutation Taster 'D', SIFT/PolyPhen-2 'D/D', CADD 27.",
+     "phenotype_relevant": "yes - cardiac phenotype (borderline long QT, AV block, dilated cardiomyopathy), but only 'in part' and the transmitting father is unaffected with a normal ECG"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Additional file 4: Supplemental text > 'Dual Molecular Diagnosis in Known Genes', paragraph 2, sentence 1 (fragment 1 - the only narrative description; note the surrounding family history of a sister who died at day 6 and a paternal uncle with tetralogy of Fallot has been excluded here as it concerns other family members)",
+    "Additional file 1: Table S1 (13073_2017_412_MOESM1_ESM.xlsx, Sheet1), row 'BH4975_1', columns 'Phenotypic Features' and 'Phenotype Classification' (fragment 2)",
+    "Additional file 3: Table S2 (13073_2017_412_MOESM3_ESM.xlsx, Sheet1), row 'BH4975_1, BH4975_4', column 'Phenotype' (fragment 3)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "SECOND DIAGNOSIS IS AN EXPLICIT VUS. The main text states verbatim: 'a paternally inherited heterozygous missense variant of unknown significance in SCN1B'. Per protocol step 1 this fails the 'each diagnosis explicitly asserted by the authors as causal (pathogenic / likely pathogenic / molecularly confirmed)' requirement; the case is recorded here with the concern flagged rather than silently dropped. The paper nevertheless counts it as one of its two 'dual molecular diagnoses' (Table 1 row 'Dual molecular diagnosis: POLR1C + SCN1B'; Discussion: 'identification of dual molecular diagnoses in two cases (e.g. PMPCA and KCND3; POLR1C and SCN1B)').",
+    "The SCN1B variant is inherited from a phenotypically unaffected father with normal ECG testing, so segregation does not support causality; the authors themselves hedge ('could be explained in part ... although it is inherited from the unaffected father').",
+    "The two published phenotype fragments are partly discordant: Table S1 lists 'LV noncompaction, Long QT, ataxia, nystagmus, DD' whereas the supplemental text says 'borderline long QT interval and AV block with dilated cardiomyopathy' and Table S2 says 'cardiomyopathy' - i.e. LV non-compaction vs dilated cardiomyopathy, and 'ataxia' appears only in Table S1. Reproduced verbatim above without reconciliation.",
+    "No age (beyond 'neonatal') and no HPO IDs. Sex is stated ('a male proband').",
+    "An affected sister carrying the same two diagnoses is described but has almost no phenotype of her own and no separate ID mapping is printed - see the separate entry below."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "959efb700dd896bbff8f0c824fecd9e9fe781fa7cf3d17855167c86b439b9d8e",
+    "char_length": 349,
+    "parts": [
+     "suppl_zip:13073_2017_412_MOESM4_ESM.docx",
+     "suppl_zip:13073_2017_412_MOESM1_ESM.xlsx",
+     "suppl_zip:13073_2017_412_MOESM3_ESM.xlsx"
+    ],
+    "part_checks": [
+     "ca75404e3d6f0f80",
+     "716e7a143b76731f",
+     "6151204c21a70b5f"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "In"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      48285,
+      6
+     ],
+     " ",
+     [
+      0,
+      49044,
+      4
+     ],
+     " ",
+     [
+      0,
+      78704,
+      9
+     ],
+     " ",
+     [
+      0,
+      78713,
+      12
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      78726,
+      4
+     ],
+     " ",
+     [
+      0,
+      78730,
+      7
+     ],
+     " ",
+     [
+      0,
+      78737,
+      9
+     ],
+     " ",
+     [
+      0,
+      78746,
+      4
+     ],
+     " ",
+     [
+      0,
+      78750,
+      8
+     ],
+     " ",
+     [
+      0,
+      78758,
+      10
+     ],
+     " ",
+     [
+      0,
+      78768,
+      4
+     ],
+     " ",
+     {
+      "w": "QT"
+     },
+     " ",
+     [
+      0,
+      78774,
+      8
+     ],
+     " ",
+     [
+      0,
+      78782,
+      3
+     ],
+     " ",
+     {
+      "w": "AV"
+     },
+     " ",
+     [
+      0,
+      78787,
+      5
+     ],
+     " ",
+     [
+      0,
+      78792,
+      4
+     ],
+     " ",
+     [
+      0,
+      78796,
+      7
+     ],
+     " ",
+     [
+      0,
+      78803,
+      14
+     ],
+     ", ",
+     [
+      0,
+      78817,
+      9
+     ],
+     ", ",
+     [
+      0,
+      78826,
+      13
+     ],
+     " ",
+     [
+      0,
+      78839,
+      5
+     ],
+     ", ",
+     [
+      0,
+      78844,
+      3
+     ],
+     " ",
+     [
+      0,
+      78847,
+      14
+     ],
+     ". || ",
+     {
+      "w": "LV"
+     },
+     " ",
+     [
+      1,
+      4472795,
+      13
+     ],
+     ", ",
+     [
+      1,
+      4472834,
+      4
+     ],
+     " ",
+     {
+      "w": "QT"
+     },
+     ", ",
+     [
+      1,
+      4472840,
+      6
+     ],
+     ", ",
+     [
+      1,
+      4472846,
+      9
+     ],
+     ", ",
+     {
+      "w": "DD"
+     },
+     " [",
+     [
+      1,
+      4469006,
+      9
+     ],
+     " ",
+     [
+      1,
+      4469015,
+      14
+     ],
+     ": ",
+     [
+      1,
+      4469070,
+      9
+     ],
+     "-",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     "] || ",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      2,
+      27780,
+      14
+     ],
+     ", ",
+     [
+      2,
+      27794,
+      14
+     ],
+     ", ",
+     [
+      2,
+      27808,
+      9
+     ],
+     ""
+    ],
+    "n_words": 44,
+    "n_literal_words": 12
+   }
+  },
+  {
+   "patient_id_as_published": "'His sister' (the second affected sibling of family BH4975; Table S2 lists the family as 'BH4975_1, BH4975_4', so this individual is presumably BH4975_4, but the paper never states the mapping explicitly)",
+   "location": "Additional file 4: Supplemental text > 'Dual Molecular Diagnosis in Known Genes', paragraph 2, sentences 2 and 5-7; Results > 'Dual molecular diagnoses in known genes' ('segregating in two affected siblings'); Additional file 3: Table S2 row 'BH4975_1, BH4975_4'",
+   "diagnoses": [
+    {
+     "label_verbatim": "leukodystrophy, hypomyelinating syndrome (MIM #616494) / POLR1C (MIM *610060)",
+     "gene": "POLR1C (RefSeq: NM_203290)",
+     "variant": "same compound heterozygous pair as her brother: paternal c.88C>T (p.Pro30Ser) and maternal c.614delG (p.Gly205Alafs*49)",
+     "zygosity_inheritance": "compound heterozygous; 'were observed in both of the affected siblings'",
+     "pathogenicity_as_stated": "Same as for the proband; 'compound heterozygous changes in POLR1C may lead to the neurological phenotype manifested in these two affected siblings'. No ACMG class printed.",
+     "phenotype_relevant": "partially - 'a possible cortical abnormality' is the only neurological feature recorded for her"
+    },
+    {
+     "label_verbatim": "Brugada syndrome 5 (MIM #612838) / SCN1B",
+     "gene": "SCN1B (RefSeq: NM_199037)",
+     "variant": "c.308A>T (p.Asp103Val)",
+     "zygosity_inheritance": "heterozygous, paternally inherited, 'segregating in the two affected siblings'",
+     "pathogenicity_as_stated": "EXPLICIT VUS - see proband entry. 'a paternally inherited heterozygous missense variant of unknown significance in SCN1B'",
+     "phenotype_relevant": "plausibly - she died after 'an episode of ventricular tachycardia', consistent with an arrhythmia syndrome, but the authors do not make this attribution for her individually"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Additional file 4: Supplemental text > 'Dual Molecular Diagnosis in Known Genes', paragraph 2, sentence 2 (this is the ONLY phenotype sentence for her in the entire publication)"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "SECOND DIAGNOSIS IS AN EXPLICIT VUS (SCN1B) - identical concern to her brother BH4975_1.",
+    "MINIMAL PHENOTYPE: a single sentence with three features ('dysmorphic features', 'a possible cortical abnormality', 'an episode of ventricular tachycardia') plus age/outcome ('died at day 6 of life due to multiple organ failure'). Sex inferable ('His sister'). This is almost certainly too thin to serve as a benchmark case on its own.",
+    "Her molecular data are not reported separately: Table S2 and Table S1 carry only the proband's phenotype string against the shared family row 'BH4975_1, BH4975_4'. Her individual ID is inferred, not stated.",
+    "The paper counts this as ONE family / ONE 'dual molecular diagnosis' case, not two; including her as a separate patient double-counts the family.",
+    "Deceased individual - the ethics statement notes consent could not be obtained for deceased individuals under US federal regulations."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "4435bacf4a482fbf5cbdcfacd11141bee5ac3f61e412c687411acdff6ebb5aa2",
+    "char_length": 191,
+    "parts": [
+     "suppl_zip:13073_2017_412_MOESM4_ESM.docx"
+    ],
+    "part_checks": [
+     "170978450fbaba62"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      78861,
+      3
+     ],
+     " ",
+     [
+      0,
+      78864,
+      6
+     ],
+     " ",
+     [
+      0,
+      78870,
+      4
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      78876,
+      3
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      78882,
+      4
+     ],
+     " ",
+     [
+      0,
+      78886,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      78891,
+      8
+     ],
+     " ",
+     [
+      0,
+      78899,
+      5
+     ],
+     " ",
+     [
+      0,
+      78904,
+      7
+     ],
+     " ",
+     [
+      0,
+      78911,
+      5
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      78918,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      78927,
+      11
+     ],
+     " ",
+     [
+      0,
+      78938,
+      11
+     ],
+     ", ",
+     [
+      0,
+      79042,
+      3
+     ],
+     " ",
+     [
+      0,
+      79045,
+      3
+     ],
+     " ",
+     [
+      0,
+      79048,
+      4
+     ],
+     " ",
+     [
+      0,
+      79052,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      79059,
+      4
+     ],
+     " ",
+     [
+      0,
+      79172,
+      10
+     ],
+     " ",
+     [
+      0,
+      79182,
+      8
+     ],
+     " ",
+     [
+      0,
+      79190,
+      3
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      79380,
+      8
+     ],
+     " ",
+     [
+      0,
+      79388,
+      8
+     ],
+     " ",
+     [
+      0,
+      79396,
+      11
+     ],
+     "."
+    ],
+    "n_words": 32,
+    "n_literal_words": 8
+   }
+  }
+ ]
+}

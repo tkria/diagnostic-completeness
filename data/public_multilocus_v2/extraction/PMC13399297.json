@@ -1,0 +1,1358 @@
+{
+ "pmcid": "PMC13399297",
+ "title": "Whole-genome sequencing in Brazilian patients with neurofibromatosis type 1, including novel variants, incidental findings, and dual diagnoses",
+ "doi": "10.31744/einstein_journal/2026AO2160",
+ "license_as_stated": "https://creativecommons.org/licenses/by/4.0/ This content is licensed under a Creative Commons Attribution 4.0 International License.",
+ "verdict": "second_dx_not_confirmed",
+ "notes": "einstein (Sao Paulo). 2026;24:1-13. Brazilian Rare Genomes Project / Universidade Estadual de Campinas; 50 individuals from 30 unrelated families with NF1, all by WGS (GRCh38, VarStation v3.0), variants classified per ACMG. Table 1 gives an explicit ACMG classification for every NF1 variant. VERDICT RATIONALE: the paper reports THREE 'second molecular diagnoses' (Abstract: 'Three individuals (6.5%) had a second molecular diagnosis: one each with spinocerebellar ataxia type 19, primary ciliary dyskinesia type 3, and XYY syndrome.') but NONE of them satisfies the protocol's requirement of a second diagnosis whose variant is explicitly asserted pathogenic/likely pathogenic AND phenotype-relevant: (i) Patient 9 - SCA19 - rests on a KCND3 variant explicitly 'of uncertain significance (VUS)'; (ii) Patient 30 - PCD type 3 - rests on two DNAH5 variants explicitly 'of uncertain significance (VUS)'; (iii) Patient 2-B - 47,XYY[44]/45,X[6] - is a chromosomal constitution, not a variant classification, and no XYY-attributable phenotype is claimed. The two VUS-based dual diagnoses ARE nevertheless asserted by the authors as real: 'For these two individuals with additional molecular findings, despite carrying variants classified as VUS, double diagnoses were clinically confirmed in both cases through deep phenotyping. None of these symptoms are features of NF1, supporting a coincidental association between the two diagnoses, rather than a biologically related condition.' (Discussion) and the Conclusion states 'two previously unreported dual molecular diagnoses associated with spinocerebellar ataxia type 19 and primary ciliary dyskinesia type 3'. Patients 9 and 30 are therefore RECORDED BELOW with the VUS status flagged in eligibility_concerns, per protocol step 2. RECORDED-BUT-NOT-EXTRACTED (no phenotype-relevant second diagnosis): (a) Patient 2-B (Family 2 brother) - carries the paternal NF1 variant, a MATERNALLY inherited heterozygous pathogenic TMEM127 variant c.117_120del; p.(Ile41Argfs*39), AND a 47,XYY[44]/45,X[6] constitution. TMEM127 is an incidental cancer-predisposition finding with NO phenotype: 'In Family 2, the mother and brother carried a pathogenic variant of the TMEM127, implicated in an increased risk of developing pheochromocytoma. None of the patients presented with this condition, but they were regularly monitored with urinary or plasma-free metanephrine screening.' The sex-chromosome finding is discussed as an expected coincidence ('It was not surprising that Patient 2-B presented with NF1 and mosaic double Y syndrome, which is also a frequent condition in the general population'); his only extra clinical feature in Table 1S is 'Mild ID'. NOTE DISCREPANCY: Table 1S prints '47,XXY/45,X[44:6]' for this individual while the Results text prints '47,XYY[44]/45,X[6]' - XXY vs XYY. (b) Patients 5 and 5-M (Family 5) - heterozygous pathogenic BRCA1 variant c.5074+2T>C p.?, explicitly framed as an incidental/secondary finding and as probable haplotype co-segregation ('Family 5 presented an association of pathogenic variants in NF1 and BRCA1, a situation previously described by Ceccaroni et al.(54) which is most likely a case of haplotype segregation, as both genes are located on the long arm of chromosome 17 within approximately 20 cM'). Patient 5-M's cholangiocarcinoma is NOT attributed to BRCA1 anywhere. Also, the two breast cancers in the cohort (Patient 9 at 51y, Patient 16 at 38y) are attributed to NF1 itself, not to BRCA1 (Patient 9 and 16 are not BRCA1 carriers). NOTE DISCREPANCY: Discussion says Patient 5-M's cholangiocarcinoma 'recurred at the age of 48 years' while Table 1S prints 'cholangiocarcinoma at 33y and 47y'. (c) Patient 1 - the only proband with a NEGATIVE molecular result (WGS and OGM); somatic mosaicism suspected. OTHER SOURCE NOTES: the figure '6.5%' is used in the Abstract for the second-molecular-diagnosis rate (3/46-ish) and again in the Discussion for the incidental-findings rate, which is internally muddled. Supplement (data/public_multilocus_v2/supplements_x/PMC13399297/2317-6385-eins-24-eAO2160-Suppl01.pdf) = Table 1S only: 'Sex, age at first appointment for genetic evaluation, family history, and clinical findings of the 50 individuals with NF1 included in the present study', a +/- feature matrix (columns Family/patient, FH, Sex, Age, CALMs, LMs, cNF, pNF, LNs, OPG, SWD, CPT, Other). It adds age/sex and free-text 'Other' findings but NO variant classifications beyond the words 'pathogenic variant in TMEM127' / 'pathogenic variant in BRCA1' / 'variant in KCND3' / 'variants in DNAH5'.",
+ "patients": [
+  {
+   "patient_id_as_published": "Patient 9 (Table 1S: 'Family/patient 9, Proband')",
+   "location": "Table 1, row 'Proband 9'; Results paragraph on clinical findings; Results paragraph on additional molecular findings; Discussion paragraphs on dual diagnoses and on cancer; Supplementary Table 1S row 9/Proband",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis type 1 (NF1; OMIM #162200)",
+     "gene": "NF1 (transcript NM_001042492.3, genome build GRCh38/hg38)",
+     "variant": "c.1722-2A>G p.?",
+     "zygosity_inheritance": "heterozygous ('Note: ... all variants in heterozygosity', Table 1); autosomal dominant; family history negative for both conditions; segregation not possible (father died)",
+     "pathogenicity_as_stated": "Table 1 'Type ACMG Classification' cell: 'canonical splice site pathogenic'; Reference cell: 'Wimmer et al. (19)'. Corroborated by Results: 'All probands carried pathogenic or likely pathogenic NF1 variants'. Table 1 caption: 'Clinical synopsis and variants in the NF1 gene that were identified in each proband, along with their classification according to ACMG criteria'.",
+     "phenotype_relevant": "yes (CALMs, LMs, cNF, pNF, LNs)"
+    },
+    {
+     "label_verbatim": "spinocerebellar ataxia type 19  [Discussion: 'Patient 9 with NF1 and spinocerebellar ataxia type 19'; 'Spinocerebellar ataxia 19 is a rare autosomal dominant genetic disorder caused by variants in the KCND3 gene on chromosome 1p13.2']",
+     "gene": "KCND3 (chromosome 1p13.2)",
+     "variant": "c.1496C>G p.(Ser499Cys)",
+     "zygosity_inheritance": "heterozygous; autosomal dominant; segregation analysis could not be performed because the father died; family history negative; parental ages not advanced (father 26, mother 22 at conception)",
+     "pathogenicity_as_stated": "VARIANT OF UNCERTAIN SIGNIFICANCE. Results: 'Three individuals presented with a second molecular variant of uncertain significance (VUS): patient 9 with the heterozygous KCND3 variant (c.1496C>G p.(Ser499Cys)) ...'. Discussion: 'For these two individuals with additional molecular findings, despite carrying variants classified as VUS, double diagnoses were clinically confirmed in both cases through deep phenotyping.' Also 'Patient 9 fit the classical milder phenotype and seems to represent the first report of spinocerebellar ataxia 19 in Brazil.' NO pathogenic/likely-pathogenic classification is given.",
+     "phenotype_relevant": "yes - 'progressive cerebellar ataxia at age 47 years (characterized by gait abnormalities, dysarthria, dysphagia, and cerebellar atrophy)'; authors state 'None of these symptoms are features of NF1'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical synopsis' cell for Proband 9 (verbatim)",
+    "Results, paragraph beginning 'In the general cohort, CALMs were present in 50/50 (100%)...' (the clause about Patient 30 is retained because it is the same sentence)",
+    "Results, paragraph beginning 'Eight individuals presented with tumors other than cNF or pNF' (truncated - full list of other patients omitted)",
+    "Discussion, paragraph on NF1 cancer risk",
+    "Discussion, paragraph on SCA19",
+    "Supplementary Table 1S (supplements_x/PMC13399297/2317-6385-eins-24-eAO2160-Suppl01.pdf), row 'Family/patient 9 / Proband'. Column order: Family/patient, FH, Sex, Age, CALMs, LMs, cNF, pNF, LNs, OPG, SWD, CPT, Other; '+: present; -: absent; ?: uncertain or unknown'. So: family history absent, female, 47 years at first appointment, CALMs+, LMs+, cNF+, pNF+, LNs+, OPG-, SWD-, CPT-."
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG - SECOND DIAGNOSIS RESTS ON A VUS: the KCND3 c.1496C>G p.(Ser499Cys) variant is explicitly listed under 'Three individuals presented with a second molecular variant of uncertain significance (VUS)'. It is NEVER classified pathogenic or likely pathogenic. The authors assert the dual diagnosis on clinical grounds only: 'despite carrying variants classified as VUS, double diagnoses were clinically confirmed in both cases through deep phenotyping'.",
+    "No segregation analysis was possible (father deceased), so the KCND3 variant's de novo status is unproven; family history negative for both conditions.",
+    "Authors themselves note 'the correlations between specific KCND3 variants and phenotypic outcomes are complex, and no clear genotype-phenotype correlation has been established.(47)'",
+    "The breast cancer (unilateral invasive ductal carcinoma at 51y) is attributed to NF1 itself, not to a third locus; this patient is NOT a BRCA1 carrier (BRCA1 is in Family 5).",
+    "Only the NF1 variant carries an ACMG classification in Table 1; Table 1 covers NF1 variants only and does not classify any second-locus variant."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "f88b48c0d0c043e83b837c0ac03992b0e02660a2e2861b1d0351aabdeeadbc16",
+    "char_length": 955,
+    "parts": [
+     "fulltext_block:3f38be322f1635bc",
+     "fulltext_block:09a4ed177bbb0193",
+     "fulltext_block:0bd4fb3a6d342beb",
+     "fulltext_block:809e38c3380fd19d",
+     "fulltext_block:ce81307f51ccc1dd",
+     "suppl_zip:2317-6385-eins-24-eAO2160-Suppl01.pdf"
+    ],
+    "part_checks": [
+     "12d1ff86d78cfa10",
+     "e2eebe0ebf2ed0c7",
+     "f53f326ab2767254",
+     "f914a9ec48d5aed3",
+     "824e58f0eb634624",
+     "6071714e01eed87d"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      5
+     ],
+     ", ",
+     [
+      0,
+      5,
+      3
+     ],
+     ", ",
+     [
+      0,
+      8,
+      3
+     ],
+     ", ",
+     [
+      0,
+      11,
+      3
+     ],
+     ", ",
+     [
+      0,
+      14,
+      3
+     ],
+     ", ",
+     [
+      0,
+      17,
+      6
+     ],
+     " ",
+     [
+      0,
+      23,
+      6
+     ],
+     ", ",
+     [
+      0,
+      29,
+      10
+     ],
+     " ",
+     [
+      0,
+      39,
+      6
+     ],
+     " || ",
+     [
+      1,
+      457,
+      8
+     ],
+     " ",
+     [
+      1,
+      465,
+      8
+     ],
+     " ",
+     [
+      1,
+      473,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      483,
+      3
+     ],
+     " ",
+     [
+      1,
+      486,
+      5
+     ],
+     ": ",
+     [
+      1,
+      491,
+      7
+     ],
+     " ",
+     {
+      "w": "9"
+     },
+     ", ",
+     [
+      1,
+      499,
+      3
+     ],
+     " ",
+     [
+      1,
+      502,
+      9
+     ],
+     " ",
+     [
+      1,
+      511,
+      11
+     ],
+     " ",
+     [
+      1,
+      522,
+      10
+     ],
+     " ",
+     [
+      1,
+      532,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      540,
+      3
+     ],
+     " ",
+     {
+      "w": "47"
+     },
+     " ",
+     [
+      1,
+      545,
+      5
+     ],
+     " (",
+     [
+      1,
+      550,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      565,
+      4
+     ],
+     " ",
+     [
+      1,
+      569,
+      13
+     ],
+     ", ",
+     [
+      1,
+      582,
+      10
+     ],
+     ", ",
+     [
+      1,
+      592,
+      9
+     ],
+     ", ",
+     [
+      1,
+      601,
+      3
+     ],
+     " ",
+     [
+      1,
+      604,
+      10
+     ],
+     " ",
+     [
+      1,
+      614,
+      7
+     ],
+     "), ",
+     [
+      1,
+      621,
+      7
+     ],
+     " ",
+     [
+      1,
+      628,
+      7
+     ],
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     [
+      1,
+      637,
+      9
+     ],
+     " ",
+     [
+      1,
+      646,
+      4
+     ],
+     " ",
+     [
+      1,
+      650,
+      5
+     ],
+     " ",
+     [
+      1,
+      655,
+      8
+     ],
+     " ",
+     [
+      1,
+      663,
+      7
+     ],
+     " ",
+     [
+      1,
+      670,
+      3
+     ],
+     " ",
+     [
+      1,
+      673,
+      9
+     ],
+     " ",
+     [
+      1,
+      682,
+      16
+     ],
+     " ",
+     [
+      1,
+      698,
+      10
+     ],
+     ". || ",
+     [
+      2,
+      0,
+      5
+     ],
+     " ",
+     [
+      2,
+      5,
+      11
+     ],
+     " ",
+     [
+      2,
+      16,
+      9
+     ],
+     " ",
+     [
+      2,
+      25,
+      4
+     ],
+     " ",
+     [
+      2,
+      29,
+      6
+     ],
+     " ",
+     [
+      2,
+      35,
+      5
+     ],
+     " ",
+     [
+      2,
+      40,
+      4
+     ],
+     " ",
+     [
+      2,
+      44,
+      3
+     ],
+     " ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      2,
+      49,
+      3
+     ],
+     ", ",
+     [
+      2,
+      52,
+      9
+     ],
+     " ",
+     [
+      2,
+      61,
+      3
+     ],
+     " ",
+     [
+      2,
+      64,
+      4
+     ],
+     " ",
+     [
+      2,
+      68,
+      4
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      74,
+      16
+     ],
+     " ",
+     [
+      2,
+      90,
+      15
+     ],
+     " ",
+     [
+      2,
+      105,
+      5
+     ],
+     " (",
+     [
+      2,
+      110,
+      7
+     ],
+     " ",
+     {
+      "w": "3"
+     },
+     "), ",
+     [
+      2,
+      118,
+      18
+     ],
+     " (",
+     [
+      2,
+      136,
+      7
+     ],
+     " ",
+     {
+      "w": "5"
+     },
+     "-",
+     {
+      "w": "M"
+     },
+     "), ",
+     [
+      2,
+      145,
+      10
+     ],
+     " ",
+     [
+      2,
+      155,
+      8
+     ],
+     " ",
+     [
+      2,
+      163,
+      6
+     ],
+     " ",
+     [
+      2,
+      169,
+      9
+     ],
+     " (",
+     [
+      2,
+      178,
+      7
+     ],
+     " ",
+     {
+      "w": "9"
+     },
+     "), ... || ",
+     [
+      3,
+      392,
+      7
+     ],
+     " ",
+     {
+      "w": "9"
+     },
+     " ",
+     [
+      3,
+      400,
+      3
+     ],
+     " ",
+     [
+      3,
+      403,
+      9
+     ],
+     " ",
+     [
+      3,
+      412,
+      4
+     ],
+     " ",
+     [
+      3,
+      416,
+      10
+     ],
+     " ",
+     [
+      3,
+      426,
+      8
+     ],
+     " ",
+     [
+      3,
+      434,
+      6
+     ],
+     " ",
+     [
+      3,
+      440,
+      9
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      3,
+      451,
+      3
+     ],
+     " ",
+     [
+      3,
+      454,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "51"
+     },
+     " ",
+     [
+      3,
+      461,
+      5
+     ],
+     " || ",
+     [
+      4,
+      3,
+      7
+     ],
+     " ",
+     {
+      "w": "9"
+     },
+     " ",
+     [
+      4,
+      772,
+      3
+     ],
+     " ",
+     [
+      4,
+      775,
+      3
+     ],
+     " ",
+     [
+      4,
+      778,
+      9
+     ],
+     " ",
+     [
+      4,
+      787,
+      6
+     ],
+     " ",
+     [
+      4,
+      793,
+      9
+     ],
+     " ",
+     [
+      4,
+      802,
+      3
+     ],
+     " ",
+     [
+      4,
+      805,
+      5
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      4,
+      812,
+      9
+     ],
+     " ",
+     [
+      4,
+      821,
+      3
+     ],
+     " ",
+     [
+      4,
+      824,
+      5
+     ],
+     " ",
+     [
+      4,
+      829,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      4,
+      837,
+      15
+     ],
+     " ",
+     [
+      4,
+      852,
+      6
+     ],
+     " ",
+     {
+      "w": "19"
+     },
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      4,
+      862,
+      6
+     ],
+     ". || ",
+     {
+      "w": "9"
+     },
+     " ",
+     [
+      5,
+      674,
+      7
+     ],
+     " - ",
+     {
+      "w": "F"
+     },
+     " ",
+     [
+      5,
+      994,
+      3
+     ],
+     " + + + + + - - - ",
+     [
+      5,
+      1071,
+      6
+     ],
+     " ",
+     [
+      5,
+      1077,
+      6
+     ],
+     " (",
+     [
+      5,
+      1083,
+      10
+     ],
+     " ",
+     [
+      5,
+      1093,
+      8
+     ],
+     " ",
+     [
+      5,
+      1101,
+      6
+     ],
+     " ",
+     [
+      5,
+      1107,
+      9
+     ],
+     ") ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      5,
+      1118,
+      3
+     ],
+     " ",
+     [
+      5,
+      1121,
+      10
+     ],
+     " ",
+     [
+      5,
+      1131,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      5,
+      1139,
+      3
+     ],
+     " (",
+     [
+      5,
+      1142,
+      7
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      5,
+      1151,
+      5
+     ],
+     ")."
+    ],
+    "n_words": 131,
+    "n_literal_words": 26
+   }
+  },
+  {
+   "patient_id_as_published": "Patient 30 (Table 1S: 'Family/patient 30, Proband')",
+   "location": "Table 1, row 'Proband 30'; Results paragraph on clinical findings; Results paragraph on additional molecular findings; Discussion paragraphs on PCD/DNAH5; Supplementary Table 1S row 30/Proband",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurofibromatosis type 1 (NF1; OMIM #162200)",
+     "gene": "NF1 (transcript NM_001042492.3, genome build GRCh38/hg38)",
+     "variant": "c.6278_6285del p.(Ser2093Cysfs*24)",
+     "zygosity_inheritance": "heterozygous ('all variants in heterozygosity', Table 1); autosomal dominant; 'family history was negative for both conditions, suggesting that NF1 most likely occurred de novo' (segregation not possible - father passed away)",
+     "pathogenicity_as_stated": "Table 1 'Type ACMG Classification' cell: 'frameshift pathogenic'; Reference cell: 'ClinVar ID 2737151'. Corroborated by 'All probands carried pathogenic or likely pathogenic NF1 variants'.",
+     "phenotype_relevant": "yes (CALMs, LMs) - though at 11 months of age only the pigmentary features are present"
+    },
+    {
+     "label_verbatim": "primary ciliary dyskinesia type 3  [Discussion: 'Patient 30 presented with NF1 and primary ciliary dyskinesia type 3, the former following autosomal dominant inheritance and the latter with autosomal recessive inheritance']",
+     "gene": "DNAH5 (chromosome 5p15.2)",
+     "variant": "c.8311C>T p.(Arg2771Cys) and c.8010+3A>G p.?",
+     "zygosity_inheritance": "'heterozygous DNAH5 variants' (two, phase NOT stated); autosomal recessive; segregation analysis was not possible because his father passed away",
+     "pathogenicity_as_stated": "VARIANTS OF UNCERTAIN SIGNIFICANCE. Results: 'Three individuals presented with a second molecular variant of uncertain significance (VUS): ... and patient 30 with heterozygous DNAH5 variants (c.8311C>T p.(Arg2771Cys) and c.8010+3A>G p.?).' Discussion: 'despite carrying variants classified as VUS, double diagnoses were clinically confirmed in both cases through deep phenotyping'; and 'non-truncated variants, such as those in this patient, appear associated with a less severe presentation than truncated variants'. NO pathogenic/likely-pathogenic classification is given.",
+     "phenotype_relevant": "yes - situs inversus totalis and recurrent bronchopulmonary infections; Discussion notes 'approximately 50% of patients are diagnosed with Kartagener syndrome, a specific subtype characterized by a triad of chronic sinusitis, bronchiectasis, and situs inversus, as observed in Patient 30'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1, 'Clinical synopsis' cell for Proband 30 (verbatim)",
+    "Results, paragraph beginning 'In the general cohort, CALMs were present in 50/50 (100%)...' (the clause about Patient 9 is retained because it is the same sentence)",
+    "Discussion, paragraph on DNAH5/PCD",
+    "Supplementary Table 1S (supplements_x/PMC13399297/2317-6385-eins-24-eAO2160-Suppl01.pdf), row 'Family/patient 30 / Proband'. Column order: Family/patient, FH, Sex, Age, CALMs, LMs, cNF, pNF, LNs, OPG, SWD, CPT, Other. So: family history absent, male, 11 months at first appointment, CALMs+, LMs+, cNF-, pNF-, LNs-, OPG-, SWD-, CPT-."
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "FLAG - SECOND DIAGNOSIS RESTS ON VUS: both DNAH5 variants are explicitly listed as 'a second molecular variant of uncertain significance (VUS)'. Neither is ever classified pathogenic or likely pathogenic. The dual diagnosis is asserted clinically: 'despite carrying variants classified as VUS, double diagnoses were clinically confirmed in both cases through deep phenotyping'.",
+    "FLAG - PHASE NOT ESTABLISHED: primary ciliary dyskinesia type 3 is autosomal recessive and requires biallelic DNAH5 variants, but the paper reports two 'heterozygous DNAH5 variants' WITHOUT stating that they are in trans, and 'segregation analysis was not possible because his father passed away'. Compound heterozygosity is therefore assumed, not demonstrated.",
+    "One of the two DNAH5 changes (c.8010+3A>G p.?) is an intronic non-canonical splice-region variant with no functional/RNA data reported.",
+    "The NF1 phenotype at 11 months of age is limited to CALMs and LMs (no cNF, pNF, or LNs) - the NF1 diagnosis relies on the pathogenic NF1 variant plus pigmentary features.",
+    "Only the NF1 variant carries an ACMG classification in Table 1; no second-locus variant is classified anywhere in the paper."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "30d0655b4bd29268d8f7daed7e77b4a809ca05dc39b0ac07e6cb3a89dd03af63",
+    "char_length": 691,
+    "parts": [
+     "fulltext_block:866ea1c3c48d5204",
+     "fulltext_block:09a4ed177bbb0193",
+     "fulltext_block:aa62ed5f091424bf",
+     "suppl_zip:2317-6385-eins-24-eAO2160-Suppl01.pdf"
+    ],
+    "part_checks": [
+     "2c8cd6d670387293",
+     "e2eebe0ebf2ed0c7",
+     "11726d0576e60762",
+     "a9dda20532cb9206"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      5
+     ],
+     ", ",
+     [
+      0,
+      5,
+      3
+     ],
+     ", ",
+     [
+      0,
+      8,
+      5
+     ],
+     " ",
+     [
+      0,
+      13,
+      8
+     ],
+     " ",
+     [
+      0,
+      21,
+      7
+     ],
+     ", ",
+     [
+      0,
+      28,
+      9
+     ],
+     " ",
+     [
+      0,
+      37,
+      9
+     ],
+     " ",
+     [
+      0,
+      46,
+      10
+     ],
+     " || ",
+     [
+      1,
+      457,
+      8
+     ],
+     " ",
+     [
+      1,
+      465,
+      8
+     ],
+     " ",
+     [
+      1,
+      473,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      1,
+      483,
+      3
+     ],
+     " ",
+     [
+      1,
+      486,
+      5
+     ],
+     ": ",
+     [
+      1,
+      491,
+      7
+     ],
+     " ",
+     {
+      "w": "9"
+     },
+     ", ",
+     [
+      1,
+      499,
+      3
+     ],
+     " ",
+     [
+      1,
+      502,
+      9
+     ],
+     " ",
+     [
+      1,
+      511,
+      11
+     ],
+     " ",
+     [
+      1,
+      522,
+      10
+     ],
+     " ",
+     [
+      1,
+      532,
+      6
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      1,
+      540,
+      3
+     ],
+     " ",
+     {
+      "w": "47"
+     },
+     " ",
+     [
+      1,
+      545,
+      5
+     ],
+     " (",
+     [
+      1,
+      550,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     [
+      1,
+      565,
+      4
+     ],
+     " ",
+     [
+      1,
+      569,
+      13
+     ],
+     ", ",
+     [
+      1,
+      582,
+      10
+     ],
+     ", ",
+     [
+      1,
+      592,
+      9
+     ],
+     ", ",
+     [
+      1,
+      601,
+      3
+     ],
+     " ",
+     [
+      1,
+      604,
+      10
+     ],
+     " ",
+     [
+      1,
+      614,
+      7
+     ],
+     "), ",
+     [
+      1,
+      621,
+      7
+     ],
+     " ",
+     [
+      1,
+      628,
+      7
+     ],
+     " ",
+     {
+      "w": "30"
+     },
+     " ",
+     [
+      1,
+      637,
+      9
+     ],
+     " ",
+     [
+      1,
+      646,
+      4
+     ],
+     " ",
+     [
+      1,
+      650,
+      5
+     ],
+     " ",
+     [
+      1,
+      655,
+      8
+     ],
+     " ",
+     [
+      1,
+      663,
+      7
+     ],
+     " ",
+     [
+      1,
+      670,
+      3
+     ],
+     " ",
+     [
+      1,
+      673,
+      9
+     ],
+     " ",
+     [
+      1,
+      682,
+      16
+     ],
+     " ",
+     [
+      1,
+      698,
+      10
+     ],
+     ". || ",
+     [
+      2,
+      143,
+      7
+     ],
+     ", ",
+     [
+      2,
+      150,
+      13
+     ],
+     " ",
+     {
+      "w": "50"
+     },
+     "% ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      167,
+      8
+     ],
+     " ",
+     [
+      2,
+      175,
+      3
+     ],
+     " ",
+     [
+      2,
+      178,
+      9
+     ],
+     " ",
+     [
+      2,
+      187,
+      4
+     ],
+     " ",
+     [
+      2,
+      191,
+      10
+     ],
+     " ",
+     [
+      2,
+      201,
+      8
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      210,
+      8
+     ],
+     " ",
+     [
+      2,
+      218,
+      7
+     ],
+     " ",
+     [
+      2,
+      225,
+      13
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      2,
+      241,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      2,
+      248,
+      7
+     ],
+     " ",
+     [
+      2,
+      255,
+      9
+     ],
+     ", ",
+     [
+      2,
+      264,
+      14
+     ],
+     ", ",
+     [
+      2,
+      278,
+      3
+     ],
+     " ",
+     [
+      2,
+      281,
+      5
+     ],
+     " ",
+     [
+      2,
+      286,
+      8
+     ],
+     ", ",
+     {
+      "w": "as"
+     },
+     " ",
+     [
+      2,
+      296,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      2,
+      306,
+      7
+     ],
+     " ",
+     {
+      "w": "30"
+     },
+     ". || ",
+     {
+      "w": "30"
+     },
+     " ",
+     [
+      3,
+      674,
+      7
+     ],
+     " - ",
+     {
+      "w": "M"
+     },
+     " ",
+     [
+      3,
+      699,
+      3
+     ],
+     " + + - - - - - - ",
+     [
+      3,
+      8494,
+      5
+     ],
+     " ",
+     [
+      3,
+      8499,
+      8
+     ],
+     " ",
+     [
+      3,
+      8507,
+      7
+     ],
+     ", ",
+     [
+      3,
+      8514,
+      9
+     ],
+     " ",
+     [
+      3,
+      8523,
+      9
+     ],
+     " ",
+     [
+      3,
+      8532,
+      10
+     ],
+     " (",
+     [
+      3,
+      8542,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      3,
+      8552,
+      5
+     ],
+     ")"
+    ],
+    "n_words": 88,
+    "n_literal_words": 18
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "note": "Every external input the generators read. A download whose sha256 differs is rejected. Europe PMC full texts and supplements are fetched separately by scripts/fetch_public_multilocus_v2.py and checked against data/public_multilocus_v2/corpus_layout.json.",
+  "files": [
+    {
+      "path": "rarebench/data.zip",
+      "url": "https://huggingface.co/datasets/chenxz/RareBench/resolve/main/data.zip",
+      "sha256": "458ebbbd7b8f2975aa9c3a1773e9c1fb103563a291775b6fd5e979375ed1ab3c",
+      "bytes": 32441,
+      "source": "RareBench (chenxz/RareBench on Hugging Face), retrieved 2026-08-27; only data/LIRICAL.jsonl is read",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "hpo/hp.json",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-06-23/hp.json",
+      "sha256": "3b646565695329aa399e937883c68d5d424d0df5eaab2f22baa0e08d44fdbe87",
+      "bytes": 23019454,
+      "source": "Human Phenotype Ontology release 2026-06-23",
+      "license": "HPO terms of use (https://hpo.jax.org/license)"
+    },
+    {
+      "path": "hpo/hp.obo",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-06-23/hp.obo",
+      "sha256": "a5092cbdf605f568403cf7380d9173014015692433b2cc631bc5c1b053876b1b",
+      "bytes": 11222341,
+      "source": "Human Phenotype Ontology release 2026-06-23",
+      "license": "HPO terms of use (https://hpo.jax.org/license)"
+    },
+    {
+      "path": "hpo/phenotype.hpoa",
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-06-23/phenotype.hpoa",
+      "sha256": "89004f85b253f980ffe84218d2c080665cbf67a57bbb322111d6a2db5eb31dff",
+      "bytes": 35672303,
+      "source": "HPO disease annotations release 2026-06-23",
+      "license": "HPO terms of use (https://hpo.jax.org/license)"
+    }
+  ]
+}

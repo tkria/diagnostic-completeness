@@ -1,0 +1,4295 @@
+{
+ "pmcid": "PMC11919036",
+ "title": "Beyond Single Diagnosis: Exploring Multidiagnostic Realities in Pediatric Patients through Genome Sequencing",
+ "doi": "10.1155/2024/9115364",
+ "license_as_stated": "Creative Commons Attribution License (CC BY)",
+ "verdict": "has_usable_patients",
+ "notes": "PreventionGenetics/Variantyx pediatric genome sequencing cohort (1487 cases). Table 2 = 15 cases with DEFINITIVE multiple genetic diagnoses (extracted here). Table 3 = 12 'presumed' cases where the second diagnosis depends on VUS - all excluded by criterion 2 (not extracted as candidates; recorded as source-level exclusions). Extraction by lead curator from Table 2 verbatim cells.",
+ "patients": [
+  {
+   "patient_id_as_published": "PKIG00155",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "COL2A1 -related skeletal dysplasia",
+     "gene": "COL2A1",
+     "variant": "c.2257G>A p.(Gly753Ser)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Developmental and epileptic encephalopathy 9",
+     "gene": "PCDH19",
+     "variant": "c.2571_2572delGC p.?",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "External karyotype and panel testing: nondiagnostic",
+   "phenotype_text_encoding": {
+    "sha256": "899c4cc6343c6daa29a61baca5504bb5323b8eccafc05c08cf71e1bff14cbb2c",
+    "char_length": 283,
+    "parts": [
+     "fulltext_block:edb8ad55baeb06bd"
+    ],
+    "part_checks": [
+     "d3b12473b2963187"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "3"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      6
+     ],
+     " ",
+     [
+      0,
+      14,
+      4
+     ],
+     " ",
+     [
+      0,
+      18,
+      5
+     ],
+     " ",
+     [
+      0,
+      23,
+      7
+     ],
+     ", ",
+     [
+      0,
+      30,
+      13
+     ],
+     ", ",
+     [
+      0,
+      43,
+      12
+     ],
+     ", ",
+     [
+      0,
+      55,
+      11
+     ],
+     " ",
+     [
+      0,
+      66,
+      6
+     ],
+     " ",
+     [
+      0,
+      72,
+      8
+     ],
+     ", ",
+     [
+      0,
+      80,
+      4
+     ],
+     " ",
+     [
+      0,
+      84,
+      5
+     ],
+     " ",
+     [
+      0,
+      89,
+      11
+     ],
+     ", ",
+     [
+      0,
+      100,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      112,
+      7
+     ],
+     " ",
+     [
+      0,
+      119,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      126,
+      4
+     ],
+     " ",
+     [
+      0,
+      130,
+      11
+     ],
+     " ",
+     [
+      0,
+      141,
+      7
+     ],
+     " ",
+     [
+      0,
+      148,
+      4
+     ],
+     " ",
+     [
+      0,
+      152,
+      8
+     ],
+     " ",
+     [
+      0,
+      160,
+      3
+     ],
+     " ",
+     [
+      0,
+      163,
+      5
+     ],
+     " ",
+     [
+      0,
+      168,
+      6
+     ],
+     " ",
+     [
+      0,
+      174,
+      8
+     ],
+     ", ",
+     [
+      0,
+      182,
+      7
+     ],
+     " ",
+     [
+      0,
+      189,
+      8
+     ],
+     ", ",
+     [
+      0,
+      197,
+      7
+     ],
+     " ",
+     [
+      0,
+      204,
+      3
+     ],
+     " ",
+     [
+      0,
+      207,
+      14
+     ],
+     " ",
+     [
+      0,
+      221,
+      3
+     ],
+     " ",
+     [
+      0,
+      224,
+      17
+     ],
+     ""
+    ],
+    "n_words": 36,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00180",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Down syndrome",
+     "gene": "21q11.2q22.3 duplication",
+     "variant": "33.7 Mb dup of 21q11.2q22.3",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Fabry disease, cardiac variant",
+     "gene": "GLA",
+     "variant": "c.679C>T p.(Arg227Ter)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "no: table states related features 'too early to manifest'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "None",
+   "phenotype_text_encoding": {
+    "sha256": "5db681782ae5eb5d80ddd8a8d610d302436023dd2d400bb1de8d6813f41595b6",
+    "char_length": 461,
+    "parts": [
+     "fulltext_block:a8da5f1c786f4f19"
+    ],
+    "part_checks": [
+     "cdda53ff7e22f389"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "1"
+     },
+     "-",
+     [
+      0,
+      1,
+      5
+     ],
+     "-",
+     [
+      0,
+      6,
+      3
+     ],
+     " ",
+     [
+      0,
+      9,
+      6
+     ],
+     " ",
+     [
+      0,
+      15,
+      4
+     ],
+     " ",
+     [
+      0,
+      19,
+      9
+     ],
+     " ",
+     [
+      0,
+      28,
+      5
+     ],
+     " ",
+     [
+      0,
+      33,
+      7
+     ],
+     ", ",
+     [
+      0,
+      40,
+      10
+     ],
+     " ",
+     [
+      0,
+      50,
+      6
+     ],
+     " ",
+     [
+      0,
+      56,
+      8
+     ],
+     " (",
+     [
+      0,
+      64,
+      3
+     ],
+     "-",
+     [
+      0,
+      67,
+      3
+     ],
+     " ",
+     [
+      0,
+      70,
+      4
+     ],
+     " ",
+     [
+      0,
+      74,
+      3
+     ],
+     " ",
+     [
+      0,
+      77,
+      10
+     ],
+     " ",
+     [
+      0,
+      87,
+      9
+     ],
+     " ",
+     [
+      0,
+      96,
+      7
+     ],
+     ") ",
+     [
+      0,
+      103,
+      10
+     ],
+     " ",
+     [
+      0,
+      113,
+      3
+     ],
+     " ",
+     [
+      0,
+      116,
+      4
+     ],
+     " ",
+     [
+      0,
+      120,
+      8
+     ],
+     ", ",
+     [
+      0,
+      128,
+      8
+     ],
+     " ",
+     [
+      0,
+      136,
+      9
+     ],
+     ", ",
+     [
+      0,
+      145,
+      6
+     ],
+     " ",
+     [
+      0,
+      151,
+      8
+     ],
+     ", ",
+     [
+      0,
+      159,
+      6
+     ],
+     " ",
+     [
+      0,
+      165,
+      5
+     ],
+     "/",
+     [
+      0,
+      170,
+      7
+     ],
+     ", ",
+     [
+      0,
+      177,
+      11
+     ],
+     ", ",
+     [
+      0,
+      188,
+      14
+     ],
+     ", ",
+     [
+      0,
+      202,
+      8
+     ],
+     " ",
+     [
+      0,
+      210,
+      5
+     ],
+     " ",
+     [
+      0,
+      215,
+      4
+     ],
+     ", ",
+     [
+      0,
+      219,
+      4
+     ],
+     ", ",
+     [
+      0,
+      223,
+      5
+     ],
+     " ",
+     [
+      0,
+      228,
+      14
+     ],
+     " ",
+     [
+      0,
+      242,
+      3
+     ],
+     ", ",
+     [
+      0,
+      245,
+      10
+     ],
+     " ",
+     [
+      0,
+      255,
+      9
+     ],
+     " ",
+     [
+      0,
+      264,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      278,
+      7
+     ],
+     ", ",
+     [
+      0,
+      285,
+      6
+     ],
+     " ",
+     [
+      0,
+      291,
+      6
+     ],
+     " ",
+     [
+      0,
+      297,
+      6
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      305,
+      4
+     ],
+     " ",
+     [
+      0,
+      309,
+      4
+     ],
+     ", ",
+     [
+      0,
+      313,
+      10
+     ],
+     " ",
+     [
+      0,
+      323,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      335,
+      5
+     ],
+     " ",
+     [
+      0,
+      340,
+      3
+     ],
+     " ",
+     [
+      0,
+      343,
+      5
+     ],
+     " ",
+     [
+      0,
+      348,
+      11
+     ],
+     ", ",
+     [
+      0,
+      359,
+      14
+     ],
+     ", ",
+     [
+      0,
+      373,
+      9
+     ],
+     " ",
+     [
+      0,
+      382,
+      5
+     ],
+     ""
+    ],
+    "n_words": 59,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00282",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Williams-Beuren syndrome",
+     "gene": "7q11.23 deletion",
+     "variant": "1.5 Mb del of 7q11.23",
+     "zygosity_inheritance": "heterozygous del",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "16p13.11 microduplication syndrome",
+     "gene": "16p13.11 duplication",
+     "variant": "1.04 Mb dup of 16p13.11",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes (right ventricular hypertrophy, arrhythmia, hypertension attributed)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "16p13.11 duplication is a susceptibility CNV with reduced penetrance"
+   ],
+   "prior_genetic_testing_verbatim": "External CMA: 7q11.23 deletion reported",
+   "phenotype_text_encoding": {
+    "sha256": "5d6a6dec365606d3b6e57b15926c08a03f55540b3d9381a93682569351216c50",
+    "char_length": 380,
+    "parts": [
+     "fulltext_block:8dcaa1f0a9045714"
+    ],
+    "part_checks": [
+     "6db4255f6d55dfd7"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "1"
+     },
+     ".",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      0,
+      2,
+      5
+     ],
+     "-",
+     [
+      0,
+      7,
+      3
+     ],
+     " ",
+     [
+      0,
+      10,
+      4
+     ],
+     " ",
+     [
+      0,
+      14,
+      4
+     ],
+     " ",
+     [
+      0,
+      18,
+      6
+     ],
+     " ",
+     [
+      0,
+      24,
+      5
+     ],
+     ", ",
+     [
+      0,
+      29,
+      4
+     ],
+     ", ",
+     [
+      0,
+      33,
+      5
+     ],
+     " ",
+     [
+      0,
+      38,
+      3
+     ],
+     " ",
+     [
+      0,
+      41,
+      11
+     ],
+     " ",
+     [
+      0,
+      52,
+      3
+     ],
+     ", ",
+     [
+      0,
+      55,
+      10
+     ],
+     " ",
+     [
+      0,
+      65,
+      7
+     ],
+     " ",
+     [
+      0,
+      72,
+      12
+     ],
+     ", ",
+     [
+      0,
+      84,
+      5
+     ],
+     " ",
+     [
+      0,
+      89,
+      11
+     ],
+     " ",
+     [
+      0,
+      100,
+      11
+     ],
+     ", ",
+     [
+      0,
+      111,
+      9
+     ],
+     " ",
+     [
+      0,
+      120,
+      10
+     ],
+     " ",
+     [
+      0,
+      130,
+      9
+     ],
+     " ",
+     [
+      0,
+      139,
+      6
+     ],
+     " ",
+     [
+      0,
+      145,
+      8
+     ],
+     ", ",
+     [
+      0,
+      153,
+      6
+     ],
+     " ",
+     [
+      0,
+      159,
+      7
+     ],
+     " ",
+     [
+      0,
+      166,
+      5
+     ],
+     ", ",
+     [
+      0,
+      171,
+      9
+     ],
+     " ",
+     [
+      0,
+      180,
+      6
+     ],
+     " ",
+     [
+      0,
+      186,
+      5
+     ],
+     ", ",
+     [
+      0,
+      191,
+      6
+     ],
+     " ",
+     [
+      0,
+      197,
+      4
+     ],
+     " ",
+     [
+      0,
+      201,
+      10
+     ],
+     ", ",
+     [
+      0,
+      211,
+      10
+     ],
+     ", ",
+     [
+      0,
+      221,
+      12
+     ],
+     ", ",
+     [
+      0,
+      233,
+      8
+     ],
+     " ",
+     [
+      0,
+      241,
+      8
+     ],
+     ", ",
+     [
+      0,
+      249,
+      12
+     ],
+     ", ",
+     [
+      0,
+      261,
+      12
+     ],
+     ", ",
+     [
+      0,
+      273,
+      10
+     ],
+     " ",
+     [
+      0,
+      283,
+      6
+     ],
+     " ",
+     [
+      0,
+      289,
+      8
+     ],
+     ", ",
+     [
+      0,
+      297,
+      6
+     ],
+     " ",
+     [
+      0,
+      303,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      310,
+      10
+     ],
+     ""
+    ],
+    "n_words": 46,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00374",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Schuurs-Hoeijmakers syndrome",
+     "gene": "PACS1",
+     "variant": "c.607C>T p.(Arg203Trp)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "GJB2 -related deafness",
+     "gene": "GJB2",
+     "variant": "c.101T>C p.(Met34Thr) + c.109G>A p.(Val37Ile)",
+     "zygosity_inheritance": "compound heterozygous",
+     "pathogenicity_as_stated": "pathogenic (both variants)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "GJB2 M34T/V37I are mild hypomorphic alleles"
+   ],
+   "prior_genetic_testing_verbatim": "External karyotype and panel testing: nondiagnostic External CMA: 9q22.32 duplication reported",
+   "phenotype_text_encoding": {
+    "sha256": "f2762dfff183734c75cde0c74a0abee916bd72418825a78daf1c66284b87b566",
+    "char_length": 465,
+    "parts": [
+     "fulltext_block:5c8a6640333aabfc"
+    ],
+    "part_checks": [
+     "6d221291d65bc2af"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "17"
+     },
+     "-",
+     [
+      0,
+      2,
+      4
+     ],
+     "-",
+     [
+      0,
+      6,
+      3
+     ],
+     " ",
+     [
+      0,
+      9,
+      4
+     ],
+     " ",
+     [
+      0,
+      13,
+      4
+     ],
+     " ",
+     [
+      0,
+      17,
+      9
+     ],
+     " ",
+     [
+      0,
+      26,
+      5
+     ],
+     " ",
+     [
+      0,
+      31,
+      5
+     ],
+     " ",
+     [
+      0,
+      36,
+      10
+     ],
+     ", ",
+     [
+      0,
+      46,
+      5
+     ],
+     " ",
+     [
+      0,
+      51,
+      5
+     ],
+     ", ",
+     [
+      0,
+      56,
+      8
+     ],
+     ", ",
+     [
+      0,
+      64,
+      5
+     ],
+     " ",
+     [
+      0,
+      69,
+      8
+     ],
+     " ",
+     [
+      0,
+      77,
+      5
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "1"
+     },
+     " ",
+     [
+      0,
+      85,
+      4
+     ],
+     " ",
+     [
+      0,
+      89,
+      3
+     ],
+     ", ",
+     [
+      0,
+      92,
+      9
+     ],
+     " ",
+     [
+      0,
+      101,
+      6
+     ],
+     ", ",
+     [
+      0,
+      107,
+      10
+     ],
+     " ",
+     [
+      0,
+      117,
+      9
+     ],
+     ", ",
+     [
+      0,
+      126,
+      6
+     ],
+     ", ",
+     [
+      0,
+      132,
+      14
+     ],
+     ", ",
+     [
+      0,
+      146,
+      14
+     ],
+     ", ",
+     [
+      0,
+      160,
+      13
+     ],
+     " ",
+     [
+      0,
+      173,
+      5
+     ],
+     ", ",
+     [
+      0,
+      178,
+      9
+     ],
+     ", ",
+     [
+      0,
+      187,
+      6
+     ],
+     " ",
+     [
+      0,
+      193,
+      6
+     ],
+     " ",
+     [
+      0,
+      199,
+      3
+     ],
+     " ",
+     [
+      0,
+      202,
+      8
+     ],
+     " ",
+     [
+      0,
+      210,
+      5
+     ],
+     ", ",
+     [
+      0,
+      215,
+      12
+     ],
+     " ",
+     [
+      0,
+      227,
+      10
+     ],
+     ", ",
+     [
+      0,
+      237,
+      5
+     ],
+     " ",
+     [
+      0,
+      242,
+      9
+     ],
+     ", ",
+     [
+      0,
+      251,
+      12
+     ],
+     " ",
+     [
+      0,
+      263,
+      14
+     ],
+     ", ",
+     [
+      0,
+      277,
+      14
+     ],
+     ", ",
+     [
+      0,
+      291,
+      4
+     ],
+     " ",
+     [
+      0,
+      295,
+      4
+     ],
+     ", ",
+     [
+      0,
+      299,
+      3
+     ],
+     "-",
+     [
+      0,
+      302,
+      3
+     ],
+     " ",
+     [
+      0,
+      305,
+      4
+     ],
+     ", ",
+     [
+      0,
+      309,
+      8
+     ],
+     " ",
+     [
+      0,
+      317,
+      7
+     ],
+     ", ",
+     [
+      0,
+      324,
+      17
+     ],
+     " ",
+     {
+      "w": "on"
+     },
+     " ",
+     [
+      0,
+      343,
+      5
+     ],
+     " ",
+     [
+      0,
+      348,
+      5
+     ],
+     " ",
+     [
+      0,
+      353,
+      3
+     ],
+     ", ",
+     [
+      0,
+      356,
+      9
+     ],
+     " ",
+     [
+      0,
+      365,
+      13
+     ],
+     " ",
+     [
+      0,
+      378,
+      7
+     ],
+     " ",
+     [
+      0,
+      385,
+      4
+     ],
+     ""
+    ],
+    "n_words": 57,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00405",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Beaulieu-Boycott-Innes syndrome",
+     "gene": "THOC6",
+     "variant": "c.810+1G>A p.?",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "ABCA4 -related ocular disorders; retinitis pigmentosa 1",
+     "gene": "ABCA4",
+     "variant": "c.5882G>A p.(Gly1961Glu)",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "pathogenic with reduced penetrance",
+     "phenotype_relevant": "yes (visual impairment)"
+    },
+    {
+     "label_verbatim": "retinitis pigmentosa 1 (RP1)",
+     "gene": "RP1",
+     "variant": "c.5248G>T p.(Glu1750Ter)",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes (visual impairment)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "phenotype attribution between ABCA4 and RP1 diagnoses not separable; both retinal",
+    "reduced penetrance allele"
+   ],
+   "prior_genetic_testing_verbatim": "External karyotype: nondiagnostic",
+   "phenotype_text_encoding": {
+    "sha256": "2200f729f80a954e15b2882505967b3789fa1ba1cdf1b6d756915555eabb6717",
+    "char_length": 594,
+    "parts": [
+     "fulltext_block:7704c23fd3f9ba25"
+    ],
+    "part_checks": [
+     "7c7c80f3d0d58bf7"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "6"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      6
+     ],
+     " ",
+     [
+      0,
+      14,
+      4
+     ],
+     " ",
+     [
+      0,
+      18,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      30,
+      6
+     ],
+     " ",
+     [
+      0,
+      36,
+      8
+     ],
+     ", ",
+     [
+      0,
+      44,
+      8
+     ],
+     " ",
+     [
+      0,
+      52,
+      9
+     ],
+     ", ",
+     [
+      0,
+      61,
+      12
+     ],
+     ", ",
+     [
+      0,
+      73,
+      7
+     ],
+     " ",
+     [
+      0,
+      80,
+      5
+     ],
+     " ",
+     [
+      0,
+      85,
+      11
+     ],
+     ", ",
+     [
+      0,
+      96,
+      7
+     ],
+     " ",
+     [
+      0,
+      103,
+      8
+     ],
+     " ",
+     [
+      0,
+      111,
+      11
+     ],
+     ", ",
+     [
+      0,
+      122,
+      12
+     ],
+     " ",
+     [
+      0,
+      134,
+      10
+     ],
+     ", ",
+     [
+      0,
+      144,
+      9
+     ],
+     " ",
+     [
+      0,
+      153,
+      7
+     ],
+     " ",
+     [
+      0,
+      160,
+      8
+     ],
+     ", ",
+     [
+      0,
+      168,
+      8
+     ],
+     " ",
+     [
+      0,
+      176,
+      5
+     ],
+     " ",
+     [
+      0,
+      181,
+      7
+     ],
+     ", ",
+     [
+      0,
+      188,
+      8
+     ],
+     ", ",
+     [
+      0,
+      196,
+      14
+     ],
+     ", ",
+     [
+      0,
+      210,
+      10
+     ],
+     ", ",
+     [
+      0,
+      220,
+      6
+     ],
+     " ",
+     [
+      0,
+      226,
+      10
+     ],
+     ", ",
+     [
+      0,
+      236,
+      10
+     ],
+     ", ",
+     [
+      0,
+      246,
+      10
+     ],
+     " ",
+     [
+      0,
+      256,
+      6
+     ],
+     " ",
+     [
+      0,
+      262,
+      8
+     ],
+     ", ",
+     [
+      0,
+      270,
+      12
+     ],
+     ", ",
+     [
+      0,
+      282,
+      10
+     ],
+     " ",
+     [
+      0,
+      292,
+      9
+     ],
+     " ",
+     [
+      0,
+      301,
+      7
+     ],
+     ", ",
+     [
+      0,
+      308,
+      3
+     ],
+     "-",
+     [
+      0,
+      311,
+      3
+     ],
+     " ",
+     [
+      0,
+      314,
+      10
+     ],
+     " ",
+     [
+      0,
+      324,
+      9
+     ],
+     " ",
+     [
+      0,
+      333,
+      7
+     ],
+     " ",
+     [
+      0,
+      340,
+      4
+     ],
+     ", ",
+     [
+      0,
+      344,
+      7
+     ],
+     " ",
+     [
+      0,
+      351,
+      10
+     ],
+     ", ",
+     [
+      0,
+      361,
+      9
+     ],
+     " ",
+     [
+      0,
+      370,
+      7
+     ],
+     " ",
+     [
+      0,
+      377,
+      5
+     ],
+     " ",
+     [
+      0,
+      382,
+      4
+     ],
+     ", ",
+     [
+      0,
+      386,
+      5
+     ],
+     " ",
+     [
+      0,
+      391,
+      4
+     ],
+     ", ",
+     [
+      0,
+      395,
+      5
+     ],
+     " ",
+     [
+      0,
+      400,
+      5
+     ],
+     ", ",
+     [
+      0,
+      405,
+      12
+     ],
+     ", ",
+     [
+      0,
+      417,
+      11
+     ],
+     " ",
+     [
+      0,
+      428,
+      4
+     ],
+     ", ",
+     [
+      0,
+      432,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      441,
+      6
+     ],
+     ", ",
+     [
+      0,
+      447,
+      4
+     ],
+     ", ",
+     [
+      0,
+      451,
+      15
+     ],
+     ". ",
+     [
+      0,
+      466,
+      8
+     ],
+     " ",
+     [
+      0,
+      474,
+      8
+     ],
+     " ",
+     [
+      0,
+      482,
+      10
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     [
+      0,
+      494,
+      7
+     ],
+     ""
+    ],
+    "n_words": 68,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00596",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Methylmalonic aciduria, mut(0) type",
+     "gene": "MMUT",
+     "variant": "c.2200C>T p.(Gln734Ter)",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Cornea plana 2",
+     "gene": "KERA",
+     "variant": "c.1026del p.?",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes (microcornea, sclerocornea)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "External panel testing: MMUT variant reported",
+   "phenotype_text_encoding": {
+    "sha256": "24679e650a96eabf5a5283076d478253ba1d68a52962d77f1c3fac885ea1ae2d",
+    "char_length": 266,
+    "parts": [
+     "fulltext_block:f005b017d1ecd414"
+    ],
+    "part_checks": [
+     "50321a41618bbdb3"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      4
+     ],
+     " ",
+     [
+      0,
+      12,
+      4
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      19,
+      14
+     ],
+     " ",
+     [
+      0,
+      33,
+      6
+     ],
+     " ",
+     [
+      0,
+      39,
+      9
+     ],
+     " ",
+     [
+      0,
+      48,
+      4
+     ],
+     " ",
+     [
+      0,
+      52,
+      7
+     ],
+     " ",
+     [
+      0,
+      59,
+      5
+     ],
+     " ",
+     [
+      0,
+      64,
+      11
+     ],
+     ", ",
+     [
+      0,
+      75,
+      7
+     ],
+     " ",
+     [
+      0,
+      82,
+      8
+     ],
+     " ",
+     [
+      0,
+      90,
+      11
+     ],
+     ", ",
+     [
+      0,
+      101,
+      13
+     ],
+     " ",
+     [
+      0,
+      114,
+      5
+     ],
+     ", ",
+     [
+      0,
+      119,
+      12
+     ],
+     ", ",
+     [
+      0,
+      131,
+      11
+     ],
+     ", ",
+     [
+      0,
+      142,
+      6
+     ],
+     ", ",
+     [
+      0,
+      148,
+      12
+     ],
+     ", ",
+     [
+      0,
+      160,
+      9
+     ],
+     " ",
+     [
+      0,
+      169,
+      11
+     ],
+     " ",
+     [
+      0,
+      180,
+      5
+     ],
+     " ",
+     [
+      0,
+      185,
+      7
+     ],
+     " ",
+     [
+      0,
+      192,
+      13
+     ],
+     ", ",
+     [
+      0,
+      205,
+      12
+     ],
+     ", ",
+     [
+      0,
+      217,
+      4
+     ],
+     " ",
+     [
+      0,
+      221,
+      6
+     ],
+     ""
+    ],
+    "n_words": 31,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG01041",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Neurodevelopmental disorder with or without autism or seizures",
+     "gene": "CUL3",
+     "variant": "c.264+1G>C p.?",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Chromosome 22q11.2 duplication syndrome",
+     "gene": "22q11.21 duplication",
+     "variant": "1.5 Mb dup of 22q11.21 + 836.3 kb dup of 22q11.21",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "None",
+   "phenotype_text_encoding": {
+    "sha256": "23e1922f55a5e2bdd0726afdb0713b20ec92eda31c3b568cebb3afcd17551090",
+    "char_length": 85,
+    "parts": [
+     "fulltext_block:2d59bbef5989566d"
+    ],
+    "part_checks": [
+     "35798de3c25439e8"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      6
+     ],
+     " ",
+     [
+      0,
+      14,
+      4
+     ],
+     " ",
+     [
+      0,
+      18,
+      13
+     ],
+     " ",
+     [
+      0,
+      31,
+      5
+     ],
+     ", ",
+     [
+      0,
+      36,
+      10
+     ],
+     " ",
+     [
+      0,
+      46,
+      9
+     ],
+     ", ",
+     [
+      0,
+      55,
+      5
+     ],
+     " ",
+     [
+      0,
+      60,
+      4
+     ],
+     " ",
+     [
+      0,
+      64,
+      8
+     ],
+     ""
+    ],
+    "n_words": 12,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG01194",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Unbalanced translocation involving chromosomes 2q and 9q",
+     "gene": "der(2)t(2;9)",
+     "variant": "3.5 Mb del of 2q37.3 + 17.7 Mb dup of 9q33.2q34.3",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Chromosome 16p13.11 microduplication syndrome",
+     "gene": "16p13.11 duplication",
+     "variant": "1.3 Mb dup of 16p13.11",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "no: table states 'too early to manifest'"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "second diagnosis without current phenotype"
+   ],
+   "prior_genetic_testing_verbatim": "None",
+   "phenotype_text_encoding": {
+    "sha256": "37d6895cfd2d674484501940f1729f0242ae5d926d65a4918fcb93342ab6f5c5",
+    "char_length": 326,
+    "parts": [
+     "fulltext_block:15eadbef39e3cfe5"
+    ],
+    "part_checks": [
+     "37bb10ae5b02e857"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "1"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      6
+     ],
+     " ",
+     [
+      0,
+      14,
+      4
+     ],
+     " ",
+     [
+      0,
+      18,
+      16
+     ],
+     ", ",
+     [
+      0,
+      34,
+      11
+     ],
+     ", ",
+     [
+      0,
+      45,
+      6
+     ],
+     " ",
+     [
+      0,
+      51,
+      10
+     ],
+     ", ",
+     [
+      0,
+      61,
+      8
+     ],
+     " ",
+     [
+      0,
+      69,
+      5
+     ],
+     " ",
+     [
+      0,
+      74,
+      12
+     ],
+     ", ",
+     [
+      0,
+      86,
+      10
+     ],
+     ", ",
+     [
+      0,
+      96,
+      7
+     ],
+     " ",
+     [
+      0,
+      103,
+      11
+     ],
+     ", ",
+     [
+      0,
+      114,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      122,
+      11
+     ],
+     " ",
+     [
+      0,
+      133,
+      6
+     ],
+     ", ",
+     [
+      0,
+      139,
+      8
+     ],
+     " ",
+     [
+      0,
+      147,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      154,
+      4
+     ],
+     ", ",
+     [
+      0,
+      158,
+      5
+     ],
+     " ",
+     [
+      0,
+      163,
+      12
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      177,
+      7
+     ],
+     " ",
+     [
+      0,
+      184,
+      5
+     ],
+     ", ",
+     [
+      0,
+      189,
+      6
+     ],
+     " ",
+     [
+      0,
+      195,
+      5
+     ],
+     ", ",
+     [
+      0,
+      200,
+      6
+     ],
+     " ",
+     [
+      0,
+      206,
+      9
+     ],
+     " ",
+     [
+      0,
+      215,
+      7
+     ],
+     ", ",
+     [
+      0,
+      222,
+      7
+     ],
+     " ",
+     [
+      0,
+      229,
+      9
+     ],
+     ", ",
+     [
+      0,
+      238,
+      12
+     ],
+     ", ",
+     [
+      0,
+      250,
+      3
+     ],
+     " ",
+     [
+      0,
+      253,
+      9
+     ],
+     ", ",
+     [
+      0,
+      262,
+      12
+     ],
+     ""
+    ],
+    "n_words": 39,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG01276",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Charcot Marie-Tooth disease Type 1A",
+     "gene": "PMP22 (17p12 duplication)",
+     "variant": "1.4 Mb dup of 17p12",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "White-Sutton syndrome",
+     "gene": "POGZ",
+     "variant": "c.2324_2325insTT p.?",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "15q11.2 deletion syndrome",
+     "gene": "15q11.2 deletion",
+     "variant": "529.4 kb del of 15q11.2",
+     "zygosity_inheritance": "heterozygous del",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes (developmental delay, intellectual disability attributed)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "15q11.2 BP1-BP2 deletion is a susceptibility CNV"
+   ],
+   "prior_genetic_testing_verbatim": "External CMA: 17p12 duplication and 18q12.2 deletion (likely benign) reported",
+   "phenotype_text_encoding": {
+    "sha256": "917d8d331622d8f297f6e37f5210b0182a990efcbd42dcb1ec7d4c415fd94eee",
+    "char_length": 228,
+    "parts": [
+     "fulltext_block:1aab154443badf53"
+    ],
+    "part_checks": [
+     "f45646e216982038"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "5"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      4
+     ],
+     " ",
+     [
+      0,
+      12,
+      4
+     ],
+     " ",
+     [
+      0,
+      16,
+      7
+     ],
+     "-",
+     [
+      0,
+      23,
+      5
+     ],
+     "-",
+     [
+      0,
+      28,
+      5
+     ],
+     " ",
+     [
+      0,
+      33,
+      7
+     ],
+     ", ",
+     [
+      0,
+      40,
+      13
+     ],
+     " ",
+     [
+      0,
+      53,
+      5
+     ],
+     " ",
+     [
+      0,
+      58,
+      8
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "9"
+     },
+     " ",
+     [
+      0,
+      69,
+      5
+     ],
+     " ",
+     [
+      0,
+      74,
+      3
+     ],
+     ", ",
+     [
+      0,
+      77,
+      12
+     ],
+     " ",
+     [
+      0,
+      89,
+      10
+     ],
+     ", ",
+     [
+      0,
+      99,
+      7
+     ],
+     " ",
+     [
+      0,
+      106,
+      10
+     ],
+     " ",
+     [
+      0,
+      116,
+      11
+     ],
+     ", ",
+     [
+      0,
+      127,
+      16
+     ],
+     ", ",
+     [
+      0,
+      143,
+      6
+     ],
+     " ",
+     [
+      0,
+      149,
+      9
+     ],
+     ", ",
+     [
+      0,
+      158,
+      5
+     ],
+     " ",
+     [
+      0,
+      163,
+      3
+     ],
+     " ",
+     [
+      0,
+      166,
+      4
+     ],
+     " ",
+     [
+      0,
+      170,
+      5
+     ],
+     " ",
+     [
+      0,
+      175,
+      6
+     ],
+     ", ",
+     [
+      0,
+      181,
+      11
+     ],
+     ""
+    ],
+    "n_words": 30,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG01425",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Noonan spectrum disorder",
+     "gene": "PTPN11",
+     "variant": "c.1492C>T p.(Arg498Trp)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Glycogen storage disease Ia",
+     "gene": "G6PC",
+     "variant": "c.247C>T p.(Arg83Cys)",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "External G6PC sequencing: G6PC variant reported",
+   "phenotype_text_encoding": {
+    "sha256": "1926c9b485b99ad6cca4fd11428a25bbd0dfd1402a39889dfc5779f994cbd376",
+    "char_length": 190,
+    "parts": [
+     "fulltext_block:44db557fbe8573d6"
+    ],
+    "part_checks": [
+     "89c94d3f993f2c93"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "8"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      4
+     ],
+     " ",
+     [
+      0,
+      12,
+      4
+     ],
+     " ",
+     [
+      0,
+      16,
+      5
+     ],
+     " ",
+     [
+      0,
+      21,
+      7
+     ],
+     ", ",
+     [
+      0,
+      28,
+      9
+     ],
+     " ",
+     [
+      0,
+      37,
+      5
+     ],
+     " ",
+     [
+      0,
+      42,
+      8
+     ],
+     ", ",
+     [
+      0,
+      50,
+      13
+     ],
+     " ",
+     [
+      0,
+      63,
+      8
+     ],
+     " ",
+     [
+      0,
+      71,
+      8
+     ],
+     ", ",
+     [
+      0,
+      79,
+      8
+     ],
+     " ",
+     [
+      0,
+      87,
+      7
+     ],
+     " ",
+     [
+      0,
+      94,
+      7
+     ],
+     ", ",
+     [
+      0,
+      101,
+      12
+     ],
+     " ",
+     [
+      0,
+      113,
+      11
+     ],
+     ". ",
+     [
+      0,
+      124,
+      8
+     ],
+     " ",
+     [
+      0,
+      132,
+      8
+     ],
+     " ",
+     [
+      0,
+      140,
+      10
+     ],
+     " ",
+     [
+      0,
+      150,
+      6
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      0,
+      157,
+      5
+     ],
+     ""
+    ],
+    "n_words": 24,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG01849",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Arboleda-Tham syndrome",
+     "gene": "KAT6A",
+     "variant": "c.3385C>T p.(Arg1129Ter)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Phenylketonuria",
+     "gene": "PAH",
+     "variant": "c.527G>T p.(Arg176Leu) + c.898G>T p.(Ala300Ser)",
+     "zygosity_inheritance": "compound heterozygous",
+     "pathogenicity_as_stated": "pathogenic (both variants)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "External CMA: nondiagnostic",
+   "phenotype_text_encoding": {
+    "sha256": "a2d07302b0dcd90cf898ef320ecd987eb6d2dbae44c0dc833a94d170e6e81f14",
+    "char_length": 271,
+    "parts": [
+     "fulltext_block:e6d4723f2890140c"
+    ],
+    "part_checks": [
+     "f8a6d535923c01c3"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "2"
+     },
+     "-",
+     [
+      0,
+      1,
+      5
+     ],
+     "-",
+     [
+      0,
+      6,
+      3
+     ],
+     " ",
+     [
+      0,
+      9,
+      4
+     ],
+     " ",
+     [
+      0,
+      13,
+      4
+     ],
+     " ",
+     [
+      0,
+      17,
+      12
+     ],
+     ", ",
+     [
+      0,
+      29,
+      10
+     ],
+     ", ",
+     [
+      0,
+      39,
+      5
+     ],
+     " ",
+     [
+      0,
+      44,
+      3
+     ],
+     " ",
+     [
+      0,
+      47,
+      11
+     ],
+     " ",
+     [
+      0,
+      58,
+      3
+     ],
+     ", ",
+     [
+      0,
+      61,
+      4
+     ],
+     " ",
+     [
+      0,
+      65,
+      6
+     ],
+     ", ",
+     [
+      0,
+      71,
+      4
+     ],
+     ", ",
+     [
+      0,
+      75,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      84,
+      6
+     ],
+     ", ",
+     [
+      0,
+      90,
+      14
+     ],
+     " ",
+     [
+      0,
+      104,
+      8
+     ],
+     " ",
+     [
+      0,
+      112,
+      6
+     ],
+     ", ",
+     [
+      0,
+      118,
+      14
+     ],
+     ", ",
+     [
+      0,
+      132,
+      3
+     ],
+     "-",
+     [
+      0,
+      135,
+      3
+     ],
+     " ",
+     [
+      0,
+      138,
+      11
+     ],
+     " ",
+     [
+      0,
+      149,
+      7
+     ],
+     " ",
+     [
+      0,
+      156,
+      4
+     ],
+     ", ",
+     [
+      0,
+      160,
+      4
+     ],
+     " ",
+     [
+      0,
+      164,
+      7
+     ],
+     ", ",
+     [
+      0,
+      171,
+      16
+     ],
+     " ",
+     [
+      0,
+      187,
+      6
+     ],
+     ", ",
+     [
+      0,
+      193,
+      6
+     ],
+     " ",
+     [
+      0,
+      199,
+      4
+     ],
+     " ",
+     [
+      0,
+      203,
+      8
+     ],
+     ", ",
+     [
+      0,
+      211,
+      15
+     ],
+     ""
+    ],
+    "n_words": 34,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG02092",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "20q trisomy",
+     "gene": "20q13.2q13.33 duplication",
+     "variant": "11.9 Mb dup of 20q13.2q13.33",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "13q trisomy",
+     "gene": "13q11q12.3 duplication",
+     "variant": "11.9 Mb dup of 13q11q12.3",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "presentation lists neurofibromatosis type 1 with prior NF1 variant reported externally, not listed among molecular diagnoses here",
+    "two large duplications possibly derived from a single unbalanced rearrangement; source asserts them as two diagnoses"
+   ],
+   "prior_genetic_testing_verbatim": "NF1 and SPREAD1 sequencing: NF1 variant reported",
+   "phenotype_text_encoding": {
+    "sha256": "161729caf12bc9d7ffe8121b02bec837e7769f3a112933ec8a88a1459e77d543",
+    "char_length": 298,
+    "parts": [
+     "fulltext_block:a49e325609fd5519"
+    ],
+    "part_checks": [
+     "3d51b9792a0851f5"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "2"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      4
+     ],
+     " ",
+     [
+      0,
+      12,
+      4
+     ],
+     " ",
+     [
+      0,
+      16,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      25,
+      6
+     ],
+     ", ",
+     [
+      0,
+      31,
+      5
+     ],
+     " ",
+     [
+      0,
+      36,
+      5
+     ],
+     " ",
+     [
+      0,
+      41,
+      13
+     ],
+     " ",
+     [
+      0,
+      54,
+      5
+     ],
+     ", ",
+     [
+      0,
+      59,
+      6
+     ],
+     " ",
+     [
+      0,
+      65,
+      5
+     ],
+     ", ",
+     [
+      0,
+      70,
+      6
+     ],
+     " ",
+     [
+      0,
+      76,
+      13
+     ],
+     " ",
+     [
+      0,
+      89,
+      5
+     ],
+     ", ",
+     [
+      0,
+      94,
+      10
+     ],
+     " ",
+     [
+      0,
+      104,
+      9
+     ],
+     ", ",
+     [
+      0,
+      113,
+      10
+     ],
+     " ",
+     [
+      0,
+      123,
+      9
+     ],
+     ", ",
+     [
+      0,
+      132,
+      9
+     ],
+     ", ",
+     [
+      0,
+      141,
+      11
+     ],
+     ", ",
+     [
+      0,
+      152,
+      14
+     ],
+     ", ",
+     [
+      0,
+      166,
+      7
+     ],
+     " ",
+     [
+      0,
+      173,
+      12
+     ],
+     ", ",
+     [
+      0,
+      185,
+      9
+     ],
+     ", ",
+     [
+      0,
+      194,
+      17
+     ],
+     " ",
+     [
+      0,
+      211,
+      4
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ". ",
+     [
+      0,
+      216,
+      8
+     ],
+     " ",
+     [
+      0,
+      224,
+      8
+     ],
+     " ",
+     [
+      0,
+      232,
+      10
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "8"
+     },
+     " ",
+     [
+      0,
+      245,
+      6
+     ],
+     ""
+    ],
+    "n_words": 36,
+    "n_literal_words": 5
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG02101",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Ornithine transcarbamylase deficiency",
+     "gene": "OTC (Xp11.4 deletion)",
+     "variant": "600.5 kb del of Xp11.4",
+     "zygosity_inheritance": "hemizygous",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Susceptibility to idiopathic generalized epilepsy 15",
+     "gene": "RORB",
+     "variant": "c.286G>T p.(Glu96Ter)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes (seizures)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "susceptibility-type disease label"
+   ],
+   "prior_genetic_testing_verbatim": "None",
+   "phenotype_text_encoding": {
+    "sha256": "bcd3419ccc2e064f510586e2567b2cdd81a2bebd75b3771651159b2718c8897f",
+    "char_length": 304,
+    "parts": [
+     "fulltext_block:172d630e974076f0"
+    ],
+    "part_checks": [
+     "a8e18cce84856bb0"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "1"
+     },
+     "-",
+     [
+      0,
+      1,
+      4
+     ],
+     "-",
+     [
+      0,
+      5,
+      3
+     ],
+     " ",
+     [
+      0,
+      8,
+      4
+     ],
+     " ",
+     [
+      0,
+      12,
+      4
+     ],
+     " ",
+     [
+      0,
+      16,
+      10
+     ],
+     ", ",
+     [
+      0,
+      26,
+      11
+     ],
+     " ",
+     [
+      0,
+      37,
+      7
+     ],
+     ", ",
+     [
+      0,
+      44,
+      8
+     ],
+     " ",
+     [
+      0,
+      52,
+      6
+     ],
+     " ",
+     [
+      0,
+      58,
+      8
+     ],
+     ", ",
+     [
+      0,
+      66,
+      8
+     ],
+     ", ",
+     [
+      0,
+      74,
+      5
+     ],
+     ", ",
+     [
+      0,
+      79,
+      8
+     ],
+     " ",
+     [
+      0,
+      87,
+      8
+     ],
+     ", ",
+     [
+      0,
+      95,
+      12
+     ],
+     ", ",
+     [
+      0,
+      107,
+      14
+     ],
+     ", ",
+     [
+      0,
+      121,
+      10
+     ],
+     " ",
+     [
+      0,
+      131,
+      14
+     ],
+     ", ",
+     [
+      0,
+      145,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      156,
+      4
+     ],
+     ", ",
+     [
+      0,
+      160,
+      6
+     ],
+     ", ",
+     [
+      0,
+      166,
+      8
+     ],
+     ", ",
+     [
+      0,
+      174,
+      8
+     ],
+     " ",
+     [
+      0,
+      182,
+      6
+     ],
+     " ",
+     [
+      0,
+      188,
+      8
+     ],
+     ", ",
+     [
+      0,
+      196,
+      8
+     ],
+     " ",
+     [
+      0,
+      204,
+      10
+     ],
+     " ",
+     [
+      0,
+      214,
+      10
+     ],
+     ", ",
+     [
+      0,
+      224,
+      8
+     ],
+     " ",
+     [
+      0,
+      232,
+      5
+     ],
+     " ",
+     [
+      0,
+      237,
+      8
+     ],
+     ", ",
+     [
+      0,
+      245,
+      11
+     ],
+     ""
+    ],
+    "n_words": 34,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00063",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Cockayne syndrome, type A",
+     "gene": "ERCC8",
+     "variant": "c.613G>C p.(Ala205Pro)",
+     "zygosity_inheritance": "homozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "2q11.1q12.1 duplication (sensorineural hearing loss, seizure)",
+     "gene": "2q11.1q12.1 duplication",
+     "variant": "8.8 Mb dup of 2q11.1q12.1",
+     "zygosity_inheritance": "heterozygous dup",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Trisomy 21 (Down syndrome)",
+     "gene": "chromosome 21",
+     "variant": "Trisomy 21",
+     "zygosity_inheritance": "trisomy",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [],
+   "prior_genetic_testing_verbatim": "External karyotype: trisomy 21 reported External CMA: trisomy 21, 2q11.1q12.1 duplication, and 5p15.33q35.3 AOH reported",
+   "phenotype_text_encoding": {
+    "sha256": "e56035ff4007660632de2d2725a404498b959226fa639ac48a11bc99127c9c18",
+    "char_length": 568,
+    "parts": [
+     "fulltext_block:4b82b5bc05ca783a"
+    ],
+    "part_checks": [
+     "7e2d3882afe9332d"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "11"
+     },
+     "-",
+     [
+      0,
+      2,
+      4
+     ],
+     "-",
+     [
+      0,
+      6,
+      3
+     ],
+     " ",
+     [
+      0,
+      9,
+      4
+     ],
+     " ",
+     [
+      0,
+      13,
+      9
+     ],
+     " ",
+     [
+      0,
+      22,
+      7
+     ],
+     " ",
+     [
+      0,
+      29,
+      4
+     ],
+     " ",
+     [
+      0,
+      33,
+      6
+     ],
+     " ",
+     [
+      0,
+      39,
+      8
+     ],
+     ", ",
+     [
+      0,
+      47,
+      15
+     ],
+     ", ",
+     [
+      0,
+      62,
+      4
+     ],
+     ", ",
+     [
+      0,
+      66,
+      14
+     ],
+     ", ",
+     [
+      0,
+      80,
+      9
+     ],
+     " ",
+     [
+      0,
+      89,
+      10
+     ],
+     " ",
+     [
+      0,
+      99,
+      8
+     ],
+     ", ",
+     [
+      0,
+      107,
+      11
+     ],
+     " ",
+     [
+      0,
+      118,
+      6
+     ],
+     ", ",
+     [
+      0,
+      124,
+      8
+     ],
+     " ",
+     [
+      0,
+      132,
+      3
+     ],
+     " ",
+     [
+      0,
+      135,
+      4
+     ],
+     " ",
+     [
+      0,
+      139,
+      7
+     ],
+     " ",
+     [
+      0,
+      146,
+      6
+     ],
+     ", ",
+     [
+      0,
+      152,
+      8
+     ],
+     " ",
+     [
+      0,
+      160,
+      10
+     ],
+     ", ",
+     [
+      0,
+      170,
+      14
+     ],
+     ", ",
+     [
+      0,
+      184,
+      14
+     ],
+     ", ",
+     [
+      0,
+      198,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      207,
+      6
+     ],
+     ", ",
+     [
+      0,
+      213,
+      11
+     ],
+     " ",
+     [
+      0,
+      224,
+      8
+     ],
+     ", ",
+     [
+      0,
+      232,
+      6
+     ],
+     ", ",
+     [
+      0,
+      238,
+      7
+     ],
+     " ",
+     [
+      0,
+      245,
+      13
+     ],
+     ", ",
+     [
+      0,
+      258,
+      14
+     ],
+     ", ",
+     [
+      0,
+      272,
+      12
+     ],
+     " ",
+     [
+      0,
+      284,
+      10
+     ],
+     ", ",
+     [
+      0,
+      294,
+      12
+     ],
+     ", ",
+     [
+      0,
+      306,
+      5
+     ],
+     " ",
+     [
+      0,
+      311,
+      5
+     ],
+     ", ",
+     [
+      0,
+      316,
+      13
+     ],
+     " ",
+     [
+      0,
+      329,
+      7
+     ],
+     " ",
+     [
+      0,
+      336,
+      4
+     ],
+     ", ",
+     [
+      0,
+      340,
+      8
+     ],
+     " ",
+     [
+      0,
+      348,
+      12
+     ],
+     ", ",
+     [
+      0,
+      360,
+      4
+     ],
+     " ",
+     [
+      0,
+      364,
+      11
+     ],
+     ", ",
+     [
+      0,
+      375,
+      9
+     ],
+     " ",
+     [
+      0,
+      384,
+      8
+     ],
+     ", ",
+     [
+      0,
+      392,
+      11
+     ],
+     " ",
+     [
+      0,
+      403,
+      5
+     ],
+     ", ",
+     [
+      0,
+      408,
+      9
+     ],
+     ", ",
+     [
+      0,
+      417,
+      10
+     ],
+     " ",
+     [
+      0,
+      427,
+      5
+     ],
+     " ",
+     [
+      0,
+      432,
+      7
+     ],
+     ", ",
+     [
+      0,
+      439,
+      13
+     ],
+     ". ",
+     [
+      0,
+      452,
+      8
+     ],
+     " ",
+     [
+      0,
+      460,
+      8
+     ],
+     " ",
+     [
+      0,
+      468,
+      7
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     [
+      0,
+      477,
+      5
+     ],
+     ""
+    ],
+    "n_words": 61,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "PKIG00099",
+   "location": "Table 2 (Genotype-phenotype correlation in cases positive for definitive multiple genetic diagnoses)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Mitchell syndrome",
+     "gene": "ACOX1",
+     "variant": "c.710A>G p.(Asn237Ser)",
+     "zygosity_inheritance": "heterozygous",
+     "pathogenicity_as_stated": "likely pathogenic",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Jacobs syndrome",
+     "gene": "XYY",
+     "variant": "XYY aneuploidy",
+     "zygosity_inheritance": "aneuploidy",
+     "pathogenicity_as_stated": "pathogenic",
+     "phenotype_relevant": "yes (ADHD attributed)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 2 'Submitted clinical presentation' column"
+   ],
+   "eligibility_concerns": [
+    "XYY phenotype attribution limited to ADHD"
+   ],
+   "prior_genetic_testing_verbatim": "External aCGH/SNP analysis: XXY aneuploidy reported",
+   "phenotype_text_encoding": {
+    "sha256": "18b123562ad3182afaafc16e60622d179dc41fe74e36ec4d255ea5aabd8fe372",
+    "char_length": 385,
+    "parts": [
+     "fulltext_block:c62a8961af8ce62b"
+    ],
+    "part_checks": [
+     "4b76f2134106587d"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "11"
+     },
+     "-",
+     [
+      0,
+      2,
+      4
+     ],
+     "-",
+     [
+      0,
+      6,
+      3
+     ],
+     " ",
+     [
+      0,
+      9,
+      4
+     ],
+     " ",
+     [
+      0,
+      13,
+      4
+     ],
+     " ",
+     [
+      0,
+      17,
+      6
+     ],
+     ", ",
+     [
+      0,
+      23,
+      8
+     ],
+     "'",
+     {
+      "w": "s"
+     },
+     ", ",
+     [
+      0,
+      32,
+      4
+     ],
+     ", ",
+     [
+      0,
+      36,
+      8
+     ],
+     " ",
+     [
+      0,
+      44,
+      11
+     ],
+     ", ",
+     [
+      0,
+      55,
+      7
+     ],
+     " ",
+     [
+      0,
+      62,
+      4
+     ],
+     " ",
+     [
+      0,
+      66,
+      13
+     ],
+     ", ",
+     [
+      0,
+      79,
+      6
+     ],
+     ", ",
+     [
+      0,
+      85,
+      6
+     ],
+     " ",
+     [
+      0,
+      91,
+      10
+     ],
+     ", ",
+     [
+      0,
+      101,
+      6
+     ],
+     " ",
+     [
+      0,
+      107,
+      6
+     ],
+     ", ",
+     [
+      0,
+      113,
+      3
+     ],
+     " ",
+     [
+      0,
+      116,
+      4
+     ],
+     ", ",
+     [
+      0,
+      120,
+      8
+     ],
+     " ",
+     [
+      0,
+      128,
+      3
+     ],
+     ", ",
+     [
+      0,
+      131,
+      9
+     ],
+     " ",
+     [
+      0,
+      140,
+      13
+     ],
+     " ",
+     [
+      0,
+      153,
+      7
+     ],
+     " ",
+     [
+      0,
+      160,
+      4
+     ],
+     ", ",
+     [
+      0,
+      164,
+      12
+     ],
+     ", ",
+     [
+      0,
+      176,
+      10
+     ],
+     ", ",
+     [
+      0,
+      186,
+      8
+     ],
+     " ",
+     [
+      0,
+      194,
+      11
+     ],
+     " (",
+     [
+      0,
+      205,
+      4
+     ],
+     " ",
+     [
+      0,
+      209,
+      6
+     ],
+     ", ",
+     [
+      0,
+      215,
+      6
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      223,
+      8
+     ],
+     ") ",
+     [
+      0,
+      231,
+      4
+     ],
+     " ",
+     [
+      0,
+      235,
+      4
+     ],
+     "-",
+     [
+      0,
+      239,
+      4
+     ],
+     " ",
+     [
+      0,
+      243,
+      10
+     ],
+     " (",
+     {
+      "w": "B2"
+     },
+     ") ",
+     [
+      0,
+      255,
+      15
+     ],
+     ", ",
+     [
+      0,
+      270,
+      12
+     ],
+     ". ",
+     [
+      0,
+      282,
+      8
+     ],
+     " ",
+     [
+      0,
+      290,
+      8
+     ],
+     " ",
+     [
+      0,
+      298,
+      10
+     ],
+     " ",
+     {
+      "w": "at"
+     },
+     " ",
+     {
+      "w": "10"
+     },
+     " ",
+     [
+      0,
+      312,
+      5
+     ],
+     ""
+    ],
+    "n_words": 49,
+    "n_literal_words": 6
+   }
+  }
+ ]
+}

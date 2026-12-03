@@ -1,0 +1,19 @@
+[project]
+name = "diagnostic-completeness"
+version = "1.0.0"
+description = "Regenerate the synthetic and literature-derived multilocus rare-disease benchmark datasets"
+readme = "README.md"
+requires-python = "==3.12.*"
+license = { file = "LICENSE" }
+# Verification, regeneration of the literature cohort and every test use only
+# the Python standard library.
+dependencies = []
+
+[project.optional-dependencies]
+# Re-solving the CP-SAT perfect matching of the synthetic benchmark.
+solver = ["ortools==9.15.6755"]
+# Re-running LLM phenotype extraction (scripts/extract_phenotypes.py).
+llm = ["anthropic>=2.3,<3"]
+
+[tool.setuptools]
+packages = []

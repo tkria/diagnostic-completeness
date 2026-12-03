@@ -1,0 +1,12 @@
+Multilocus rare-disease benchmark datasets
+Copyright 2026 The authors (see CITATION.cff)
+
+Code in this repository is licensed under the Apache License, Version 2.0
+(LICENSE). Datasets and documentation are licensed under the Creative Commons
+Attribution 4.0 International licence (LICENSE-DATA).
+
+The synthetic benchmark is derived from RareBench (chenxz/RareBench,
+Apache-2.0) and the Human Phenotype Ontology, release 2026-06-23
+(https://hpo.jax.org). The natural cohort is derived from open-access
+publications indexed by Europe PMC; each source is cited in the data, and no
+publisher prose is redistributed. See THIRD_PARTY_NOTICES.md.

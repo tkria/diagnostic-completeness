@@ -1,0 +1,787 @@
+{
+ "pmcid": "PMC5502059",
+ "title": "The landscape of genetic diseases in Saudi Arabia based on the first 1000 diagnostic panels and exomes",
+ "doi": "10.1007/s00439-017-1821-8",
+ "license_as_stated": "Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)",
+ "verdict": "has_usable_patients",
+ "notes": "Table 2 ('Dual molecular diagnoses') lists 5 patients; paper states dual molecular diagnosis accounted for 1.5% of exome-sequenced cases and that 'we only considered dual diagnosis if both molecular lesions could be classified as at least likely pathogenic'. Per-patient phenotype text available in Supplementary Table (439_2017_1821_MOESM1_ESM.xlsx, 'Phenotype' column) keyed by the same patient IDs, plus brief 'Observed phenotype' columns in Table 2. Patient 16-2775 is listed in Table 2 but its second molecular diagnosis is 'Not identified' (clinically dual, molecularly single) - included as candidate with concern. The separately highlighted couple with three disorders across three lost pregnancies/neonates is NOT a multilocus individual (one diagnosis per deceased child) and was not extracted.",
+ "patients": [
+  {
+   "patient_id_as_published": "16-2491",
+   "location": "Table 2; Supplementary Table S1 (439_2017_1821_MOESM1_ESM.xlsx, Sheet2)",
+   "diagnoses": [
+    {
+     "label_verbatim": "GSD type 1",
+     "gene": "G6PC",
+     "variant": "G6PC:NM_000151:exon2:c.247C>T:p.R83C",
+     "zygosity_inheritance": "Hom",
+     "pathogenicity_as_stated": "at least likely pathogenic (paper: 'we only considered dual diagnosis if both molecular lesions could be classified as at least likely pathogenic'); supplement Result: 'Positive (KSM)'; HGMD DM, Disease=Glycogen storage disease 1a",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "GSD type 2",
+     "gene": "GAA",
+     "variant": "GAA:NM_000152:exon2:c.266G>A:p.R89H",
+     "zygosity_inheritance": "Hom",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table (439_2017_1821_MOESM1_ESM.xlsx), row 16-2491, 'Phenotype' column",
+    "Table 2, 'Observed phenotype 1'",
+    "Table 2, 'Observed phenotype 2'"
+   ],
+   "eligibility_concerns": [
+    "Phenotype description is brief and partly circular (names the diagnosis 'GSD type 1' rather than only clinical features)",
+    "GAA p.R89H observed phenotype given only as 'GSD type 2' in Table 2; no Pompe-specific clinical features itemized in the supplement phenotype text"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "7a3155fb71645a880a8dce2891f5b6742ac63a440ae2266daae9cc916f72fdeb",
+    "char_length": 71,
+    "parts": [
+     "suppl_zip:439_2017_1821_MOESM1_ESM.xlsx",
+     "fulltext_block:7087ba3d1a8a1402",
+     "fulltext_block:e53ed5018e584a35"
+    ],
+    "part_checks": [
+     "3c0ce6fb1e28a656",
+     "4f535d0c1659d824",
+     "4f535d0c1659d824"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      22483,
+      3
+     ],
+     " ",
+     [
+      0,
+      23103,
+      4
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     ", ",
+     [
+      0,
+      27919,
+      8
+     ],
+     " ",
+     [
+      0,
+      27927,
+      8
+     ],
+     ", ",
+     [
+      0,
+      27935,
+      12
+     ],
+     " || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " ",
+     [
+      1,
+      3,
+      4
+     ],
+     " ",
+     {
+      "w": "1"
+     },
+     " || ",
+     [
+      2,
+      0,
+      3
+     ],
+     " ",
+     [
+      2,
+      3,
+      4
+     ],
+     " ",
+     {
+      "w": "2"
+     },
+     ""
+    ],
+    "n_words": 12,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "16W-0328",
+   "location": "Table 2; Supplementary Table S1 (439_2017_1821_MOESM1_ESM.xlsx, Sheet2)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Abnormal pigmentation",
+     "gene": "TYRP1",
+     "variant": "TYRP1:NM_000550:exon8:c.1557T>G: p.Y519X",
+     "zygosity_inheritance": "Het",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion); HGMD DM, Disease=Albinism, oculocutaneous 3",
+     "phenotype_relevant": "unclear: TYRP1 (OCA3) is an autosomal recessive disease gene but only a heterozygous variant is reported, so causality for the pigmentation phenotype is questionable"
+    },
+    {
+     "label_verbatim": "Hemimegalencephaly, developmental delay, ADHD",
+     "gene": "TGIF1",
+     "variant": "TGIF1:NM_170695:exon1:c.90G>A: p.W30X",
+     "zygosity_inheritance": "Het",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion)",
+     "phenotype_relevant": "yes"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table (439_2017_1821_MOESM1_ESM.xlsx), row 16W-0328, 'Phenotype' column",
+    "Table 2, 'Observed phenotype 1'",
+    "Table 2, 'Observed phenotype 2'"
+   ],
+   "eligibility_concerns": [
+    "TYRP1 is a recessive (OCA3) locus but variant reported heterozygous only - questionable as an independent molecular diagnosis",
+    "TGIF1 heterozygous stop associated with holoprosencephaly spectrum; hemimegalencephaly attribution is the authors' assertion"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "47d93075c08d9dfc73e561279e57639d28d5aa9b0fb0063c9c46ec9612a8c23a",
+    "char_length": 180,
+    "parts": [
+     "suppl_zip:439_2017_1821_MOESM1_ESM.xlsx",
+     "fulltext_block:89bd6d29fcd54127",
+     "fulltext_block:d105f0d76fa77d82"
+    ],
+    "part_checks": [
+     "eb55030e34634205",
+     "434056377b732f65",
+     "4df95a43a2389cfd"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      139385,
+      19
+     ],
+     ", ",
+     [
+      0,
+      139404,
+      13
+     ],
+     " ",
+     [
+      0,
+      139417,
+      5
+     ],
+     ", ",
+     [
+      0,
+      139422,
+      4
+     ],
+     ", ",
+     [
+      0,
+      139426,
+      8
+     ],
+     " ",
+     [
+      0,
+      139434,
+      12
+     ],
+     ", ",
+     [
+      0,
+      139446,
+      3
+     ],
+     " ",
+     [
+      0,
+      139449,
+      4
+     ],
+     " ",
+     [
+      0,
+      139453,
+      3
+     ],
+     " ",
+     [
+      0,
+      139456,
+      4
+     ],
+     ", ",
+     [
+      0,
+      139460,
+      6
+     ],
+     " ",
+     [
+      0,
+      139466,
+      9
+     ],
+     " || ",
+     [
+      1,
+      0,
+      8
+     ],
+     " ",
+     [
+      1,
+      8,
+      12
+     ],
+     " || ",
+     [
+      2,
+      0,
+      18
+     ],
+     ", ",
+     [
+      2,
+      18,
+      13
+     ],
+     " ",
+     [
+      2,
+      31,
+      5
+     ],
+     ", ",
+     [
+      2,
+      36,
+      4
+     ],
+     ""
+    ],
+    "n_words": 18,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "16-2752",
+   "location": "Table 2; Supplementary Table S1 (439_2017_1821_MOESM1_ESM.xlsx, Sheet2)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Retinitis pigmentosa",
+     "gene": "RLBP1",
+     "variant": "RLBP1:NM_000326:exon8:c.773T>G: p.L258 W",
+     "zygosity_inheritance": "Hom",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion); supplement Result: 'Positive (HGMD)'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Epilepsy",
+     "gene": "SYT9",
+     "variant": "SYT9:NM_175733:exon7:c.1471C>T: p.R491X",
+     "zygosity_inheritance": "Het",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion)",
+     "phenotype_relevant": "unclear: SYT9 is not an established Mendelian epilepsy gene (no OMIM disease association at publication), so this may be a candidate-gene assertion rather than an established second diagnosis"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table (439_2017_1821_MOESM1_ESM.xlsx), row 16-2752, 'Phenotype' column",
+    "Table 2, 'Observed phenotype 1'",
+    "Table 2, 'Observed phenotype 2'"
+   ],
+   "eligibility_concerns": [
+    "SYT9 gene-disease validity for epilepsy is not established; second diagnosis may be a candidate gene despite the paper's likely-pathogenic criterion",
+    "Phenotype description is brief"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "cbce085365f5d630c264998698332b0568f0a001b193ff044a55dc68cdd58dc0",
+    "char_length": 76,
+    "parts": [
+     "fulltext_block:11d5a6011ac6493e",
+     "suppl_zip:439_2017_1821_MOESM1_ESM.xlsx",
+     "fulltext_block:4dc45f5fe45d20fd",
+     "fulltext_block:0f647821be81480c"
+    ],
+    "part_checks": [
+     "14a329d678cf228a",
+     "c1ea5450651a95c1",
+     "0208ad3e7861fcea",
+     "0f647821be81480c"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      8
+     ],
+     ", ",
+     [
+      1,
+      21795,
+      9
+     ],
+     " ",
+     [
+      1,
+      21804,
+      10
+     ],
+     ", ",
+     [
+      1,
+      22264,
+      7
+     ],
+     ", || ",
+     [
+      2,
+      0,
+      9
+     ],
+     " ",
+     [
+      2,
+      9,
+      10
+     ],
+     " || ",
+     [
+      3,
+      0,
+      8
+     ],
+     ""
+    ],
+    "n_words": 7,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "16-2775",
+   "location": "Table 2; Supplementary Table S1 (439_2017_1821_MOESM1_ESM.xlsx, Sheet2)",
+   "diagnoses": [
+    {
+     "label_verbatim": "LCA",
+     "gene": "LCA5",
+     "variant": "LCA5:NM_001122769:exon4:c.763C>T: p.R255X",
+     "zygosity_inheritance": "Hom",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion); HGMD DM, Disease=Leber congenital amaurosis",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "Multiple congenital anomalies",
+     "gene": "Not identified",
+     "variant": "Not identified",
+     "zygosity_inheritance": "",
+     "pathogenicity_as_stated": "no molecular lesion identified for the second phenotype",
+     "phenotype_relevant": "unclear: second condition is clinically asserted but molecularly unsolved"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table (439_2017_1821_MOESM1_ESM.xlsx), row 16-2775, 'Phenotype' column",
+    "Table 2, 'Observed phenotype 1'",
+    "Table 2, 'Observed phenotype 2'"
+   ],
+   "eligibility_concerns": [
+    "NOT a true multilocus molecular diagnosis: second 'diagnosis' in Table 2 is 'Not identified' - only one pathogenic locus (LCA5) was found; listed in the paper's dual-diagnosis table because the phenotype implies a second unexplained condition",
+    "Likely fails the two-independent-molecular-diagnoses criterion"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "41f19defb20b807541318169d388e79f84557be7c592460143f42f28985b03ad",
+    "char_length": 229,
+    "parts": [
+     "suppl_zip:439_2017_1821_MOESM1_ESM.xlsx",
+     "fulltext_block:155e23fea42b63b9",
+     "fulltext_block:764b804fbaf7d95d"
+    ],
+    "part_checks": [
+     "2d0284dc3bee186b",
+     "aa0bf7fbf129b42f",
+     "a9fabef3ddceb46b"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      32499,
+      6
+     ],
+     " ",
+     [
+      0,
+      32505,
+      6
+     ],
+     " ",
+     [
+      0,
+      32511,
+      6
+     ],
+     ", ",
+     [
+      0,
+      34983,
+      7
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      34992,
+      6
+     ],
+     ", ",
+     [
+      0,
+      34998,
+      6
+     ],
+     " ",
+     [
+      0,
+      35004,
+      11
+     ],
+     ", ",
+     [
+      0,
+      35027,
+      4
+     ],
+     "/ ",
+     [
+      0,
+      35031,
+      5
+     ],
+     " ",
+     [
+      0,
+      35036,
+      5
+     ],
+     " ",
+     [
+      0,
+      35041,
+      5
+     ],
+     ", ",
+     [
+      0,
+      35046,
+      6
+     ],
+     " ",
+     [
+      0,
+      35052,
+      5
+     ],
+     " ",
+     [
+      0,
+      40599,
+      8
+     ],
+     " ",
+     [
+      0,
+      40607,
+      10
+     ],
+     ", ",
+     [
+      0,
+      41740,
+      11
+     ],
+     " ",
+     [
+      0,
+      41751,
+      9
+     ],
+     ", ",
+     [
+      0,
+      45055,
+      5
+     ],
+     " ",
+     [
+      0,
+      45060,
+      3
+     ],
+     ", ",
+     [
+      0,
+      65226,
+      9
+     ],
+     ", ",
+     [
+      0,
+      69447,
+      10
+     ],
+     " ",
+     [
+      0,
+      69726,
+      5
+     ],
+     " ",
+     [
+      0,
+      69731,
+      7
+     ],
+     " || ",
+     [
+      1,
+      0,
+      3
+     ],
+     " || ",
+     [
+      2,
+      0,
+      8
+     ],
+     " ",
+     [
+      2,
+      8,
+      10
+     ],
+     " ",
+     [
+      2,
+      18,
+      9
+     ],
+     ""
+    ],
+    "n_words": 28,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "16W-0261",
+   "location": "Table 2; Supplementary Table S1 (439_2017_1821_MOESM1_ESM.xlsx, Sheet2)",
+   "diagnoses": [
+    {
+     "label_verbatim": "Retinitis pigmentosa",
+     "gene": "CRB1",
+     "variant": "CRB1:NM_001193640:exon5:c.1898C>T: p.T633 M",
+     "zygosity_inheritance": "Hom",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion)",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "ID",
+     "gene": "ADIPOR1",
+     "variant": "ADIPOR1:NM_001290553:exon4:c.346C>A:p.P116T",
+     "zygosity_inheritance": "Hom",
+     "pathogenicity_as_stated": "at least likely pathogenic (per paper's stated dual-diagnosis criterion)",
+     "phenotype_relevant": "unclear: ADIPOR1 is not an established intellectual-disability gene (it had been proposed for retinal disease and later disputed), so the second diagnosis may not be a validated Mendelian locus"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Table (439_2017_1821_MOESM1_ESM.xlsx), row 16W-0261, 'Phenotype' column",
+    "Table 2, 'Observed phenotype 1'",
+    "Table 2, 'Observed phenotype 2'"
+   ],
+   "eligibility_concerns": [
+    "ADIPOR1 gene-disease validity for intellectual disability is not established; second diagnosis may effectively be a candidate gene",
+    "ADIPOR1 has separately been linked (and later disputed) to retinitis pigmentosa, which overlaps the CRB1 phenotype - independence of the two diagnoses is questionable"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "8246be5d3452a0341f564411c4c98034625af7bcbcd0b9b63fe0b2a8eae93b05",
+    "char_length": 207,
+    "parts": [
+     "suppl_zip:439_2017_1821_MOESM1_ESM.xlsx",
+     "fulltext_block:4dc45f5fe45d20fd"
+    ],
+    "part_checks": [
+     "b47d5eb70d8d889c",
+     "0208ad3e7861fcea"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      3411,
+      12
+     ],
+     ", ",
+     [
+      0,
+      10812,
+      4
+     ],
+     " ",
+     [
+      0,
+      10816,
+      5
+     ],
+     " ",
+     [
+      0,
+      10821,
+      5
+     ],
+     ", ",
+     [
+      0,
+      11539,
+      5
+     ],
+     " ",
+     [
+      0,
+      11544,
+      5
+     ],
+     " ",
+     [
+      0,
+      11549,
+      5
+     ],
+     ", ",
+     [
+      0,
+      11554,
+      6
+     ],
+     " ",
+     [
+      0,
+      11560,
+      5
+     ],
+     ", ",
+     [
+      0,
+      11741,
+      12
+     ],
+     " ",
+     [
+      0,
+      11753,
+      10
+     ],
+     "/",
+     {
+      "w": "MR"
+     },
+     ", ",
+     [
+      0,
+      11765,
+      8
+     ],
+     " ",
+     [
+      0,
+      11773,
+      10
+     ],
+     ", ",
+     [
+      0,
+      23521,
+      8
+     ],
+     " ",
+     [
+      0,
+      23529,
+      8
+     ],
+     ", ",
+     [
+      0,
+      24423,
+      6
+     ],
+     ", ",
+     [
+      0,
+      24938,
+      4
+     ],
+     " ",
+     [
+      0,
+      65226,
+      9
+     ],
+     ", ",
+     [
+      0,
+      65235,
+      9
+     ],
+     " ",
+     [
+      0,
+      65244,
+      10
+     ],
+     " || ",
+     [
+      1,
+      0,
+      9
+     ],
+     " ",
+     [
+      1,
+      9,
+      10
+     ],
+     " || ",
+     {
+      "w": "ID"
+     },
+     ""
+    ],
+    "n_words": 24,
+    "n_literal_words": 2
+   }
+  }
+ ]
+}

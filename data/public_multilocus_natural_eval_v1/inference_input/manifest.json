@@ -1,0 +1,36 @@
+{
+  "experiment": "public_multilocus_natural_eval_v1",
+  "frozen_utc": "2026-09-09T03:34:22.679783+00:00",
+  "split_note": "'duals' is the runner's split label for the multi-diagnosis cohort; 10 of the 81 cases carry 3 diagnoses.",
+  "cohort": {
+    "cases": 81,
+    "primary_cohort_n": 81,
+    "strict_core_n": 46
+  },
+  "inference_input_contract": {
+    "fields_submitted_to_services": [
+      "case_id",
+      "hpo_terms"
+    ],
+    "withheld_from_services": [
+      "diagnoses",
+      "genes",
+      "variants",
+      "disease ids",
+      "number of true diagnoses",
+      "source identifiers",
+      "demographics",
+      "phenotype prose"
+    ],
+    "hpo_representation": "positive mapped HPO term IDs only, deduplicated, sorted ascending",
+    "protocol_provenance": "identical to data/rbl370_dual185 (scripts/run_rarebench_ladder_baselines.py)"
+  },
+  "source": {
+    "reused_from": "data/public_multilocus_v2/included_cases.jsonl",
+    "cohort_selection": "scripts/freeze_public_multilocus_natural_eval_v1.py"
+  },
+  "sha256": {
+    "frozen_pairs.jsonl": "6577ea50965f2910dafa502b172ed9eb4fb69c80baaab110dc7e4d2cdd2d7af8",
+    "cohort_primary81.jsonl": "19c94844423d9ed04a74533dab1f0dcbb88cc01d64bfc3f387e2bbbbf09f7945"
+  }
+}

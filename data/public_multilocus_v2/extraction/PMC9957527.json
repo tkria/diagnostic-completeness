@@ -1,0 +1,941 @@
+{
+ "pmcid": "PMC9957527",
+ "title": "Coexistence of Genetic Diseases Is a New Clinical Challenge: Three Unrelated Cases of Dual Diagnosis",
+ "doi": "10.3390/genes14020484",
+ "license_as_stated": "Creative Commons Attribution (CC BY 4.0), Licensee MDPI, Basel, Switzerland",
+ "verdict": "has_usable_patients",
+ "notes": "Three dual-diagnosis cases. Case 1 EXCLUDED: second diagnosis rests on a novel homozygous WDR19 missense 'not previously reported on in the literature in individuals with WDR19-related conditions' (unclassified). Case 3 EXCLUDED: authors state the ABCA4 p.Arg943Gln allele frequency is 0.03012 and 'its functional significance being controversial'. Case 2 INCLUDED. Independently screened by this curation; source was also screened by the parallel Codex curation, which excluded all three (recorded disagreement on Case 2 - see notes on that patient).",
+ "patients": [
+  {
+   "patient_id_as_published": "Case 2",
+   "location": "Results 'Case 2'",
+   "diagnoses": [
+    {
+     "label_verbatim": "Down syndrome 47,XY+21",
+     "gene": "chromosome 21 (free trisomy 21)",
+     "variant": "47,XY+21",
+     "zygosity_inheritance": "free trisomy; confirmed by amniocentesis and standard karyotyping",
+     "pathogenicity_as_stated": "'a diagnosis of free 21 chromosome trisomy, or Down syndrome 47,XY+21'; Discussion: 'the diagnosis of Down syndrome was clinically suspected and confirmed in one patient with standard karyotyping'",
+     "phenotype_relevant": "yes"
+    },
+    {
+     "label_verbatim": "congenital muscular dystrophy (LAMA2-related)",
+     "gene": "LAMA2",
+     "variant": "NM_000426.3 c.850G>A p.(Gly284Arg) and c.5374G>T p.(Glu1792*)",
+     "zygosity_inheritance": "compound heterozygote; inherited by the healthy heterozygous parents",
+     "pathogenicity_as_stated": "'A targeted NGS gene panel showed pathogenetic variants in the LAMA2 gene'; 'The reported pathogenic variants were previously described in affected homozygous patients'",
+     "phenotype_relevant": "yes (muscle biopsy documented congenital muscular dystrophy; CPK increased 15-20x)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Results 'Case 2' paragraph"
+   ],
+   "eligibility_concerns": [
+    "One diagnosis (Down syndrome, ~1/700 births) is a common aneuploidy rather than a rare disease; it is nonetheless a distinct, molecularly/cytogenetically confirmed genetic diagnosis and meets the stated inclusion criteria",
+    "The parallel Codex curation excluded this source partly because it 'includes non-rare Down syndrome' - documented disagreement"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "c6f85d269ffd1f6a03439919ae0b3146a25c8fb41bdd518bb15bb4f81b9b6beb",
+    "char_length": 1082,
+    "parts": [
+     "fulltext_block:adbcec806096e64f"
+    ],
+    "part_checks": [
+     "ca3c594e7d3823c0"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      4
+     ],
+     " ",
+     [
+      0,
+      4,
+      7
+     ],
+     " ",
+     [
+      0,
+      11,
+      3
+     ],
+     " ",
+     [
+      0,
+      14,
+      3
+     ],
+     " ",
+     [
+      0,
+      17,
+      5
+     ],
+     " ",
+     [
+      0,
+      22,
+      5
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      29,
+      17
+     ],
+     " ",
+     [
+      0,
+      46,
+      7
+     ],
+     ". ",
+     [
+      0,
+      53,
+      3
+     ],
+     " ",
+     [
+      0,
+      56,
+      6
+     ],
+     " ",
+     [
+      0,
+      62,
+      3
+     ],
+     " ",
+     {
+      "w": "40"
+     },
+     " ",
+     [
+      0,
+      67,
+      5
+     ],
+     " ",
+     [
+      0,
+      72,
+      3
+     ],
+     ", ",
+     [
+      0,
+      75,
+      3
+     ],
+     " ",
+     {
+      "w": "an"
+     },
+     " ",
+     [
+      0,
+      80,
+      13
+     ],
+     ", ",
+     [
+      0,
+      93,
+      9
+     ],
+     " ",
+     [
+      0,
+      102,
+      3
+     ],
+     " ",
+     [
+      0,
+      105,
+      8
+     ],
+     " ",
+     [
+      0,
+      113,
+      8
+     ],
+     " ",
+     [
+      0,
+      121,
+      3
+     ],
+     ", ",
+     [
+      0,
+      124,
+      8
+     ],
+     " ",
+     {
+      "w": "in"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      135,
+      9
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      146,
+      4
+     ],
+     " ",
+     {
+      "w": "21"
+     },
+     " ",
+     [
+      0,
+      152,
+      10
+     ],
+     " ",
+     [
+      0,
+      162,
+      7
+     ],
+     ", ",
+     {
+      "w": "or"
+     },
+     " ",
+     [
+      0,
+      171,
+      4
+     ],
+     " ",
+     [
+      0,
+      175,
+      8
+     ],
+     " ",
+     {
+      "w": "47"
+     },
+     ",",
+     {
+      "w": "XY"
+     },
+     "+",
+     {
+      "w": "21"
+     },
+     ". ",
+     [
+      0,
+      189,
+      3
+     ],
+     " ",
+     [
+      0,
+      192,
+      9
+     ],
+     " ",
+     [
+      0,
+      201,
+      3
+     ],
+     " ",
+     [
+      0,
+      204,
+      9
+     ],
+     ", ",
+     [
+      0,
+      213,
+      3
+     ],
+     " ",
+     {
+      "w": "he"
+     },
+     " ",
+     [
+      0,
+      218,
+      3
+     ],
+     " ",
+     [
+      0,
+      221,
+      4
+     ],
+     " ",
+     [
+      0,
+      225,
+      4
+     ],
+     " ",
+     [
+      0,
+      229,
+      4
+     ],
+     " ",
+     [
+      0,
+      233,
+      8
+     ],
+     ", ",
+     [
+      0,
+      241,
+      11
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      255,
+      4
+     ],
+     " ",
+     {
+      "w": "A"
+     },
+     " ",
+     [
+      0,
+      260,
+      11
+     ],
+     " ",
+     [
+      0,
+      271,
+      6
+     ],
+     " ",
+     [
+      0,
+      277,
+      5
+     ],
+     ", ",
+     [
+      0,
+      282,
+      5
+     ],
+     " ",
+     [
+      0,
+      287,
+      3
+     ],
+     " ",
+     [
+      0,
+      290,
+      10
+     ],
+     " ",
+     [
+      0,
+      300,
+      7
+     ],
+     ", ",
+     [
+      0,
+      307,
+      6
+     ],
+     " ",
+     [
+      0,
+      313,
+      8
+     ],
+     " ",
+     [
+      0,
+      321,
+      9
+     ],
+     ", ",
+     [
+      0,
+      330,
+      16
+     ],
+     " ",
+     [
+      0,
+      346,
+      6
+     ],
+     ", ",
+     [
+      0,
+      352,
+      9
+     ],
+     " ",
+     [
+      0,
+      361,
+      7
+     ],
+     ", ",
+     [
+      0,
+      368,
+      6
+     ],
+     " ",
+     [
+      0,
+      374,
+      6
+     ],
+     " ",
+     [
+      0,
+      380,
+      10
+     ],
+     ", ",
+     [
+      0,
+      390,
+      4
+     ],
+     " ",
+     [
+      0,
+      394,
+      14
+     ],
+     ", ",
+     [
+      0,
+      408,
+      8
+     ],
+     " ",
+     [
+      0,
+      416,
+      7
+     ],
+     " ",
+     [
+      0,
+      423,
+      7
+     ],
+     " ",
+     [
+      0,
+      430,
+      4
+     ],
+     " ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      435,
+      11
+     ],
+     " ",
+     [
+      0,
+      446,
+      4
+     ],
+     " ",
+     [
+      0,
+      450,
+      3
+     ],
+     " ",
+     [
+      0,
+      453,
+      6
+     ],
+     ", ",
+     [
+      0,
+      459,
+      3
+     ],
+     ", ",
+     [
+      0,
+      462,
+      12
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      475,
+      4
+     ],
+     ". ",
+     [
+      0,
+      479,
+      5
+     ],
+     " ",
+     [
+      0,
+      484,
+      10
+     ],
+     ", ",
+     [
+      0,
+      494,
+      20
+     ],
+     " (",
+     [
+      0,
+      514,
+      3
+     ],
+     "), ",
+     [
+      0,
+      517,
+      3
+     ],
+     " ",
+     [
+      0,
+      520,
+      16
+     ],
+     " ",
+     [
+      0,
+      536,
+      7
+     ],
+     " ",
+     [
+      0,
+      543,
+      4
+     ],
+     " ",
+     [
+      0,
+      547,
+      6
+     ],
+     ", ",
+     [
+      0,
+      553,
+      8
+     ],
+     " ",
+     [
+      0,
+      561,
+      9
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      572,
+      8
+     ],
+     ". ",
+     [
+      0,
+      580,
+      3
+     ],
+     " ",
+     [
+      0,
+      583,
+      3
+     ],
+     " ",
+     [
+      0,
+      586,
+      11
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      599,
+      6
+     ],
+     " ",
+     [
+      0,
+      605,
+      11
+     ],
+     " ",
+     [
+      0,
+      616,
+      9
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      626,
+      6
+     ],
+     " ",
+     [
+      0,
+      632,
+      11
+     ],
+     " ",
+     [
+      0,
+      643,
+      5
+     ],
+     ", ",
+     [
+      0,
+      648,
+      3
+     ],
+     " ",
+     [
+      0,
+      651,
+      3
+     ],
+     " ",
+     [
+      0,
+      654,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      663,
+      4
+     ],
+     " ",
+     [
+      0,
+      667,
+      7
+     ],
+     " ",
+     [
+      0,
+      674,
+      5
+     ],
+     " ",
+     [
+      0,
+      679,
+      13
+     ],
+     " ",
+     {
+      "w": "6"
+     },
+     " ",
+     [
+      0,
+      693,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      701,
+      7
+     ],
+     ", ",
+     [
+      0,
+      708,
+      3
+     ],
+     " ",
+     [
+      0,
+      711,
+      6
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      719,
+      3
+     ],
+     " ",
+     [
+      0,
+      722,
+      3
+     ],
+     " ",
+     [
+      0,
+      725,
+      9
+     ],
+     " ",
+     {
+      "w": "by"
+     },
+     " ",
+     {
+      "w": "15"
+     },
+     "-",
+     {
+      "w": "20"
+     },
+     " ",
+     [
+      0,
+      740,
+      5
+     ],
+     ". ",
+     {
+      "w": "At"
+     },
+     " ",
+     [
+      0,
+      747,
+      3
+     ],
+     " ",
+     [
+      0,
+      750,
+      3
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "17"
+     },
+     " ",
+     [
+      0,
+      757,
+      6
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      764,
+      7
+     ],
+     " ",
+     [
+      0,
+      771,
+      6
+     ],
+     " ",
+     [
+      0,
+      777,
+      6
+     ],
+     " ",
+     [
+      0,
+      783,
+      10
+     ],
+     " ",
+     [
+      0,
+      793,
+      10
+     ],
+     " ",
+     [
+      0,
+      803,
+      8
+     ],
+     " ",
+     [
+      0,
+      811,
+      9
+     ],
+     ", ",
+     [
+      0,
+      820,
+      3
+     ],
+     " ",
+     [
+      0,
+      823,
+      3
+     ],
+     " ",
+     {
+      "w": "to"
+     },
+     " ",
+     [
+      0,
+      828,
+      16
+     ],
+     ", ",
+     [
+      0,
+      844,
+      3
+     ],
+     " ",
+     [
+      0,
+      847,
+      5
+     ],
+     " ",
+     {
+      "w": "is"
+     },
+     " ",
+     [
+      0,
+      854,
+      9
+     ],
+     " ",
+     [
+      0,
+      863,
+      10
+     ],
+     " ",
+     [
+      0,
+      873,
+      10
+     ],
+     " ",
+     [
+      0,
+      883,
+      10
+     ],
+     "."
+    ],
+    "n_words": 157,
+    "n_literal_words": 33
+   }
+  }
+ ],
+ "excluded_within_source": [
+  {
+   "patient_id_as_published": "Case 1",
+   "reason": "second diagnosis rests on a novel homozygous WDR19 missense variant explicitly 'not previously reported on in the literature in individuals with WDR19-related conditions'; unclassified -> suspected but unconfirmed"
+  },
+  {
+   "patient_id_as_published": "Case 3",
+   "reason": "ABCA4 p.Arg943Gln described by the authors as gnomAD AF 0.03012 with 'functional significance being controversial'; second diagnosis not conservatively assertable"
+  }
+ ]
+}

@@ -1,0 +1,1129 @@
+{
+ "pmcid": "PMC6450542",
+ "title": "Phenotypic expansion illuminates multilocus pathogenic variation",
+ "doi": "10.1038/gim.2018.33",
+ "license_as_stated": "PMC author manuscript (Genetics in Medicine); reuse license not explicitly stated in the PMC record -> treated as DERIVED_ONLY (no verbatim prose redistribution)",
+ "verdict": "has_usable_patients",
+ "notes": "Baylor-Hopkins CMG neurodevelopmental cohort. Table 1 lists 13 families with multilocus variation. This curation emits ONE case per family phenotype row: 4 families print a single phenotype row shared by two siblings, so emitting two records each would create evaluation units with byte-identical inputs. NB the parallel Codex curation emitted BAB4635 and BAB4636 as two separate cases with identical HPO sets - see reports for the duplicate finding. 2 families excluded for candidate novel disease genes; 1 excluded for an 'n/a' disease MIM.",
+ "patients": [
+  {
+   "patient_id_as_published": "BAB3405 (HOU1341)",
+   "location": "Table 1, group PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "GRIP1 (OMIM:617667)",
+     "gene": "GRIP1",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "COL3A1 (OMIM:130050)",
+     "gene": "COL3A1",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB3405"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "214b81b5f37088e3231e0f0f7db804581917a07519e43a2ce6e9e87954956fe2",
+    "char_length": 165,
+    "parts": [
+     "fulltext_block:0f66fdd5c64350a6"
+    ],
+    "part_checks": [
+     "080d6a2d5d14b85d"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      0,
+      4,
+      8
+     ],
+     " ",
+     [
+      0,
+      12,
+      8
+     ],
+     ", ",
+     [
+      0,
+      20,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "CC"
+     },
+     ", ",
+     [
+      0,
+      32,
+      12
+     ],
+     " ",
+     [
+      0,
+      44,
+      11
+     ],
+     ", ",
+     [
+      0,
+      55,
+      11
+     ],
+     " ",
+     [
+      0,
+      66,
+      6
+     ],
+     ", ",
+     [
+      0,
+      72,
+      7
+     ],
+     " ",
+     [
+      0,
+      79,
+      3
+     ],
+     " ",
+     [
+      0,
+      82,
+      3
+     ],
+     " ",
+     [
+      0,
+      85,
+      3
+     ],
+     " ",
+     [
+      0,
+      88,
+      10
+     ],
+     ", ",
+     [
+      0,
+      98,
+      13
+     ],
+     ", ",
+     [
+      0,
+      111,
+      7
+     ],
+     " ",
+     [
+      0,
+      118,
+      4
+     ],
+     " ",
+     [
+      0,
+      122,
+      3
+     ],
+     ", ",
+     [
+      0,
+      125,
+      5
+     ],
+     " ",
+     [
+      0,
+      130,
+      6
+     ],
+     ""
+    ],
+    "n_words": 22,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "BAB4474 (HOU1838)",
+   "location": "Table 1, group PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "AP4B1 (OMIM:614066)",
+     "gene": "AP4B1",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "AMPD2 (OMIM:615809)",
+     "gene": "AMPD2",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB4474"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "7f125cb24c728dbd8ff96f6c1e4f3f5393f9e0b60950c36a8a414044e5135183",
+    "char_length": 148,
+    "parts": [
+     "fulltext_block:fd735c856ae83377"
+    ],
+    "part_checks": [
+     "c7447f88519fa222"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      0,
+      4,
+      12
+     ],
+     ", ",
+     {
+      "w": "a"
+     },
+     " ",
+     [
+      0,
+      17,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "CC"
+     },
+     ", ",
+     [
+      0,
+      28,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      40,
+      6
+     ],
+     " ",
+     [
+      0,
+      46,
+      3
+     ],
+     " ",
+     [
+      0,
+      49,
+      4
+     ],
+     ", ",
+     [
+      0,
+      53,
+      9
+     ],
+     ", ",
+     [
+      0,
+      62,
+      11
+     ],
+     " ",
+     [
+      0,
+      73,
+      6
+     ],
+     " , ",
+     [
+      0,
+      79,
+      6
+     ],
+     " ",
+     [
+      0,
+      85,
+      6
+     ],
+     " ",
+     [
+      0,
+      91,
+      6
+     ],
+     ", ",
+     [
+      0,
+      97,
+      14
+     ],
+     ", ",
+     [
+      0,
+      111,
+      9
+     ],
+     ""
+    ],
+    "n_words": 20,
+    "n_literal_words": 6
+   }
+  },
+  {
+   "patient_id_as_published": "BAB4635 / BAB4636 (HOU1857)",
+   "location": "Table 1, group PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "C12ORF65 (OMIM:613559)",
+     "gene": "C12ORF65",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "GPR126 (OMIM:616503)",
+     "gene": "GPR126",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Table 1 prints ONE phenotype row covering two siblings (BAB4635, BAB4636); emitted as a SINGLE case to avoid two evaluation units with byte-identical inputs"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB4635",
+    "BAB4636"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "8840443b52c567320cb29d8f69cd044d05d3e8c78797f13c17d3750107640d82",
+    "char_length": 106,
+    "parts": [
+     "fulltext_block:739b7cb84df3994e"
+    ],
+    "part_checks": [
+     "f5e6bcdb4643a3c2"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      0,
+      2,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "CC"
+     },
+     ", ",
+     [
+      0,
+      14,
+      5
+     ],
+     " ",
+     [
+      0,
+      19,
+      7
+     ],
+     ", ",
+     [
+      0,
+      26,
+      12
+     ],
+     " ",
+     [
+      0,
+      38,
+      10
+     ],
+     ", ",
+     [
+      0,
+      48,
+      6
+     ],
+     " ",
+     [
+      0,
+      54,
+      12
+     ],
+     ", ",
+     [
+      0,
+      66,
+      7
+     ],
+     " ",
+     [
+      0,
+      73,
+      5
+     ],
+     " ",
+     [
+      0,
+      78,
+      11
+     ],
+     ""
+    ],
+    "n_words": 13,
+    "n_literal_words": 3
+   }
+  },
+  {
+   "patient_id_as_published": "BAB4918 / BAB4919 (HOU1965)",
+   "location": "Table 1, group PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "PTCHD1 (OMIM:611603)",
+     "gene": "PTCHD1",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "TUBA1A (OMIM:611603)",
+     "gene": "TUBA1A",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Table 1 prints ONE phenotype row covering two siblings (BAB4918, BAB4919); emitted as a SINGLE case",
+    "Table 1 lists the SAME MIM number (611603) for both PTCHD1 and TUBA1A diagnoses - probable typesetting error in the source; disease identity for the second locus is therefore ambiguous"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB4918",
+    "BAB4919"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "53578b61d08c8e4ce0c4e1efea356ede0cd2ae18f19495fb94dedce4e16bba09",
+    "char_length": 88,
+    "parts": [
+     "fulltext_block:e149a84b9d0f5c9f"
+    ],
+    "part_checks": [
+     "8395e66210f22746"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     " ** , ",
+     [
+      0,
+      4,
+      7
+     ],
+     " ",
+     [
+      0,
+      11,
+      14
+     ],
+     " ",
+     [
+      0,
+      25,
+      8
+     ],
+     " ",
+     [
+      0,
+      33,
+      9
+     ],
+     ", ",
+     [
+      0,
+      42,
+      8
+     ],
+     ", ",
+     [
+      0,
+      50,
+      6
+     ],
+     " ",
+     [
+      0,
+      56,
+      8
+     ],
+     " ",
+     [
+      0,
+      64,
+      8
+     ],
+     ""
+    ],
+    "n_words": 10,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "BAB3640 (HOU2293)",
+   "location": "Table 1, group PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "MCPH1 (OMIM:251200)",
+     "gene": "MCPH1",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "ALG8 (OMIM:608104)",
+     "gene": "ALG8",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "CLN5 (OMIM:256731)",
+     "gene": "CLN5",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Sibling BAB3636 carries only the MCPH1 diagnosis (DD/ID, microcephaly) and is NOT a multilocus case",
+    "Sparse phenotype (3 features) -> Tier C candidate"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB3640"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "899eb8b62817bbbcea1c34d161782d6baea886634096cbe9610c65e7eec75de8",
+    "char_length": 43,
+    "parts": [
+     "fulltext_block:1807086aab5e56f7"
+    ],
+    "part_checks": [
+     "d7b817822bdbb097"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     " ** , ",
+     [
+      0,
+      4,
+      12
+     ],
+     ", ",
+     [
+      0,
+      16,
+      14
+     ],
+     " ***"
+    ],
+    "n_words": 4,
+    "n_literal_words": 2
+   }
+  },
+  {
+   "patient_id_as_published": "BAB6228 (HOU2337)",
+   "location": "Table 1, group PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "BCOR (OMIM:300166)",
+     "gene": "BCOR",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "MED17 (OMIM:613668)",
+     "gene": "MED17",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "SPG7 (OMIM:607259)",
+     "gene": "SPG7",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Sibling BAB6229 carries only the BCOR diagnosis and is NOT a multilocus case"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB6228"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "d05036efcaf4dc8b1167af11729fab600669f613cd46f1de7fad15dd1c99a885",
+    "char_length": 107,
+    "parts": [
+     "fulltext_block:650ccf4f87b327ba"
+    ],
+    "part_checks": [
+     "c4c7d5500234eef6"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "ID"
+     },
+     " ** , ",
+     {
+      "w": "c"
+     },
+     " ",
+     [
+      0,
+      3,
+      7
+     ],
+     " ",
+     [
+      0,
+      10,
+      7
+     ],
+     " ** , ",
+     [
+      0,
+      17,
+      8
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "CC"
+     },
+     ", ",
+     [
+      0,
+      29,
+      14
+     ],
+     ", ",
+     [
+      0,
+      43,
+      9
+     ],
+     " , ",
+     [
+      0,
+      52,
+      6
+     ],
+     " ",
+     [
+      0,
+      58,
+      6
+     ],
+     " ",
+     [
+      0,
+      64,
+      6
+     ],
+     ", ",
+     {
+      "w": "no"
+     },
+     " ",
+     [
+      0,
+      72,
+      7
+     ],
+     ""
+    ],
+    "n_words": 14,
+    "n_literal_words": 5
+   }
+  },
+  {
+   "patient_id_as_published": "BAB6530 (HOU2442)",
+   "location": "Table 1, group NON PE-KNOWN",
+   "diagnoses": [
+    {
+     "label_verbatim": "ATRX (OMIM:309580)",
+     "gene": "ATRX",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "CTNNB1 (OMIM:615075)",
+     "gene": "CTNNB1",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Sparse phenotype (3 features) -> Tier C candidate"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB6530"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "1d330e196a036bba776304402913dee8de3b904435dc625cbbe9826b859354ee",
+    "char_length": 34,
+    "parts": [
+     "fulltext_block:6a969c48eed8a61c"
+    ],
+    "part_checks": [
+     "7e35939a9cfdb107"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "ID"
+     },
+     " ** , ",
+     [
+      0,
+      2,
+      12
+     ],
+     " ** , ",
+     [
+      0,
+      14,
+      8
+     ],
+     ""
+    ],
+    "n_words": 3,
+    "n_literal_words": 1
+   }
+  },
+  {
+   "patient_id_as_published": "BAB5804 / BAB5805 (HOU2215)",
+   "location": "Table 1, group PREV REPORT",
+   "diagnoses": [
+    {
+     "label_verbatim": "RARS2 (OMIM:611523)",
+     "gene": "RARS2",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "SNX14 (OMIM:616354)",
+     "gene": "SNX14",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Table 1 prints ONE phenotype row covering two siblings; emitted as a SINGLE case",
+    "Previously reported in the earlier study (Karaca et al. 2015); not a new observation in this paper"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB5804",
+    "BAB5805"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "dbebb65ce260b6260118b115f0d77447dbf3bcb25f2a577aac135f93dd98208d",
+    "char_length": 83,
+    "parts": [
+     "fulltext_block:59cad281374a0542"
+    ],
+    "part_checks": [
+     "a466d0bbca5cf270"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      0,
+      2,
+      10
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     {
+      "w": "CC"
+     },
+     ", ",
+     [
+      0,
+      16,
+      7
+     ],
+     " ",
+     {
+      "w": "of"
+     },
+     " ",
+     [
+      0,
+      25,
+      9
+     ],
+     " ",
+     [
+      0,
+      34,
+      10
+     ],
+     ", ",
+     [
+      0,
+      44,
+      11
+     ],
+     " ",
+     [
+      0,
+      55,
+      6
+     ],
+     ", ",
+     [
+      0,
+      61,
+      8
+     ],
+     ""
+    ],
+    "n_words": 11,
+    "n_literal_words": 4
+   }
+  },
+  {
+   "patient_id_as_published": "BAB5866 / BAB5867 (HOU2231)",
+   "location": "Table 1, group PREV REPORT",
+   "diagnoses": [
+    {
+     "label_verbatim": "DHCR7 (OMIM:270400)",
+     "gene": "DHCR7",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "DMD (OMIM:310200)",
+     "gene": "DMD",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Table 1 prints ONE phenotype row covering two siblings; emitted as a SINGLE case",
+    "Phenotype row states a DIAGNOSIS NAME ('Smith-Lemli-Opitz') plus one finding rather than a phenotype list -> Tier C, minimal mappable content",
+    "Previously reported"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB5866",
+    "BAB5867"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "9b5627b2dee60f85a0c4d4d6756e2e3332ae4c10924b92aab248638e88d6978e",
+    "char_length": 44,
+    "parts": [
+     "fulltext_block:7f8de5bf0d966b75"
+    ],
+    "part_checks": [
+     "e2dcdfefc7d0bffc"
+    ],
+    "layout": [
+     "",
+     [
+      0,
+      0,
+      5
+     ],
+     "-",
+     [
+      0,
+      5,
+      5
+     ],
+     "-",
+     [
+      0,
+      10,
+      5
+     ],
+     ", ",
+     [
+      0,
+      15,
+      8
+     ],
+     " ",
+     [
+      0,
+      23,
+      9
+     ],
+     " ",
+     [
+      0,
+      32,
+      6
+     ],
+     ""
+    ],
+    "n_words": 6,
+    "n_literal_words": 0
+   }
+  },
+  {
+   "patient_id_as_published": "BAB5481 (HOU2124)",
+   "location": "Table 1, group PREV REPORT",
+   "diagnoses": [
+    {
+     "label_verbatim": "15q11.2 del (OMIM:615616)",
+     "gene": "15q11.2 del",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    },
+    {
+     "label_verbatim": "ASXL3 (OMIM:615485)",
+     "gene": "ASXL3",
+     "variant": "not printed in Table 1",
+     "zygosity_inheritance": "not printed in Table 1",
+     "pathogenicity_as_stated": "source asserts these as 'molecular diagnoses' (Results); per-variant ACMG classifications are not printed in Table 1",
+     "phenotype_relevant": "yes (Table 1 caption: bold/red font indicates a phenotype due to a second molecular diagnosis)"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Table 1 'Patient Phenotypes' column"
+   ],
+   "eligibility_concerns": [
+    "Previously reported"
+   ],
+   "subject_ids_sharing_this_phenotype_row": [
+    "BAB5481"
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "427e7ea00b313bf95170de0735f4e64b4ef11b4fe8bf64dae75acfe0f77e3ee5",
+    "char_length": 80,
+    "parts": [
+     "fulltext_block:f4b41d566322368e"
+    ],
+    "part_checks": [
+     "4356adc09f0ae5ff"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "DD"
+     },
+     "/",
+     {
+      "w": "ID"
+     },
+     ", ",
+     [
+      0,
+      4,
+      8
+     ],
+     ", ",
+     [
+      0,
+      12,
+      12
+     ],
+     ", ",
+     [
+      0,
+      24,
+      7
+     ],
+     " ",
+     [
+      0,
+      31,
+      8
+     ],
+     " ",
+     [
+      0,
+      39,
+      7
+     ],
+     ", ",
+     [
+      0,
+      46,
+      16
+     ],
+     " ",
+     [
+      0,
+      62,
+      6
+     ],
+     ""
+    ],
+    "n_words": 9,
+    "n_literal_words": 2
+   }
+  }
+ ],
+ "excluded_within_source": [
+  {
+   "patient_id_as_published": "BAB5373 (HOU2092)",
+   "reason": "EXCLUDED: Table 1 gives MIM 'n/a' for the INA locus - no established disease entity for the first diagnosis"
+  },
+  {
+   "patient_id_as_published": "BAB5368 / BAB5371 (HOU2091)",
+   "reason": "EXCLUDED: second locus is a 'candidate novel disease gene' per the paper's own section heading 'Multilocus variation involving candidate novel disease genes'"
+  },
+  {
+   "patient_id_as_published": "BAB5492 (HOU2128)",
+   "reason": "EXCLUDED: second locus is a candidate novel disease gene"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "pmcid": "PMC11889135",
+ "title": "Uncovering the genetic architecture of inherited retinal disease in a consanguineous Iranian cohort",
+ "doi": "10.1038/s41525-025-00473-9",
+ "license_as_stated": "© The Author(s) 2025 Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/ .",
+ "verdict": "has_usable_patients",
+ "notes": "WES + autozygosity mapping in 192 unrelated Iranian IRD families (76.1% consanguineous), 72.9% solved. IMPORTANT: the two cases the authors themselves label 'multilocus genomic variation' are FAMILY-level, not patient-level, and are therefore NOT extractable. Results section 'WES dissects distinct phenotypes resulting from multilocus genomic variation': in F168 the index case has homozygous TMEM126A c.351C>G p.(Tyr117Ter) (class 4) causing optic atrophy while a DIFFERENT affected sibling has homozygous GUCY2D c.2302C>T p.(Arg768Trp) (class 5) causing LCA (the index is only heterozygous for GUCY2D); in F193 the index and one sibling are homozygous for CNGB1 c.2957A>T p.(Asn986Ile) (class 4) while the index's own CHILDREN are homozygous for REEP6 c.209+1G>A (class 4) - the children are only heterozygous for CNGB1. In both families every individual carries exactly ONE homozygous diagnosis, so neither yields a dual-diagnosis patient (the protocol's 'two loci in one patient' is not met). ONE patient-level candidate does exist, but ONLY in the supplement and WITHOUT any author comment: the index of family F71 (Supplementary Data 1 = 41525_2025_473_MOESM2_ESM.xlsx, 'Overview of all (likely) causal variants identified in the cohort'), status 'Solved', carries TWO homozygous variants in TWO different IRD genes, both in runs of homozygosity: ABCA4 c.6316C>T p.(Arg2106Cys) Hom class 5 (ROH 76.93 Mb) and RDH12 c.697G>T p.(Val233Phe) Hom class 4 (ROH 37.93 Mb). Class 5 = pathogenic, class 4 = likely pathogenic on the 5-tier ACMG scale used throughout. F71 is recorded below WITH HEAVY CAVEATS: the main text never mentions F71, explicitly states 'Multilocus genomic variation was observed in two families' (i.e. does NOT count F71), and the supplementary table has no per-individual column, so it cannot be proven from the published data that both homozygous variants are in the same person rather than in two relatives as in F168/F193 - although if they were in two relatives F71 would itself have been a third multilocus family. The published phenotype for F71 is only the disease label plus age of onset and sex ('M', 'RP (12y.)', 'First cousins'), which is likely too thin for a phenotype-driven benchmark. Also checked and excluded: F72 (ALMS1 c.1348G>T p.(Glu408Ter) Hom class 5 = Alstrom syndrome, matching 'Syndromic RP (1y.)', PLUS CDH23 c.6085C>T p.(Arg2029Trp) Het class 5 - a single heterozygous allele in an AR gene is not a second diagnosis, and ABHD12 c.1030-7T>C Hom is class 3 = VUS). All 11 CNV-carrying families (Table 1: F3, F20, F21, F55, F60, F67, F95, F111, F158, F173, F186) have no additional class 4/5 SNV in a second gene, so there are no gene+CNV duals. Publicly available per-family molecular fields (Supplementary Data 1, 192 families, 245 rows): Family, Sex, Phenotype (age of onset), Consanguinity, Status (Solved/Likely solved/Uncertain/Unsolved), Gene, NM nr., gDNA, cDNA, Protein, Zygosity, Class, In ROH. NO HPO IDs anywhere; phenotypes are short diagnostic labels (RP, CRD, LCA, STGD, RCD, CD, syndromic RP, optic atrophy...) with age of onset. Deeper per-patient clinical data (fundus photos, FAF, OCT, audiograms) exists only for seven single-diagnosis index patients in Supplementary Figures 3-8 (F8, F34, F40, F97, F111, F141), none of them multilocus.",
+ "patients": [
+  {
+   "patient_id_as_published": "F71 (index patient of family F71; the supplement identifies patients only by family code)",
+   "location": "Supplementary Data 1 ('Overview of all (likely) causal variants identified in the cohort'), rows for family F71, in data/public_multilocus_v2/supplements_x/PMC11889135/41525_2025_473_MOESM2_ESM.xlsx. NOT mentioned in the main text.",
+   "diagnoses": [
+    {
+     "label_verbatim": "no disease label is printed; the family's phenotype cell reads 'RP (12y.)' (RP = retinitis pigmentosa). ABCA4-associated retinal disease is implied by the gene only.",
+     "gene": "ABCA4",
+     "variant": "NM_000350.3, g.94001072G>A, c.6316C>T, p.(Arg2106Cys)",
+     "zygosity_inheritance": "Hom (homozygous); consanguinity 'First cousins'; 'In ROH: Yes (76.93 Mb)'",
+     "pathogenicity_as_stated": "'Class' = 5 (i.e. pathogenic on the 5-tier ACMG scale used throughout the paper); listed in Supplementary Data 1, whose legend reads 'Overview of all (likely) causal variants identified in the cohort'; family Status = 'Solved'.",
+     "phenotype_relevant": "consistent with the printed phenotype (RP), but the authors make no per-variant phenotype attribution"
+    },
+    {
+     "label_verbatim": "no disease label is printed; RDH12-associated retinal disease is implied by the gene only.",
+     "gene": "RDH12",
+     "variant": "NM_152443.3, g.67729229G>T, c.697G>T, p.(Val233Phe)",
+     "zygosity_inheritance": "Hom (homozygous); consanguinity 'First cousins'; 'In ROH: Yes (37.93 Mb)'",
+     "pathogenicity_as_stated": "'Class' = 4 (i.e. likely pathogenic on the 5-tier ACMG scale used throughout the paper); listed in Supplementary Data 1, 'Overview of all (likely) causal variants identified in the cohort'; family Status = 'Solved'.",
+     "phenotype_relevant": "consistent with the printed phenotype (RP/retinal dystrophy), but the authors make no per-variant phenotype attribution"
+    }
+   ],
+   "phenotype_text_verbatim": null,
+   "phenotype_text_locations": [
+    "Supplementary Data 1 (41525_2025_473_MOESM2_ESM.xlsx), family F71 row: columns 'Sex', 'Phenotype (age of onset)', 'Consanguinity', 'Status'"
+   ],
+   "explicit_hpo_ids": [],
+   "eligibility_concerns": [
+    "MAJOR: the authors never assert a dual/multilocus diagnosis for F71. The Abstract and Results state 'Multilocus genomic variation was observed in two families' and name only F168 and F193; F71 is not discussed anywhere in the main text.",
+    "MAJOR: Supplementary Data 1 has no per-individual column, only a family code, so it cannot be proven from the published data that both homozygous variants are carried by the SAME individual (in F168 and F193 the second homozygous variant belongs to a different relative). The 'In ROH: Yes' annotation on both F71 rows is weak evidence that both are in the sequenced index.",
+    "MAJOR: the only published phenotype is a diagnostic label plus age of onset ('RP (12y.)') and sex; there is no clinical narrative, no organ-system findings, no imaging description and no HPO IDs. This is almost certainly too thin for a phenotype-driven benchmark item.",
+    "ABCA4-associated retinopathy and RDH12-associated retinopathy are both retinal dystrophies with overlapping presentations, so the two loci do not produce a distinguishable blended phenotype and the individual contributions cannot be separated from the published data.",
+    "The RDH12 variant is class 4 (likely pathogenic), not class 5."
+   ],
+   "phenotype_text_encoding": {
+    "sha256": "26d6f84811167f613d7a77f1f8e21f5c860e515de452b4054f12e16050f3b3dd",
+    "char_length": 41,
+    "parts": [
+     "suppl_zip:41525_2025_473_MOESM2_ESM.xlsx"
+    ],
+    "part_checks": [
+     "53bc472a46153df5"
+    ],
+    "layout": [
+     "",
+     {
+      "w": "M"
+     },
+     " || ",
+     {
+      "w": "RP"
+     },
+     " (",
+     [
+      0,
+      62648,
+      3
+     ],
+     ".) || ",
+     [
+      0,
+      59994,
+      5
+     ],
+     " ",
+     [
+      0,
+      59999,
+      7
+     ],
+     " || ",
+     [
+      0,
+      60374,
+      6
+     ],
+     ""
+    ],
+    "n_words": 6,
+    "n_literal_words": 2
+   }
+  }
+ ]
+}
